@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-28T14:56:30+03:00",
- "slot": "midday",
- "window_start": 1795838400,
- "observations_in_window": 213,
+ "generated": "2026-11-28T20:34:50+03:00",
+ "slot": "evening",
+ "window_start": 1795780800,
+ "observations_in_window": 1094,
  "deduped_against": 11,
  "candidates": [
   {
-   "score": 99.6,
+   "score": 93.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "undated": -6,
     "page_change": -4
    },
@@ -41,13 +41,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 65.4,
+   "score": 59.1,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.5,
     "undated": -6,
     "page_change": -4
    },
@@ -75,13 +75,81 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 106.6,
+   "score": 45.6,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "399d987c2c7d",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 92000080248345707-178115197169041963",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 108.2,
+   "components": {
+    "tier": 40,
+    "category": 18,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "wildlife",
+    "safari"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "c0ea3f694478",
+   "title": "Three Zebras Affected By What We Leave Behind",
+   "url": "https://kws.go.ke/three-zebras-affected-by-what-we-leave-behind",
+   "summary": "A masonry nail is about as long as a finger and a length of wire weighs almost nothing. Neither looks particularly dangerous lying on the ground, yet between them they sent three zebras to the vets this month. On 27th November, at the Nairobi Safari Walk (NSW), the Kenya Wildlife Service headquarters veterinary team examined [...]",
+   "kind": "item",
+   "source": "Kenya Wildlife Service",
+   "source_id": "ke-kws",
+   "tier": 1,
+   "country": "KE",
+   "category": "parks",
+   "segments": [
+    "bush"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 100.4,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 6.0,
     "relevance": 16,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [
@@ -112,13 +180,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 99.6,
+   "score": 93.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -145,13 +213,355 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 84.0,
+   "score": 92.6,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 32,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "insolven",
+    "cancel",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [
+    "insolven"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2d6960a7b6c1",
+   "title": "Norse Atlantic Airways",
+   "url": "https://www.abta.com/news/norse-atlantic-airways",
+   "summary": "Norse Atlantic Airways Full Page image dhewitt@abta.co.uk Fri, 11/27/2026 - 16:30 Norse Atlantic Airways has announced that all flights have been cancelled, with Norse Atlantic Airways AS going into an insolvency process. ABTA has advice for customers on what to do when an airline enters insolvency: My airline has gone out of business, what do I do? | ABTA Norse Atlantic Airways has advice for cus",
+   "kind": "item",
+   "source": "ABTA (UK) news",
+   "source_id": "sm-abta",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 90.4,
+   "components": {
+    "tier": 40,
+    "category": 18,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 0.0
+   },
+   "keywords": [
+    "fee",
+    "eta",
+    "wildlife"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "d6cfa834060d",
+   "title": "KWS Veterinary Teams Treat a Southern White Rhino\u2019s Foot at Ol Pejeta",
+   "url": "https://kws.go.ke/kws-veterinary-teams-treat-a-southern-white-rhinos-foot-at-ol-pejeta",
+   "summary": "White rhinos are the second largest land mammal after the elephant. They can weigh over 3,500 kg, which makes them heavier than black rhinos. All of that bulk rests on four feet, and this week, one leg was giving an adult male significant trouble. The Kenya Wildlife Service (KWS) Laikipia Mobile Veterinary Unit (MVU) and [...]",
+   "kind": "item",
+   "source": "Kenya Wildlife Service",
+   "source_id": "ke-kws",
+   "tier": 1,
+   "country": "KE",
+   "category": "parks",
+   "segments": [
+    "bush"
+   ],
+   "first_seen": "2026-11-27T15:32+03:00",
+   "published": "2026-11-26",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 84.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 44,
-    "freshness": 17.6,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "state of emergency",
+    "airport",
+    "flood",
+    "tourist",
+    "airline",
+    "flight",
+    "booking"
+   ],
+   "shock_terms": [
+    "state of emergency"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "52eeb121f998",
+   "title": "US Travel Alert Across 21 New Jersey Counties Threatens Thanksgiving Holiday Journeys",
+   "url": "https://www.travelandtourworld.com/news/article/us-travel-alert-across-21-new-jersey-counties-threatens-thanksgiving-holiday-journeys",
+   "summary": "Thanks to severe Thanksgiving weather, holiday travel in the USA has faced disruptions due to dangerous coastal flooding in California and a severe storm affecting the Eastern coast. Tourists who are on vacation will find their travel uncertain and may have difficulties with departing flights, airport transfers, booking accommodations, and sightseeing plans. In accordance with the National Weather",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-27T15:32+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 32,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola",
+    "fuel"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "a3fb8bd08f5a",
+   "title": "Ebola outbreak fuels violence against women, girls in Congo",
+   "url": "https://www.theeastafrican.co.ke/tea/sustainability/ebola-outbreak-fuels-violence-against-women-girls-in-congo-5685710",
+   "summary": "Ebola outbreak has added another layer of risk, limiting movement and increasing tensions...",
+   "kind": "item",
+   "source": "The EastAfrican",
+   "source_id": "np-eastafrican",
+   "tier": 2,
+   "country": "REG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-27T15:32+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "302d738df319",
+   "title": "Clinical officers\u2019 strike: Nairobi to issue promotion letters in bid to end four-month boycott",
+   "url": "https://nation.africa/kenya/counties/nairobi/clinical-officers-strike-nairobi-to-issue-promotion-letters-in-bid-to-end-four-month-boycott-5687838",
+   "summary": "Health workers across the county-managed medical facilities are set to benefit.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "89fbd52ff26c",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-25",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 81.0,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "7a5ebfb163b9",
+   "title": "Press Release: AFRAA Honours Afreximbank at 58th AGA as Free Route Airspace Gains Momentum Across Africa",
+   "url": "https://www.afraa.org/press-release-afraa-honours-afreximbank-at-58th-aga-as-free-route-airspace-gains-momentum-across-africa",
+   "summary": "Libreville, Gabon \u00b7 24 November 2026 The African Airlines Association (AFRAA) has recognised the African Export-Import Bank (Afreximbank) for its sustained support to African aviation, presenting the Bank with a [\u2026]",
+   "kind": "item",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
+   "tier": 1,
+   "country": "REG",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.0,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "permit",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "e633f85cb821",
+   "title": "Press Release: AFRAA and AfBAA Sign MoU to Harmonise Permits, Improve Access to Finance and Modernise Regulation",
+   "url": "https://www.afraa.org/press-release-afraa-and-afbaa-sign-mou-to-harmonise-permits-improve-access-to-finance-and-modernise-regulation",
+   "summary": "Libreville, Gabon \u2013 24 November 2026: The African Airlines Association (AFRAA) and the African Business Aviation Association (AfBAA) have signed a Memorandum of Understanding (MoU) to strengthen cooperation between Africa\u2019s [\u2026]",
+   "kind": "item",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
+   "tier": 1,
+   "country": "REG",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 36,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "adr",
+    "arrivals",
+    "tourism",
+    "tourist",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "376af161e917",
+   "title": "Venice Considers Stricter Tourist Quotas to Protect Historic Spots with Other Cities",
+   "url": "https://www.travelandtourworld.com/news/article/venice-considers-stricter-tourist-quotas-to-protect-historic-spots-with-other-cities",
+   "summary": "European cities including Venice, Bruges, Madrid and more consider stricter visitor limits to protect historic landmarks as mounting tourism pressure raises serious concerns about overcrowding and cultural preservation. Italy, Spain, France, Greece, Belgium, Croatia and the Netherlands are adopting different strategies to manage growing international arrivals. Popular attractions face increasing p",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.8,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 44,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [
@@ -187,13 +597,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.0,
+   "score": 77.8,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -226,13 +636,191 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.6,
+   "score": 77.0,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 8,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airline",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9e256ebdf31e",
+   "title": "Press Release: African airlines lead global growth as AFRAA calls for a path to stronger profitability Libreville, Gabon \u00b7 24 November 2026",
+   "url": "https://www.afraa.org/press-release-african-airlines-lead-global-growth-as-afraa-calls-for-a-path-to-stronger-profitability-libreville-gabon-%c2%b7-24-november-2026",
+   "summary": "African airlines are forecast to carry 137.3 million passengers in 2026, up 21.5% on 2025, the fastest growth of any region. Net profit is forecast at only US$0.1 billion in [\u2026]",
+   "kind": "item",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
+   "tier": 1,
+   "country": "REG",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "charter",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "1ba306ec0ad8",
+   "title": "StarFlyer Adds Kitakyushu \u2013 Kaohsiung Charters in 2027",
+   "url": "https://www.aeroroutes.com/eng/261127-7gyr27khh",
+   "summary": "Published at 1200PCT / 1900GMT 27NOV26 Japan\u2019s StarFlyer earlier this month announced planned international charter on Kitakyushu \u2013 Kaohsiung route, scheduled in the first quarter of 2027. The airline plans to operate 7 round-trip flights on board Airbus A320 aircraft. The A320 aircraft will operate on following dates (dates marked with * represents schedule listed below): Jan 2027: 21, 25, 29 Feb",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "66cf6eb72b2a",
+   "title": "SitRep N\u00b0196/MVE-BDBV/26/11/2026",
+   "url": "https://insp.cd/sitrep-n196-mve-bdbv-26-11-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.8,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 12,
+    "freshness": 0.0
+   },
+   "keywords": [
+    "airport",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "29a5a6d1b481",
+   "title": "KAA sponsors Lamu Cultural Festival 2026 as Manda Airport welcomes guests",
+   "url": "https://www.kaa.go.ke/kaa-sponsors-lamu-cultural-festival-2026",
+   "summary": "KAA has presented a sponsorship cheque to Lamu Governor H.E. Issa Timamy for the Lamu Cultural Festival 2026, as Manda Airport receives guests flying in for the festival.",
+   "kind": "item",
+   "source": "KAA tenders",
+   "source_id": "ke-kaa-tenders",
+   "tier": 1,
+   "country": "KE",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.8,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 16,
+    "freshness": 0.0,
+    "undated": -6
+   },
+   "keywords": [
+    "airport",
+    "hotel",
+    "resort"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8bd753d5995b",
+   "title": "IHG Hotels & Resorts Signs Holiday Inn Express & Suites Guwahati Airport, Strengthening Presence in Northeast India",
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-signs-holiday-inn-express-and-suites-guwahati-airport-strengthening-presence-in-northeast-india",
+   "summary": "",
+   "kind": "item",
+   "source": "IHG news",
+   "source_id": "dev-ihg",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "undated": -6
    },
    "keywords": [],
@@ -259,13 +847,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.6,
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "undated": -6
    },
    "keywords": [],
@@ -292,13 +880,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.6,
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "undated": -6
    },
    "keywords": [],
@@ -325,13 +913,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.6,
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "undated": -6
    },
    "keywords": [],
@@ -358,13 +946,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.2,
+   "score": 73.0,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -391,13 +979,50 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 78.0,
+   "score": 72.6,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "insolven"
+   ],
+   "shock_terms": [
+    "insolven"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d23774741732",
+   "title": "Krisenjahr 2026: Insolvenzwelle bei britischen Reiseanbietern",
+   "url": "https://www.fvw.de/touristik/veranstalter/krisenjahr-2026-insolvenzwelle-bei-britischen-reiseveranstaltern-266420",
+   "summary": "Mehrere Reiseveranstalter und einige renommierte Reiseb\u00fcros in Gro\u00dfbritannien mussten dieses Jahr Insolvenz anmelden. Nun reiht sich ein bekannter Reisevermittler in die Liste ein.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [
@@ -430,13 +1055,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.0,
+   "score": 71.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "undated": -6
    },
    "keywords": [],
@@ -463,13 +1088,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.0,
+   "score": 71.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "undated": -6
    },
    "keywords": [],
@@ -496,13 +1121,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.0,
+   "score": 71.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 11.4,
     "undated": -6
    },
    "keywords": [],
@@ -529,30 +1154,130 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 72.0,
+   "score": 71.8,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 4,
+    "freshness": 0.0,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "42c5dc47ad95",
+   "title": "PEFCR for Hotel Accommodation: Flyer at a Glance",
+   "url": "https://transition-pathways.europa.eu/tourism/knowledge-documents/pefcr-hotel-accommodation-flyer-glance",
+   "summary": "",
+   "kind": "item",
+   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
+   "source_id": "eu-tourism-pathway",
+   "tier": 1,
+   "country": "REG",
+   "category": "regulator",
+   "segments": [
+    "bush",
+    "beach",
+    "city"
+   ],
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.8,
+   "components": {
+    "tier": 40,
+    "category": 5,
+    "lead": 12.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "53a39b9e1a55",
+   "title": "\ud835\udc0f\ud835\udc11\ud835\udc04\ud835\udc12\ud835\udc08\ud835\udc03\ud835\udc04\ud835\udc0d\ud835\udc13 \ud835\udc11\ud835\udc14\ud835\udc13\ud835\udc0e \ud835\udc00\ud835\udc12\ud835\udc12\ud835\udc04\ud835\udc0d\ud835\udc13\ud835\udc12 \ud835\udc13\ud835\udc0e \ud835\udc13\ud835\udc16\ud835\udc0e \ud835\udc12\ud835\udc04\ud835\udc17\ud835\udc14\ud835\udc00\ud835\udc0b \ud835\udc0e\ud835\udc05\ud835\udc05\ud835\udc04\ud835\udc0d\ud835\udc02\ud835\udc04\ud835\udc12 \ud835\udc01\ud835\udc08\ud835\udc0b\ud835\udc0b\ud835\udc12 \ud835\udc13\ud835\udc0e \ud835\udc12\ud835\udc13\ud835\udc11\ud835\udc04\ud835\udc0d\ud835\udc06\ud835\udc13\ud835\udc07\ud835\udc04\ud835\udc0d \ud835\udc0f\ud835\udc11\ud835\udc0e\ud835\udc13\ud835\udc04\ud835\udc02\ud835\udc13\ud835\udc08\ud835\udc0e\ud835\udc0d \ud835\udc0e\ud835\udc05 \ud835\udc15\ud835\udc08\ud835\udc02\ud835\udc13\ud835\udc08\ud835\udc0c\ud835\udc12 \ud835\udc00\ud835\udc0d\ud835\udc03 \ud835\udc00\ud835\udc02\ud835\udc02\ud835\udc04\ud835\udc12\ud835\udc12 \ud835\udc13\ud835\udc0e \ud835\udc09\ud835\udc14\ud835\udc12\ud835\udc13\ud835\udc08\ud835\udc02\ud835\udc04",
+   "url": "https://www.parliament.go.ke/index.php/node/26743",
+   "summary": "",
+   "kind": "item",
+   "source": "Senate Committee on Delegated Legislation (Kenya) \u2014 the committee that annuls or accedes to statutory instruments",
+   "source_id": "ke-senate-delegated-legislation",
+   "tier": 1,
+   "country": "KE",
+   "category": "REG",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:33+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.8,
+   "components": {
+    "tier": 40,
+    "category": 5,
+    "lead": 12.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "42e7f9211855",
+   "title": "\ud835\udc16\ud835\udc08\ud835\udc0d \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udc04\ud835\udc0d\ud835\udc15\ud835\udc08\ud835\udc11\ud835\udc0e\ud835\udc0d\ud835\udc0c\ud835\udc04\ud835\udc0d\ud835\udc13\ud835\udc00\ud835\udc0b \ud835\udc0f\ud835\udc11\ud835\udc0e\ud835\udc05\ud835\udc04\ud835\udc12\ud835\udc12\ud835\udc08\ud835\udc0e\ud835\udc0d\ud835\udc00\ud835\udc0b\ud835\udc12 \ud835\udc00\ud835\udc12 \ud835\udc0f\ud835\udc11\ud835\udc04\ud835\udc12\ud835\udc08\ud835\udc03\ud835\udc04\ud835\udc0d\ud835\udc13 \ud835\udc00\ud835\udc12\ud835\udc12\ud835\udc04\ud835\udc0d\ud835\udc13\ud835\udc12 \ud835\udc01\ud835\udc08\ud835\udc0b\ud835\udc0b",
+   "url": "https://www.parliament.go.ke/index.php/node/26742",
+   "summary": "",
+   "kind": "item",
+   "source": "Senate Committee on Delegated Legislation (Kenya) \u2014 the committee that annuls or accedes to statutory instruments",
+   "source_id": "ke-senate-delegated-legislation",
+   "tier": 1,
+   "country": "KE",
+   "category": "REG",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:33+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 32,
-    "freshness": 17.6,
+    "relevance": 28,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "arrivals",
-    "airport",
-    "hotel",
-    "tourism",
-    "tourist",
-    "guest"
+    "tax",
+    "route",
+    "airline",
+    "traffic",
+    "passenger"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "2ab12fcfb9c9",
-   "title": "Brazil Inbound Travel Spending Rises as Other South American Tourism Markets Diverge",
-   "url": "https://www.travelandtourworld.com/news/article/brazil-inbound-travel-spending-rises-as-other-south-american-tourism-markets-diverge",
-   "summary": "Tourism authorities and statistical agencies in Brazil, Argentina, Chile, Colombia and Peru have released 2026 figures revealing a common commercial challenge: visitor arrivals alone cannot measure tourism's economic value. As of 28 November, Brazil is earning more from international visitors, Argentina is receiving more tourists through its main Buenos Aires airports without a similar increase in",
+   "dedupe_similarity": 0.0,
+   "id": "f951c565aaa5",
+   "title": "Germany Faces the Challenge of Turning Aviation Tax Reform Into Affordable Holidays",
+   "url": "https://www.travelandtourworld.com/news/article/germany-faces-the-challenge-of-turning-aviation-tax-reform-into-affordable-holidays",
+   "summary": "Germany faces the challenge of turning aviation tax reform into affordable holidays, as Ryanair proposes a $3.6 billion expansion conditional on the abolition of aviation taxation and reductions in operating costs. Announced on 24 November 2026, the proposal aims to double the airline's annual German passenger traffic from 17 million to 34 million by 2032. Furthermore, Ryanair plans to introduce 3",
    "kind": "item",
    "source": "Travel And Tour World",
    "source_id": "gl-travelandtourworld",
@@ -564,80 +1289,7 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.6,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1828309de57d",
-   "title": "eCitizen hackers begin leaking data of 32 million Kenyans on dark web",
-   "url": "https://nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214",
-   "summary": "ByteToBreach has claimed responsibility for the attack.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fuel",
-    "conference",
-    "summit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "b485967d5494",
-   "title": "COP31: A summit of progress or a failure of climate justice?",
-   "url": "https://www.independent.co.ug/cop31-a-summit-of-progress-or-a-failure-of-climate-justice",
-   "summary": "SPECIAL REPORT | The Antalya climate summit ended without agreement on its flagship political decision, exposing deep divisions over fossil fuels, climate finance and the responsibilities of wealthy nations. There were advances on electrification, adaptation and just transition. But for many of the countries and communities most exposed to climate change, the conference \u2026 The post COP31: A summit ",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
+   "first_seen": "2026-11-28T20:34+03:00",
    "published": "2026-11-28",
    "verdict": "CONSIDER"
   },
@@ -652,16 +1304,16 @@
     "corroborated": 10
    },
    "keywords": [
-    "vat",
-    "adr"
+    "terror",
+    "traffic"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "6084ffe15eca",
-   "title": "Academic, industrialist and former minister Eric Adriko passes on",
-   "url": "https://www.monitor.co.ug/uganda/news/national/academic-industrialist-and-former-minister-eric-adriko-passes-on-5687414",
-   "summary": "In 1972, he left Makerere to venture into private practice, establishing his own engineering...",
+   "id": "979db85c0e19",
+   "title": "Judiciary sharpens Rwenzori officers\u2019 skills on cross-border terror, trafficking cases",
+   "url": "https://www.monitor.co.ug/uganda/news/national/judiciary-sharpens-rwenzori-officers-skills-on-cross-border-terror-trafficking-cases-5687596",
+   "summary": "Transnational crimes are offences whose planning, execution, financing, or impact extends...",
    "kind": "item",
    "source": "Daily Monitor (Uganda)",
    "source_id": "np-monitor-ug",
@@ -673,756 +1325,112 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-28T14:53+03:00",
+   "first_seen": "2026-11-28T20:34+03:00",
    "published": "2026-11-28",
    "verdict": "weak"
   },
   {
-   "score": 68.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax",
-    "route",
-    "tourist",
-    "airline",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "656984f649a8",
-   "title": "Dominican Republic Opens Three New Caribbean Air Routes With Sunrise Airways",
-   "url": "https://www.travelandtourworld.com/news/article/dominican-republic-opens-three-new-caribbean-air-routes-with-sunrise-airways",
-   "summary": "Source: Sunrise Airways The Dominican Republic is furthering its links to the Caribbean by adding services to Antigua, Guadeloupe and Sint Maarten this year. From Santo Domingo and Santiago de los Caballeros, Sunrise Airways\u2019 new routes will enhance inter-island mobility and facilitate tourists visiting a number of destinations. In addition, the airline is offering special single journey tickets f",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tariff",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1a3d4c7dacb6",
-   "title": "Canada unveils first-ever federal forest strategy",
-   "url": "https://www.independent.co.ug/canada-unveils-first-ever-federal-forest-strategy",
-   "summary": "OTTAWA | Xinhua | Canadian Minister of Energy and Natural Resources Tim Hodgson on Friday unveiled the country\u2019s first-ever federal forest strategy, listing U.S. tariffs as a key challenge to the sector. According to a backgrounder issued by Natural Resources Canada, the strategy aims to transform the forest sector through investment, partnerships and \u2026 The post Canada unveils first-ever federal f",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.8,
+   "score": 69.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
-    "relevance": 12,
+    "relevance": 16,
     "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "2a88bfc637fa",
-   "title": "Inside growth plan of Uganda Airlines",
-   "url": "https://www.monitor.co.ug/uganda/business/markets/inside-growth-plan-of-uganda-airlines-5687544",
-   "summary": "\"The Kigali-Entebbe route has been long overdue, given the close economic, social and cultural...",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T14:53+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.8,
-   "components": {
-    "tier": 40,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 8,
-    "freshness": 17.6,
-    "undated": -6
-   },
-   "keywords": [
-    "tourism",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f622bf58d08d",
-   "title": "27 Nov 2026 \u00b7 State House President Museveni Woos UK-Based Investor to Boost Uganda\u2019s Tourism Potential President Yoweri Kaguta Museveni has welcomed a proposed tourism investment by UK-based International Tourism Investment... Read more",
-   "url": "https://mediacentre.go.ug/press-room/president-museveni-woos-uk-based-investor-to-boost-ugandas-tourism-potential",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda Media Centre \u2014 press room",
-   "source_id": "ug-mediacentre",
-   "tier": 1,
-   "country": "UG",
-   "category": "gov-comms",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-11-28T12:55+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 64.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
     "vat",
-    "fee",
-    "airport"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "ec9af9d7d28b",
-   "title": "WhatsApp Unveils Major Travel Technology Upgrade for Android and iPhone Users",
-   "url": "https://www.travelandtourworld.com/news/article/whatsapp-unveils-major-travel-technology-upgrade-for-android-and-iphone-users",
-   "summary": "WhatsApp has launched an innovative \u2018Travel eSIM\u2019 function which will benefit both android and iPhone users. People travelling abroad will soon be able to buy and activate mobile data plans within the WhatsApp app \u2013 avoiding costly roaming fees and meaning they won\u2019t have to buy separate SIM cards. By collaborating with global telecoms companies, WhatsApp is working to improve the ease, cost effec",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "hotel",
-    "tourism",
-    "tourist",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e44929a1df13",
-   "title": "Cape Town\u2019s Tourism Boom Uncovered as Hotel Occupancy Reveals a New Travel Demand Shift",
-   "url": "https://www.travelandtourworld.com/news/article/cape-towns-tourism-boom-uncovered-as-hotel-occupancy-reveals-a-new-travel-demand-shift",
-   "summary": "In addition to analysing data relating to numbers of people that visit African countries, it is also possible to investigate data regarding the number of hotel nights and hotel occupancy. As a result, main areas of interest including Cape Town, Marrakech, Cairo and Nairobi have been identified and analysed. This process enables an understanding of the changing nature of tourists, the provision of ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fuel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "4c562726d7a7",
-   "title": "Uganda\u2019s economy grows 6.4% as public debt rises to 54% of GDP",
-   "url": "https://www.independent.co.ug/ugandas-economy-grows-6-4-as-public-debt-rises-to-54-of-gdp",
-   "summary": "Kampala, Uganda | URN | Uganda\u2019s economy grew by 6.4 percent in the 2025/2026 financial year, up from 6.3 percent in the previous year, despite rising global economic uncertainties, high fuel prices, and domestic public health challenges. However, the improved economic performance was accompanied by growing fiscal pressures, with public debt rising to 54 percent \u2026 The post Uganda\u2019s economy grows 6",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
     "eta"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "724a11ea0f91",
-   "title": "Israel\u2019s Eisenkot vows to form new gov\u2019t within 8 days",
-   "url": "https://www.independent.co.ug/israels-eisenkot-vows-to-form-new-govt-within-8-days",
-   "summary": "JERUSALEM | Xinhua | Israeli opposition bloc leader Gadi Eisenkot said Friday he intends to form a new government within the eight days remaining in his mandate, accusing Prime Minister Benjamin Netanyahu\u2019s Likud party of conducting unity negotiations without any genuine intention of reaching an agreement. In a social media post, Eisenkot said that the \u2026 The post Israel\u2019s Eisenkot vows to form new",
+   "id": "c4bb895fe4b8",
+   "title": "NBAA urges institutions to embrace technology in financial reporting",
+   "url": "https://dailynews.co.tz/nbaa-urges-institutions-to-embrace-technology-in-financial-reporting",
+   "summary": "DAR ES SALAAM: THE National Board of Accountants and Auditors (NBAA) has urged public and private institutions to embrace emerging technologies and continuously improve their financial reporting standards to enhance the quality, accuracy and transparency of financial statements. Deputy Permanent Secretary in the Ministry of Finance, Nsubili Akomeligwe Kajela, said institutions should use technolog",
    "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
    "tier": 2,
-   "country": "UG",
+   "country": "TZ",
    "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-28T12:56+03:00",
+   "first_seen": "2026-11-28T20:34+03:00",
    "published": "2026-11-28",
    "verdict": "weak"
   },
   {
-   "score": 62.0,
+   "score": 69.8,
    "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
+    "tier": 40,
+    "category": 13,
+    "lead": 4.8,
+    "relevance": 12,
+    "freshness": 0.0
    },
    "keywords": [
-    "tariff"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "0a44f5cfb5be",
-   "title": "EPRA Proposes New Tariffs of Up to Ksh 1.55/kWh for Section of Kenyans",
-   "url": "https://www.kenyans.co.ke/news/129758-epra-proposes-new-tariffs-ksh-155kwh-direct-electricity-buyers",
-   "summary": "EPRA is set to hold public participation in December, with the new changes and charges set to take effect from next year.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "flood"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "76ca3c0966ae",
-   "title": "Kenya Met Lists Counties Set to Receive Showers, Thunderstorms Next Week",
-   "url": "https://www.kenyans.co.ke/news/129755-kenya-met-issues-5-day-rain-forecast-several-counties-next-week",
-   "summary": "Kenyans, particularly those living in low-lying areas, were urged to be on the lookout for potential floods, with rains expected to persist into December.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "b74a6e5af64c",
-   "title": "Three Major Shipping Lines Change Route Used to Transport Goods to Kenya",
-   "url": "https://www.kenyans.co.ke/news/129750-three-shipping-lines-drop-malaysia-stop-route-mombasa",
-   "summary": "According to experts, the change could reduce travel times for goods originating from Asia especially China by up to four days.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee"
+    "airport",
+    "guest"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "855ab5c2449b",
-   "title": "Better diet, heavier bulls, higher returns",
-   "url": "https://nation.africa/kenya/business/seeds-of-gold/better-diet-heavier-bulls-higher-returns-5686952",
-   "summary": "An animal entering a feedlot system should be at least 270 kilos, with an indicative market...",
+   "id": "ec2b1f8fe925",
+   "title": "KAA sponsors Lamu Cultural Festival 2026 as Manda Airport welcomes guests",
+   "url": "https://www.kaa.go.ke/kaa-sponsors-lamu-cultural-festival-2026",
+   "summary": "KAA has presented a sponsorship cheque to Lamu Governor H.E. Issa Timamy for the Lamu Cultural Festival 2026, as Manda Airport receives guests flying in for the festival.",
    "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
+   "source": "Kenya Airports Authority",
+   "source_id": "ke-kaa",
+   "tier": 1,
    "country": "KE",
-   "category": "press",
+   "category": "aviation",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
+   "first_seen": "2026-11-27T15:32+03:00",
+   "published": "2026-11-26",
    "verdict": "weak"
   },
   {
-   "score": 62.0,
+   "score": 69.0,
    "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 0,
+    "freshness": 0.0,
     "corroborated": 10
    },
-   "keywords": [
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "50f2005d73dd",
-   "title": "Pepe Kalle lives on 28 years after his death",
-   "url": "https://nation.africa/kenya/life-and-style/weekend/pepe-kalle-lives-on-28-years-after-his-death-5686858",
-   "summary": "Pepe Kalle is remembered for innovating dances for the group\u2019s stage shows.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.2,
-   "id": "e214ded7db2c",
-   "title": "Disillusionment, 2027 elections and literature",
-   "url": "https://nation.africa/kenya/life-and-style/weekend/disillusionment-2027-elections-and-literature-5686792",
-   "summary": "Kenyans want leaders who are realistic about what can be down with resources at hand.",
+   "id": "e4a9ac8e8ddc",
+   "title": "Press Release \u2013 EGYPTAIR elected Chair of AFRAA Executive Committee",
+   "url": "https://www.afraa.org/press-release-egyptair-elected-chair-of-afraa-executive-committee",
+   "summary": "Press Release EGYPTAIR elected Chair of AFRAA Executive Committee Libreville, Gabon \u00b7 24 November 2026 EGYPTAIR elected Chair of the AFRAA Executive Committee for 2027, led by Capt. Ahmed Adel, [\u2026]",
    "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
+   "tier": 1,
+   "country": "REG",
+   "category": "aviation",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "42d812cb819e",
-   "title": "Can local wildlife sector pull off a balancing act?",
-   "url": "https://www.monitor.co.ug/uganda/lifestyle/travel/can-local-wildlife-sector-pull-off-a-balancing-act--5687536",
-   "summary": "The institution is making progress in several areas but facing persistent questions about the...",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T14:53+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d39a86a2d999",
-   "title": "How economy loses trillions in tax relief",
-   "url": "https://www.monitor.co.ug/uganda/business/finance/how-economy-loses-trillions-in-tax-relief-5687484",
-   "summary": "Documents before the 12th Parliament show that the nearly Shs30 billion that Fresh Cuts wants...",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T14:53+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "tourism",
-    "airline",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9e00806350bc",
-   "title": "UAE Travel Gets Major Boost as Free Hotel Stays Turn Stopovers Into Mini Holidays",
-   "url": "https://www.travelandtourworld.com/news/article/uae-stopover-tourism-free-hotel-stays",
-   "summary": "The UAE is turning international flight connections into short holidays as airlines offer eligible transit passengers complimentary hotel stays in Abu Dhabi and Dubai. In 2026, UAE stopover tourism gained fresh momentum when Etihad Airways expanded its accommodation programme to Al Ain, giving travellers another destination to explore without paying standard room charges. Emirates continues to pro",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "26e47e3f18e6",
-   "title": "From 3D Printers to Soy Flour: Ugandan Manufacturers Scale Local Alternatives to Imports",
-   "url": "https://softpower.ug/from-3d-printers-to-soy-flour-ugandan-manufacturers-scale-local-alternatives-to-imports",
-   "summary": "Ugandan manufacturers and innovators have urged the government to address high production costs, improve access to markets and strengthen support for local enterprises to reduce dependence on imported products. They say local businesses can create jobs, supply domestic markets and generate export earnings but struggle to expand because of limited financing, expensive production inputs, inadequate ",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "electricity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "fd44c5298cbe",
-   "title": "Greater Masaka Set for Power Boost as UEDCL Begins Grid Upgrade",
-   "url": "https://softpower.ug/greater-masaka-set-for-power-boost-as-uedcl-begins-grid-upgrade",
-   "summary": "Masaka, Uganda | The Uganda Electricity Distribution Company Limited (UEDCL) has commenced a Shs931 million upgrade of the Masaka Central\u2013Masaka West 33kV interconnector, a critical electricity distribution line expected to improve power supply reliability for more than 130,000 customers across Greater Masaka. The four-month infrastructure project involves refurbishing the existing 7.605-kilometre",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "86e4dc443f30",
-   "title": "Museveni Woos UK-Based Investor to Boost Uganda\u2019s Tourism Potential",
-   "url": "https://softpower.ug/museveni-woos-uk-based-investor-to-boost-ugandas-tourism-potential",
-   "summary": "President Yoweri Kaguta Museveni has welcomed a proposed tourism investment by UK-based International Tourism Investment Corporation Limited, urging the company to explore opportunities in Uganda\u2019s islands, along the River Nile and near national parks to develop world-class tourism facilities. Museveni made the remarks on Friday, November 27, 2026, while meeting a delegation of investors led [\u2026] T",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 17.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "electricity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "430108ce3a4a",
-   "title": "Museveni Urges Italian Investors to Prioritise Manufacturing, Cheap Power & Transport",
-   "url": "https://softpower.ug/museveni-urges-italian-investors-to-prioritise-manufacturing-cheap-power-transport",
-   "summary": "President Yoweri Kaguta Museveni has urged Italian investors seeking business opportunities in Uganda to prioritise manufacturing, electricity generation and affordable transport infrastructure, saying these are critical to accelerating industrialisation and transforming the country\u2019s economy. The President made the remarks during a meeting with a delegation of Italian investors led by Kamel Ghrib",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
+   "first_seen": "2026-11-28T02:33+03:00",
+   "published": "2026-11-27",
    "verdict": "weak"
   }
  ]
