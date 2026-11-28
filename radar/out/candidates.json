@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-28T20:34:50+03:00",
+ "generated": "2026-11-28T21:02:46+03:00",
  "slot": "evening",
  "window_start": 1795780800,
  "observations_in_window": 1094,
  "deduped_against": 11,
  "candidates": [
   {
-   "score": 93.4,
+   "score": 92.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 11.4,
+    "freshness": 10.9,
     "undated": -6,
     "page_change": -4
    },
@@ -41,13 +41,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 59.1,
+   "score": 58.6,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 13.5,
+    "freshness": 13.0,
     "undated": -6,
     "page_change": -4
    },
@@ -109,13 +109,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 108.2,
+   "score": 107.7,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 19.3,
     "corroborated": 10
    },
    "keywords": [
@@ -143,13 +143,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 100.4,
+   "score": 99.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 6.0,
     "relevance": 16,
-    "freshness": 11.4,
+    "freshness": 10.9,
     "corroborated": 10
    },
    "keywords": [
@@ -180,13 +180,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 93.4,
+   "score": 92.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 0,
-    "freshness": 11.4,
+    "freshness": 10.9,
     "corroborated": 10
    },
    "keywords": [],
@@ -372,13 +372,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.2,
+   "score": 81.7,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 19.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -408,39 +408,6 @@
    "first_seen": "2026-11-28T20:34+03:00",
    "published": "2026-11-28",
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.4,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.8,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "89fbd52ff26c",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-11-28T20:34+03:00",
-   "published": "2026-11-25",
-   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
    "score": 81.0,
@@ -515,13 +482,46 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.2,
+   "score": 80.9,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.3,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "89fbd52ff26c",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-25",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 77.7,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 19.8,
+    "freshness": 19.3,
     "corroborated": 10
    },
    "keywords": [
@@ -555,13 +555,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 77.8,
+   "score": 77.3,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 44,
-    "freshness": 11.4,
+    "freshness": 10.9,
     "corroborated": 10
    },
    "keywords": [
@@ -597,13 +597,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 77.8,
+   "score": 77.3,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 11.4,
+    "freshness": 10.9,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -814,13 +814,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.4,
+   "score": 73.8,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 13.6,
+    "freshness": 13.0,
     "undated": -6
    },
    "keywords": [],
@@ -847,13 +847,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.4,
+   "score": 73.8,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 13.6,
+    "freshness": 13.0,
     "undated": -6
    },
    "keywords": [],
@@ -880,13 +880,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.4,
+   "score": 73.8,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 13.6,
+    "freshness": 13.0,
     "undated": -6
    },
    "keywords": [],
@@ -913,13 +913,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.4,
+   "score": 73.8,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 13.6,
+    "freshness": 13.0,
     "undated": -6
    },
    "keywords": [],
@@ -944,39 +944,6 @@
    "first_seen": "2026-11-28T14:53+03:00",
    "published": null,
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.0,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 11.4,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "74bbce4256c1",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-11-28T12:54+03:00",
-   "published": "2026-11-25",
-   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
    "score": 72.6,
@@ -1016,142 +983,37 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 71.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 11.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity",
-    "hotel",
-    "tourism",
-    "flight",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "407b34bf2f97",
-   "title": "Flights, hotels hit full capacity as Lamu Cultural Festival sparks tourism boom",
-   "url": "https://nation.africa/kenya/counties/lamu/flights-hotels-hit-full-capacity-as-lamu-cultural-festival-sparks-tourism-boom-5687048",
-   "summary": "By the second day of the festival, hotels, guest houses, short stays and Swahili villas were...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:56+03:00",
-   "published": "2026-11-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.8,
+   "score": 72.5,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 2.4,
+    "category": 32,
+    "lead": 3.6,
     "relevance": 0,
-    "freshness": 11.4,
-    "undated": -6
+    "freshness": 10.9,
+    "stale_trap": -10,
+    "page_change": -4
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "ea8e42bb5e49",
-   "title": "28 November 2026 | Feature Story Nancy Wilson, respiratory therapist",
-   "url": "https://www.afro.who.int/countries/liberia/news/nancy-wilson-respiratory-therapist",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Kenya country newsroom",
-   "source_id": "who-afro-kenya",
+   "id": "74bbce4256c1",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
    "tier": 1,
-   "country": "KE",
-   "category": "health",
+   "country": "REG",
+   "category": "advisory",
    "segments": [
-    "bush",
     "city",
-    "beach"
+    "bush"
    ],
    "first_seen": "2026-11-28T12:54+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 11.4,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "766f561e7a52",
-   "title": "28 November 2026 | Feature Story Nancy Wilson, respiratory therapist",
-   "url": "https://www.afro.who.int/countries/liberia/news/nancy-wilson-respiratory-therapist",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Rwanda country newsroom",
-   "source_id": "who-afro-rwanda",
-   "tier": 1,
-   "country": "RW",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:54+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 11.4,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f15b0e522614",
-   "title": "28 November 2026 | Feature Story Nancy Wilson, respiratory therapist",
-   "url": "https://www.afro.who.int/countries/liberia/news/nancy-wilson-respiratory-therapist",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Uganda country newsroom",
-   "source_id": "who-afro-uganda",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T12:54+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
+   "published": "2026-11-25",
+   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
    "score": 71.8,
@@ -1189,13 +1051,151 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 70.8,
+   "score": 71.3,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 10.9,
+    "corroborated": 10
+   },
+   "keywords": [
+    "capacity",
+    "hotel",
+    "tourism",
+    "flight",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "407b34bf2f97",
+   "title": "Flights, hotels hit full capacity as Lamu Cultural Festival sparks tourism boom",
+   "url": "https://nation.africa/kenya/counties/lamu/flights-hotels-hit-full-capacity-as-lamu-cultural-festival-sparks-tourism-boom-5687048",
+   "summary": "By the second day of the festival, hotels, guest houses, short stays and Swahili villas were...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T12:56+03:00",
+   "published": "2026-11-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.3,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 10.9,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ea8e42bb5e49",
+   "title": "28 November 2026 | Feature Story Nancy Wilson, respiratory therapist",
+   "url": "https://www.afro.who.int/countries/liberia/news/nancy-wilson-respiratory-therapist",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Kenya country newsroom",
+   "source_id": "who-afro-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T12:54+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.3,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 10.9,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "766f561e7a52",
+   "title": "28 November 2026 | Feature Story Nancy Wilson, respiratory therapist",
+   "url": "https://www.afro.who.int/countries/liberia/news/nancy-wilson-respiratory-therapist",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Rwanda country newsroom",
+   "source_id": "who-afro-rwanda",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T12:54+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 10.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f15b0e522614",
+   "title": "28 November 2026 | Feature Story Nancy Wilson, respiratory therapist",
+   "url": "https://www.afro.who.int/countries/liberia/news/nancy-wilson-respiratory-therapist",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T12:54+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.3,
    "components": {
     "tier": 40,
     "category": 5,
     "lead": 12.0,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 19.3,
     "undated": -6
    },
    "keywords": [],
@@ -1222,13 +1222,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 70.8,
+   "score": 70.3,
    "components": {
     "tier": 40,
     "category": 5,
     "lead": 12.0,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 19.3,
     "undated": -6
    },
    "keywords": [],
@@ -1253,117 +1253,6 @@
    "first_seen": "2026-11-28T20:33+03:00",
    "published": null,
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax",
-    "route",
-    "airline",
-    "traffic",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f951c565aaa5",
-   "title": "Germany Faces the Challenge of Turning Aviation Tax Reform Into Affordable Holidays",
-   "url": "https://www.travelandtourworld.com/news/article/germany-faces-the-challenge-of-turning-aviation-tax-reform-into-affordable-holidays",
-   "summary": "Germany faces the challenge of turning aviation tax reform into affordable holidays, as Ryanair proposes a $3.6 billion expansion conditional on the abolition of aviation taxation and reductions in operating costs. Announced on 24 November 2026, the proposal aims to double the airline's annual German passenger traffic from 17 million to 34 million by 2032. Furthermore, Ryanair plans to introduce 3",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T20:34+03:00",
-   "published": "2026-11-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "terror",
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "979db85c0e19",
-   "title": "Judiciary sharpens Rwenzori officers\u2019 skills on cross-border terror, trafficking cases",
-   "url": "https://www.monitor.co.ug/uganda/news/national/judiciary-sharpens-rwenzori-officers-skills-on-cross-border-terror-trafficking-cases-5687596",
-   "summary": "Transnational crimes are offences whose planning, execution, financing, or impact extends...",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T20:34+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c4bb895fe4b8",
-   "title": "NBAA urges institutions to embrace technology in financial reporting",
-   "url": "https://dailynews.co.tz/nbaa-urges-institutions-to-embrace-technology-in-financial-reporting",
-   "summary": "DAR ES SALAAM: THE National Board of Accountants and Auditors (NBAA) has urged public and private institutions to embrace emerging technologies and continuously improve their financial reporting standards to enhance the quality, accuracy and transparency of financial statements. Deputy Permanent Secretary in the Ministry of Finance, Nsubili Akomeligwe Kajela, said institutions should use technolog",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-28T20:34+03:00",
-   "published": "2026-11-28",
-   "verdict": "weak"
   },
   {
    "score": 69.8,
@@ -1398,6 +1287,117 @@
    ],
    "first_seen": "2026-11-27T15:32+03:00",
    "published": "2026-11-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 69.7,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax",
+    "route",
+    "airline",
+    "traffic",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f951c565aaa5",
+   "title": "Germany Faces the Challenge of Turning Aviation Tax Reform Into Affordable Holidays",
+   "url": "https://www.travelandtourworld.com/news/article/germany-faces-the-challenge-of-turning-aviation-tax-reform-into-affordable-holidays",
+   "summary": "Germany faces the challenge of turning aviation tax reform into affordable holidays, as Ryanair proposes a $3.6 billion expansion conditional on the abolition of aviation taxation and reductions in operating costs. Announced on 24 November 2026, the proposal aims to double the airline's annual German passenger traffic from 17 million to 34 million by 2032. Furthermore, Ryanair plans to introduce 3",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 69.3,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "terror",
+    "traffic"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "979db85c0e19",
+   "title": "Judiciary sharpens Rwenzori officers\u2019 skills on cross-border terror, trafficking cases",
+   "url": "https://www.monitor.co.ug/uganda/news/national/judiciary-sharpens-rwenzori-officers-skills-on-cross-border-terror-trafficking-cases-5687596",
+   "summary": "Transnational crimes are offences whose planning, execution, financing, or impact extends...",
+   "kind": "item",
+   "source": "Daily Monitor (Uganda)",
+   "source_id": "np-monitor-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 69.3,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "c4bb895fe4b8",
+   "title": "NBAA urges institutions to embrace technology in financial reporting",
+   "url": "https://dailynews.co.tz/nbaa-urges-institutions-to-embrace-technology-in-financial-reporting",
+   "summary": "DAR ES SALAAM: THE National Board of Accountants and Auditors (NBAA) has urged public and private institutions to embrace emerging technologies and continuously improve their financial reporting standards to enhance the quality, accuracy and transparency of financial statements. Deputy Permanent Secretary in the Ministry of Finance, Nsubili Akomeligwe Kajela, said institutions should use technolog",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
    "verdict": "weak"
   },
   {
