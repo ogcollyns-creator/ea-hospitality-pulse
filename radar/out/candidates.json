@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-29T15:03:24+03:00",
- "slot": "midday",
- "window_start": 1795924800,
- "observations_in_window": 220,
- "deduped_against": 11,
+ "generated": "2026-11-29T20:56:47+03:00",
+ "slot": "evening",
+ "window_start": 1795867200,
+ "observations_in_window": 646,
+ "deduped_against": 16,
  "candidates": [
   {
-   "score": 95.3,
+   "score": 88.8,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "undated": -6,
     "page_change": -4
    },
@@ -21,7 +21,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
+   "dedupe_similarity": 0.29,
    "id": "9ccd54461d8a",
    "title": "[page changed] Federal Register \u2014 CDC notices",
    "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
@@ -41,13 +41,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 58.9,
+   "score": 52.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "undated": -6,
     "page_change": -4
    },
@@ -75,13 +75,54 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.2,
+   "score": 90.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 48,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "fee",
+    "permit",
+    "route",
+    "wildlife",
+    "tourist",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "57af8a1452c1",
+   "title": "Portugal, With More, Puts Fragile Ecosystems With Tougher Travel Permits and Restrictions",
+   "url": "https://www.travelandtourworld.com/news/article/portugal-with-more-puts-fragile-ecosystems-with-tougher-travel-permits-and-restrictions",
+   "summary": "Portugal, Spain, Norway, France, Malta, Iceland, Romania and several other European countries are enforcing strict visitor regulations to protect environmentally sensitive destinations. Tourists visiting selected national parks, protected islands, mountain trails and coastal reserves must increasingly secure advance reservations, obtain permits and follow designated routes. Some destinations also ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 89.7,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "corroborated": 10
    },
    "keywords": [],
@@ -104,16 +145,124 @@
    ],
    "first_seen": "2026-11-29T15:02+03:00",
    "published": "2026-11-29",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 90.6,
+   "score": 88.4,
+   "components": {
+    "tier": 40,
+    "category": 18,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "wildlife",
+    "safari"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "c0ea3f694478",
+   "title": "Three Zebras Affected By What We Leave Behind",
+   "url": "https://kws.go.ke/three-zebras-affected-by-what-we-leave-behind",
+   "summary": "A masonry nail is about as long as a finger and a length of wire weighs almost nothing. Neither looks particularly dangerous lying on the ground, yet between them they sent three zebras to the vets this month. On 27th November, at the Nairobi Safari Walk (NSW), the Kenya Wildlife Service headquarters veterinary team examined [...]",
+   "kind": "item",
+   "source": "Kenya Wildlife Service",
+   "source_id": "ke-kws",
+   "tier": 1,
+   "country": "KE",
+   "category": "parks",
+   "segments": [
+    "bush"
+   ],
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "eta",
+    "conservanc",
+    "wildlife"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "bd00d65f9760",
+   "title": "New Details Emerge as DCI Arrests CEO in Wildlife Poaching Scheme",
+   "url": "https://www.kenyans.co.ke/news/129778-ol-pejeta-ceo-arrested-detectives-recover-guns-and-wildlife-trophies",
+   "summary": "The CEO has led the conservancy since 2022, having previously managed three community conservation areas within the Greater Mara ecosystem.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "2b061a8310b0",
+   "title": "China Southern Adds Guangzhou \u2013 Addis Ababa in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261129-cz1q27add",
+   "summary": "Published at 0530PCT / 1230GMT 29NOV26 China Southern in the first quarter of 2027 plans to expand service to Ethiopia, with the launch of 2 weekly Guangzhou \u2013 Addis Ababa nonstop flights. Boeing 787-9 to serve this route from 27JAN27, in addition to existing 2 weekly Guangzhou \u2013 Changsha \u2013 Addis Ababa. CZ5039 CAN1310 \u2013 2105ADD 789 37 CZ5040 ADD0005 \u2013 1630CAN 789 14",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.1,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "undated": -6
    },
    "keywords": [
@@ -139,16 +288,203 @@
    ],
    "first_seen": "2026-11-29T15:02+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 87.1,
+   "score": 83.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike",
+    "camp"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "fd75012779f7",
+   "title": "Survivors bear brunt of lightning strikes",
+   "url": "https://www.monitor.co.ug/uganda/news/national/survivors-bear-brunt-of-lightning-strikes-5688776",
+   "summary": "Ms Nyabothtot Viola, a refugee in Palabek Settlement Camp, Lamwo District, has also been left...",
+   "kind": "item",
+   "source": "Daily Monitor (Uganda)",
+   "source_id": "np-monitor-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "protest"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5841f6cc1b1a",
+   "title": "Why court awarded journalist shot in protests Sh1.5m",
+   "url": "https://nation.africa/kenya/counties/nakuru/why-court-awarded-journalist-shot-in-protests-sh1-5m-5688224",
+   "summary": "IPOA ordered to conclude probe into police attacks on journalists during the 2024 protests.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "fcc1d54e23cd",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-11-29T20:54+03:00",
+   "published": "2026-11-25",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 81.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "tourism",
+    "flight",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.4,
+   "id": "f0136877bdf0",
+   "title": "AFCON 2027: Is East Africa Ready for a Tourism and Travel Boom?",
+   "url": "https://katakenya.org/afcon-2027-is-east-africa-ready-for-a-tourism-and-travel-boom",
+   "summary": "As Kenya, Uganda and Tanzania prepare to co-host Africa\u2019s biggest football tournament, the opportunity extends far beyond the pitch. From international flight bookings and hotel reservations to cross-border tours and regional travel packages, AFCON 2027 could provide a major boost to East Africa\u2019s tourism industry. East Africa is preparing for a significant moment in its [\u2026]",
+   "kind": "item",
+   "source": "Kenya Association of Travel Agents news",
+   "source_id": "tp-kata",
+   "tier": 2,
+   "country": "KE",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax",
+    "fuel",
+    "airline",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "e84a2e4eb274",
+   "title": "African Airlines Record Strong Growth, but Rising Costs Threaten Profitability",
+   "url": "https://katakenya.org/african-airlines-record-strong-growth-but-rising-costs-threaten-profitability",
+   "summary": "African carriers are projected to handle 137.3 million passengers in 2026, yet high fuel prices, aviation taxes and millions of dollars in blocked airline funds continue to undermine the sector\u2019s financial performance. African aviation is experiencing its strongest passenger growth in years, but airlines are struggling to translate rising demand into sustainable profits. According to [\u2026]",
+   "kind": "item",
+   "source": "Kenya Association of Travel Agents news",
+   "source_id": "tp-kata",
+   "tier": 2,
+   "country": "KE",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.6,
    "components": {
     "tier": 40,
     "category": 15,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "undated": -6
    },
    "keywords": [
@@ -177,13 +513,125 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "conservanc",
+    "wildlife"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "b141adbd7713",
+   "title": "Ol Pejeta CEO detained in Nanyuki over 'illegal' arms, wildlife trophies",
+   "url": "https://nation.africa/kenya/counties/nakuru/ol-pejeta-ceo-detained-in-nanyuki-over-illegal-arms-wildlife-trophies-5688842",
+   "summary": "Justin Heath was arrested after a multi-agency team raided a house within the conservancy.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.6,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "insolven",
+    "airline"
+   ],
+   "shock_terms": [
+    "insolven"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "7e6e17c9b8d6",
+   "title": "Fehlende finanzielle Hilfe: Norse Atlantic Airways ist insolvent",
+   "url": "https://www.fvw.de/touristik/verkehr/fehlende-finanzielle-hilfe-norse-atlantic-airways-ist-insolvent-266430",
+   "summary": "Am Donnerstag streicht Norse Atlantic Airways alle Fl\u00fcge. Nun meldet die Fluggesellschaft f\u00fcr ihre norwegische Betriebsgesellschaft Insolvenz an. Damit muss die n\u00e4chste europ\u00e4ische Airline vor den hohen Treibstoffpreisen kapitulieren.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-11-29T02:36+03:00",
+   "published": "2026-11-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "seat",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "76fab65c3730",
+   "title": "Meet university student taking on three-time MP for Matayos seat",
+   "url": "https://nation.africa/kenya/counties/bomet/meet-university-student-taking-on-three-time-mp-for-matayos-seat-5688598",
+   "summary": "Francis Obala is the secretary-general of the Bomet University Students Organisation.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -210,13 +658,128 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 80.2,
+   "score": 74.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 16,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "suspend",
+    "flight"
+   ],
+   "shock_terms": [
+    "suspends all"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a3aacc5c02db",
+   "title": "Norse Atlantic Airways suspends all flights, lessors terminate fleet as Cape Town link ends",
+   "url": "https://travelnews.africa/news-single.html?id=18838&title=Norse+Atlantic+Airways+suspends+all+flights%2C+lessors+terminate+fleet+as+Cape+Town+link+ends",
+   "summary": "",
+   "kind": "item",
+   "source": "travelnews.africa",
+   "source_id": "tp-travelnews-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 16,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "suspend",
+    "flight"
+   ],
+   "shock_terms": [
+    "suspends all"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2feaf9fc8ac0",
+   "title": "Norse Atlantic Airways suspends all flights, lessors terminate fleet as Cape Town link ends",
+   "url": "https://travelnews.africa/news-single.html?id=18838",
+   "summary": "",
+   "kind": "item",
+   "source": "travelnews.africa",
+   "source_id": "tp-travelnews-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "wildlife",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "0cd41a20b9ec",
+   "title": "TANAPA wins rare Treasury Registrar Praise as revenue triples, investment surges",
+   "url": "https://dailynews.co.tz/tanapa-wins-rare-treasury-registrar-praise-as-revenue-triples-investment-surges",
+   "summary": "DAR ES SALAAM: TANZANIA national parks (TANAPA) has earned high-level government recognition after more than tripling its revenue in five years, expanding wildlife conservation operations and attracting growing private-sector investment into the country\u2019s protected areas. The Treasury Registrar, Nehemia Mchechu, commended TANAPA for its financial performance and contribution to the national econom",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.7,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -250,13 +813,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.7,
+   "score": 73.2,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -289,13 +852,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.1,
+   "score": 72.6,
    "components": {
     "tier": 40,
     "category": 15,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "undated": -6
    },
    "keywords": [],
@@ -322,13 +885,85 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.2,
+   "score": 72.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "protest",
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "5a8648adef39",
+   "title": "Murkomen Goes After Gachagua over Threats to Hold January 2027 Protests",
+   "url": "https://www.kenyans.co.ke/news/129782-murkomen-addresses-gachaguas-threat-hold-protests-january",
+   "summary": "Gachagua threatened nationwide protests in January 2027 if the IEBC does not address opposition grievances ahead of the 2027 General Election.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "164d93430b35",
+   "title": "Access to HIV care and treatment under attack, UN says",
+   "url": "https://www.monitor.co.ug/uganda/news/world/access-to-hiv-care-and-treatment-under-attack-un-says-5688732",
+   "summary": "Ms Winnie Byanyima, the Executive Director of UNAIDS, said the three major pillars, including...",
+   "kind": "item",
+   "source": "Daily Monitor (Uganda)",
+   "source_id": "np-monitor-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.7,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "corroborated": 10
    },
    "keywords": [
@@ -363,13 +998,87 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.9,
+   "score": 70.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "cancel",
+    "airport",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.22,
+   "id": "96575cd60073",
+   "title": "Europe Records 127 Flight Cancellations and 1,823 Delays, Led by Amsterdam",
+   "url": "https://www.travelandtourworld.com/news/article/europe-records-127-flight-cancellations-and-1823-delays-led-by-amsterdam",
+   "summary": "Image: Amsterdam Airport Schiphol Flight disruption logs across 17 airports in 12 countries across Europe record 127 cancellations and 1,823 delays, with Amsterdam Schiphol accounting for 303 total disruptions as EUROCONTROL warns of persisting fog at the Dutch hub from 15:00 UTC on 29 November 2026 through 08:00 UTC on 1 December 2026. Passengers flying through Amsterdam Schiphol or connecting on",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 69.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "eb5ebc74e66a",
+   "title": "Employers must make workplaces safer for breastfeeding mothers",
+   "url": "https://dailynews.co.tz/employers-must-make-workplaces-safer-for-breastfeeding-mothers",
+   "summary": "DAR ES SALAAM: A WORKPLACE should enable women to earn a living without choosing between their jobs and their infants\u2019 well-being. Yet many mothers returning from maternity leave face an obstacle: nowhere private, clean and dignified to breastfeed or express milk during working hours. Employers must address this gap. We urge companies, public institutions, government \u2026 The post Employers must make",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -396,13 +1105,84 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 72.2,
+   "score": 65.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "seat",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "f2fef7180630",
+   "title": "Where Are the AFCON billboards, Bwana?",
+   "url": "https://dailynews.co.tz/where-are-the-afcon-billboards-bwana",
+   "summary": "DAR ES SALAAM: WE Tanzanians are patient until someone asks us to wait. We can sit on a daladala at Mwenge while the conductor goes to find four more passengers, even though those of us already on board have counted the seats and would welcome abrief explanation. Yet tell us the Africa Cup of Nations is \u2026 The post Where Are the AFCON billboards, Bwana? appeared first on Daily News .",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "kidnap"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "47c00cc63f86",
+   "title": "Police hunt assailants after Kabale NRM vice chairperson is kidnapped, robbed",
+   "url": "https://www.monitor.co.ug/uganda/news/national/police-hunt-assailants-after-kabale-nrm-vice-chairperson-is-kidnapped-robbed-5688376",
+   "summary": "Her assailants made off with her personal belongings, including her motor vehicle, before...",
+   "kind": "item",
+   "source": "Daily Monitor (Uganda)",
+   "source_id": "np-monitor-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.7,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "corroborated": 10
    },
    "keywords": [
@@ -430,16 +1210,87 @@
    ],
    "first_seen": "2026-11-29T15:02+03:00",
    "published": "2026-11-29",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.2,
+   "score": 65.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.4,
+   "id": "2cf1b2378487",
+   "title": "Emirates Takes the Skies, the Coast Takes the Spotlight as Kenya\u2019s Travel Industry Celebrates at KeTIBA 2026",
+   "url": "https://katakenya.org/emirates-takes-the-skies-the-coast-takes-the-spotlight-as-kenyas-travel-industry-celebrates-at-ketiba-2026",
+   "summary": "From global airline brands and leading hotel groups to homegrown travel agencies and technology providers, the third Kenya Travel Industry Business Awards brought together more than 450 industry players in a night celebrating the businesses shaping the country\u2019s travel landscape. The people who make travel happen rarely take centre stage. They are the consultants finding [\u2026]",
+   "kind": "item",
+   "source": "Kenya Association of Travel Agents news",
+   "source_id": "tp-kata",
+   "tier": 2,
+   "country": "KE",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "protest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "3d069114d2b7",
+   "title": "Gachagua demands overhaul of security bosses in Mt Kenya",
+   "url": "https://nation.africa/kenya/counties/muranga/gachagua-demands-overhaul-of-security-bosses-in-mt-kenya-5688690",
+   "summary": "Former DP threatened to rally residents into protests against the current officers.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-29T20:55+03:00",
+   "published": "2026-11-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 63.7,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.8,
+    "freshness": 13.3,
     "corroborated": 10
    },
    "keywords": [
@@ -451,7 +1302,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.11,
+   "dedupe_similarity": 0.29,
    "id": "910aa8455af8",
    "title": "China and Two More Shape Indonesia Tourism Surge as Visits Top 12M and Spending Climbs",
    "url": "https://www.travelandtourworld.com/news/article/china-and-two-more-shape-indonesia-tourism-surge-as-visits-top-12m-and-spending-climbs",
@@ -469,16 +1320,16 @@
    ],
    "first_seen": "2026-11-29T15:02+03:00",
    "published": "2026-11-29",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 69.7,
+   "score": 63.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 13.3,
+    "freshness": 6.8,
     "corroborated": 10
    },
    "keywords": [
@@ -508,61 +1359,28 @@
    "verdict": "weak"
   },
   {
-   "score": 68.2,
+   "score": 62.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "899413d92b78",
-   "title": "Explained: How to Check if Your Driving Licence Is Among 300,000 Facing Suspension",
-   "url": "https://www.kenyans.co.ke/news/129771-explained-how-check-if-your-driving-licence-among-300000-facing-suspension",
-   "summary": "NTSA is planning to suspend more than 300,000 driving licences, leaving motorists seeking clarification on whether their licences will be affected by the planned crackdown.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 13.3,
+    "relevance": 8,
+    "freshness": 0.0,
     "corroborated": 10,
     "shock": 18
    },
-   "keywords": [],
+   "keywords": [
+    "strike"
+   ],
    "shock_terms": [
-    "attack"
+    "strike"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "95ec625ca06a",
-   "title": "Got Asego turns rapists\u2019 lair as sex pests prowl nature trail, attack female hikers",
-   "url": "https://nation.africa/kenya/counties/homa-bay/got-asego-rapists-sex-pests-nature-trail-attack-female-hikers-5688116",
-   "summary": "Threat of sexual violence casts dark shadow on Homa Bay Town\u2019s popular new pastimes.",
+   "dedupe_similarity": 0.14,
+   "id": "302d738df319",
+   "title": "Clinical officers\u2019 strike: Nairobi to issue promotion letters in bid to end four-month boycott",
+   "url": "https://nation.africa/kenya/counties/nairobi/clinical-officers-strike-nairobi-to-issue-promotion-letters-in-bid-to-end-four-month-boycott-5687838",
+   "summary": "Health workers across the county-managed medical facilities are set to benefit.",
    "kind": "item",
    "source": "Nation Africa: Kenya business",
    "source_id": "ke-nation-business",
@@ -574,121 +1392,8 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "airport",
-    "flight",
-    "signing"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "3b2c357dde60",
-   "title": "Las Vegas and Five Other US Cities Face FAA Flight Delay Risks Amid Thanksgiving Rush",
-   "url": "https://www.travelandtourworld.com/news/article/las-vegas-and-five-other-us-cities-face-faa-flight-delay-risks-amid-thanksgiving-rush",
-   "summary": "Navigating the busiest forecast US Thanksgiving aviation period in 16 years demands more than just showing up early. With over 417,000 flights packing American skies across nine days, the Federal Aviation Administration (FAA) has activated a staffing-related Ground Delay Program at Las Vegas\u2019s Harry Reid International Airport\u2014assigning delays up to 86 minutes \u2014while flagging five additional hubs a",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 0.0,
-    "relevance": 32,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "cancel",
-    "fuel",
-    "airline",
-    "flight",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.3,
-   "id": "2f153112592a",
-   "title": "Norse Atlantic Grounds Its Fleet, Singapore Airlines Opens a New Gateway, and Rising Fuel Costs Threaten Global Aviation",
-   "url": "https://eturbonews.com/global-aviation-news-november-22-28-2026",
-   "summary": "One airline's financial crisis is another airline's opportunity. Norse Atlantic's Norwegian operating subsidiary moved into bankruptcy as flights were canceled worldwide, easyJet reported an 89% profit decline, and Kenya Airways sought $1.5 billion in investment. Meanwhile, Singapore Airlines opened daily flights to Western Sydney, Copa Airlines reached Venezuela's Margarita Island, Lufthansa retu",
-   "kind": "item",
-   "source": "eTurboNews Africa",
-   "source_id": "tp-eturbonews",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "02abe80839b1",
-   "title": "Inside Luxury Superyacht That Docked at Mombasa Port With 128 Guests",
-   "url": "https://www.kenyans.co.ke/news/129776-mombasa-port-receives-first-cruise-ship-2026-arrivals-rise-80",
-   "summary": "Kenya becomes the fourth African country to host the luxury vessel as coastal tourism figures rise during the holiday season.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
+   "first_seen": "2026-11-28T20:34+03:00",
+   "published": "2026-11-28",
    "verdict": "weak"
   },
   {
@@ -702,739 +1407,64 @@
     "corroborated": 10
    },
    "keywords": [
-    "capacity",
     "seat",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "74cc4db99eb7",
-   "title": "Nigeria\u2019s Airline Seat Growth Forecast Highlights Travel Gaps in Other African Nations",
-   "url": "https://www.travelandtourworld.com/news/article/nigeria-leads-airline-seat-growth-as-other-african-nations-expand-amid-travel-gaps",
-   "summary": "Nigeria, Ghana, Egypt, Morocco, Tanzania, Ethiopia, Tunisia, Kenya and Algeria are recording overall scheduled airline capacity expansion for the final quarter of 2026\u2014despite minor month-to-month fluctuations in a few markets\u2014while South Africa remains broadly flat year-on-year, balancing a slight November dip with modest December growth. The developments gain particular significance following re",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "charter",
-    "tourism",
-    "operator",
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "445449d373dd",
-   "title": "Egypt Targets Tourism Boom From Poland as Charter Traffic Surges Nearly 22%",
-   "url": "https://www.travelandtourworld.com/news/article/egypt-targets-tourism-boom-from-poland-as-charter-traffic-surges-nearly-22",
-   "summary": "For Polish holidaymakers escaping winter grey, Egypt is no longer just an option\u2014it is the undisputed default. Official data from Poland\u2019s Civil Aviation Authority reveals Egypt-bound charter traffic jumped 21.9% in the first quarter of 2026 , capturing nearly half of Poland\u2019s entire international charter market. Capitalising on this momentum, Egypt\u2019s State Information Service confirmed on 28 Nove",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c3432ce6c7cb",
-   "title": "A sticky Idi Amin legacy and history that never forgives",
-   "url": "https://www.monitor.co.ug/uganda/oped/commentary/a-sticky-idi-amin-legacy-and-history-that-never-forgives--5687288",
-   "summary": "A party may win elections, suppress opponents, imprison critics, and maintain itself in power...",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "5b8e5f89adeb",
-   "title": "From technical school dropout to rolex entrepreneur: How Pader\u2019s chapati makers are navigating rising costs",
-   "url": "https://www.monitor.co.ug/uganda/news/national/from-technical-school-dropout-to-rolex-entrepreneur-how-pader-s-chapati-makers-are-navigating-rising-costs-5687720",
-   "summary": "\"Because my father could not raise fees to pay for my education, I had to drop out,\" Odong recalls",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 24,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [
-    "ebola",
-    "quarantine"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "4fc1ead734e7",
-   "title": "Kenya breached constitution by allowing US-backed Ebola quarantine site Nov 27 - 4 min read",
-   "url": "https://www.thecitizen.co.tz/tanzania/news/africa/kenya-breached-constitution-by-allowing-us-backed-ebola-quarantine-site-5686260",
-   "summary": "",
-   "kind": "item",
-   "source": "The Citizen (Tanzania)",
-   "source_id": "np-citizen-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "opening"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9783180a0bf5",
-   "title": "Ministry Reveals New Date for Opening Rironi-Naivasha Highway Section",
-   "url": "https://www.kenyans.co.ke/news/129777-rironi-naivasha-highway-section-be-opened-december-20-ps-kiptoo-announces",
-   "summary": "The section was initially scheduled to open by October 30, but the government missed the deadline due to a bitumen shortage linked to the ongoing Iran-Israel conflict.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
+    "airline",
+    "investment",
     "passenger"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ec6791576dde",
-   "title": "Panic as Bus Full of Passengers Overturns Along Busy Highway",
-   "url": "https://www.kenyans.co.ke/news/129772-53-injured-bus-carrying-53-people-overturns-nandi",
-   "summary": "The Saturday night incident has raised fresh concerns over the increase in road crashes, especially during the festive season.",
+   "dedupe_similarity": 0.2,
+   "id": "bd4d2e227fd9",
+   "title": "Air New Zealand to Introduce Free Starlink Wi-Fi and Upgrade Long-Haul Cabins",
+   "url": "https://www.travelandtourworld.com/news/article/air-new-zealand-to-introduce-free-starlink-wi-fi-and-upgrade-long-haul-cabins",
+   "summary": "Air New Zealand has announced a series of passenger experience improvements, including free high-speed Starlink Wi-Fi, upgraded aircraft cabins and an expanded onboard dining service. The airline expects to introduce satellite-powered internet across its domestic jet network from early 2027, with international aircraft installations beginning in the middle of the year. The carrier is also approach",
    "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-29T15:02+03:00",
+   "first_seen": "2026-11-29T20:55+03:00",
    "published": "2026-11-29",
    "verdict": "weak"
   },
   {
-   "score": 60.2,
+   "score": 61.8,
    "components": {
     "tier": 20,
     "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
+    "lead": 0.0,
+    "relevance": 8,
     "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "camp"
+    "vat"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.2,
-   "id": "a63d67e733b5",
-   "title": "Traders admit spraying tomatoes to prolong shelf life, demand crackdown on fake chemicals",
-   "url": "https://www.independent.co.ug/traders-admit-spraying-tomatoes-to-prolong-shelf-life-demand-crackdown-on-fake-chemicals",
-   "summary": "Kampala, Uganda | URN | Traders in Nateete Market have admitted applying pesticides to tomatoes and other fresh produce to keep them looking fresh for longer, prompting renewed calls for stronger government enforcement against the misuse and sale of counterfeit agro-chemicals. The traders made the revelations Tuesday during a food safety sensitisation campaign organised by \u2026 The post Traders admit",
+   "id": "65f87ebed9c9",
+   "title": "SoftPower News\u2019 Rogers Atukunda Recognised at 2026 Conservation Media Awards",
+   "url": "https://softpower.ug/softpower-news-rogers-atukunda-recognised-at-2026-conservation-media-awards",
+   "summary": "SoftPower News journalist Rogers Atukunda has been recognised as second runner-up in the Habitats and Environment category under the Print/Online category at the 2026 Uganda Conservation Media Awards. Atukunda received the recognition for his feature story, Mabamba: Waiting in Silence with the Shoebill, which examines the conservation challenges facing the Mabamba Bay Wetland in Kasanje, [\u2026] The p",
    "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
+   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
+   "source_id": "ug-softpower-tourism",
    "tier": 2,
    "country": "UG",
    "category": "press",
    "segments": [
-    "city",
     "bush",
-    "beach"
+    "city"
    ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "2bdc55ef171d",
-   "title": "Tanzanian Government Increases Shareholding in Mortgage Refinance Company to 27.73% and Becomes Largest Shareholder",
-   "url": "https://www.tanzaniainvest.com/construction/realestate/government-otr-tmrc-stake",
-   "summary": "The Tanzanian Office of the Treasury Registrar (OTR) has become the largest shareholder in the Tanzania Mortgage Refinance Company (TMRC). The investment aims to help the company raise lower-cost, long-term funding and support affordable home financing.",
-   "kind": "item",
-   "source": "TanzaniaInvest \u2014 tourism",
-   "source_id": "tp-tanzaniainvest",
-   "tier": 2,
-   "country": "TZ",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.7,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport",
-    "camp",
-    "tourism",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b5f8b5e53f71",
-   "title": "Japan Airlines Offers Double Miles on Okinawa Flights to Miyako and Ishigaki",
-   "url": "https://www.travelandtourworld.com/news/article/japan-airlines-offers-double-miles-on-okinawa-flights-to-miyako-and-ishigaki",
-   "summary": "Image Credit - Japan Airlines Japan Airlines is introducing a double miles campaign on domestic flights connecting Okinawa's Naha Airport with Miyako and Ishigaki, giving eligible travellers additional rewards during Japan's winter tourism season. According to Japan Airlines, the promotion will operate from 1 December 2026 to 31 January 2027, excluding the Christmas and New Year holiday period bet",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.7,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "election",
-    "booking",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "cbb81fe8c431",
-   "title": "Japan Cherry Blossom Cruises Are Now Open for Booking as AIDAstella Unveils New Voyages",
-   "url": "https://www.travelandtourworld.com/news/article/japan-cherry-blossom-cruises-are-now-open-for-booking-as-aidastella-unveils-new-voyages",
-   "summary": "Image Credit - AIDA Cruise Japan is set to welcome a wider selection of international cruise travellers in spring 2029 as AIDA Cruises opens reservations for 12 new voyages aboard AIDAstella. According to the cruise operator's official announcement on 19 November 2026, the programme introduces new Japanese ports, extended city visits and multi-destination journeys across Asia. Himeji, Beppu, Maizu",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "camp"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "415f0712a2cd",
-   "title": "Girl from Kakuma refugee camp struts her stuff on global stage",
-   "url": "https://www.theeastafrican.co.ke/tea/magazine/girl-from-kakuma-refugee-camp-struts-her-stuff-on-global-stage-5687092",
-   "summary": "Twenty girls had walked the same runway under the same lights, yet only one would carry the...",
-   "kind": "item",
-   "source": "The EastAfrican",
-   "source_id": "np-eastafrican",
-   "tier": 2,
-   "country": "REG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "shilling"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "aa338e684078",
-   "title": "Shilling suffers another setback as S&P revises Uganda\u2019s credit rating",
-   "url": "https://www.theeastafrican.co.ke/tea/business-tech/shilling-suffers-another-setback-as-s-p-revises-uganda-s-credit-rating-5687442",
-   "summary": "Local currency troubles are blamed on a looming policy interest rate hike, huge dollar demand...",
-   "kind": "item",
-   "source": "The EastAfrican",
-   "source_id": "np-eastafrican",
-   "tier": 2,
-   "country": "REG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "14b5b29f95e5",
-   "title": "Tanzania seeks to reclaim air traffic contol from Kenya",
-   "url": "https://www.theeastafrican.co.ke/tea/business-tech/tanzania-seeks-to-reclaim-air-traffic-contol-from-kenya-5687462",
-   "summary": "Revival of the plans first announced in 2017 will plug an annual $371,751 revenue hole and...",
-   "kind": "item",
-   "source": "The EastAfrican",
-   "source_id": "np-eastafrican",
-   "tier": 2,
-   "country": "REG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "5b4036eff8a7",
-   "title": "The Mighty Gor: Inside book detailing Kogallo\u2019s success through the years",
-   "url": "https://nation.africa/kenya/sports/football/the-mighty-gor-inside-book-detailing-kogallo-s-success-through-the-years--5688076",
-   "summary": "Players had been promised parcels of land in Nairobi\u2019s Githurai area and cash rewards if they...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "c8d8f13acf6b",
-   "title": "Golden handshake: Governors seek Sh4.2 billion to oversee transition",
-   "url": "https://nation.africa/kenya/news/politics/golden-handshake-governors-seek-sh4-2-billion-to-oversee-transition-5688098",
-   "summary": "CoG warn the 2027 elections will trigger changes in leadership.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "9aae6e75c489",
-   "title": "2027 exodus: List of top State officials exiting to seek elective seats",
-   "url": "https://nation.africa/kenya/news/politics/2027-exodus-list-of-top-state-officials-exiting-to-seek-elective-seats-5688120",
-   "summary": "The officials include State House Spokesman Hussein Mohamed who is eyeing the Kamukunji MP seat.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 0.0,
-    "relevance": 24,
-    "freshness": 13.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "lodge",
-    "resort",
-    "tourism",
-    "safari",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cea7cdd55e9a",
-   "title": "Hotels Are Checking In Again: From a Manila Homecoming to Egypt\u2019s $1.6 Billion Hospitality Expansion",
-   "url": "https://eturbonews.com/global-hotel-hospitality-news-november-22-28-2026",
-   "summary": "A legendary luxury hotel returns to Manila, Marriott celebrates its 800th property in Greater China, and Hilton reveals ambitious expansion plans in Egypt and Vietnam. Dubai welcomes its first Six Senses resort, Rwanda prepares for a new luxury safari lodge, and Mandarin Oriental breaks ground in Mexico. Meanwhile, hotel investors are buying existing properties, Tripadvisor is shaking up direct bo",
-   "kind": "item",
-   "source": "eTurboNews Africa",
-   "source_id": "tp-eturbonews",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T09:08+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "773af85cc6e5",
-   "title": "Ruto Orders Clearance of Forest Land for Market Construction",
-   "url": "https://www.kenyans.co.ke/news/129775-ruto-orders-ministries-explore-forest-land-use-malava-town-expansion",
-   "summary": "The directives form part of Ruto's efforts to have modern markets built in every part of he country to support local traders.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c1578052398d",
-   "title": "EACC Arrests 2 After KRA Officer Refuses Ksh500,000 Bribe",
-   "url": "https://www.kenyans.co.ke/news/129774-eacc-arrests-2-suspects-over-attempt-conceal-kra-tax-query",
-   "summary": "KRA enforces a zero-tolerance policy against corruption, backing warnings to staff with dismissals, prosecutions, lifestyle audits, and new monitoring tools.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "8d59321f971b",
-   "title": "Wamalwa Opens Up on Fallout With Natembeya Amid Feuds Within Opposition",
-   "url": "https://www.kenyans.co.ke/news/129773-wamalwa-accuses-natembeya-betrayal-despite-helping-him-secure-governorship",
-   "summary": "The two leaders have fallen out despite pledging loyalty to the opposition, with their differences exposing growing internal divisions within the opposition.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T15:02+03:00",
+   "first_seen": "2026-11-29T20:55+03:00",
    "published": "2026-11-29",
    "verdict": "weak"
   }
