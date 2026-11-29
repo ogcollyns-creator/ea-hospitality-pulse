@@ -4,8 +4,9 @@ slug: cma-drip-pricing-east-africa-fees-subject-to-change
 description: On 17 November the Competition and Markets Authority opened a case asking whether a holiday seller shows local taxes and resort fees in the price a customer first sees. East Africa's product is the most fee-stacked in long-haul leisure, and the fees are quoted outside the rate for a reason: nobody upstream will warrant a number.
 category: Big Read
 updated: 2026-11-29
+image: "img/editions/cma-drip-pricing-east-africa-fees-subject-to-change.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 Halfway down the 2026 resident rate sheet for Porini Safari Camps, under a heading set in capitals, sits the sentence that holds East African safari pricing together. "CONSERVANCY & RESERVE/PARK FEES (CURRENT & SUBJECT TO CHANGE AS PER GOVERNMENT/PARK AUTHORITY DIRECTIVE)," it reads, and below the table of amounts: "Kindly note the park fees/conservation fees are subject to change without prior notice." The nightly rates above are given as "EXCLUDING CONSERVANCY & RESERVE FEES." The sheet runs to 31 May 2026. There is nothing unusual about any of it. Kicheche Camps puts conservancy fees in their own column of its 2026 rack rates, with the note that they are "payable for any free nights."
 
 On 17 November, in London, a regulator opened three cases that treat that way of quoting a price as the thing to investigate.
