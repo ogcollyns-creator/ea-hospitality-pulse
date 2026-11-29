@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "cma-drip-pricing-east-africa-fees-subject-to-change",
+  "title": "Every East African rate sheet says fees may change without notice. London has started treating that as a pricing offence.",
+  "description": "On 17 November the Competition and Markets Authority opened a case asking whether a holiday seller shows local taxes and resort fees in the price a customer first sees. East Africa's product is the most fee-stacked in long-haul leisure, and the fees are quoted outside the rate for a reason: nobody upstream will warrant a number.",
+  "category": "Big Read",
+  "updated": "2026-11-29",
+  "readMins": 9,
+  "image": "img/editions/cma-drip-pricing-east-africa-fees-subject-to-change.jpg"
+ },
+ {
   "slug": "expedia-kiwi-unprotected-connection-east-africa",
   "title": "Expedia is buying the company that invented the unprotected connection. The missed one lands on your lodge.",
   "description": "On 25 November Expedia Group agreed to buy Kiwi.com, the platform that built a business out of selling air journeys no airline is obliged to complete. East Africa is reached almost entirely on connections, and Europe has just written the gap between a protected connection and an unprotected one into law. The bed-night at the end of the broken itinerary belongs to an East African operator, and nothing in the deal, the law or the booking tells that operator it is coming.",
