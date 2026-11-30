@@ -1,0 +1,61 @@
+---
+title: Kenya is arguing about who licenses a hotel. The regulations already answered it.
+slug: kenya-who-licenses-the-hotel-pays-twice
+description: On 5 November the Council of Governors asked the Senate to revoke the Tourism Enterprises Regulations as an intrusion on devolved licensing, and to fast-track the review of the Tourism Act. That same afternoon the National Assembly was in second reading on the Tourism Amendment Bill, which winds up two parastatals and does not touch licensing at all. Meanwhile regulation 11(2)(b) of the regulations under challenge already requires an operator to produce a county licence and a national one.
+category: Big Read
+updated: 2026-11-30
+---
+
+On 5 November, Patrick Ole Ntutu, the governor of Narok and chair of the Council of Governors' tourism and wildlife committee, appeared before the Senate Committee on Delegated Legislation and asked it to destroy a piece of law. The instrument was the Tourism (Tourism Enterprises) Regulations, 2026. The Council's argument, as reported by Capital FM, was that by giving the Tourism Regulatory Authority exclusive power to license tourism enterprises, the regulations trespass on a function the Constitution gave to the counties. It asked for a comprehensive review of the regulations, and for the long-promised overhaul of the Tourism Act to be fast tracked.
+
+Seven days later the industry answered. Mohammed Hersi, a former chairman of the Kenya Tourism Federation and one of the few people in Kenyan hospitality who will put a position in writing under his own name, asked the same committee to do the opposite. The governors' position, he wrote, is "wrong in law, wrong in economics." His case was arithmetic rather than constitutional: "Forty seven licensing regimes. Forty seven fee schedules. Forty seven definitions of a 'four star hotel'." A Nairobi operator selling a Mara, Naivasha and coast circuit, he argued, "would need licences from six or more counties before selling a single package."
+
+That is the fight as it is being conducted in public. It is a serious fight between serious people. It is also about the wrong question.
+
+Start with what nobody is contesting.
+
+Part 1 of the Fourth Schedule gives the national government tourism policy and development, at item 35. Part 2 gives the counties trade development and regulation at item 7, and the sub-items under it include trade licences and, explicitly, local tourism. Both sides quote this accurately. Mary Mwiti, the chief executive of the Council of Governors, set it out in the Star on 10 November and drew the correct conclusion, which is that the choice is not "between national standards and County regulation." The functions are split. Nobody disputes the split. What is disputed is who issues the piece of paper.
+
+Then read the instrument, which almost nobody arguing about it appears to have done in public.
+
+Legal Notice 127 was published in Kenya Gazette Supplement No. 174 on 10 July 2026, made under section 122 of the Tourism Act on the recommendation of the Tourism Regulatory Authority. Its regulation 39 revokes Legal Notice 200 of 2025, so there is no ambiguity about which text is in force. Regulation 17(1) says the Authority "shall be responsible for issuance of licences for the operation of all tourism enterprises." That is the sentence the governors object to, and on its own it reads like a national land grab.
+
+Regulation 17(3) is the one that matters. It provides that "a licensing authority established under any applicable written law shall not issue a trading, commercial or business permit in respect of a tourism enterprise unless the applicant produces to that licensing authority, a valid licence issued by the Authority under these Regulations." Regulation 17(4) makes failure to comply an offence carrying a fine of up to one million shillings or six months in prison, and it is addressed to "a person or entity" rather than to the proprietor alone.
+
+A county is a licensing authority established under written law. The county single business permit is the permit in question.
+
+So the instrument does not take the counties' licensing function away. It does something more useful to the national regulator and considerably more irritating to the county: it makes the county counter the place where the national licence is enforced. The clerk who issues a single business permit in Diani or Nanyuki becomes, by operation of a national regulation, the person who checks whether the TRA licence is in order, under a penalty clause drafted broadly enough to be read as reaching the office that issues the permit. The county keeps its permit, its fee and its queue. It also acquires an unfunded job, and an exposure it did not ask for. Whether that is what the drafters intended is a different question from what the words do, and the committee is entitled to ask it.
+
+A second provision settles the argument more quietly. Regulation 11(2)(b) lists what an enterprise must attach when it applies to be reclassified. Among the documents required is "a valid operating licence issued by the relevant county government and the Authority." Not one or the other. Both.
+
+That is the whole dispute, resolved in a sub-paragraph, against both sides at once. The Authority is not claiming the county's licence does not exist. It is requiring it. And the counties are objecting to an instrument that already presupposes their paper.
+
+A third clause has gone unremarked. Regulation 26(3) provides that "an unlicensed tourism enterprise shall not be listed on any digital marketing or booking platform." That is a distribution rule sitting inside a licensing instrument, and for anyone selling through an online travel agent it is a more consequential sentence than anything in the devolution argument.
+
+What the fight does not contain is any mechanism by which a Kenyan lodge files fewer returns than it does now.
+
+If the Senate revokes the regulations, the fee schedule goes, and so does the instrument under which the Authority revoked four tour operators' licences in July for, among other things, advertising hotels in the Maasai Mara that did not exist. Hersi's warning is the strongest sentence in his piece: revocation "would leave the sector without a working licensing framework." Counties, as he puts it, "do not negotiate EAC standards."
+
+If instead the counties get what the other half of their campaign is asking for, the operator's file gets thicker. The County Tourism Bill, published as Senate Bills No. 37 of 2024, would hand each county executive committee member the power to issue, suspend and revoke licences for local tourism. Its clause 21 would amend the Tourism Act so that the Authority shall not issue, vary or renew licences for activities classified as local tourism. Its schedule opens with Class A: accommodation, including hotels, hostels, guest houses, homestays, tented camps and villas.
+
+So a tented camp in the Mara is Class A under the national regulations and Class A under the county bill. The licence expires on 31 December under both. Operating without the county licence would expose a company to a fine of up to two million shillings under clause 17. Nothing in the bill repeals a county business permit, a liquor licence, a public health certificate, a fire certificate or a signage fee.
+
+Hersi's list of what a hotel already pays a county is worth reproducing, because neither the bill nor the governors' submission engages with it: "a single business permit, liquor licence, public health certificates, fire certificates, signage and advertising fees, and in many counties bed levies and cess." Those are his characterisations rather than figures verified instrument by instrument, and bed levies vary by county finance act. The shape of the claim will not surprise anyone who has assembled a compliance file for a coastal property.
+
+Mwiti is the only participant who has named the actual problem. A tourism enterprise, she wrote, "may obtain a tourism licence from TRA, a County business permit and approvals linked to other devolved functions," and the result is "multiple licences, inspections, fees and compliance processes for the same enterprise." Her remedies are harmonised licensing and inspection through intergovernmental protocols, and treating the cost of compliance as an explicit consideration. Neither requires revocation. Both could be done by protocol next quarter without Parliament sitting.
+
+That is the gap. The remedy both sides describe when pressed is a single window. The remedy on the order paper is a fight over which window.
+
+It is worth knowing what else Parliament was doing on 5 November. In the other House, that same afternoon, the Leader of the Majority Party, Kimani Ichung'wah, moved the second reading of the Tourism (Amendment) Bill, National Assembly Bill No. 41 of 2026, gazetted on 19 June and read a first time on 2 July. This is the review of the Tourism Act that the governors were, at that hour, asking the Senate to fast-track.
+
+It does not touch licensing. Its thirty-five clauses amend section 31, repeal sections 51 to 65 and 75 to 86, route Air Passengers Service Charge proceeds into the Tourism Fund and let the Fund co-finance projects with county governments on matching grants. That winds up the Tourism Research Institute and the Tourism Finance Corporation and moves research to the Kenya Tourism Board. Sections 7 and 98, where the Authority's licensing powers sit, are not mentioned once. "We must have very clear lines of responsibility and do away with duplicating bodies in the tourism sector," Ichung'wah told the House, moving a Bill that applies that principle to two underfunded parastatals and not to the counter where an operator actually queues. The Council of Governors was among the stakeholders the committee consulted during public participation on it.
+
+Nor is the machinery for moving a function untested in this sector. On 14 October 2025 the national government and the County Government of Kajiado signed a Deed of Transfer handing Kajiado full responsibility for the day-to-day management of Amboseli National Park. The Speaker notified the National Assembly on 5 November 2025, under section 26 of the Intergovernmental Relations Act and Article 187(1) of the Constitution. The deed runs an initial fifteen years with a joint review after two. Five per cent of park revenues stays national. Net revenues transfer progressively from 1 July 2026, and from the 2028/2029 financial year Kajiado takes all of them.
+
+A tourism function moved between levels of government, with money attached, a term, a review date and a notification to Parliament, and nobody revoked a statutory instrument to do it.
+
+The committee, for its part, is not a rubber stamp. The Senate's own order paper on 5 November carried a motion to annul three instruments outright, the Traffic (School Transport) Rules, the Traffic (Motor Vehicle Inspection) Rules and the National Transport and Safety Authority (Operation of Commercial Vehicles) Regulations, all of 2026, under section 18 of the Statutory Instruments Act. The motion was deferred. The power is real and the committee has used it.
+
+For an operator the planning question is therefore narrower than the headlines suggest, and it is not which side wins. Under the Fourth Schedule to Legal Notice 127, a guest house of one to ten beds pays 8,500 shillings a year, a tented or mobile camp pays 72,000, and classification costs 250,000 for the Class A and B enterprises that need it, with accreditation another 100,000. Those numbers are not in dispute between the governors and the industry. Neither party has proposed cutting one of them.
+
+Budget for both counters. Budget for the national licence, because no participant in this fight wants the Authority to stop licensing, including the governors, who asked for review rather than abolition. Budget for the county permit and the devolved certificates, because no instrument before Parliament touches them, and because regulation 11(2)(b) now requires the county licence in order to obtain a national service. And when the committee reports, read it for one thing: whether it says anything at all about a single application, a single inspection and a shared register. If it does not, the outcome is a change of letterhead.
