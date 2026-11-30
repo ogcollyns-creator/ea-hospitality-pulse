@@ -1,18 +1,18 @@
 {
- "generated": "2026-11-30T09:50:05+03:00",
- "slot": "morning",
- "window_start": 1795964400,
- "observations_in_window": 373,
- "deduped_against": 11,
+ "generated": "2026-11-30T16:58:52+03:00",
+ "slot": "evening",
+ "window_start": 1795953600,
+ "observations_in_window": 851,
+ "deduped_against": 14,
  "candidates": [
   {
-   "score": 101.7,
+   "score": 93.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 11.9,
     "undated": -6,
     "page_change": -4
    },
@@ -41,13 +41,47 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 55.9,
+   "score": 65.2,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 10.3,
+    "freshness": 19.6,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "78097ab34056",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 2107000830211664109-355620985849451730",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 48.0,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 2.4,
     "undated": -6,
     "page_change": -4
    },
@@ -75,13 +109,51 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 104.2,
+   "score": 100.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 28,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "capacity",
+    "seat",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "cc2bf8de68de",
+   "title": "Virgin Atlantic NW27 Phuket Capacity Increases",
+   "url": "https://www.aeroroutes.com/eng/261130-vsnw27hkt",
+   "summary": "Published at 0500PCT / 1200GMT 30NOV26 Virgin Atlantic during Northern winter 2027/28 season plans to expand capacity on London Heathrow \u2013 Phuket route, with the addition of 397-seater Airbus A350-1000 aircraft from 31oct27, replacing 787-9. This route is scheduled 3 times weekly. VS214 LHR1315 \u2013 0825+1HKT 351 357 VS215 HKT1040 \u2013 1720LHR 351 146 Separately, Virgin Atlantic tentatively filed 232-se",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 96.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 32,
-    "freshness": 19.8,
+    "freshness": 11.9,
     "corroborated": 10
    },
    "keywords": [
@@ -114,13 +186,335 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 98.7,
+   "score": 96.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9bfed8ada10f",
+   "title": "Semaine \u00c9pid\u00e9miologique 46. R\u00e9union du 25 Novembre 2026",
+   "url": "https://insp.cd/semaine-epidemiologique-46-reunion-du-25-novembre-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 96.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "seat",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "22e13c86c471",
+   "title": "Starlux Feb 2027 One-Time A350-1000 Seattle Flight",
+   "url": "https://www.aeroroutes.com/eng/261130-jxfeb27sea",
+   "summary": "Published at 0400PCT / 1100GMT 30NOV26 Starlux Airlines in recent schedule update filed one-time Airbus A350-1000 aircraft operation on Taipei Taoyuan \u2013 Seattle route, replacing -900. The -1000 is scheduled to operate this route on 20FEB27. JX032 TPE2030 \u2013 1505SEA 351 JX031 SEA2345 \u2013 0455+2TPE 351",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 96.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "seat",
+    "flight",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "d7e9b650de46",
+   "title": "Air France 3Q27 Extra Seoul Flights",
+   "url": "https://www.aeroroutes.com/eng/261130-af3q27icn",
+   "summary": "Published at 0100PCT / 0800GMT 30NOV26 Air France in the third quarter of 2027 schedules extra flights on Paris Charles de Gaulle \u2013 Seoul Incheon route, on board 472-seater Boeing 777-300ER. Planned extra flights as follows. AF4002 CDG1020 \u2013 0525+1ICN 77W 25JUL27 AF4004 CDG1020 \u2013 0525+1ICN 77W 26JUL27 AF4006 CDG1020 \u2013 0525+1ICN 77W 27JUL27 AF4008 CDG1020 \u2013 0525+1ICN 77W 28JUL27 AF4001 ICN0800 \u2013 14",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 93.4,
+   "components": {
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [
+    "tax"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "5dbc3ab3b932",
+   "title": "ITA TO BECOME A WORLD-CLASS CENTRE OF EXCELLENCE IN CUSTOMS AND TAX STUDIES \u2013 TRA COMMISSIONER GENERAL 28 November, 2026 The Commissioner General of the Tanzania Revenue Authority (TRA), Mr Yusuph Juma Mwenda, has emphasized the important\u2026 -->",
+   "url": "https://www.tra.go.tz/news/ita-to-become-a-world-class-centre-of-excellence-in-customs-and-tax-studies-tra-commissioner-general",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 93.4,
+   "components": {
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [
+    "vat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "1dc1d8987955",
+   "title": "ITA STRENGTHENS NATIONAL WORKFORCE, INNOVATION AND REVENUE SUSTAINABILITY \u2013 ACCOUNTANT GENERAL",
+   "url": "https://www.tra.go.tz/news/ita-strengthens-national-workforce-innovation-and-revenue-sustainability-accountant-general",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 93.4,
+   "components": {
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "0fde0df6f167",
+   "title": "TRA RETAINS TOP HONOURS FOR THE 10TH CONSECUTIVE YEAR IN NBAA\u2019S BEST PRESENTED FINANCIAL STATEMENTS AWARDS",
+   "url": "https://www.tra.go.tz/news/tra-retains-top-honours-for-the-10th-consecutive-year-in-nbaas-best-presented-financial-statements-awards",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 92.1,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "inflation"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "f1dc71f72753",
+   "title": "Producer Price Index \u2013 Manufacturing & Utilities (PPI -M&U) October 2026",
+   "url": "https://www.ubos.org/2026/11/30/producer-price-index-manufacturing-utilities-ppi-mu-october-2026",
+   "summary": "The Annual Headline Inflation as measured by the Producer Price Index of Manufacturing and Utilities for the [\u2026] The post Producer Price Index \u2013 Manufacturing & Utilities (PPI -M&U) October 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 92.1,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "inflation"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.43,
+   "id": "d222d36137e0",
+   "title": "Consumer Price Index November 2026",
+   "url": "https://www.ubos.org/2026/11/30/consumer-price-index-november-2026",
+   "summary": "The Annual Inflation for Uganda as measured by the Consumer Price Index for the 12 months to [\u2026] The post Consumer Price Index November 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 91.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "capacity"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "13b9b1bc79f5",
+   "title": "Tanzania pledges to continue working with WHO in detecting, responding to disease outbreaks",
+   "url": "https://dailynews.co.tz/tanzania-pledges-to-continue-working-with-who-in-detecting-responding-to-disease-outbreaks",
+   "summary": "DAR ES SALAAM: THE Ministry of Health has pledged to continue working with various stakeholders, particularly the World Health Organisation (WHO), to accelerate the implementation of activities under the Pandemic Fund Project aimed at strengthening Tanzania\u2019s capacity to prevent, prepare for, detect and respond to disease outbreaks and other public health emergencies. Chief Medical Officer, \u2026 The ",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 90.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 10.3,
+    "freshness": 2.4,
     "corroborated": 10
    },
    "keywords": [
@@ -148,13 +542,151 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 90.7,
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "advisory",
+    "airport",
+    "airline",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ae6a57e4ded6",
+   "title": "KCAA Issues New Advisory Ahead of Temporary Closure of 2 Airports",
+   "url": "https://www.kenyans.co.ke/news/129797-kcaa-announces-flight-restrictions-jkia-wilson-ahead-jamhuri-day",
+   "summary": "Passengers have been advised to contact their airlines for rescheduling of their flight plans.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "49f2b5e40c9a",
+   "title": "Annual Indicator Report For The Sustainable Development Goals \u2013 June 2026",
+   "url": "https://www.ubos.org/2026/11/30/annual-indicator-report-for-the-sustainable-development-goals-june-2026",
+   "summary": "The Uganda Bureau of Statistics (UBOS), through the SDG Data Technical Working Group (TWG), coordinates the compilation [\u2026] The post Annual Indicator Report For The Sustainable Development Goals \u2013 June 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "a8c5ba6245de",
+   "title": "PPI M&U October 2026",
+   "url": "https://www.ubos.org/2026/11/30/producer-price-index-manufacturing-utilities-ppi-mu-october-2026",
+   "summary": "Registered at 132.14 (Index) The post PPI M&U October 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "dd5c634ab162",
+   "title": "CPI November 2026",
+   "url": "https://www.ubos.org/2026/11/30/consumer-price-index-november-2026",
+   "summary": "Registered at 7.2 percent The post CPI November 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.9,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 6.0,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 11.9,
     "corroborated": 10
    },
    "keywords": [
@@ -162,7 +694,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.1,
+   "dedupe_similarity": 0.29,
    "id": "31d0b751a6c5",
    "title": "MESSAGE FROM THE EAC SECRETARY GENERAL ON EAC DAY 2026",
    "url": "https://www.eac.int/press-releases/3638-message-from-the-eac-secretary-general-on-eac-day-2026",
@@ -178,16 +710,393 @@
    ],
    "first_seen": "2026-11-30T09:46+03:00",
    "published": "2026-11-30",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 86.7,
+   "score": 82.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 40,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "cancel",
+    "route",
+    "flood"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "70ab86f0f9a0",
+   "title": "UK Rail Travel Hit by Major Cancellations as Heavy Rain Disrupts Scotland-Bound Trains",
+   "url": "https://www.travelandtourworld.com/news/article/uk-rail-travel-hit-by-major-cancellations-as-heavy-rain-disrupts-scotland-bound-trains",
+   "summary": "Scotland\u2019s St Andrew\u2019s Day bank holiday and the peak of Edinburgh\u2019s Christmas season have collided with a major British railway shutdown. National Rail warns that persistent heavy rain will disrupt services across England, Scotland, and Wales until at least Wednesday 2 December 2026. From 14:00 GMT on Monday 30 November, TransPennine Express is suspending trains between Preston and Scotland with z",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "472141f5dd5f",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":45,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket_",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-27",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "f02691190f3b",
+   "title": "The Hansard - Wednesday, 25 November 2026 - Morning Sitting",
+   "url": "https://www.parliament.go.ke/sites/default/files/2026-11/The%20Hansard%20-%20Wednesday%2C%2025%20November%202026%20%28A%29.pdf",
+   "summary": "",
+   "kind": "doc",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.4,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "ad9691d111db",
+   "title": "The Hansard - Wednesday, 25 November 2026 - Afternoon Sitting",
+   "url": "https://www.parliament.go.ke/sites/default/files/2026-11/The%20Hansard%20-%20Wednesday%2C%2025%20November%202026%20%28P%29.pdf",
+   "summary": "en-GB en-GB en-GBREPUBLIC OF KENYA en-GB en-GB en-GB en-GB en-GB en-GB en-GBTHIRTEENTH PARLIAMENT en-GB en-GB en-GB en-GB en-GB en-GB en-GBNATIONAL ASSEMBLY en-GB en-GB en-GB en-GB en-GB en-GBTHE HANSARD en-GB en-GB en-GB en-GB en-GB en-GB en-GB en-GB en-GB25th November 2026 Vol. V No. 112 25th November 2026 National Assembly Debates 1 Disclaimer: The electronic version of the Official Hansard Rep",
+   "kind": "doc",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.4,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "b9a713734490",
+   "title": "Gulu Archbishop, Wokorach preaches integrity and justice Monday, 30 November 2026",
+   "url": "https://www.parliament.go.ug/news/4768/gulu-archbishop-wokorach-preaches-integrity-and-justice",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Uganda",
+   "source_id": "ug-parliament",
+   "tier": 1,
+   "country": "UG",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.4,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "ed87868cab6b",
+   "title": "Parliamentary SACCO gets new leadership Monday, 30 November 2026",
+   "url": "https://www.parliament.go.ug/news/4767/parliamentary-sacco-gets-new-leadership",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Uganda",
+   "source_id": "ug-parliament",
+   "tier": 1,
+   "country": "UG",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.4,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "79dc725bc492",
+   "title": "The Hansard - Thursday, 26 November 2026",
+   "url": "https://www.parliament.go.ke/sites/default/files/2026-11/The%20Hansard%20-%20Thursday%2C%2026%20November%202026.pdf",
+   "summary": "en-GB en-GB en-GBREPUBLIC OF KENYA en-GB en-GB en-GB en-GB en-GB en-GB en-GBTHIRTEENTH PARLIAMENT en-GB en-GB en-GB en-GB en-GB en-GB en-GBNATIONAL ASSEMBLY en-GB en-GB en-GB en-GB en-GB en-GBTHE HANSARD en-GB en-GB en-GB en-GB en-GB en-GB en-GB en-GB en-GB26th November 2026 Vol. V No. 113 26th November 2026 National Assembly Debates 1 Disclaimer: The electronic version of the Official Hansard Rep",
+   "kind": "doc",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.4,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.6,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "eb375db3a27f",
+   "title": "Supplementary Order Paper For Thursday, 26th November 2026",
+   "url": "https://www.parliament.go.ke/sites/default/files/2026-11/SUPPLEMENTARY%20ORDER%20PAPER%20FOR%20THURSDAY%2C%2026TH%20NOVEMBER%202026_0.pdf",
+   "summary": "!!\"#$%&&'%\"()*$+#*,&'%!!!!!!!!!!!!!!!!-#.%\"(/&00#1'((2314(5567(((((((((((((((((((((((((((((((((268987((!:;)<=>?@(A-(B;3CD(!!E?:!;;3!E()D:>?DF;3!(G(2-?-!E(/;//?A37(!!\"#$%&!'(%&)$&**#+,)-$!A:H;:/(A-(!E;(HDC(!SUPPLEMENTARY !!!!E<:/HDCI(3AJ;F=;:(68I(6K68(D!(64LK()4F4(!(./#.$(0$,1*'%#**$!):DC;:/(!!\"!!\"#$%$&'()'$*%+*,+-)'.+#\"!/*##0%$1)'$*%+,(*#+'.2+/.)$(+$\"!32&&)42&+%\"!52'$'$*%&+&\"!5)62(&+'\"!7*'$12&+*,+",
+   "kind": "doc",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:50+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "047027e3ddcb",
+   "title": "British Airways Shortens A380 Dallas Service in NS27",
+   "url": "https://www.aeroroutes.com/eng/261130-bans27dfw",
+   "summary": "Published at 0300PCT / 1000GMT 30NOV26 British Airways in recent schedule update shortened planned Airbus A380 seasonal operation on London Heathrow \u2013 Dallas/Ft. Worth route during Northern summer 2027 season. Initially scheduled from 20MAY27 to 13OCT27, the A380 will now operate during the period of 20MAY27 \u2013 31AUG27. 787-10 aircraft will operate this route during following periods: 28MAR27 \u2013 19M",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "eeff952b821f",
+   "title": "British Airways April 2027 Los Angeles Aircraft Changes",
+   "url": "https://www.aeroroutes.com/eng/261130-baapr27lax",
+   "summary": "Published at 0200PCT / 0900GMT 30NOV26 British Airways during April 2027 schedules aircraft changes on London Heathrow \u2013 Los Angeles route, with the addition of Airbus A350-1000 aircraft. The A350-1000 will be operating as BA269/268 from 28MAR27 to 18APR27, replacing A380 (the A380 service is now scheduled to resume on 19APR27, instead of 28MAR27). BA283 LHR1030 \u2013 1345LAX 77W D BA281 LHR1140 \u2013 145",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "3b277844897a",
+   "title": "Uganda truckers call off Nimule-Juba Highway strike after South Sudan vows compensation, security reforms",
+   "url": "https://www.monitor.co.ug/uganda/news/national/uganda-truckers-call-off-nimule-juba-highway-strike-after-south-sudan-vows-compensation-security-reforms-5689466",
+   "summary": "\u201cRegarding the truck drivers killed along the Juba-Nimule Highway by bandits, he pledged the...",
+   "kind": "item",
+   "source": "Daily Monitor (Uganda)",
+   "source_id": "np-monitor-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.9,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 6.0,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 11.9,
     "corroborated": 10
    },
    "keywords": [
@@ -195,7 +1104,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.1,
+   "dedupe_similarity": 0.14,
    "id": "185e901aac3c",
    "title": "EAC Launches Regional Youth in Agribusiness Portal to Connect Young People to Markets and Opportunities",
    "url": "https://www.eac.int/press-releases/141-agriculture-food-security/3635-eac-launches-regional-youth-in-agribusiness-portal-to-connect-young-people-to-markets-and-opportunities",
@@ -214,689 +1123,27 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 78.3,
    "components": {
-    "tier": 40,
-    "category": 32,
+    "tier": 20,
+    "category": 5,
     "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.8,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "57b441ccf1cd",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-11-30T09:47+03:00",
-   "published": "2026-11-25",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 76.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 48,
-    "freshness": 5.6,
+    "relevance": 20,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
     "vat",
-    "fee",
-    "permit",
-    "route",
-    "wildlife",
-    "tourist",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "57af8a1452c1",
-   "title": "Portugal, With More, Puts Fragile Ecosystems With Tougher Travel Permits and Restrictions",
-   "url": "https://www.travelandtourworld.com/news/article/portugal-with-more-puts-fragile-ecosystems-with-tougher-travel-permits-and-restrictions",
-   "summary": "Portugal, Spain, Norway, France, Malta, Iceland, Romania and several other European countries are enforcing strict visitor regulations to protect environmentally sensitive destinations. Tourists visiting selected national parks, protected islands, mountain trails and coastal reserves must increasingly secure advance reservations, obtain permits and follow designated routes. Some destinations also ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "cancel",
-    "airport",
-    "flight",
-    "franc",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "db029dd26f34",
-   "title": "Volotea Cancels 800 Flights in France, Leaving Christmas Travellers Facing Disruption",
-   "url": "https://www.travelandtourworld.com/news/article/volotea-cancels-800-flights-in-france-leaving-christmas-travellers-facing-disruption",
-   "summary": "Image Credit: Volotea France is facing more winter disruption as Spanish low-cost carrier Volotea announces a cut of around 800 flights to its France operation, which will impact travellers flying in the period from November 2026 to February 2027 and ahead of the festive period. The recent cut, which includes some 100 flights at Lille-Lesquin, announced in November after passengers were informed o",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "eta",
-    "conservanc",
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "bd00d65f9760",
-   "title": "New Details Emerge as DCI Arrests CEO in Wildlife Poaching Scheme",
-   "url": "https://www.kenyans.co.ke/news/129778-ol-pejeta-ceo-arrested-detectives-recover-guns-and-wildlife-trophies",
-   "summary": "The CEO has led the conservancy since 2022, having previously managed three community conservation areas within the Greater Mara ecosystem.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.9,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 10.3,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "da366954a2ff",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-11-30T01:11+03:00",
-   "published": "2026-11-25",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 70.0,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "2b061a8310b0",
-   "title": "China Southern Adds Guangzhou \u2013 Addis Ababa in 1Q27",
-   "url": "https://www.aeroroutes.com/eng/261129-cz1q27add",
-   "summary": "Published at 0530PCT / 1230GMT 29NOV26 China Southern in the first quarter of 2027 plans to expand service to Ethiopia, with the launch of 2 weekly Guangzhou \u2013 Addis Ababa nonstop flights. Boeing 787-9 to serve this route from 27JAN27, in addition to existing 2 weekly Guangzhou \u2013 Changsha \u2013 Addis Ababa. CZ5039 CAN1310 \u2013 2105ADD 789 37 CZ5040 ADD0005 \u2013 1630CAN 789 14",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "capacity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "4d2aa5bf7f9e",
-   "title": "Tanzania, Cuba eye deeper healthcare, biotechnology partnership",
-   "url": "https://dailynews.co.tz/tanzania-cuba-eye-deeper-healthcare-biotechnology-partnership",
-   "summary": "TANZANIA: TANZANIA and Cuba are seeking to expand their longstanding healthcare partnership into pharmaceutical manufacturing, biotechnology research, medical training and scientific innovation, building on decades of cooperation that have strengthened Tanzania\u2019s healthcare capacity. Tanzania\u2019s Ambassador to Cuba, Lt. Gen. Mathew Mkingule, says the two countries have significant opportunities to d",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 12,
-    "freshness": 5.6,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "strike",
-    "camp"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "fd75012779f7",
-   "title": "Survivors bear brunt of lightning strikes",
-   "url": "https://www.monitor.co.ug/uganda/news/national/survivors-bear-brunt-of-lightning-strikes-5688776",
-   "summary": "Ms Nyabothtot Viola, a refugee in Palabek Settlement Camp, Lamwo District, has also been left...",
-   "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 5.6,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "protest"
-   ],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5841f6cc1b1a",
-   "title": "Why court awarded journalist shot in protests Sh1.5m",
-   "url": "https://nation.africa/kenya/counties/nakuru/why-court-awarded-journalist-shot-in-protests-sh1-5m-5688224",
-   "summary": "IPOA ordered to conclude probe into police attacks on journalists during the 2024 protests.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.2,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 5.6,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "fcc1d54e23cd",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-11-29T20:54+03:00",
-   "published": "2026-11-25",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 67.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "tourism",
-    "flight",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.4,
-   "id": "f0136877bdf0",
-   "title": "AFCON 2027: Is East Africa Ready for a Tourism and Travel Boom?",
-   "url": "https://katakenya.org/afcon-2027-is-east-africa-ready-for-a-tourism-and-travel-boom",
-   "summary": "As Kenya, Uganda and Tanzania prepare to co-host Africa\u2019s biggest football tournament, the opportunity extends far beyond the pitch. From international flight bookings and hotel reservations to cross-border tours and regional travel packages, AFCON 2027 could provide a major boost to East Africa\u2019s tourism industry. East Africa is preparing for a significant moment in its [\u2026]",
-   "kind": "item",
-   "source": "Kenya Association of Travel Agents news",
-   "source_id": "tp-kata",
-   "tier": 2,
-   "country": "KE",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax",
-    "fuel",
-    "airline",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "e84a2e4eb274",
-   "title": "African Airlines Record Strong Growth, but Rising Costs Threaten Profitability",
-   "url": "https://katakenya.org/african-airlines-record-strong-growth-but-rising-costs-threaten-profitability",
-   "summary": "African carriers are projected to handle 137.3 million passengers in 2026, yet high fuel prices, aviation taxes and millions of dollars in blocked airline funds continue to undermine the sector\u2019s financial performance. African aviation is experiencing its strongest passenger growth in years, but airlines are struggling to translate rising demand into sustainable profits. According to [\u2026]",
-   "kind": "item",
-   "source": "Kenya Association of Travel Agents news",
-   "source_id": "tp-kata",
-   "tier": 2,
-   "country": "KE",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "arrivals",
-    "fuel",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "bd24e88e86e4",
-   "title": "Vietnam Tourism Surges as Rising International Arrivals Fuel a Strong Push for More Growth",
-   "url": "https://www.travelandtourworld.com/news/article/vietnam-tourism-surges-as-rising-international-arrivals-fuel-a-strong-push-for-more-growth",
-   "summary": "Vietnam sees a boom in tourism as foreign visitors boost cultural and experiential tourism. Following the success of 19.5million overseas tourists, Vietnam is keen to continue to grow the sector. There has been a rise of 13.8% in tourist numbers when compared with the first ten months of 2025, reports show, according to the Viet Nam National Authority of Tourism. European markets delivered strong ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "conservanc",
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "b141adbd7713",
-   "title": "Ol Pejeta CEO detained in Nanyuki over 'illegal' arms, wildlife trophies",
-   "url": "https://nation.africa/kenya/counties/nakuru/ol-pejeta-ceo-detained-in-nanyuki-over-illegal-arms-wildlife-trophies-5688842",
-   "summary": "Justin Heath was arrested after a multi-agency team raided a house within the conservancy.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.7,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 10.3,
-    "corroborated": 10
-   },
-   "keywords": [
     "adr",
-    "route",
-    "capacity",
-    "flight",
-    "passenger"
+    "hotel"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "eb673ec19573",
-   "title": "Icelandair Expands Boeing 737 MAX 8 Routes Across Norway and Turkey From Keflavik",
-   "url": "https://www.travelandtourworld.com/news/article/icelandair-expands-boeing-737-max-8-routes-across-norway-and-turkey-from-keflavik",
-   "summary": "Icelandair is successfully extending its young 737 MAX 8 fleet, flying from Keflavik to Norway, Spain and Turkey.Primarily it is increasing frequencies to Tromso so passengers can effortlessly cross the Arctic circle in winter. Secondly, capacity is being intensified at key Spanish sun destinations including Alicante, Barcelona, Madrid and Tenerife. Furthermore, long-haul narrow-body aircraft allo",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T01:12+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "b2685c9af445",
-   "title": "Tanzania Strengthens Customs Cooperation With China and South Korea to Speed Up Cargo Clearance",
-   "url": "https://www.tanzaniainvest.com/economy/trade/tra-china-south-korea-customs-cooperation",
-   "summary": "The Tanzania Revenue Authority has agreed to strengthen customs cooperation with China and South Korea to improve cargo clearance. The partnerships cover customs technology, system reliability, information management, cargo control, and taxpayer data security.",
-   "kind": "item",
-   "source": "TanzaniaInvest \u2014 tourism",
-   "source_id": "tp-tanzaniainvest",
-   "tier": 2,
-   "country": "TZ",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 10.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism",
-    "conference",
-    "mice",
-    "exhibition"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.4,
-   "id": "0ccae6340dcd",
-   "title": "Kenya Bets on MICE Tourism to Drive 60pc Growth as New Convention Centres Take Shape",
-   "url": "https://katakenya.org/kenya-bets-on-mice-tourism-to-drive-60pc-growth-as-new-convention-centres-take-shape",
-   "summary": "Kenya is targeting a 60 per cent increase in Meetings, Incentives, Conferences and Exhibitions (MICE) tourism in 2027, in an ambitious push to position the country as a leading business events destination in Africa. The growth target, announced by Kenya Tourism Board (KTB) Chief Executive Officer June Chepkemei during the World Travel Market in London [\u2026]",
-   "kind": "item",
-   "source": "Kenya Association of Travel Agents news",
-   "source_id": "tp-kata",
-   "tier": 2,
-   "country": "KE",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T01:12+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.6,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 12.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "32626c8e690b",
-   "title": "MSC World Asia (+Galerie): MSC Cruises tauft neues Flaggschiff",
-   "url": "https://www.fvw.de/touristik/kreuzfahrt/msc-world-asia-msc-cruises-tauft-neues-flaggschiff-266432",
-   "summary": "Die Flotte von MSC Cruises w\u00e4chst und w\u00e4chst: In Le Havre wurde mit der MSC World Asia jetzt das 24. Kreuzfahrtschiff der Schweizer Reederei getauft. Bereits in einem Jahr kommt das n\u00e4chste Schiff. Die Nachfrage f\u00fcr all diese zus\u00e4tzlichen Kapazit\u00e4ten ist da, wie auch die Buchungszahlen im D-A-CH-Markt zeigen.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-11-30T02:46+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "339ab142d949",
-   "title": "How to Specify Repeatable Guestroom Vanities and Wardrobes Before Production Starts",
-   "url": "https://www.hospitalitynet.org/opinion/4135732/how-to-specify-repeatable-guestroom-vanities-and-wardrobes-before-production-starts",
-   "summary": "A practical guide to specifying guestroom vanities and wardrobes across all room types before production, covering room-type matrices, assembly specs, prototype approvals, and inspection processes.",
+   "dedupe_similarity": 0.2,
+   "id": "99b3c8a10de6",
+   "title": "Renovating a Historic Hotel Starts With Deciding What Must Not Change",
+   "url": "https://www.hospitalitynet.org/opinion/4135739/renovating-a-historic-hotel-starts-with-deciding-what-must-not-change",
+   "summary": "Drawing on Hotel Cipriani, H\u00f4tel de Crillon and Kyoto's Yasaka Kaikan, the piece argues historic hotels earn 16-18% ADR premiums but require a disciplined keep/evolve/add framework before any brief is written.",
    "kind": "item",
    "source": "Hospitality Net \u2014 Africa announcements",
    "source_id": "dev-hospitalitynet-africa",
@@ -908,174 +1155,32 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-30T09:48+03:00",
+   "first_seen": "2026-11-30T16:51+03:00",
    "published": "2026-11-30",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 62.2,
+   "score": 77.1,
    "components": {
-    "tier": 5,
+    "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
+    "vat",
     "adr",
-    "airline",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "193ea992d731",
-   "title": "Plus Ultra Halts All Madrid and South America Flights, Leaving Passengers Stranded",
-   "url": "https://www.travelandtourworld.com/news/article/plus-ultra-halts-all-madrid-and-south-america-flights-leaving-passengers-stranded",
-   "summary": "The Spanish aviation sector could be facing another airline disruption as Plus Ultra L\u00edneas A\u00e9reas announced that, following a failure to secure support, it will halt all of its flight operations from Monday, 23 November 2026. The decision means that the carrier's remaining scheduled services will stop immediately, halting air links between Spain and Latin America and potentially leaving its exist",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "seat",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "76fab65c3730",
-   "title": "Meet university student taking on three-time MP for Matayos seat",
-   "url": "https://nation.africa/kenya/counties/bomet/meet-university-student-taking-on-three-time-mp-for-matayos-seat-5688598",
-   "summary": "Francis Obala is the secretary-general of the Bomet University Students Organisation.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
+    "hotel"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.2,
-   "id": "45cf87196bf2",
-   "title": "Stanbic Black Pirates Beat Kobs to Retain Uganda Cup Title",
-   "url": "https://softpower.ug/stanbic-black-pirates-beat-kobs-to-retain-uganda-cup-title",
-   "summary": "Stanbic Black Pirates retained the Uganda Cup title after defeating arch-rivals Kobs Rugby Club 22-18 in a closely contested final at Kampala Rugby Grounds, completing a domestic double following their earlier league triumph. The victory secured back-to-back Uganda Cup titles for the Pirates, further strengthening their position among Uganda\u2019s leading rugby clubs. The defending champions [\u2026] The p",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "9cb44bba9896",
-   "title": "Govt pledges action on carbon trade reforms",
-   "url": "https://dailynews.co.tz/govt-pledges-action-on-carbon-trade-reforms",
-   "summary": "DODOMA: THE government has pledged to translate eight recommendations arising from discussions among carbon trade and climate change stakeholders into practical interventions aimed at strengthening Tanzania\u2019s capacity to tap into opportunities in the sector. Deputy Minister in the Vice-President\u2019s Office (Union and Environment), Mr Reuben Kwagilwa, said the recommendations would be considered for ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a75b4b2e0d78",
-   "title": "How to Specify Repeatable Guestroom Vanities and Wardrobes Before Production Starts",
-   "url": "https://www.hospitalitynet.org/opinion/4135732/how-to-specify-repeatable-guestroom-vanities-and-wardrobes-before-production-starts",
-   "summary": "A practical guide to specifying guestroom vanities and wardrobes across all room types before production, covering room-type matrices, assembly specs, prototype approvals, and inspection processes.",
+   "id": "52348b3658b5",
+   "title": "Renovating a Historic Hotel Starts With Deciding What Must Not Change",
+   "url": "https://www.hospitalitynet.org/opinion/4135739/renovating-a-historic-hotel-starts-with-deciding-what-must-not-change",
+   "summary": "Drawing on Hotel Cipriani, H\u00f4tel de Crillon and Kyoto's Yasaka Kaikan, the piece argues historic hotels earn 16-18% ADR premiums but require a disciplined keep/evolve/add framework before any brief is written.",
    "kind": "item",
    "source": "Hospitality Net: Africa openings",
    "source_id": "dev-hospitalitynet-openings",
@@ -1087,371 +1192,224 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-30T09:48+03:00",
+   "first_seen": "2026-11-30T16:51+03:00",
    "published": "2026-11-30",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 60.2,
+   "score": 76.4,
    "components": {
-    "tier": 20,
-    "category": 4,
+    "tier": 40,
+    "category": 24,
     "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "1ab0284ed787",
-   "title": "Centenary Bank wins ESG Excellence Award at 2026 Annual Bankers Awards",
-   "url": "https://www.independent.co.ug/centenary-bank-wins-esg-excellence-award-at-2026-annual-bankers-awards",
-   "summary": "Kampala, Uganda | THE INDEPENDENT | Centenary Bank has been recognised for its commitment to sustainable and responsible banking practices after emerging as the winner of the ESG Excellence Award at the second edition of the Annual Bankers Awards held on November 20, 2026 at Mestil Hotel in Kampala. Organised by the Uganda Institute of Banking \u2026 The post Centenary Bank wins ESG Excellence Award at",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "a309d5beca29",
-   "title": "Marriott Brings Its Outdoor Collection to Asia Pacific Through RARE India Partnership",
-   "url": "https://skift.com/2026/11/30/marriott-brings-its-outdoor-collection-to-asia-pacific-through-rare-india-partnership",
-   "summary": "Eight hotels will barely move Marriott\u2019s room-count needle. But the RARE India deal gives Bonvoy a foothold in experiential travel and Marriott a new way to grow through independent hotel partnerships.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.8,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 16,
-    "freshness": 5.6,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "suspend",
-    "flight"
-   ],
-   "shock_terms": [
-    "suspends all"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a3aacc5c02db",
-   "title": "Norse Atlantic Airways suspends all flights, lessors terminate fleet as Cape Town link ends",
-   "url": "https://travelnews.africa/news-single.html?id=18838&title=Norse+Atlantic+Airways+suspends+all+flights%2C+lessors+terminate+fleet+as+Cape+Town+link+ends",
-   "summary": "",
-   "kind": "item",
-   "source": "travelnews.africa",
-   "source_id": "tp-travelnews-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 59.8,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 16,
-    "freshness": 5.6,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "suspend",
-    "flight"
-   ],
-   "shock_terms": [
-    "suspends all"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2feaf9fc8ac0",
-   "title": "Norse Atlantic Airways suspends all flights, lessors terminate fleet as Cape Town link ends",
-   "url": "https://travelnews.africa/news-single.html?id=18838",
-   "summary": "",
-   "kind": "item",
-   "source": "travelnews.africa",
-   "source_id": "tp-travelnews-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 59.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 20,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "wildlife",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "0cd41a20b9ec",
-   "title": "TANAPA wins rare Treasury Registrar Praise as revenue triples, investment surges",
-   "url": "https://dailynews.co.tz/tanapa-wins-rare-treasury-registrar-praise-as-revenue-triples-investment-surges",
-   "summary": "DAR ES SALAAM: TANZANIA national parks (TANAPA) has earned high-level government recognition after more than tripling its revenue in five years, expanding wildlife conservation operations and attracting growing private-sector investment into the country\u2019s protected areas. The Treasury Registrar, Nehemia Mchechu, commended TANAPA for its financial performance and contribution to the national econom",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 5.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "protest",
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "5a8648adef39",
-   "title": "Murkomen Goes After Gachagua over Threats to Hold January 2027 Protests",
-   "url": "https://www.kenyans.co.ke/news/129782-murkomen-addresses-gachaguas-threat-hold-protests-january",
-   "summary": "Gachagua threatened nationwide protests in January 2027 if the IEBC does not address opposition grievances ahead of the 2027 General Election.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "camp"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "fc9c7a2095b8",
-   "title": "Mbulu officials tasked with promoting universal health insurance",
-   "url": "https://dailynews.co.tz/mbulu-officials-tasked-with-promoting-universal-health-insurance",
-   "summary": "MBULU: MBULU Town Council Director Mwalimu Hassan Nyange has urged ward and street executive officers, community development officers and health officers to intensify public awareness campaigns on Universal Health Insurance (UHI) to increase enrolment. He said grassroots officials had an important role in ensuring residents understood the benefits of joining the scheme and could access \u2026 The post ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "aec2cf7160ae",
-   "title": "Culture offers untapped potential to boost tourism",
-   "url": "https://dailynews.co.tz/culture-offers-untapped-potential-to-boost-tourism",
-   "summary": "KILIMANJARO: TANZANIA\u2019S rich cultural diversity has enormous potential to boost tourism if properly promoted and integrated into the country\u2019s tourism attractions, stakeholders have said. Director of the Moshibased grassroots environmental organisation Eco River Kilimanjaro Initiative (ERKI), Kelvin Mmbine, said the country\u2019s more than 120 ethnic groups offered a wide range of cultural experiences",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "camp"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d3e21e926335",
-   "title": "BMH urges early care on children born with clubfoot",
-   "url": "https://dailynews.co.tz/bmh-urges-early-care-on-children-born-with-clubfoot",
-   "summary": "DAR ES SALAAM: BENJAMIN Mkapa Hospital (BMH) has urged parents and guardians to bring children born with clubfoot for medical attention, assuring the public that the condition is treatable and that early intervention can significantly improve treatment outcomes. The appeal was made by BMH Head of Physiotherapy Department, Hubert Mtalo, during a specialised medical camp \u2026 The post BMH urges early c",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-11-30T09:48+03:00",
-   "published": "2026-11-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
     "relevance": 0,
-    "freshness": 5.6,
-    "corroborated": 10,
-    "shock": 18
+    "freshness": 0.0,
+    "corroborated": 10
    },
    "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
+   "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "164d93430b35",
-   "title": "Access to HIV care and treatment under attack, UN says",
-   "url": "https://www.monitor.co.ug/uganda/news/world/access-to-hiv-care-and-treatment-under-attack-un-says-5688732",
-   "summary": "Ms Winnie Byanyima, the Executive Director of UNAIDS, said the three major pillars, including...",
+   "id": "920825b1e4ae",
+   "title": "SitRep N\u00b0197/MVE-BDBV/27/11/2026",
+   "url": "https://insp.cd/sitrep-n197-mve-bdbv-27-11-2026",
+   "summary": "",
    "kind": "item",
-   "source": "Daily Monitor (Uganda)",
-   "source_id": "np-monitor-ug",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-11-29T15:02+03:00",
+   "published": "2026-11-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "9e4798873e29",
+   "title": "Air Canada Updates 1Q27 rouge A319/320 Planned Service Conclusion",
+   "url": "https://www.aeroroutes.com/eng/261130-ac1q27rv",
+   "summary": "Published at 0600PCT / 1300GMT 30NOV26 Air Canada in recent schedule update extended rouge Airbus A319 operations, now scheduled until 28-29MAR27, instead of 14-15MAR27. For the period of 15MAR27 \u2013 28MAR27, planned rouge A319 operation as follows. Toronto Pearson \u2013 Cozumel 2 weekly Toronto Pearson \u2013 Fredericton 1 weekly Toronto Pearson \u2013 Halifax 1 weekly (overall last rouge A319 flight departs Hal",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "UG",
-   "category": "press",
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-11-29T20:55+03:00",
-   "published": "2026-11-29",
-   "verdict": "weak"
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "6127b868ef04",
+   "title": "Air France NW26 Selected Africa Routing Changes",
+   "url": "https://www.aeroroutes.com/eng/261130-afnw26af",
+   "summary": "Published at 0000PCT / 0700GMT 30NOV26 Air France since the launch of Northern winter 2026/27 season adjusted operational routing for selected service to Africa. Planned changes include the following. Paris Charles de Gaulle \u2013 Abuja \u2013 N\u2019djamena \u2013 Paris Charles de Gaulle eff 02NOV26 3 weekly A330-200/350-900, replacing Paris \u2013 N\u2019djamena \u2013 Yaound\u00e9 \u2013 Paris and Paris \u2013 Abuja \u2013 Lome \u2013 Paris routing Par",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.3,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "hotel",
+    "pipeline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "189999b3a4e7",
+   "title": "Building Our Own Workforce Pipeline: How a Maine Hotel Stopped Waiting for Workers",
+   "url": "https://www.hospitalitynet.org/opinion/4135701/building-our-own-workforce-pipeline-how-a-maine-hotel-stopped-waiting-for-workers",
+   "summary": "A Maine hotel GM details how the property moved from reactive hiring to a registered apprenticeship program, targeting housekeeping and front desk roles with structured training and measurable retention goals.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.3,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "pipeline",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "3d796f768e65",
+   "title": "IHG Hotels & Resorts Achieves 1,000-Hotel Milestone in Greater China",
+   "url": "https://www.hospitalitynet.org/news/4135743/ihg-hotels-resorts-achieves-1000-hotel-milestone-in-greater-china",
+   "summary": "IHG's 1,000th hotel in Greater China is InterContinental Shenzhen ICSZ, with a pipeline of 600+ more; the region now accounts for ~20% of IHG's global open rooms.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.3,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "resort",
+    "beach",
+    "opening",
+    "pipeline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "fbae9e659dac",
+   "title": "New Hilton Openings in 2027",
+   "url": "https://www.hospitalitynet.org/news/4135742/new-hilton-openings-in-2027",
+   "summary": "Hilton's 2027 pipeline spans 30+ countries, with highlights including NoMad Detroit, Waldorf Astoria Tokyo and Sydney, Conrad's Vietnam debut, and new beachfront resorts from Miami Beach to Mykonos.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-11-30T16:51+03:00",
+   "published": "2026-11-30",
+   "verdict": "CONSIDER"
   }
  ]
 }
