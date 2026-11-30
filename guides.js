@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-who-licenses-the-hotel-pays-twice",
+  "title": "Kenya is arguing about who licenses a hotel. The regulations already answered it.",
+  "description": "On 5 November the Council of Governors asked the Senate to revoke the Tourism Enterprises Regulations as an intrusion on devolved licensing, and to fast-track the review of the Tourism Act. That same afternoon the National Assembly was in second reading on the Tourism Amendment Bill, which winds up two parastatals and does not touch licensing at all. Meanwhile regulation 11(2)(b) of the regulations under challenge already requires an operator to produce a county licence and a national one.",
+  "category": "Big Read",
+  "updated": "2026-11-30",
+  "readMins": 9,
+  "image": "img/editions/kenya-who-licenses-the-hotel-pays-twice.jpg"
+ },
+ {
   "slug": "cma-drip-pricing-east-africa-fees-subject-to-change",
   "title": "Every East African rate sheet says fees may change without notice. London has started treating that as a pricing offence.",
   "description": "On 17 November the Competition and Markets Authority opened a case asking whether a holiday seller shows local taxes and resort fees in the price a customer first sees. East Africa's product is the most fee-stacked in long-haul leisure, and the fees are quoted outside the rate for a reason: nobody upstream will warrant a number.",

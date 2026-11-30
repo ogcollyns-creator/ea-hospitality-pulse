@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "foresight-2026-11-29",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, 29 November 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight",
+  "summary": "GOOGLE'S HOTEL BID CAN'T TELL ONE NIGHT FROM SEVEN",
+  "bodyHtml": "<p><strong>Three distribution stories from Google, Expedia and the AI booking platforms in the week to 29 November point the same way: the East African lodge keeps the risk on the long stay and loses a lever</strong><br><em>🏨 EA Hospitality Pulse · Sunday Foresight · Sun 29 Nov 2026</em></p>\n<p>Google&#x27;s new hotel bid no longer multiplies by length of stay <strong>(Google Ads Help, read 24 Nov)</strong>. Phocuswright&#x27;s closing report says nobody yet answers for an AI booking that goes wrong <strong>(Hospitality Net, 24 Nov)</strong>. Expedia agreed to buy Kiwi.com, which sells flights on separate tickets <strong>(Business Wire, 25 Nov)</strong>.</p>\n<p><strong>What everyone is missing:</strong> this region&#x27;s most valuable booking is a long stay with three suppliers in it: an international flight, a light-aircraft leg and a lodge. Each change makes the short, one-supplier booking easier to sell and leaves the long one&#x27;s risk with the property. <strong>(Our inference from the documents.)</strong><br>━━━━━━━━━<br>THE WEEK&#x27;S SIGNALS</p>\n<p><span class=\"item-head\">1️⃣ GOOGLE&#x27;S HOTEL BID CAN&#x27;T TELL ONE NIGHT FROM SEVEN</span><br>In Search campaigns for Travel &quot;CPC is no longer multiplied by the length of stay&quot; and %CPC goes <strong>(Google Ads Help, read 24 Nov; Hospitality Net, 23 Nov)</strong>. Kenya&#x27;s draft strategy targets 12–14-night stays by 2030.<br><span class=\"sowhat\">🎯 So what: export 12–18 months of hotel-ads data by length of stay now. Bid on booking value.</span><br><span class=\"tagline\">🏷 Bush, Beach | 🇰🇪 🇹🇿 🇺🇬 🇷🇼 | Confirmed (rule) / Inference (effect) | impact:margin</span></p>\n<p><span class=\"item-head\">2️⃣ AI BOOKING STALLS ON &quot;WHO ANSWERS?&quot;</span><br>45% of about 150 travel firms are scaling agentic AI, up from 28%. Panels agreed accountability, not technology, holds volume back <strong>(Phocuswright, via Hospitality Net, 24 Nov)</strong>. In Google AI Mode the hotel or OTA stays merchant of record <strong>(PhocusWire, undated)</strong>.<br><span class=\"sowhat\">🎯 So what: publish change and cancellation rules in plain text an agent can read.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | 🇰🇪 🇹🇿 🇺🇬 🇷🇼 | Reported | impact:watch</span></p>\n<p><span class=\"item-head\">3️⃣ EXPEDIA BUYS THE SELF-TRANSFER SPECIALIST</span><br>Closing H1 2027. On a missed self-connection &quot;no airline is obliged to rebook them&quot; <strong>(Skift, 26 Nov)</strong>. EU Regulation 2026/2202 makes sellers disclose separate tickets.<br><span class=\"sowhat\">🎯 So what: ask for the full flight record before arrival; set a late-arrival rule for night one and the bush flight.</span><br><span class=\"tagline\">🏷 Bush, Beach | 🇰🇪 🇹🇿 | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">4️⃣ NAIROBI AIRSPACE CLOSES 4 AND 12 DECEMBER, 10:30–12:30</span><br>For military activity. The first closure, on 27 Nov, was notified the same day <strong>(Kenya Airways advisory, The Star, 27 Nov)</strong>.<br><span class=\"sowhat\">🎯 So what: move midday JKIA and Wilson transfers on those dates now.</span><br><span class=\"tagline\">🏷 City, Bush | 🇰🇪 | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">5️⃣ UGANDA&#x27;S WILDLIFE CHIEF ASKS FOR MORE BEDS</span><br>UWA&#x27;s James Musinguzi wants more accommodation and flights to Kidepo and Kisoro <strong>(POATE launch, 26 Nov; The Independent, 27 Nov)</strong>.<br><span class=\"sowhat\">🎯 So what: Kidepo-area investors, the access case is being made for you.</span><br><span class=\"tagline\">🏷 Bush | 🇺🇬 | Confirmed | impact:demand</span><br>━━━━━━━━━<br>✅ Ledger: Jambojet&#x27;s daily Nairobi–Entebbe ran from 2 Oct (P116, correct).<br>🔎 Blind spots: OCGS October arrivals, BoT November review, CBK 27 Nov bulletin.</p>\n<p><span class=\"meta-line\">📡 30/90-DAY DEMAND CALENDAR</span><br>🇹🇿 1–4 Dec — World Aquaculture, Dar<br>🇰🇪 9 Dec — CBK rate decision<br>🇺🇸 10 Dec — CDC entry order lapses<br>🇹🇿 12 Dec — WTA Grand Final, Serengeti<br>🇰🇪 14–18 Dec — UN IGF, KICC: hold Gigiri<br>🇰🇪 23 Dec — earliest Ebola-free date<br>🇰🇪 5 Jan — Bayern v Ajax, Nairobi<br>🇺🇬 17–19 Feb — AFCA, Munyonyo</p>\n<p>Who answers when your guest misses the bush flight?</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/foresight-2026-11-29.html\" rel=\"noopener\">eahospitalitypulse.com/editions/foresight-2026-11-29.html</a><br>💼 This week&#x27;s Big Read on LinkedIn: <a href=\"https://www.linkedin.com/company/ea-hospitality-pulse/\" rel=\"noopener\">linkedin.com/company/ea-hospitality-pulse/</a><br>— EA Hospitality Pulse | Daily intelligence for city, bush &amp; beach properties</p>"
+ },
+ {
   "id": "pulse-2026-11-25-evening",
   "date": "2026-11-25",
   "dateDisplay": "Wednesday, 25 November 2026",
@@ -1477,6 +1486,106 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "GOOGLE'S HOTEL BID CAN'T TELL ONE NIGHT FROM SEVEN",
+  "body": "In Search campaigns for Travel \"CPC is no longer multiplied by the length of stay\" and %CPC goes *(Google Ads Help, read 24 Nov; Hospitality Net, 23 Nov)*. Kenya's draft strategy targets 12–14-night stays by 2030.",
+  "sowhat": "🎯 So what: export 12–18 months of hotel-ads data by length of stay now. Bid on booking value.",
+  "segments": [
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪 🇹🇿 🇺🇬 🇷🇼",
+  "confidence": "Confirmed (rule) / Inference (effect)",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-11-29",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, 29 November 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "AI BOOKING STALLS ON \"WHO ANSWERS?\"",
+  "body": "45% of about 150 travel firms are scaling agentic AI, up from 28%. Panels agreed accountability, not technology, holds volume back *(Phocuswright, via Hospitality Net, 24 Nov)*. In Google AI Mode the hotel or OTA stays merchant of record *(PhocusWire, undated)*.",
+  "sowhat": "🎯 So what: publish change and cancellation rules in plain text an agent can read.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪 🇹🇿 🇺🇬 🇷🇼",
+  "confidence": "Reported",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "foresight-2026-11-29",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, 29 November 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "EXPEDIA BUYS THE SELF-TRANSFER SPECIALIST",
+  "body": "Closing H1 2027. On a missed self-connection \"no airline is obliged to rebook them\" *(Skift, 26 Nov)*. EU Regulation 2026/2202 makes sellers disclose separate tickets.",
+  "sowhat": "🎯 So what: ask for the full flight record before arrival; set a late-arrival rule for night one and the bush flight.",
+  "segments": [
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪 🇹🇿",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-11-29",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, 29 November 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "NAIROBI AIRSPACE CLOSES 4 AND 12 DECEMBER, 10:30–12:30",
+  "body": "For military activity. The first closure, on 27 Nov, was notified the same day *(Kenya Airways advisory, The Star, 27 Nov)*.",
+  "sowhat": "🎯 So what: move midday JKIA and Wilson transfers on those dates now.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-11-29",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, 29 November 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "UGANDA'S WILDLIFE CHIEF ASKS FOR MORE BEDS",
+  "body": "UWA's James Musinguzi wants more accommodation and flights to Kidepo and Kisoro *(POATE launch, 26 Nov; The Independent, 27 Nov)*.",
+  "sowhat": "🎯 So what: Kidepo-area investors, the access case is being made for you.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "🇺🇬",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-11-29",
+  "date": "2026-11-29",
+  "dateDisplay": "Sunday, 29 November 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
  {
   "headline": "Africa CDC and WHO plan for Ebola to run through May 2027",
   "body": "**What happened.** The joint Bundibugyo plan, posted today, runs November 2026 to May 2027 at US$1.576bn. It counts 11,613 cases and 5,678 deaths in Congo to 17 Nov, in eight provinces, and rates Kenya and Nigeria \"high\" risk *(Africa CDC, 25 Nov)*. Congo's sitrep 190: 11,762 cases to 20 Nov *(INSP, 21 Nov)*. **Read.** Inference: the agencies paying for the response expect it to cover January–March and Easter. The US entry order on Congo, Uganda and South Sudan expires 10 Dec; Kenya's countdown ends 23 Dec.",
@@ -9041,4 +9150,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-11-29 16:49";
+window.BUILT_AT = "2026-11-30 06:18";

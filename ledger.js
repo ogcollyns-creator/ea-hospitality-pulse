@@ -1,10 +1,10 @@
 window.LEDGER = {
- "updated": "2026-11-29 16:50",
+ "updated": "2026-11-30 06:20",
  "stats": {
-  "total": 277,
+  "total": 278,
   "open": 146,
-  "resolved": 128,
-  "correct": 92,
+  "resolved": 129,
+  "correct": 93,
   "partial": 1,
   "incorrect": 35,
   "void": 3,
@@ -74,22 +74,6 @@ window.LEDGER = {
    "evidence": "CHECKED 2026-11-10, STILL OPEN: no OCGS September 2026 arrivals release or press report found (searched The Citizen, Daily News, TanzaniaInvest, zanzibarism.com, allAfrica). Latest published month is August (124,481; Jan-Aug 633,228). Test requires a release on or before 31 Oct; void eligible from 2026-12-01 if none existed by then. RE-CHECKED 2026-11-17, STILL OPEN: no OCGS September 2026 release or press report found (Citizen, Daily News, TanzaniaInvest, zanzibarism.com - latest 2026 month listed there is May; Sept results returned 2024/2025 stories only). Void eligible from 2026-12-01. RE-CHECKED 2026-11-18, STILL OPEN: no new primary data found in tonight's sweep. Void eligible from 2026-12-01. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched Citizen, Daily News, TanzaniaInvest, allAfrica, zanzibarism.com for OCGS September 2026 arrivals; 'September' stories found (Citizen 9 Oct 2025, Daily News 10 Oct 2025: 84,154) cover September 2025 only. Latest 2026 month published is August (124,481). Void eligible from 2026-12-01.",
    "source_url": "https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-tourism-arrivals-hit-record-124-481-in-august-5590494",
    "overdue": true
-  },
-  {
-   "id": "P116",
-   "made_date": "2026-08-24",
-   "edition": "pulse-2026-08-24-evening",
-   "claim": "Jambojet will operate the daily Nairobi–Entebbe service on or about 1 October 2026 as announced — no slip beyond 30 November 2026",
-   "resolution_criteria": "Jambojet schedule/booking engine or a dated trade report confirms the daily NBO–EBB service operating by 30 Nov 2026",
-   "resolve_by": "2026-11-30",
-   "market": "KE/UG",
-   "segment": "City/Beach",
-   "confidence": "Confirmed",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
-   "overdue": false
   },
   {
    "id": "P164",
@@ -2188,6 +2172,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P278",
+   "made_date": "2026-11-29",
+   "edition": "Sunday Foresight 2026-11-29",
+   "claim": "Google will NOT restore a length-of-stay bid multiplier or percentage-of-price (%CPC) bidding in Search campaigns for Travel before 30 June 2027 - the help page read 24 Nov 2026 says 'CPC is no longer multiplied by the length of stay' and %CPC is not available",
+   "resolution_criteria": "Google Ads Help 'About hotel campaigns in Google Ads' (support.google.com/hotelprices/answer/9238461) or Google's Search campaigns for Travel documentation read on or after 30 Jun 2027 still shows no length-of-stay multiplier and no %CPC resolves CORRECT; either restored resolves INCORRECT",
+   "resolve_by": "2027-06-30",
+   "market": "Regional",
+   "segment": "Bush/Beach",
+   "confidence": "Confirmed",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://support.google.com/hotelprices/answer/9238461",
+   "overdue": false
+  },
+  {
    "id": "P271",
    "made_date": "2026-11-19",
    "edition": "Evening Wrap",
@@ -2349,6 +2349,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P116",
+   "made_date": "2026-08-24",
+   "edition": "pulse-2026-08-24-evening",
+   "claim": "Jambojet will operate the daily Nairobi–Entebbe service on or about 1 October 2026 as announced — no slip beyond 30 November 2026",
+   "resolution_criteria": "Jambojet schedule/booking engine or a dated trade report confirms the daily NBO–EBB service operating by 30 Nov 2026",
+   "resolve_by": "2026-11-30",
+   "market": "KE/UG",
+   "segment": "City/Beach",
+   "confidence": "Confirmed",
+   "status": "correct",
+   "resolved_date": "2026-11-29",
+   "evidence": "Jambojet resumed daily Nairobi-Entebbe on or about 2 Oct 2026 (Citizen Digital, published 2 Oct 2026, modified 29 Nov 2026): fares from KSh22,950/US$170 one-way, 65-minute flight. Operating well before the 30 Nov slip deadline.",
+   "source_url": "https://citizen.digital/article/jambojet-resumes-daily-flights-between-nairobi-and-entebbe-uganda-n391317",
+   "overdue": false
+  },
   {
    "id": "P230",
    "made_date": "2026-10-16",
