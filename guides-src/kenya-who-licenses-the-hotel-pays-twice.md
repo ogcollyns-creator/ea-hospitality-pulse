@@ -4,8 +4,9 @@ slug: kenya-who-licenses-the-hotel-pays-twice
 description: On 5 November the Council of Governors asked the Senate to revoke the Tourism Enterprises Regulations as an intrusion on devolved licensing, and to fast-track the review of the Tourism Act. That same afternoon the National Assembly was in second reading on the Tourism Amendment Bill, which winds up two parastatals and does not touch licensing at all. Meanwhile regulation 11(2)(b) of the regulations under challenge already requires an operator to produce a county licence and a national one.
 category: Big Read
 updated: 2026-11-30
+image: "img/editions/kenya-who-licenses-the-hotel-pays-twice.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 On 5 November, Patrick Ole Ntutu, the governor of Narok and chair of the Council of Governors' tourism and wildlife committee, appeared before the Senate Committee on Delegated Legislation and asked it to destroy a piece of law. The instrument was the Tourism (Tourism Enterprises) Regulations, 2026. The Council's argument, as reported by Capital FM, was that by giving the Tourism Regulatory Authority exclusive power to license tourism enterprises, the regulations trespass on a function the Constitution gave to the counties. It asked for a comprehensive review of the regulations, and for the long-promised overhaul of the Tourism Act to be fast tracked.
 
 Seven days later the industry answered. Mohammed Hersi, a former chairman of the Kenya Tourism Federation and one of the few people in Kenyan hospitality who will put a position in writing under his own name, asked the same committee to do the opposite. The governors' position, he wrote, is "wrong in law, wrong in economics." His case was arithmetic rather than constitutional: "Forty seven licensing regimes. Forty seven fee schedules. Forty seven definitions of a 'four star hotel'." A Nairobi operator selling a Mara, Naivasha and coast circuit, he argued, "would need licences from six or more counties before selling a single package."
