@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-11-30-evening",
+  "date": "2026-11-30",
+  "dateDisplay": "Monday, 30 November 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Ol Pejeta's CEO is in custody; the board says the conservancy is \"fully operational\"",
+  "bodyHtml": "<p><strong>Kenya&#x27;s DCI arrested Ol Pejeta CEO Justin Heath on 29 November after finding two elephant tusks, a lion skin and seven guns in the Laikipia conservancy</strong><br><em>🌆 Evening Wrap · Mon 30 Nov 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Ol Pejeta&#x27;s CEO is in custody; the board says the conservancy is &quot;fully operational&quot;</span></p>\n<p><strong>What happened.</strong> DCI and KWS officers searched a residence inside Ol Pejeta on 29 Nov: seven firearms, 800+ rounds, tusks of 31.1kg and 28.5kg and a lion skin, none declared to KWS <strong>(DCI via Kenyans.co.ke, 29 Nov)</strong>. Heath awaits arraignment in Nanyuki; nothing is proven <strong>(HapaKenya, 30 Nov)</strong>. The board met today; operations continue <strong>(Ol Pejeta, 30 Nov)</strong>.</p>\n<p><strong>Read.</strong> Inference: a governance story, not a safety one. Guests will ask &quot;is it open?&quot; The answer is yes.<br><span class=\"sowhat\">🎯 So what: agents and lodges with December guests at Ol Pejeta, send a two-line note today: open, drives running, bookings unchanged. No comment on the case.</span><br><span class=\"tagline\">🏷 Bush | Kenya | Confirmed (DCI, board) / Inference | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ Kenya&#x27;s inflation hit 7.6% in November, above the 7.5% ceiling; Uganda&#x27;s jumped to 7.2%</span></p>\n<p>Kenya was 7.3% in October; this is the first breach of the 2.5–7.5% band since June 2023. Food 10.8%, transport 16.9% <strong>(KNBS via Reuters, iux24, 30 Nov)</strong>. Uganda: 5.8% to 7.2%, diesel up 54.1% on the year <strong>(UBOS via Rio Times, 30 Nov)</strong>.</p>\n<p><strong>Read.</strong> Inference: CBK&#x27;s 9 Dec MPC now meets with inflation over target, so a hike from 8.75% is live.<br><span class=\"sowhat\">🎯 So what: before you sign 2027 net rates, add a fuel clause tied to the EPRA (Kenya) or pump-price (Uganda) index for transfers and game drives.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda | Reported (wire) / Inference | impact:margin</span></p>\n<p><span class=\"item-head\">3️⃣ Kenya&#x27;s tourism regulator says he cancelled foreign staff work permits over harassment</span></p>\n<p>TRA DG Robert Talaam told the Women in Tourism Conference he had cancelled four or five foreigners&#x27; permits over harassment claims <strong>(The Star, 30 Nov)</strong>.</p>\n<p><strong>Read.</strong> Inference: a harassment complaint can now cost an expatriate manager the permit.<br><span class=\"sowhat\">🎯 So what: name a harassment reporting contact in writing in every handbook before January.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya | Reported | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No new verified EA signing or opening since our last edition.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇩🇪 Germany&#x27;s Tanzania advice now lists the mandatory entry insurance, valid since 26 Nov <strong>(Auswärtiges Amt, read 30 Nov)</strong>.<br>✈️ Ethiopian: Kilimanjaro–Zanzibar scheduled from today; Entebbe five daily from 2 Dec <strong>(ethiopianairlines.com, 30 Nov)</strong>.<br>🇺🇬 Uganda began an mRNA Ebola vaccine trial on 27 Nov <strong>(UVRI via Al Jazeera, 28 Nov)</strong>.<br>🇺🇬 Bwindi and Mgahinga roads open early 2027, says Minister Nakawuki <strong>(New Vision, 30 Nov)</strong>.<br>🇰🇪 CBK reserves US$13.78bn, 5.5 months (26 Nov) <strong>(Kenyans.co.ke, 27 Nov)</strong>.<br>🇰🇪 KAA draft charges: comments close 1 Dec or 8 Dec; sources differ <strong>(Citizen Digital, 26 Nov)</strong>. File tomorrow.</p>\n<p><strong>✏️ CORRECTION</strong><br>Our advisory board dated Canada&#x27;s Uganda advice 13 Oct; Canada re-dated it 27 Nov, level unchanged <strong>(travel.gc.ca)</strong>. Fixed.</p>\n<p><strong>📅 WEEK AHEAD</strong> 1–4 Dec: World Aquaculture, Dar. 2 Dec: EWURA caps. 9 Dec: CBK MPC. 10 Dec: US entry order expires.</p>\n<p><strong>🔍 BLIND SPOTS</strong> KE, TZ, UG, RW gazettes; knbs.or.ke and ubos.org (CPI via wire); travel.state.gov; Capital FM.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-11-30-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-11-30-evenin…</a></p>"
+ },
+ {
   "id": "foresight-2026-11-29",
   "date": "2026-11-29",
   "dateDisplay": "Sunday, 29 November 2026",
@@ -1486,6 +1495,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Ol Pejeta's CEO is in custody; the board says the conservancy is \"fully operational\"",
+  "body": "**What happened.** DCI and KWS officers searched a residence inside Ol Pejeta on 29 Nov: seven firearms, 800+ rounds, tusks of 31.1kg and 28.5kg and a lion skin, none declared to KWS *(DCI via Kenyans.co.ke, 29 Nov)*. Heath awaits arraignment in Nanyuki; nothing is proven *(HapaKenya, 30 Nov)*. The board met today; operations continue *(Ol Pejeta, 30 Nov)*. **Read.** Inference: a governance story, not a safety one. Guests will ask \"is it open?\" The answer is yes.",
+  "sowhat": "🎯 So what: agents and lodges with December guests at Ol Pejeta, send a two-line note today: open, drives running, bookings unchanged. No comment on the case.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed (DCI, board) / Inference",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-11-30-evening",
+  "date": "2026-11-30",
+  "dateDisplay": "Monday, 30 November 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya's inflation hit 7.6% in November, above the 7.5% ceiling; Uganda's jumped to 7.2%",
+  "body": "Kenya was 7.3% in October; this is the first breach of the 2.5–7.5% band since June 2023. Food 10.8%, transport 16.9% *(KNBS via Reuters, iux24, 30 Nov)*. Uganda: 5.8% to 7.2%, diesel up 54.1% on the year *(UBOS via Rio Times, 30 Nov)*. **Read.** Inference: CBK's 9 Dec MPC now meets with inflation over target, so a hike from 8.75% is live.",
+  "sowhat": "🎯 So what: before you sign 2027 net rates, add a fuel clause tied to the EPRA (Kenya) or pump-price (Uganda) index for transfers and game drives.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda",
+  "confidence": "Reported (wire) / Inference",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-11-30-evening",
+  "date": "2026-11-30",
+  "dateDisplay": "Monday, 30 November 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya's tourism regulator says he cancelled foreign staff work permits over harassment",
+  "body": "TRA DG Robert Talaam told the Women in Tourism Conference he had cancelled four or five foreigners' permits over harassment claims *(The Star, 30 Nov)*. **Read.** Inference: a harassment complaint can now cost an expatriate manager the permit.",
+  "sowhat": "🎯 So what: name a harassment reporting contact in writing in every handbook before January.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-11-30-evening",
+  "date": "2026-11-30",
+  "dateDisplay": "Monday, 30 November 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "GOOGLE'S HOTEL BID CAN'T TELL ONE NIGHT FROM SEVEN",
   "body": "In Search campaigns for Travel \"CPC is no longer multiplied by the length of stay\" and %CPC goes *(Google Ads Help, read 24 Nov; Hospitality Net, 23 Nov)*. Kenya's draft strategy targets 12–14-night stays by 2030.",
@@ -9150,4 +9220,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-11-30 06:18";
+window.BUILT_AT = "2026-11-30 13:30";
