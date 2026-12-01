@@ -1,5 +1,5 @@
 window.LEDGER = {
- "updated": "2026-11-30 13:31",
+ "updated": "2026-12-01 06:23",
  "stats": {
   "total": 278,
   "open": 146,
@@ -89,7 +89,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "SUPPORTING EVIDENCE (11 Sep 2026), not a resolution. NISR August 2026 (rel. 10 Sep) shows Rwanda urban CPI at 15.7% y/y and core at 11.5%, both accelerating — urban annual change has risen every month since March (9.2 to 15.7). A BNR cut below 8.75% against that path is materially less likely than when the call was written. Resolution still requires the post-August MPC decision.",
    "source_url": "https://www.bnr.rw/",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P184",
@@ -105,7 +105,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.fdd.org/analysis/2026/09/14/houthis-take-yemens-red-sea-coast-and-key-bab-al-mandeb-islands/",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P194",
@@ -121,7 +121,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.federalregister.gov/public-inspection/2026-18948/order-under-sections-362-and-365-of-the-public-health-service-act-continuing-the-suspension-of-the",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P200",
@@ -137,7 +137,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.256businessnews.com/entebbe-airport-passenger-traffic-recovers-in-august-but-remains-below-2025-levels/",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P235",
@@ -153,7 +153,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.eac.int/",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P237",
@@ -169,7 +169,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P249",
@@ -185,7 +185,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P251",
@@ -201,7 +201,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P255",
@@ -217,7 +217,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P190",

@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "jinja-five-star-hotel-which-number-is-real",
+  "title": "Jinja's five-star hotel cost $100m on Monday evening. The official account of the same speech said $200m.",
+  "description": "Six accounts of one groundbreaking at Chairman's Park put the project between $100 million and $200 million, and the shilling figure between 400 and 870 billion. East African operators price competitive supply off numbers like these.",
+  "category": "Big Read",
+  "updated": "2026-12-01",
+  "readMins": 9,
+  "image": "img/editions/jinja-five-star-hotel-which-number-is-real.jpg"
+ },
+ {
   "slug": "kenya-who-licenses-the-hotel-pays-twice",
   "title": "Kenya is arguing about who licenses a hotel. The regulations already answered it.",
   "description": "On 5 November the Council of Governors asked the Senate to revoke the Tourism Enterprises Regulations as an intrusion on devolved licensing, and to fast-track the review of the Tourism Act. That same afternoon the National Assembly was in second reading on the Tourism Amendment Bill, which winds up two parastatals and does not touch licensing at all. Meanwhile regulation 11(2)(b) of the regulations under challenge already requires an operator to produce a county licence and a national one.",
