@@ -4,8 +4,9 @@ slug: jinja-five-star-hotel-which-number-is-real
 description: Six accounts of one groundbreaking at Chairman's Park put the project between $100 million and $200 million, and the shilling figure between 400 and 870 billion. East African operators price competitive supply off numbers like these.
 category: Big Read
 updated: 2026-12-01
+image: "img/editions/jinja-five-star-hotel-which-number-is-real.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 Gen Muhoozi Kainerugaba picked up the shovel at Chairman's Park in Jinja City on Monday, and by the time the last reporter had filed that night, the hotel he had just broken ground on had been costed six different ways.
 
 The Chief of Defence Forces spoke about peace. He told the gathering that "investors must have absolute confidence in the safety of their investments", that such confidence "stems directly from the stability our country has maintained for decades", and that "for factories to employ our young people and for premier hotels to welcome guests, there must be absolute peace". He closed on a line that reads like a slogan because it was meant to: "Peace is the ultimate prerequisite for prosperity." Milly Babirye Babalanda, the Minister for the Presidency, put the same thought in the register of the finance ministry, saying that "security is not merely the first concern; it is also an important economic enabler". Susan Nakawuki, the state minister for tourism, offered that "any investment in Jinja adds value to the tourism sector". Abdulhafidh Nagaya, the Jinja city mayor, wanted "a city full of life".
