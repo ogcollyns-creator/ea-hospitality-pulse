@@ -1,18 +1,100 @@
 {
- "generated": "2026-12-02T13:20:14+03:00",
- "slot": "midday",
- "window_start": 1796184000,
- "observations_in_window": 407,
+ "generated": "2026-12-02T16:10:58+03:00",
+ "slot": "evening",
+ "window_start": 1796126400,
+ "observations_in_window": 1029,
  "deduped_against": 11,
  "candidates": [
   {
-   "score": 91.4,
+   "score": 131.5,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 1.2,
+    "relevance": 44,
+    "freshness": 2.3,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "advisory",
+    "terror",
+    "level 3",
+    "tourist",
+    "traffic"
+   ],
+   "shock_terms": [
+    "level 3",
+    "reconsider travel"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "0c7c58ed87bc",
+   "title": "Guatemala - Level 3: Reconsider Travel",
+   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.gtm.html",
+   "summary": "Reconsider travel to Guatemala due to crime and terrorism . Some areas have higher risks. Please read the full Travel Advisory. Some areas of Guatemala have higher levels of gang-related violence. Crimes include robbery, carjacking, drug trafficking, assault, and murder. Local law enforcement often struggles to address serious crimes. This leads to low arrest and conviction rates. There is suffici",
+   "kind": "item",
+   "source": "US State Dept travel advisories (EA feed)",
+   "source_id": "adv-us-ea",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 111.5,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 1.2,
+    "relevance": 24,
+    "freshness": 2.3,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "advisory",
+    "terror"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "bbf91822782c",
+   "title": "Djibouti - Level 2: Exercise Increased Caution",
+   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.dji.html",
+   "summary": "Exercise increased caution in Djibouti due to terrorism and armed conflict . Some areas have increased risk. Read the entire Travel Advisory. Unrest Increased regional tensions have required U.S. government employees working in Djibouti to take shelter on short notice. The security situation may worsen without warning. Terrorism There is risk of terrorist violence, including terrorist attacks and ",
+   "kind": "item",
+   "source": "US State Dept travel advisories (EA feed)",
+   "source_id": "adv-us-ea",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 88.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 16.7,
     "page_change": -4
    },
    "keywords": [],
@@ -38,13 +120,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 87.7,
+   "score": 84.5,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "page_change": -4
    },
    "keywords": [],
@@ -70,13 +152,45 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 65.4,
+   "score": 73.9,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 2.3,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "242a42353b9b",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":71,\"results\":[{\"agencies\":[{\"raw_name\":\"Unified Carrier Registration Plan\",\"name\":\"Unified Carrier Registration Plan\",\"id\":601,\"url\":\"https://www.federalregister.gov/agencies/unified-carrier-registration-plan\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/601\",\"parent_id\":null,\"slug\":\"unified-carrier-registration-plan\"}],\"agency_letters\":[],\"agency_names\":[\"Unified Carrier R",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-02T00:16+03:00",
+   "published": "2026-11-30",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 62.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 16.7,
     "undated": -6,
     "page_change": -4
    },
@@ -104,13 +218,47 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 100.5,
+   "score": 47.9,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 2.3,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "881d58d9b7cd",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1007000210131126655-40073445097014626",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 97.3,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "corroborated": 10
    },
    "keywords": [
@@ -137,13 +285,44 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 97.0,
+   "score": 96.2,
+   "components": {
+    "tier": 40,
+    "category": 18,
+    "lead": 8.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "0e88ceee9d96",
+   "title": "When a Warthog Reversed Backwards Into Trouble",
+   "url": "https://kws.go.ke/when-a-warthog-reversed-backwards-into-trouble",
+   "summary": "Did you know that warthogs often enter their underground dens backwards, keeping their tusks facing the entrance to defend themselves against predators? Theirs is a smart bit of home security, given that facing the door means anything that tries to follow him in has to first contend with a formidable pair of arguably small tusks. [...]",
+   "kind": "item",
+   "source": "Kenya Wildlife Service",
+   "source_id": "ke-kws",
+   "tier": 1,
+   "country": "KE",
+   "category": "parks",
+   "segments": [
+    "bush"
+   ],
+   "first_seen": "2026-12-02T16:09+03:00",
+   "published": "2026-12-02",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 93.9,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 1.2,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 16.7,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -177,13 +356,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 96.2,
+   "score": 93.1,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 16.7,
     "corroborated": 10
    },
    "keywords": [],
@@ -209,13 +388,88 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 87.9,
+   "score": 86.7,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 32,
+    "freshness": 2.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "frequency",
+    "seat",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "06c20130da4a",
+   "title": "Alaska Airlines Nov 2027 Seattle \u2013 Papeete Frequency Changes",
+   "url": "https://www.aeroroutes.com/eng/261201-asnov27ppt",
+   "summary": "Published at 0400PCT / 1100GMT 01DEC26 Alaska Airlines in recent schedule update extended listing into November 2027. From 06NOV27, the carrier plans to operate 2 weekly Seattle \u2013 Papeete (Tahiti) flights, instead of 3 weekly during Northern summer season. Previously reported on AeroRoutes , the airline will launch this route on 11JUN27. Schedule below focuses on the week of 10NOV27. AS987 SEA2355",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:16+03:00",
+   "published": "2026-12-01",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.1,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 2.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airline",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "61c9b0e836d8",
+   "title": "Hilton and LATAM Pass Announce Partnership to Enhance the Travel Experience for Their Loyalty Members",
+   "url": "https://stories.hilton.com/releases/hilton-and-latam-pass-announce-partnership",
+   "summary": "MCLEAN, Va. and SANTIAGO \u2013 Today, Hilton and LATAM Airlines announced a strategic partnership that makes travel even more rewarding for their loyalty members, from takeoff to check-in. The collaboration brings together Hilton Honors, Hilton\u2019s award-winning guest loyalty program and LATAM Pass, Latin America\u2019s leading frequent flyer program. Members enrolled in both programs can now [\u2026] The post Hi",
+   "kind": "item",
+   "source": "Hilton stories/newsroom",
+   "source_id": "dev-hilton",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": "2026-12-01",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.7,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 12,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "undated": -6
    },
    "keywords": [
@@ -246,13 +500,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.9,
+   "score": 84.7,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 12,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "undated": -6
    },
    "keywords": [
@@ -283,13 +537,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.9,
+   "score": 84.7,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 12,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "undated": -6
    },
    "keywords": [
@@ -320,13 +574,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.5,
+   "score": 81.5,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 1.2,
+    "relevance": 12,
+    "freshness": 2.3,
+    "undated": -6
+   },
+   "keywords": [
+    "advisory"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a4a0a28fe66b",
+   "title": "Eritrea - Level 2: Exercise Increased Caution",
+   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.eri.html",
+   "summary": "Exercise increased caution in Eritrea due to risk of crime, travel restrictions, limited consular assistance, increased risk of unrest and potential conflict, landmines , and wrongful detentions . Some areas have increased risk. Read the entire Travel Advisory. The U.S. government has limited ability to provide emergency services to U.S. citizens in Eritrea. U.S. government employees must obtain s",
+   "kind": "item",
+   "source": "US State Dept travel advisories (EA feed)",
+   "source_id": "adv-us-ea",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "corroborated": 10
    },
    "keywords": [
@@ -357,13 +646,388 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.3,
+   "score": 80.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 2.3,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "advisory",
+    "travel ban"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "a00fb91771a5",
+   "title": "UK Issues Fresh Travel Ban Affecting Kenyan Border Town",
+   "url": "https://www.kenyans.co.ke/news/129830-uk-warns-citizens-against-travel-ethiopian-areas-within-10km-kenya",
+   "summary": "The updated advisory comes as tensions persist near the Kenyan border, with residents previously forced to flee amid reports of cross-border attacks.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:17+03:00",
+   "published": "2026-12-01",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "28d65acf942a",
+   "title": "Emergency 2 December 2026 | Feature Story Transforming adversity into action: Fabien Kambi\u2019s journey in service of communities",
+   "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/transforming-adversity-action-fabien-kambis-journey-service-communities",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Kenya country newsroom",
+   "source_id": "who-afro-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T16:09+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "9331c407e9a6",
+   "title": "Emergency 2 December 2026 | Feature Story Transforming adversity into action: Fabien Kambi\u2019s journey in service of communities",
+   "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/transforming-adversity-action-fabien-kambis-journey-service-communities",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Rwanda country newsroom",
+   "source_id": "who-afro-rwanda",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T16:09+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "a5f7ced1817b",
+   "title": "Emergency 2 December 2026 | Feature Story Transforming adversity into action: Fabien Kambi\u2019s journey in service of communities",
+   "url": "https://www.afro.who.int/countries/democratic-republic-of-congo/news/transforming-adversity-action-fabien-kambis-journey-service-communities",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T16:09+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 24,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "2dd579587e1e",
+   "title": "Health Ebola vaccine trial begins to fight DR Congo's worst outbreak",
+   "url": "https://www.newvision.co.ug/category/health/ebola-vaccine-trial-begins-to-fight-dr-congos",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T16:09+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 16.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "b4ccf1650bb7",
+   "title": "2 December 2026 | News Release Namibia eliminates trachoma as a public health problem",
+   "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Kenya country newsroom",
+   "source_id": "who-afro-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T13:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 16.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "c4ead475859b",
+   "title": "2 December 2026 | Feature Story Community-led solutions transform adolescent sexual and reproductive health services in Zambia",
+   "url": "https://www.afro.who.int/countries/zambia/news/community-led-solutions-transform-adolescent-sexual-and-reproductive-health-services-zambia",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Kenya country newsroom",
+   "source_id": "who-afro-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T13:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 16.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "908a7f55a524",
+   "title": "2 December 2026 | Feature Story Community-led solutions transform adolescent sexual and reproductive health services in Zambia",
+   "url": "https://www.afro.who.int/countries/zambia/news/community-led-solutions-transform-adolescent-sexual-and-reproductive-health-services-zambia",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Rwanda country newsroom",
+   "source_id": "who-afro-rwanda",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T13:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 16.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "4322e858ec63",
+   "title": "2 December 2026 | News Release Namibia eliminates trachoma as a public health problem",
+   "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Rwanda country newsroom",
+   "source_id": "who-afro-rwanda",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T13:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 16.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "512891945037",
+   "title": "2 December 2026 | Feature Story Community-led solutions transform adolescent sexual and reproductive health services in Zambia",
+   "url": "https://www.afro.who.int/countries/zambia/news/community-led-solutions-transform-adolescent-sexual-and-reproductive-health-services-zambia",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T13:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 16.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "034af834daa2",
+   "title": "2 December 2026 | News Release Namibia eliminates trachoma as a public health problem",
+   "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T13:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 28,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "corroborated": 10
    },
    "keywords": [
@@ -396,211 +1060,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "b4ccf1650bb7",
-   "title": "2 December 2026 | News Release Namibia eliminates trachoma as a public health problem",
-   "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Kenya country newsroom",
-   "source_id": "who-afro-kenya",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "c4ead475859b",
-   "title": "2 December 2026 | Feature Story Community-led solutions transform adolescent sexual and reproductive health services in Zambia",
-   "url": "https://www.afro.who.int/countries/zambia/news/community-led-solutions-transform-adolescent-sexual-and-reproductive-health-services-zambia",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Kenya country newsroom",
-   "source_id": "who-afro-kenya",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "908a7f55a524",
-   "title": "2 December 2026 | Feature Story Community-led solutions transform adolescent sexual and reproductive health services in Zambia",
-   "url": "https://www.afro.who.int/countries/zambia/news/community-led-solutions-transform-adolescent-sexual-and-reproductive-health-services-zambia",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Rwanda country newsroom",
-   "source_id": "who-afro-rwanda",
-   "tier": 1,
-   "country": "RW",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "4322e858ec63",
-   "title": "2 December 2026 | News Release Namibia eliminates trachoma as a public health problem",
-   "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Rwanda country newsroom",
-   "source_id": "who-afro-rwanda",
-   "tier": 1,
-   "country": "RW",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "512891945037",
-   "title": "2 December 2026 | Feature Story Community-led solutions transform adolescent sexual and reproductive health services in Zambia",
-   "url": "https://www.afro.who.int/countries/zambia/news/community-led-solutions-transform-adolescent-sexual-and-reproductive-health-services-zambia",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Uganda country newsroom",
-   "source_id": "who-afro-uganda",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "034af834daa2",
-   "title": "2 December 2026 | News Release Namibia eliminates trachoma as a public health problem",
-   "url": "https://www.afro.who.int/countries/namibia/news/namibia-eliminates-trachoma-public-health-problem",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Uganda country newsroom",
-   "source_id": "who-afro-uganda",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.9,
+   "score": 76.7,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 4,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "undated": -6
    },
    "keywords": [
@@ -627,13 +1093,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.9,
+   "score": 76.7,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 4,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "undated": -6
    },
    "keywords": [
@@ -662,13 +1128,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.5,
+   "score": 75.9,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 8,
+    "freshness": 2.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "adr"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "59190e033a68",
+   "title": "KLM verwelkomt Connect NL: gezamenlijke agenda voor een concurrerend en verbonden Nederland",
+   "url": "https://nieuws.klm.com/klm-verwelkomt-connect-nl-gezamenlijke-agenda-voor-een-concurrerend-en-verbonden-nederland",
+   "summary": "Nederland is als open economie sterk afhankelijk van directe verbindingen met de rest van de wereld. Nederland verdient 35% van zijn geld in het buitenland ( CBS , 2023). Onafhankelijke analyses, waaronder het advies van de commissie-Wennink, benadrukken het belang van internationale verbondenheid voor de economische kracht, het vestigingsklimaat en de strategische autonomie van Nederland. Tegelij",
+   "kind": "item",
+   "source": "KLM/Air France newsroom",
+   "source_id": "air-klm",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": "2026-12-01",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.3,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 40,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "corroborated": 10
    },
    "keywords": [
@@ -704,13 +1205,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.5,
+   "score": 75.3,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "corroborated": 10,
     "shock": 18
    },
@@ -742,13 +1243,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.7,
+   "score": 73.5,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 1.2,
+    "relevance": 4,
+    "freshness": 2.3,
+    "undated": -6
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ea5f54b4c338",
+   "title": "Zimbabwe - Level 2: Exercise Increased Caution",
+   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.zwe.html",
+   "summary": "Exercise increased caution in Zimbabwe due to crime , unrest , health , and landmines . Crime Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings. Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing. Violent crime also occurs but is rare. It includes assault, carjacking, and home invasion. Criminals often targ",
+   "kind": "item",
+   "source": "US State Dept travel advisories (EA feed)",
+   "source_id": "adv-us-ea",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T00:15+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.5,
    "components": {
     "tier": 20,
     "category": 9,
     "lead": 3.6,
     "relevance": 16,
-    "freshness": 16.1,
+    "freshness": 12.9,
     "corroborated": 10
    },
    "keywords": [
@@ -778,112 +1314,79 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 73.9,
+   "score": 71.3,
    "components": {
     "tier": 40,
-    "category": 7,
-    "lead": 16.8,
+    "category": 13,
+    "lead": 6.0,
     "relevance": 0,
-    "freshness": 16.1,
-    "undated": -6
+    "freshness": 2.3,
+    "corroborated": 10
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "819742d107b5",
-   "title": "Framework Contract for Provision of legal ser...",
-   "url": "https://egpuganda.go.ug/index/430024578_egp",
-   "summary": "",
+   "dedupe_similarity": 0.2,
+   "id": "daa4ba822f58",
+   "title": "UCAA, Uganda Seniors Golfing Association Team Up for Aviation Week Tournament",
+   "url": "https://caa.go.ug/ucaa-uganda-seniors-golfing-association-team-up-for-aviation-week-tournament",
+   "summary": "The Uganda Civil Aviation Authority (UCAA) has partnered with the Uganda Seniors Golfing Association to host the Uganda Seniors Golf Tournament, scheduled for December 5\u20136, 2026, at the Uganda Golf Club. The tournament is part of activities marking Aviation Week, which is commemorated annually during the first week of December. [\u2026]",
    "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
+   "source": "Uganda Civil Aviation Authority",
+   "source_id": "ug-ucaa",
    "tier": 1,
    "country": "UG",
-   "category": "tender",
+   "category": "aviation",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": null,
+   "first_seen": "2026-12-02T00:16+03:00",
+   "published": "2026-12-01",
    "verdict": "CONSIDER"
   },
   {
-   "score": 73.9,
+   "score": 71.3,
    "components": {
     "tier": 40,
-    "category": 7,
-    "lead": 16.8,
+    "category": 13,
+    "lead": 6.0,
     "relevance": 0,
-    "freshness": 16.1,
-    "undated": -6
+    "freshness": 2.3,
+    "corroborated": 10
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9bfd1116cc56",
-   "title": "SUPPLY AND INSTALLATION OF LICENSE RENEWAL FO...",
-   "url": "https://egpuganda.go.ug/index/426922772_egp",
-   "summary": "",
+   "dedupe_similarity": 0.29,
+   "id": "f63a9ca4c9e1",
+   "title": "Uganda CAA successfully hosts the Aviation Run 2026",
+   "url": "https://caa.go.ug/uganda-caa-successfully-hosts-the-aviation-run-2026",
+   "summary": "Uganda Civil Aviation Authority (UCAA), in partnership with the Uganda Aeronautical Information Service Officers Association (UGAISOA), today, Sunday, November 29, 2026, held the third edition of the Aviation Run at the Mayor\u2019s Gardens in Entebbe. The event brought together aviation stakeholders, runners and members of the public under the theme [\u2026]",
    "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
+   "source": "Uganda Civil Aviation Authority",
+   "source_id": "ug-ucaa",
    "tier": 1,
    "country": "UG",
-   "category": "tender",
+   "category": "aviation",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": null,
+   "first_seen": "2026-12-02T00:16+03:00",
+   "published": "2026-12-01",
    "verdict": "CONSIDER"
   },
   {
-   "score": 73.9,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 16.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b08d886fea76",
-   "title": "ICT Hardware and Software Solutions - Annual ...",
-   "url": "https://egpuganda.go.ug/index/428413908_egp",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
-   "tier": 1,
-   "country": "UG",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.8,
+   "score": 70.7,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 16.7,
     "corroborated": 10
    },
    "keywords": [
@@ -913,510 +1416,6 @@
    "first_seen": "2026-12-02T13:19+03:00",
    "published": "2026-12-02",
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 20,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "hotel",
-    "opening",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2156c668ea2b",
-   "title": "Chedi Is the Latest Luxury Hotelier to Turn to Branded Homes",
-   "url": "https://skift.com/2026/12/01/chedi-is-the-latest-luxury-hotelier-to-turn-to-branded-homes",
-   "summary": "Chedi wants half its revenue from selling homes, and it is still opening Gulf hotels while Riyadh's occupancy sits at multi-year lows. Both moves assume its brand is worth more than its rooms, and that the war's damage is short-term.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.0,
-   "components": {
-    "tier": 40,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 12,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [
-    "wildlife",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "fdde45d1aa8b",
-   "title": "1 Dec 2026 \u00b7 Environment Mabira to Become a National Park as Cabinet Hands 32 Forests to Tourism Ministry The government has handed over 32 major forest reserves to the Ministry of Tourism to better protect wildlife and boost... Read more",
-   "url": "https://mediacentre.go.ug/press-room/mabira-to-become-a-national-park-as-cabinet-hands-32-forests-to-tourism-ministry",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda Media Centre \u2014 press room",
-   "source_id": "ug-mediacentre",
-   "tier": 1,
-   "country": "UG",
-   "category": "gov-comms",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-02T13:19+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "seat",
-    "airport",
-    "investment",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "db109cd0107c",
-   "title": "Australia\u2019s Sunshine Coast Airport Unveils New Caf\u00e9 in Major Passenger Experience Boost",
-   "url": "https://www.travelandtourworld.com/news/article/sunshine-coast-airport-redevelopment-new-trader-co-cafe",
-   "summary": "Image Source- Sunshine Coast Airport Australia\u2019s Sunshine Coast Airport has opened Trader & Co, its first new landside food and beverage outlet under the largest hospitality and retail investment in its history. The caf\u00e9 has been introduced as part of the Sunshine Coast Airport redevelopment, with additional space provided for arriving passengers, departing travellers and visitors meeting friends ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 68.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "2087c85101cb",
-   "title": "Nile Breweries named outstanding beer company at national quality awards 2026",
-   "url": "https://www.independent.co.ug/nile-breweries-named-outstanding-beer-company-at-national-quality-awards-2026",
-   "summary": "Kampala, Uganda | THE INDEPENDENT | Nile Breweries Limited has been named Outstanding Beer Company of the Year at the National Quality Awards 2026, earning an Excellence Award for its commitment to quality, innovation and industry leadership. Organised by the National Entrepreneurs and Traders Association (NETA Uganda), the awards recognise businesses and institutions that demonstrate \u2026 The post N",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 16,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "charter"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "5fd7cab08d2e",
-   "title": "Lindblad\u2019s Path to a $3.2 Billion Sale, and What\u2019s Next for Its Growth: Exclusive",
-   "url": "https://skift.com/2026/12/01/inside-look-advance-lindblad-deal-ceo-exclusive",
-   "summary": "Lindblad is set to go private under new owners. Expect the company to continue its focus on growing through new builds, acquisitions, and charters.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "booking",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "df84bfdb379f",
-   "title": "The Unexpected Begins with a Small Twist on the Wooden Key Card",
-   "url": "https://www.hospitalitynet.org/news/4135799/the-unexpected-begins-with-a-small-twist-on-the-wooden-key-card",
-   "summary": "Inspired by Booking.com's 2027 Plot Twist Trip trend, the article argues wooden hotel key cards can transform a routine touchpoint into a small, memorable moment of discovery for guests.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "advisory"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "895c0b681f1c",
-   "title": "ISHC Elects 2027 Board of Directors and Inducts 23 New Members",
-   "url": "https://www.hospitalitynet.org/news/4135797/ishc-elects-2027-board-of-directors-and-inducts-23-new-members",
-   "summary": "ISHC elected its 2027 Board of Directors, with Ivar Yuste as Chair, and inducted 23 new members spanning consulting, legal, design, and advisory disciplines across six continents.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "93aa45052610",
-   "title": "Im Biz-Seat zum Ballermann: Eurowings startet Premium-Angebot ab BER, DUS, STR",
-   "url": "https://www.fvw.de/touristik/verkehr/im-biz-seat-zum-ballermann-eurowings-startet-premium-angebot-ab-berlin-duesseldorf-und-stuttgart-266503",
-   "summary": "Lange angek\u00fcndigt und jetzt Realit\u00e4t: Die Lufthansa-Tochter Eurowings f\u00e4hrt ihr Angebot an Premium-Biz-Sitzen in den Fliegern hoch. Die entsprechend ausgestatteten Maschinen fliegen ab Berlin, D\u00fcsseldorf und Stuttgart. Mehr Komfort ist dann auch nach Mallorca buchbar.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3580b743734f",
-   "title": "Nach Rassismus-Debatte: John Wayne Airport wird umbenannt",
-   "url": "https://www.fvw.de/touristik/verkehr/nach-rassismus-debatte-john-wayne-airport-wird-umbenannt-266514",
-   "summary": "Seit Jahren brodelt ein Streit \u00fcber das politische Erbe der Western-Legende John Wayne. In seiner einstigen Heimatgemeinde in Kalifornien wurde nun ein umstrittener Beschluss gefasst.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3bd44081a03d",
-   "title": "Adventskalender | Eurowings: Winterziele mit extra viel Komfort",
-   "url": "https://www.fvw.de/counter/expi-welt/adventskalender--eurowings-winterziele-mit-extra-viel-komfort-265755",
-   "summary": "Entdecke neue Winterziele und besonders komfortables Reisen: Gewinne einen Eurowings-Fluggutschein im Wert von 200 Euro und lerne den Premium BIZ Seat kennen.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "visa"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a687503cb1be",
-   "title": "Auch f\u00fcr Deutsche: China verl\u00e4ngert Dauer f\u00fcr visafreie Einreise",
-   "url": "https://www.fvw.de/touristik/destination/auch-fuer-deutsche-china-verlaengert-dauer-fuer-visafreie-einreise-266502",
-   "summary": "China hat die Visafreiheit f\u00fcr 49 L\u00e4nder bis Ende 2028 verl\u00e4ngert \u2013 auch f\u00fcr deutsche Staatsb\u00fcrger.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": "2026-12-01",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.7,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "7d4293f268e5",
-   "title": "Luftsicherheitsgeb\u00fchr: So viel nehmen deutsche Airports 2027",
-   "url": "https://www.fvw.de/touristik/verkehr/zum-1.-januar-2027-an-diesen-airports-sinkt-die-luftsicherheitsgebuehr-266482",
-   "summary": "Zum 1. Januar 2027 wird die Luftsicherheitsgeb\u00fchr an etlichen deutschen Flugh\u00e4fen gesenkt. Es gibt aber auch Airports, an denen diese weiter steigt. Ein \u00dcberblick.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-02T09:56+03:00",
-   "published": "2026-12-01",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "eta",
-    "tourism",
-    "booking",
-    "conference"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.4,
-   "id": "4da5b0f91b3a",
-   "title": "South Korea Now Locks in the K-ETA Waiver for Tourism Through 2027",
-   "url": "https://www.travelandtourworld.com/news/article/south-korea-now-locks-in-the-k-eta-waiver-for-tourism-through-2027",
-   "summary": "South Korea\u2019s Ministry of Justice extended the K-ETA Waiver on 23 November 2026, allowing US passport holders to make eligible visits through 31 December 2027 without applying for Korea Electronic Travel Authorisation (K-ETA). Americans can stay for up to 90 days for holidays, family visits, conferences or business meetings. Anyone booking an eligible trip next year can continue to skip the applic",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 16.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "arrivals",
-    "tourist",
-    "conference",
-    "mice"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "329e838edf4f",
-   "title": "Berlin Meeting Destination Takes Seventh Place as London Leads Europe\u2019s MICE Market",
-   "url": "https://www.travelandtourworld.com/news/article/berlin-meeting-destination-takes-seventh-place-as-london-leads-europes-mice-market",
-   "summary": "Berlin has secured seventh place among Europe's leading meeting destinations for 2026, according to Cvent's annual rankings published on 19 May 2026. London, Barcelona and Madrid occupy the first three positions, followed by Lisbon, Paris and Amsterdam. The ranking reflects meeting business sourced through Cvent's platforms during 2025, rather than overall tourist arrivals or conference attendance",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T09:57+03:00",
-   "published": "2026-12-02",
-   "verdict": "weak"
   }
  ]
 }
