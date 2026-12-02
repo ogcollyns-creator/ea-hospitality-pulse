@@ -1,5 +1,5 @@
 window.LEDGER = {
- "updated": "2026-12-01 06:23",
+ "updated": "2026-12-02 06:47",
  "stats": {
   "total": 278,
   "open": 146,
@@ -233,7 +233,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://softpower.ug/french-buyers-eye-gorilla-permits-and-afcon-itineraries-in-uganda-tourism-push/",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P272",

@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "tripadvisor-breakup-east-africa-review-page-grade",
+  "title": "Tripadvisor is being taken apart. East Africa's independents built their credibility on it.",
+  "description": "On 30 November the board adopted a poison pill while running a portfolio review. The segment that carries the review pages has been written down by $369.5m and cut; the one charging a mid-20s commission is getting the money. For a Kenyan independent whose official star grade expired a decade ago, that is not finance news.",
+  "category": "Big Read",
+  "updated": "2026-12-02",
+  "readMins": 8,
+  "image": "img/editions/tripadvisor-breakup-east-africa-review-page-grade.jpg"
+ },
+ {
   "slug": "jinja-five-star-hotel-which-number-is-real",
   "title": "Jinja's five-star hotel cost $100m on Monday evening. The official account of the same speech said $200m.",
   "description": "Six accounts of one groundbreaking at Chairman's Park put the project between $100 million and $200 million, and the shilling figure between 400 and 870 billion. East African operators price competitive supply off numbers like these.",
