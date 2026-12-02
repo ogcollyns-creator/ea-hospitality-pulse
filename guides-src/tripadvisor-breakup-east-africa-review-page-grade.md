@@ -4,8 +4,9 @@ slug: tripadvisor-breakup-east-africa-review-page-grade
 description: On 30 November the board adopted a poison pill while running a portfolio review. The segment that carries the review pages has been written down by $369.5m and cut; the one charging a mid-20s commission is getting the money. For a Kenyan independent whose official star grade expired a decade ago, that is not finance news.
 category: Big Read
 updated: 2026-12-02
+image: "img/editions/tripadvisor-breakup-east-africa-review-page-grade.jpg"
+image_credit: "Graphic: EA Hospitality Pulse"
 ---
-
 On Monday Tripadvisor's board gave itself twelve months.
 
 The company adopted a limited duration stockholder rights agreement on 30 November, the instrument markets call a poison pill. Anyone taking 10 per cent or more of the stock without board approval triggers a right for every other holder to buy shares at half the exercise price, and the plan runs to the close of business on 29 November 2027 unless the directors end it sooner. The press release says the plan is "not intended to deter offers" that are fair to shareholders. It also says the company "continues to conduct its portfolio review, which includes evaluating strategic alternatives, as previously disclosed."
