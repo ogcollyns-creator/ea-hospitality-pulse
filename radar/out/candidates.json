@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-02T00:23:33+03:00",
+ "generated": "2026-12-02T09:59:41+03:00",
  "slot": "morning",
  "window_start": 1796137200,
- "observations_in_window": 359,
- "deduped_against": 14,
+ "observations_in_window": 642,
+ "deduped_against": 11,
  "candidates": [
   {
-   "score": 148.9,
+   "score": 138.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 44,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "undated": -6,
     "shock": 18
    },
@@ -49,13 +49,13 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 128.9,
+   "score": 118.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 24,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "undated": -6,
     "shock": 18
    },
@@ -88,14 +88,45 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 101.3,
+   "score": 91.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
     "freshness": 19.7,
-    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "ebeea899ac67",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":71,\"results\":[{\"agencies\":[{\"raw_name\":\"Unified Carrier Registration Plan\",\"name\":\"Unified Carrier Registration Plan\",\"id\":601,\"url\":\"https://www.federalregister.gov/agencies/unified-carrier-registration-plan\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/601\",\"parent_id\":null,\"slug\":\"unified-carrier-registration-plan\"}],\"agency_letters\":[],\"agency_names\":[\"Unified Carrier R",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": "2026-11-30",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 80.7,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 9.1,
     "page_change": -4
    },
    "keywords": [],
@@ -121,13 +152,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 65.2,
+   "score": 54.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 9.1,
     "undated": -6,
     "page_change": -4
    },
@@ -157,11 +188,44 @@
   {
    "score": 104.1,
    "components": {
+    "tier": 40,
+    "category": 18,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "wildlife"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "34a024741855",
+   "title": "A Moment to Say Thank You: KWS Marks Progress in Building a Stronger Service",
+   "url": "https://kws.go.ke/a-moment-to-say-thank-you-kws-marks-progress-in-building-a-stronger-service",
+   "summary": "Not every milestone at Kenya Wildlife Service (KWS) is a rescue or a release. Some are unobtrusive, usually happening at a desk, in a policy or in the way the Service organisation looks after its staff. This week, KWS took a moment to give thanks for that kind of progress. On Monday November 30th, staff [...]",
+   "kind": "item",
+   "source": "Kenya Wildlife Service",
+   "source_id": "ke-kws",
+   "tier": 1,
+   "country": "KE",
+   "category": "parks",
+   "segments": [
+    "bush"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": "2026-12-02",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 93.5,
+   "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 32,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -194,13 +258,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 103.4,
+   "score": 92.9,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 19.6,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -230,13 +294,124 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 98.9,
+   "score": 91.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "signing"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a44780dc62a7",
+   "title": "IHG Hotels & Resorts grows premium portfolio in Saudi Arabia with the signing of voco Madinah East",
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-grows-premium-portfolio-in-saudi-arabia-with-the-signing-of-voco-madinah-east",
+   "summary": "",
+   "kind": "item",
+   "source": "IHG news",
+   "source_id": "dev-ihg",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 91.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "016a3be91c12",
+   "title": "New IHG Hotels & Resorts 2027 Trend Edit Finds Americans Ready to Switch From \u201cHost Mode\u201d to \u201cGuest Mode\u201d",
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/new-ihg-hotels-and-resorts-2027-trend-edit-finds-americas-ready-to-switch-from-host-mode-to-guest-mode",
+   "summary": "",
+   "kind": "item",
+   "source": "IHG news",
+   "source_id": "dev-ihg",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 91.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "opening"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d1d9bb0040ca",
+   "title": "IHG Hotels & Resorts prepares for a landmark year of Regent and Six Senses openings",
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-prepares-for-a-landmark-year-of-regent-and-six-senses-openings",
+   "summary": "",
+   "kind": "item",
+   "source": "IHG news",
+   "source_id": "dev-ihg",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 88.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "undated": -6
    },
    "keywords": [
@@ -262,16 +437,53 @@
    ],
    "first_seen": "2026-12-02T00:15+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 98.1,
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "69ef98b003ff",
+   "title": "SWISS Expands Seoul Service From August 2027",
+   "url": "https://www.aeroroutes.com/eng/261201-lxns27icn",
+   "summary": "Published at 1500PCT / 2200GMT 01DEC26 Swiss International Air Lines (SWISS) in the second half of Northern summer 2027 season plans to double service on Zurich \u2013 Seoul Incheon route. From 02AUG27, the airline will operate 6 weekly flights, instead of 3, on board Airbus A350-900. LX122 ZRH1320 \u2013 0730+1ICN 359 257 LX122 ZRH1320 \u2013 0750+1ICN 359 146 LX123 ICN0930 \u2013 1540ZRH 359 136 LX123 ICN0935 \u2013 154",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:57+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -304,13 +516,120 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 93.3,
+   "score": 84.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "permit",
+    "eta",
+    "tourism",
+    "operator",
+    "shilling"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.22,
+   "id": "e764cc7faab0",
+   "title": "Tanzania Expands Foreign Currency Exemptions for Tourism, Reinsurance, and Government Payments",
+   "url": "https://www.tanzaniainvest.com/tourism/foreign-currency-exemptions-novembre-2026",
+   "summary": "Tanzania\u2019s Minister for Finance has amended the rules to allow resident tour operators to pay in foreign currency for travel services and related goods on behalf of overseas visitors. The amendments also permit foreign currency payments for overseas reinsurance and, under Cabinet-approved government agreements, exclude qualifying cross-border contracts, and retain the general shilling requirement ",
+   "kind": "item",
+   "source": "TanzaniaInvest \u2014 tourism",
+   "source_id": "tp-tanzaniainvest",
+   "tier": 2,
+   "country": "TZ",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:57+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 4,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ec4afa618634",
+   "title": "Minor Hotels Expands AI-Powered Travel Discovery with New App in ChatGPT",
+   "url": "https://media.minorhotels.com/en-GLO/276368-minor-hotels-expands-ai-powered-travel-discovery-with-new-app-in-chatgpt",
+   "summary": "",
+   "kind": "item",
+   "source": "Minor Hotels newsroom",
+   "source_id": "dev-minor",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 4,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "d133f28635bb",
+   "title": "Esperan\u00e7a Hotel Braga joins IHG\u2019s Vignette Collection",
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/esperanca-hotel-braga-joins-ihg-vignette-collection",
+   "summary": "",
+   "kind": "item",
+   "source": "IHG news",
+   "source_id": "dev-ihg",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -336,16 +655,96 @@
    ],
    "first_seen": "2026-12-02T00:15+03:00",
    "published": "2026-12-01",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 90.9,
+   "score": 82.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 40,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "fuel",
+    "resort",
+    "tourism",
+    "beach",
+    "investment",
+    "guest",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "a035e9eb1fc5",
+   "title": "Germany and Several Other Countries Fuel Da Nang Tourism as Vietnam Attracts Investment",
+   "url": "https://www.travelandtourworld.com/news/article/germany-and-several-other-countries-fuel-da-nang-tourism-as-vietnam-attracts-investment",
+   "summary": "Image source : Vietnam Tourism Germany and several other countries, including France, the United Kingdom, Russia, Poland, Sweden and the Netherlands, are fuelling Da Nang tourism through rising travel demand and growing interest in Vietnam\u2019s coastal holidays. Beautiful beaches, luxury resorts, cultural attractions, expanding air connectivity and diverse leisure experiences are strengthening the de",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:57+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "fa81543b6824",
+   "title": "KNH strike exposes gaps in UHC",
+   "url": "https://nation.africa/kenya/blogs-opinion/opinion/knh-strike-exposes-gaps-in-uhc-5691154",
+   "summary": "A hospital cannot provide reliable services if its workforce is repeatedly drawn into disputes...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:57+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "undated": -6
    },
    "keywords": [
@@ -371,16 +770,52 @@
    ],
    "first_seen": "2026-12-02T00:15+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 88.7,
+   "score": 78.3,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "charter",
+    "tourist",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "97f32cbad38b",
+   "title": "Zus\u00e4tzliche Vollcharter: Schauinsland setzt verst\u00e4rkt auf Marsa Alam",
+   "url": "https://www.fvw.de/touristik/veranstalter/zusaetzliche-vollcharter-schauinsland-setzt-verstaerkt-auf-marsa-alam-266484",
+   "summary": "Mit der touristischen Entwicklung \u00c4gyptens ist der Duisburger Reiseveranstalter Schauinsland sehr zufrieden. Insbesondere das Engagement in Marsa Alam soll sich kommendes weiter auszahlen. Und daf\u00fcr wurden nun Vollcharter-Kapazit\u00e4ten bei Eurowings und Discover Airlines gesichtert.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": "2026-12-01",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.1,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -407,13 +842,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.7,
+   "score": 78.1,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -440,13 +875,112 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "819742d107b5",
+   "title": "Framework Contract for Provision of legal ser...",
+   "url": "https://egpuganda.go.ug/index/430024578_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9bfd1116cc56",
+   "title": "SUPPLY AND INSTALLATION OF LICENSE RENEWAL FO...",
+   "url": "https://egpuganda.go.ug/index/426922772_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b08d886fea76",
+   "title": "ICT Hardware and Software Solutions - Annual ...",
+   "url": "https://egpuganda.go.ug/index/428413908_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:56+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 32,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -479,13 +1013,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 77.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -515,13 +1049,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 77.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -551,13 +1085,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 77.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -588,13 +1122,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.9,
+   "score": 76.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "undated": -6
    },
    "keywords": [],
@@ -621,13 +1155,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.9,
+   "score": 76.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "undated": -6
    },
    "keywords": [],
@@ -654,13 +1188,51 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.3,
+   "score": 76.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "occupancy",
+    "hotel",
+    "opening",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2156c668ea2b",
+   "title": "Chedi Is the Latest Luxury Hotelier to Turn to Branded Homes",
+   "url": "https://skift.com/2026/12/01/chedi-is-the-latest-luxury-hotelier-to-turn-to-branded-homes",
+   "summary": "Chedi wants half its revenue from selling homes, and it is still opening Gulf hotels while Riyadh's occupancy sits at multi-year lows. Both moves assume its brand is worth more than its rooms, and that the war's damage is short-term.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:57+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.7,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 28,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -693,13 +1265,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.3,
+   "score": 74.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -726,13 +1298,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.2,
+   "score": 74.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -757,13 +1329,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.1,
+   "score": 74.5,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -796,13 +1368,52 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.1,
+   "score": 74.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "seat",
+    "airport",
+    "investment",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "db109cd0107c",
+   "title": "Australia\u2019s Sunshine Coast Airport Unveils New Caf\u00e9 in Major Passenger Experience Boost",
+   "url": "https://www.travelandtourworld.com/news/article/sunshine-coast-airport-redevelopment-new-trader-co-cafe",
+   "summary": "Image Source- Sunshine Coast Airport Australia\u2019s Sunshine Coast Airport has opened Trader & Co, its first new landside food and beverage outlet under the largest hospitality and retail investment in its history. The caf\u00e9 has been introduced as part of the Sunshine Coast Airport redevelopment, with additional space provided for arriving passengers, departing travellers and visitors meeting friends ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-02T09:57+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 9.1,
     "corroborated": 10
    },
    "keywords": [
@@ -816,616 +1427,6 @@
    "title": "Israir NS27 Italy Network Additions",
    "url": "https://www.aeroroutes.com/eng/261201-6hns27it",
    "summary": "Published at 1300PCT / 2000GMT 01DEC26 Israir in Northern summer 2027 season plans to add a pair of new routes to Italy, with flights to Bologna and Palermo scheduled. Tel Aviv \u2013 Bologna eff 28MAR27 2 weekly A320 (3 weekly from 20APR27) 6H367 TLV1700 \u2013 1955BLQ 320 2 6H367 TLV1730 \u2013 2025BLQ 320 4 6H367 TLV1915 \u2013 2210BLQ 320 7 6H368 BLQ2125 \u2013 0205+1TLV 320 4 6H368 BLQ2130 \u2013 0210+1TLV 320 2 6H368 BLQ",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.1,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "adc8e4f2f00d",
-   "title": "Air India Begins KM Malta Airlines Codeshare From Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261201-aikmcodeshare",
-   "summary": "Published at 1200PCT / 1900GMT 01DEC26 Air India today (01DEC26) launches codeshare partnership with KM Malta Airlines, covering various routes to Malta. Planned codeshare routes include the following. Air India operated by KM Malta Airlines Malta \u2013 Amsterdam Malta \u2013 London Gatwick Malta \u2013 London Heathrow Malta \u2013 Paris Charles de Gaulle Malta \u2013 Rome Fiumicino Malta \u2013 Zurich",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.1,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "e43356ee2d7f",
-   "title": "Cyprus Airways Adds London Stansted in NS27",
-   "url": "https://www.aeroroutes.com/eng/261201-cyns27stn",
-   "summary": "Published at 0800PCT / 1500GMT 01DEC26 Cyprus Airways in Northern summer 2027 season plans to launch service to London, where the airline schedules Larnaca \u2013 London Stansted route. From 23APR27, Airbus A320 aircraft to serve this route on daily basis (service on 26APR27 and 28APR27 is operated by A220). CY326 LCA1515 \u2013 1815STN 320 D CY327 STN1915 \u2013 0150+1LCA 320 D",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.1,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "0de20a4c8ee9",
-   "title": "Pegasus Plans Dalaman \u2013 Dusseldorf in NS27",
-   "url": "https://www.aeroroutes.com/eng/261201-pcns27dus",
-   "summary": "Published at 0600PCT / 1300GMT 01DEC26 Turkish carrier Pegasus Airlines in Northern summer 2027 season schedules new route to Germany, where the airline plans Dalaman \u2013 Dusseldorf seasonal service. From 02JUN27 to 30SEP27, Airbus A320 aircraft to serve this route twice weekly. PC5249 DLM0335 \u2013 0635DUS 320 46 PC5248 DUS2025 \u2013 0050+1DLM 320 5 PC5248 DUS2035 \u2013 0100+1DLM 320 3",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 83.9,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 28,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "collapse",
-    "fuel",
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "7ae7f9216b94",
-   "title": "Thailand Loses 160,000 Winter Seats With Norse Atlantic\u2019s Collapse",
-   "url": "https://skift.com/2026/12/01/thailand-loses-160000-winter-seats-with-norse-atlantics-collapse",
-   "summary": "Thailand needs European long-haul seats to offset weak Chinese demand. Norse couldn't survive higher fuel costs, and the national carrier isn't rushing to fill the gap. Unless a rival steps in, the UK and Nordic winter peak will shrink.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:17+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 24,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "revpar",
-    "hotel",
-    "conference"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "ae94cd80b0ce",
-   "title": "U.S. hotel results for week ending 21 November",
-   "url": "https://www.hospitalitynet.org/news/4135781/us-hotel-results-for-week-ending-21-november",
-   "summary": "U.S. hotels posted strong weekly gains with RevPAR up 13.4% year over year; Las Vegas led Top 25 Markets with ADR rising 24.4% to $263.15, driven by major conferences.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 24,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "revpar",
-    "hotel",
-    "inflation"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.4,
-   "id": "8daa65cf8e97",
-   "title": "Hotels Forecast 2026\u20132027",
-   "url": "https://www.hospitalitynet.org/news/4135779/hotels-forecast-20262027",
-   "summary": "PwC UK forecasts broadly stable nominal RevPAR in London and UK regions through 2027, but real-terms decline as inflation outpaces room-rate growth and new supply pressures occupancy.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "protest"
-   ],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cf7927fc0566",
-   "title": "Police Station Attacked as Protests Escalate in Meru",
-   "url": "https://www.kenyans.co.ke/news/129828-nchiru-police-station-set-ablaze-meru-university-students-protest-students-death",
-   "summary": "The unrest followed the death of a third-year student at the institution who was allegedly knocked down by a matatu along the Meru-Maua Road.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:17+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "5c80eed796ff",
-   "title": "KMPDU Issues Update on Doctors\u2019 Salary Increase",
-   "url": "https://www.kenyans.co.ke/news/129823-kmpdu-confirms-implementation-salary-increases-doctors-42-counties-amid-strikes",
-   "summary": "The union had issued a strike notice on November 4, giving affected county governments 21 days to address outstanding salary concerns.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:17+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "revpar",
-    "hotel",
-    "conference"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "064eb1e28f8e",
-   "title": "U.S. hotel results for week ending 21 November",
-   "url": "https://www.hospitalitynet.org/news/4135781/us-hotel-results-for-week-ending-21-november",
-   "summary": "U.S. hotels posted strong weekly gains with RevPAR up 13.4% year over year; Las Vegas led Top 25 Markets with ADR rising 24.4% to $263.15, driven by major conferences.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "revpar",
-    "hotel",
-    "inflation"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.4,
-   "id": "eee34e83cb8e",
-   "title": "Hotels Forecast 2026\u20132027",
-   "url": "https://www.hospitalitynet.org/news/4135779/hotels-forecast-20262027",
-   "summary": "PwC UK forecasts broadly stable nominal RevPAR in London and UK regions through 2027, but real-terms decline as inflation outpaces room-rate growth and new supply pressures occupancy.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-01",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.4,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "17ceb124113e",
-   "title": "Order Paper For Wednesday, 2nd December 2026 - Afternoon Sitting",
-   "url": "https://www.parliament.go.ke/sites/default/files/2026-12/ORDER%20PAPER%20FOR%20WEDNESDAY%2C%202ND%20DECEMBER%202026%20-%20AFTERNOON%20SITTING.pdf",
-   "summary": "!!\"#$%&''(&#!)*%+$*,'(&!!!!!!!!!!!!!!!!-$.&#!/'00$1(!!!!!!!!!!!!!!!!!2.&'%(11(!/$&&$(3!4516!7789!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!4:;7<9!!=>)?@ABC!D-!E>5F2!!\"GB=\">>5\"G!)2=AB2H>5\"!I!4-B-\"G!/>//BD59!!!\"#$%&!'(%&)$&**#+,)-$!D=J>=/!D-!\"G>!J2F!!!!K>J5>/J2FL!J>C>H@>=!M:L!:M:N!2\"!:6OM!)6H6!!(./#.$(0$,1*'%#**$)=2F>=/!!!\"!!\"#$%$&'()'$*%+*,+-)'.+#\"!/*##0%$1)'$*%+,(*#+'.2+/.)$(+$\"!32&&)42&+%\"!52'$'$*%&+&\"!5)6",
-   "kind": "doc",
-   "source": "Parliament of Kenya \u2014 bills & papers",
-   "source_id": "ke-parliament",
-   "tier": 1,
-   "country": "KE",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:15+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.4,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "8933c9b73a70",
-   "title": "MPs push for better funding, workplace access for PWDs Tuesday, 1 December 2026",
-   "url": "https://www.parliament.go.ug/news/4773/mps-push-better-funding-workplace-access-pwds",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Uganda",
-   "source_id": "ug-parliament",
-   "tier": 1,
-   "country": "UG",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:15+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.4,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "b307af0aac65",
-   "title": "MPs Demand Urgent Legal Reforms to Curb Digital and Domestic Violence Tuesday, 1 December 2026",
-   "url": "https://www.parliament.go.ug/news/4772/mps-demand-urgent-legal-reforms-curb-digital-and-domestic-violence",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Uganda",
-   "source_id": "ug-parliament",
-   "tier": 1,
-   "country": "UG",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:15+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.4,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "a818f224b929",
-   "title": "Gov't Drafting Alcohol Control Bill to Safeguard Health and Industry Tuesday, 1 December 2026",
-   "url": "https://www.parliament.go.ug/news/4771/govt-drafting-alcohol-control-bill-safeguard-health-and-industry",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Uganda",
-   "source_id": "ug-parliament",
-   "tier": 1,
-   "country": "UG",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:15+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.4,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "30aa9e75e243",
-   "title": "\u2018Use research support for evidence-based leadership\u2019 Monday, 30 November 2026",
-   "url": "https://www.parliament.go.ug/news/4770/use-research-support-evidence-based-leadership",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Uganda",
-   "source_id": "ug-parliament",
-   "tier": 1,
-   "country": "UG",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:15+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.1,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "76c46b1de731",
-   "title": "flydubai Expands Kazakhstan Network From Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261201-fzdec26kz",
-   "summary": "Published at 1400PCT / 2100GMT 01DEC26 flydubai this month plans to launch new service to Kazakhstan, where the airline schedules flights to Aktau and Atyrau, on board Boeing 737 MAX 8. Dubai \u2013 Aktau eff 19DEC26 2 weekly 737 MAX 8 FZ1935 DXB1810 \u2013 0005+1SCO 7M8 36 FZ1936 SCO0105 \u2013 0430DXB 7M8 47 Dubai \u2013 Atyrau eff 18DEC26 2 weekly 737 MAX 8 FZ1393 DXB0955 \u2013 1615GUW 7M8 2 FZ1393 DXB1055 \u2013 1715GUW 7",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-02T00:16+03:00",
-   "published": "2026-12-02",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.1,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "69b6259dd853",
-   "title": "KM Malta Airlines NS27 Network Additions",
-   "url": "https://www.aeroroutes.com/eng/261201-kmns27",
-   "summary": "Published at 1100PCT / 1800GMT 01DEC26 KM Malta Airlines at the launch of Northern summer 2027 season introduces 2 destinations, with flights to Bilbao and Bordeaux offered. Malta \u2013 Bilbao eff 11JUN27 2 weekly A320neo KM574 MLA0920 \u2013 1210BIO 32N 2 KM574 MLA1840 \u2013 2130BIO 32N 5 KM575 BIO1300 \u2013 1540MLA 32N 2 KM575 BIO2220 \u2013 0100+1MLA 32N 5 Malta \u2013 Bordeaux eff 01APR27 2 weekly A320neo KM440 MLA0645 ",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
