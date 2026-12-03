@@ -1,18 +1,89 @@
 {
- "generated": "2026-12-03T14:42:14+03:00",
- "slot": "midday",
- "window_start": 1796270400,
- "observations_in_window": 280,
+ "generated": "2026-12-03T17:44:40+03:00",
+ "slot": "evening",
+ "window_start": 1796212800,
+ "observations_in_window": 943,
  "deduped_against": 8,
  "candidates": [
   {
-   "score": 91.3,
+   "score": 122.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a3d417b64713",
+   "title": "Public health preparedness for Ebola disease outbreak 2026",
+   "url": "https://www.ecdc.europa.eu/en/topics-z/ebola-disease/surveillance-and-updates/ebola-outbreak-democratic-republic-congo/public",
+   "summary": "",
+   "kind": "item",
+   "source": "ECDC \u2014 DRC/Uganda Ebola outbreak page",
+   "source_id": "ecdc-ebola",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 101.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
     "freshness": 19.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "163fe1bfc85a",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":113,\"results\":[{\"agencies\":[{\"raw_name\":\"EQUAL EMPLOYMENT OPPORTUNITY COMMISSION\",\"name\":\"Equal Employment Opportunity Commission\",\"id\":147,\"url\":\"https://www.federalregister.gov/agencies/equal-employment-opportunity-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/147\",\"parent_id\":null,\"slug\":\"equal-employment-opportunity-commission\"}],\"agency_letters\":[],\"agency_n",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": "2026-12-02",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 88.0,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 16.4,
     "page_change": -4
    },
    "keywords": [],
@@ -38,13 +109,152 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 104.1,
+   "score": 77.9,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 6.3,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f4440823a48a",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":122,\"results\":[{\"agencies\":[{\"raw_name\":\"Unified Carrier Registration Plan\",\"name\":\"Unified Carrier Registration Plan\",\"id\":601,\"url\":\"https://www.federalregister.gov/agencies/unified-carrier-registration-plan\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/601\",\"parent_id\":null,\"slug\":\"unified-carrier-registration-plan\"}],\"agency_letters\":[],\"agency_names\":[\"Unified Carrier ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-03T05:28+03:00",
+   "published": "2026-12-01",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 65.3,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "547f31c262ff",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 2214000071605601120-867420356978541037",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 51.9,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 6.3,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "faefb9a0dfcf",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1014000161416241751-730763512677532725",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T05:27+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 106.1,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 24,
+    "freshness": 6.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "resort",
+    "rooms",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5fec124cde24",
+   "title": "Hilton New Orleans Riverside Unveils $80-Million Property Transformation Ahead of 50th Anniversary",
+   "url": "https://stories.hilton.com/releases/hilton-new-orleans-riverside-unveils-80-million-property-transformation",
+   "summary": "NEW ORLEANS \u2013 Today, Hilton New Orleans Riverside announced the completion of an $80 million renovation encompassing all 1,624 guest rooms and suites, blending refreshed design with the local character of one of the world\u2019s most spirited destinations. Owned by Park Hotels & Resorts, the multi-year project also introduced the debut of Hilton Hotels & [\u2026] The post Hilton New Orleans Riverside Unveil",
+   "kind": "item",
+   "source": "Hilton stories/newsroom",
+   "source_id": "dev-hilton",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T05:27+03:00",
+   "published": "2026-12-02",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 100.8,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [
@@ -71,13 +281,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 100.1,
+   "score": 96.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 28,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [
@@ -109,13 +319,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 100.1,
+   "score": 96.8,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [
@@ -142,13 +352,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 96.1,
+   "score": 92.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -174,13 +384,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 95.5,
+   "score": 92.2,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [
@@ -209,13 +419,47 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 94.7,
+   "score": 92.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "ebola"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f705ac41bfa8",
+   "title": "Laboratory guidance and resources for Ebola disease",
+   "url": "https://www.ecdc.europa.eu/en/ebola-disease/surveillance-and-updates/ebola-outbreak/laboratory-guidance",
+   "summary": "",
+   "kind": "item",
+   "source": "ECDC \u2014 DRC/Uganda Ebola outbreak page",
+   "source_id": "ecdc-ebola",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 91.4,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 6.0,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [
@@ -243,13 +487,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 91.5,
+   "score": 88.2,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [
@@ -275,16 +519,16 @@
    ],
    "first_seen": "2026-12-03T14:38+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 91.5,
+   "score": 88.2,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [
@@ -310,16 +554,16 @@
    ],
    "first_seen": "2026-12-03T14:38+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 91.5,
+   "score": 88.2,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [
@@ -345,16 +589,225 @@
    ],
    "first_seen": "2026-12-03T14:38+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 88.7,
+   "score": 88.1,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "1beb2a126bd5",
+   "title": "Gross Domestic Product (GDP) Rebased To 2023/24 Press Release",
+   "url": "https://www.ubos.org/2026/12/03/gross-domestic-product-gdp-rebased-to-2023-24-press-release",
+   "summary": "The size of the economy has been revised from the published UGX 203,708 Billion to UGX 235,591 [\u2026] The post Gross Domestic Product (GDP) Rebased To 2023/24 Press Release appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": "2026-12-03",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "a61d7d57c6b1",
+   "title": "3 Dec 26 CIRCULAR FOR FOREIGN HEALTH SERVICE FACILITIES APPLYING FOR... circularforforeignhealthservices Read More",
+   "url": "https://www.tira.go.tz/news/circular-for-foreign-health-service-facilities-applying-for-accreditation-for-the-year-2027",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
+   "source_id": "tz-tira",
+   "tier": 1,
+   "country": "TZ",
+   "category": "regulator",
+   "segments": [
+    "beach",
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a3c3da3c0b4d",
+   "title": "3 Dec 26 APPLICATION FOR ACCREDITATION OF REINSURANCE COMPANY FOR THE... Bonyeza Link KusomaApplicationforaccreditationofreinsurancecompany Read More",
+   "url": "https://www.tira.go.tz/news/application-for-accreditation-of-reinsurance-company-for-the-year-2027",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
+   "source_id": "tz-tira",
+   "tier": 1,
+   "country": "TZ",
+   "category": "regulator",
+   "segments": [
+    "beach",
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d49cebced230",
+   "title": "3 Dec 26 APPLICATION FOR ACCREDITATION OF REINSURANCE BROKER FOR THE... Bonyeza Link KusomaAnnualMaintainanceReinsuranceBroker Read More",
+   "url": "https://www.tira.go.tz/news/application-for-accreditation-of-reinsurance-broker-for-the-year-2027",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
+   "source_id": "tz-tira",
+   "tier": 1,
+   "country": "TZ",
+   "category": "regulator",
+   "segments": [
+    "beach",
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.7,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 28,
+    "freshness": 6.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "route",
+    "airline",
+    "flight",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "4c60a6e46e74",
+   "title": "Thai Lion Air Closes Kaohsiung / Okinawa Bookings From mid-Feb 2027",
+   "url": "https://www.aeroroutes.com/eng/261202-slfeb27khhoka",
+   "summary": "Published at 1600PCT / 2300GMT 02DEC26 Thai Lion Air recently filed changes to its availability, as the carrier closed reservations for Bangkok Don Mueang \u2013 Kaohsiung \u2013 Okinawa route from 16FEB27, including flights during summer season, on/after 28MAR27. The airline this month operates 2 weekly flights, returning to 4 weekly by 24DEC26 with 737-800 aircraft. SL390 DMK0540 \u2013 1010KHH1110 \u2013 1350OKA 7",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T05:29+03:00",
+   "published": "2026-12-03",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.7,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 28,
+    "freshness": 6.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9692b2a1b63f",
+   "title": "Air Travel Revises NW26 Bangkok Operations",
+   "url": "https://www.aeroroutes.com/eng/261202-a6nw26th",
+   "summary": "Published at 0830PCT / 1530GMT 02DEC26 Chinese carrier Air Travel (Hunan Airlines) has revised planned international service to Thailand during Northern winter 2026/27 season. Previously reported on AeroRoutes on 21SEP26, the airline planned 2 weekly Changsha \u2013 Jinghong \u2013 Bangkok Suvarnabhumi flights from 25OCT26. This new service has been removed and never went into effect. On Changsha \u2013 Bangkok ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T05:29+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 85.4,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -381,13 +834,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 84.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [
@@ -418,13 +871,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 84.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [
@@ -453,13 +906,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.1,
+   "score": 84.8,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -486,13 +939,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.5,
+   "score": 84.2,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [
@@ -519,13 +972,46 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.2,
+   "score": 83.1,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 6.3,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "069e274296b5",
+   "title": "Thursday, December 03, 2026 at 2:30pm",
+   "url": "https://www.parliament.go.ke/sites/default/files/2026-12/ORDER%20PAPER%20FOR%20THURSDAY%2C%203RD%20DECEMBER%202026%20-%20AFTERNOON%20SITTING.pdf",
+   "summary": "en-US en-US en-USThirteenth Parliament Fifth Session en-US Afternoon Sitting en-US(No. 117) (2753) en-US en-USREPUBLIC OF KENYA en-US en-USTHIRTEENTH PARLIAMENT (FIFTH SESSION) en-US en-USTHE NATIONAL ASSEMBLY en-US en-USORDERS OF THE DAY en-US en-US en-USTHURSDAY, DECEMBER 03, 2026 AT 2.30 P.M. en-US en-USORDER OF BUSINESS en-USPRAYERS en-US en-US1.en-US Administration of Oath en-US2.en-US Commun",
+   "kind": "doc",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T05:28+03:00",
+   "published": "2026-12-03",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 16.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -558,13 +1044,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.2,
+   "score": 82.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 16.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -596,13 +1082,112 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.8,
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8149f8ee6f08",
+   "title": "\ud835\udc12\ud835\udc04\ud835\udc0d\ud835\udc00\ud835\udc13\ud835\udc04 \ud835\udc0b\ud835\udc00\ud835\udc01\ud835\udc0e\ud835\udc14\ud835\udc11 \ud835\udc02\ud835\udc0e\ud835\udc0c\ud835\udc0c\ud835\udc08\ud835\udc13\ud835\udc13\ud835\udc04\ud835\udc04 \ud835\udc12\ud835\udc04\ud835\udc04\ud835\udc0a\ud835\udc12 \ud835\udc02\ud835\udc0b\ud835\udc00\ud835\udc11\ud835\udc08\ud835\udc13\ud835\udc18 \ud835\udc0e\ud835\udc0d \ud835\udc0f\ud835\udc00\ud835\udc18, \ud835\udc0f\ud835\udc04\ud835\udc0d\ud835\udc12\ud835\udc08\ud835\udc0e\ud835\udc0d \ud835\udc11\ud835\udc08\ud835\udc06\ud835\udc07\ud835\udc13\ud835\udc12 \ud835\udc0e\ud835\udc05 \ud835\udfd1\ud835\udfcf\ud835\udfd1 \ud835\udc04\ud835\udc02\ud835\udc03\ud835\udc04 \ud835\udc0e\ud835\udc05\ud835\udc05\ud835\udc08\ud835\udc02\ud835\udc04\ud835\udc11\ud835\udc12",
+   "url": "https://www.parliament.go.ke/node/26779",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2f4de70d6527",
+   "title": "\ud835\udc12\ud835\udc04\ud835\udc0d\ud835\udc00\ud835\udc13\ud835\udc04 \ud835\udc0b\ud835\udc00\ud835\udc01\ud835\udc0e\ud835\udc14\ud835\udc11 \ud835\udc02\ud835\udc0e\ud835\udc0c\ud835\udc0c\ud835\udc08\ud835\udc13\ud835\udc13\ud835\udc04\ud835\udc04 \ud835\udc12\ud835\udc04\ud835\udc04\ud835\udc0a\ud835\udc12 \ud835\udc02\ud835\udc0b\ud835\udc00\ud835\udc11\ud835\udc08\ud835\udc13\ud835\udc18 \ud835\udc0e\ud835\udc0d \ud835\udc0f\ud835\udc00\ud835\udc18, \ud835\udc0f\ud835\udc04\ud835\udc0d\ud835\udc12\ud835\udc08\ud835\udc0e\ud835\udc0d \ud835\udc11\ud835\udc08\ud835\udc06\ud835\udc07\ud835\udc13\ud835\udc12 \ud835\udc0e\ud835\udc05 \ud835\udfd1\ud835\udfcf\ud835\udfd1 \ud835\udc04\ud835\udc02\ud835\udc03\ud835\udc04 \ud835\udc0e\ud835\udc05\ud835\udc05\ud835\udc08\ud835\udc02\ud835\udc04\ud835\udc11\ud835\udc12",
+   "url": "https://www.parliament.go.ke/index.php/node/26779",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "8cc807929131",
+   "title": "Supplementary No. 2 Order Paper For Thursday, 3rd December 2026 - Afternoon Sitting",
+   "url": "https://www.parliament.go.ke/sites/default/files/2026-12/SUPPLEMENTARY%20NO.%202%20ORDER%20PAPER%20FOR%20THURSDAY%2C%203RD%20DECEMBER%202026%20-%20AFTERNOON%20SITTING.pdf",
+   "summary": "!!\"#$%&''(&#!)*%+$*,'(&!!!!!!!!!!!!!!!!-$.&#!/'00$1(!!!!!!!!!!!!!!!!!2.&'%(11(!/$&&$(3!4516!7789!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!4:;<=9!!>?)@ABCD!E-!F?5G2!!\"HC>\"??5\"H!)2>BC2I?5\"!J!4-C-\"H!/?//CE59!!\"#$!%&\"'(%&)!&**$+,)-!!E>K?>/!E-!\"H?!K2G!!SUPPLEMENTARY II !!\"H@>/K2GL!K?D?IA?>!=ML!:=:N!2\"!:6M=!)6I6!!!(./$.!(0!,1*'%$**!!)>2G?>/!!!\"!!\"#$%$&'()'$*%+*,+-)'.+#\"!/*##0%$1)'$*%+,(*#+'.2+/.)$(+$\"!32&&)42&+%",
+   "kind": "doc",
+   "source": "Parliament of Kenya \u2014 bills & papers",
+   "source_id": "ke-parliament",
+   "tier": 1,
+   "country": "KE",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 16.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -634,13 +1219,145 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.5,
+   "score": 80.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "057b00caa12e",
+   "title": "3 December 2026 | News Release WHO Regional Office for Africa and BMJ Group announce partnership to launch the African Health Journal",
+   "url": "https://www.afro.who.int/news/who-regional-office-africa-and-bmj-group-announce-partnership-launch-african-health-journal",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Kenya country newsroom",
+   "source_id": "who-afro-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "9aaab01a5824",
+   "title": "3 December 2026 | News Release WHO Regional Office for Africa and BMJ Group announce partnership to launch the African Health Journal",
+   "url": "https://www.afro.who.int/news/who-regional-office-africa-and-bmj-group-announce-partnership-launch-african-health-journal",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Rwanda country newsroom",
+   "source_id": "who-afro-rwanda",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "802b2e0ddd04",
+   "title": "3 December 2026 | News Release WHO Regional Office for Africa and BMJ Group announce partnership to launch the African Health Journal",
+   "url": "https://www.afro.who.int/news/who-regional-office-africa-and-bmj-group-announce-partnership-launch-african-health-journal",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-03T17:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.9,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 8,
+    "freshness": 6.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "36df6e98fb96",
+   "title": "Neue Lufthansa Group Flagship Lounge im Terminal 6 am JFK Airport schafft ein neues Premium-Erlebnis in New York",
+   "url": "https://newsroom.lufthansagroup.com/neue-lufthansa-group-flagship-lounge-im-terminal-6-am-jfk-airport-schafft-ein-neues-premium-erlebnis-in-new-york",
+   "summary": "Mit der Er\u00f6ffnung ihrer neuen \u201aFlagship Lounge\u2018 im Terminal 6 des John F. Kennedy International Airport im zweiten Quartal 2027 beginnt f\u00fcr die Lufthansa Group ein neues Kapitel des Premium-Reisens in New York. Die neue Lounge verbindet modernes Design, hochwertigen Service und den unverwechselbaren Charakter der Weltmetropole und bietet G\u00e4sten damit bereits vor dem Abflug ein besonderes Reiseerle",
+   "kind": "item",
+   "source": "Lufthansa Group newsroom",
+   "source_id": "air-lh",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "airline",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-03T05:27+03:00",
+   "published": "2026-12-02",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 16.4,
     "undated": -6
    },
    "keywords": [],
@@ -665,748 +1382,6 @@
    "first_seen": "2026-12-03T14:38+03:00",
    "published": null,
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.5,
-   "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.7,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "50ffbff7f43c",
-   "title": "Bali, Meet Kimpton: Kimpton Suntaya Bali Ubud opens in Indonesia's cultural heart",
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/bali-meet-kimpton-kimpton-suntaya-bali-ubud-opens-in-indonesias-cultural-heart",
-   "summary": "",
-   "kind": "item",
-   "source": "IHG news",
-   "source_id": "dev-ihg",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.5,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 19.7,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f56bfc49a9e5",
-   "title": "Procurement of Garbage Compactors...",
-   "url": "https://egpuganda.go.ug/index/431521792_egp",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
-   "tier": 1,
-   "country": "UG",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 16,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5eb444024748",
-   "title": "Where will the ads go?",
-   "url": "https://www.hospitalitynet.org/opinion/4135845/where-will-the-ads-go",
-   "summary": "AI agents filtering email, social feeds and search will reduce ad exposure, threatening OTA-dependent distribution models and forcing hotels to rethink how guests are reached.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.3,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "03a6eb10105b",
-   "title": "\"Premium-Erlebnis\" am JFK: Lufthansa will Vorzeige-Lounge im T6 er\u00f6ffnen",
-   "url": "https://www.fvw.de/touristik/verkehr/premium-erlebnis-am-airport-new-yorkjfk-lufthansa-will-vorzeige-lounge-im-terminal-6-eroeffnen-266549",
-   "summary": "Gerade eingeweiht soll das Terminal 6 am New Yorker JFK-Airport am heutigen 3. Dezember in den regul\u00e4ren Flugbetrieb gehen. Es ist neue Heimat von Airlines wie Condor, Aer Lingus und ANA. 2027 zieht auch die Lufthansa Group ein. Schon jetzt legt sie ihre Pl\u00e4ne offen.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.3,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e6a1d4f75e3a",
-   "title": "Zus\u00e4tzliches Ziel: KM Malta Airlines erweitert ihr Streckennetz",
-   "url": "https://www.fvw.de/touristik/verkehr/zusaetzliches-ziel-km-malta-airlines-erweitert-ihr-streckennetz-266546",
-   "summary": "KM Malta Airlines baut ihr Streckennetz aus und nimmt zum 8. Juni 2027 eine neue Nonstop-Verbindung nach Bilbao in Nordspanien auf. Die Route wird zweimal pro Woche bedient und ist bereits buchbar.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-02",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9447e0fa60ed",
-   "title": "Where will the ads go?",
-   "url": "https://www.hospitalitynet.org/opinion/4135845/where-will-the-ads-go",
-   "summary": "AI agents filtering email, social feeds and search will reduce ad exposure, threatening OTA-dependent distribution models and forcing hotels to rethink how guests are reached.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "52991815c6f4",
-   "title": "Ruto's Security Team Gets New Reinforcements Ahead of 2027 Elections",
-   "url": "https://www.kenyans.co.ke/news/129972-presidential-security-team-gets-65-new-officers-after-specialised-training",
-   "summary": "The additional officers come following several security breaches during President Ruto's public engagements, including incidents in which individuals managed to approach him despite his security detail.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.7,
-   "components": {
-    "tier": 40,
-    "category": 5,
-    "lead": 12.0,
-    "relevance": 0,
-    "freshness": 19.7,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d1d4dbca6a0e",
-   "title": "\ud835\udc12\ud835\udc04\ud835\udc0d\ud835\udc00\ud835\udc13\ud835\udc04 \ud835\udc0b\ud835\udc00\ud835\udc01\ud835\udc0e\ud835\udc14\ud835\udc11 \ud835\udc02\ud835\udc0e\ud835\udc0c\ud835\udc0c\ud835\udc08\ud835\udc13\ud835\udc13\ud835\udc04\ud835\udc04 \ud835\udc12\ud835\udc04\ud835\udc04\ud835\udc0a\ud835\udc12 \ud835\udc02\ud835\udc0b\ud835\udc00\ud835\udc11\ud835\udc08\ud835\udc13\ud835\udc18 \ud835\udc0e\ud835\udc0d \ud835\udc0f\ud835\udc00\ud835\udc18, \ud835\udc0f\ud835\udc04\ud835\udc0d\ud835\udc12\ud835\udc08\ud835\udc0e\ud835\udc0d \ud835\udc11\ud835\udc08\ud835\udc06\ud835\udc07\ud835\udc13\ud835\udc12 \ud835\udc0e\ud835\udc05 \ud835\udfd1\ud835\udfcf\ud835\udfd1 \ud835\udc04\ud835\udc02\ud835\udc03\ud835\udc04 \ud835\udc0e\ud835\udc05\ud835\udc05\ud835\udc08\ud835\udc02\ud835\udc04\ud835\udc11\ud835\udc12",
-   "url": "https://www.parliament.go.ke/node/26779",
-   "summary": "",
-   "kind": "item",
-   "source": "Senate Committee on Delegated Legislation (Kenya) \u2014 the committee that annuls or accedes to statutory instruments",
-   "source_id": "ke-senate-delegated-legislation",
-   "tier": 1,
-   "country": "KE",
-   "category": "REG",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.7,
-   "components": {
-    "tier": 40,
-    "category": 5,
-    "lead": 12.0,
-    "relevance": 0,
-    "freshness": 19.7,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "f63895253900",
-   "title": "Supplementary Order Paper For Thursday, 3rd December 2026 - Morning Sitting",
-   "url": "https://www.parliament.go.ke/sites/default/files/2026-12/SUPPLEMENTARY%20ORDER%20PAPER%20FOR%20THURSDAY%2C%203RD%20DECEMBER%202026%20-%20MORNING%20SITTING.pdf",
-   "summary": "!\"#$%&''(&#!)*%+$*,'(&!!!!!!!!!!!!!!!!-$.&#!/'00$1(!!!!!!!!!!!!!!!!!!21%($(3!/$&&$(3!4516!7789!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!4:;<:9!!=>)?@ABC!D-!E>5FG!!\"HB=\">>5\"H!)G=ABG2>5\"!I!4-B-\"H!/>//BD59!!!\"#$%&!'(%&)$&**#+,)-$!D=J>=/!D-!\"H>!JGF!!!!\"H?=/JGFK!J>C>2@>=!LMK!:L:8!G\"!N6ML!G626!!(./#.$(0$,1*'%#**$)=GF>=/!!!\"!!\"#$%$&'()'$*%+*,+-)'.+#\"!/*##0%$1)'$*%+,(*#+'.2+/.)$(+$\"!32&&)42&+%\"!52'$'$*%&+&\"!5)62(&",
-   "kind": "doc",
-   "source": "Senate Committee on Delegated Legislation (Kenya) \u2014 the committee that annuls or accedes to statutory instruments",
-   "source_id": "ke-senate-delegated-legislation",
-   "tier": 1,
-   "country": "KE",
-   "category": "REG",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "rooms",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "45bc851bc620",
-   "title": "Trilogy Hotels Appointed by CapitaLand Ascott Trust to Operate Pullman and Mercure Melbourne Albert Park",
-   "url": "https://www.hospitalitynet.org/news/4135831/trilogy-hotels-appointed-by-capitaland-ascott-trust-to-operate-pullman-and-mercure-melbourne-albert-park",
-   "summary": "Trilogy Hotels will manage the 378-room dual-branded Pullman and Mercure Melbourne Albert Park under franchise agreements with Accor, expanding its Australian portfolio to over 4,700 rooms.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "booking",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "b56fba4c082f",
-   "title": "How 3 California Hotels Raised Their Booking.com and Expedia Scores With Dextr AI Guest Messaging",
-   "url": "https://www.hospitalitynet.org/casestudy/4135826/how-3-california-hotels-raised-their-bookingcom-and-expedia-scores-with-dextr-ai-guest-messaging",
-   "summary": "Three California hotels using Dextr AI's Alfred SMS concierge saw OTA scores rise on both Booking.com and Expedia, with gains of up to 0.4 points within months of deployment.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "36b08742b4ce",
-   "title": "Toast\u2019s 2026 Restaurant Reservation Trends: Solo Dining up 25% and 6 p.m. and Saturdays Remain Primetime",
-   "url": "https://www.hospitalitynet.org/news/4135824/toasts-2026-restaurant-reservation-trends-solo-dining-up-25-and-6-pm-and-saturdays-remain-primetime",
-   "summary": "Toast Tables data from Q1-Q3 2026 shows reservations up 3% YoY, single-diner bookings up 25%, Saturdays dominating at 29% of all reservations, and 6 p.m. the most popular slot.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "charter"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f7a3142cff01",
-   "title": "Skippered Yachtcharter: Cosmos Yachting erm\u00f6glicht Zusatzgesch\u00e4ft f\u00fcr Reiseb\u00fcros",
-   "url": "https://www.fvw.de/touristik/vertrieb/skippered-yachtcharter-cosmos-yachting-ermoeglicht-zusatzgeschaeft-fuer-reisebueros-266562",
-   "summary": "Cosmos Yachting bietet eine White-Label-L\u00f6sung, mit der Reiseb\u00fcros Yachtcharter mit professionellem Skipper unter ihrer eigenen Marke anbieten k\u00f6nnen.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e06b7cfa5628",
-   "title": "Kilometerpreis steigt: Taxitarife auf Mallorca werden angepasst",
-   "url": "https://www.fvw.de/touristik/verkehr/kilometerpreis-steigt-taxitarife-auf-mallorca-werden-angepasst-266538",
-   "summary": "Die Regierung der Balearen hat die Taxitarife auf Mallorca angepasst. Mit diesem Vorsto\u00df soll ein wirtschaftliches Gleichgewicht im Dienstleistungssektor gew\u00e4hrleistet werden.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-02",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "flood"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "56ad4de914e1",
-   "title": "Ask the expert: Heather Pennock on extreme weather",
-   "url": "https://www.abta.com/news/ask-expert-heather-pennock-extreme-weather",
-   "summary": "Ask the expert: Heather Pennock on extreme weather Full Page image dhewitt@abta.co.uk Wed, 12/02/2026 - 09:00 With extreme weather events increasingly in the news, how can we reassure customers concerned about any potential impact on their holiday? From wildfires and flooding to extreme temperatures and glacier-related hazards, here\u2019s how travellers can stay informed, follow official advice and he",
-   "kind": "item",
-   "source": "ABTA (UK) news",
-   "source_id": "sm-abta",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-02",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax",
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "0956eb1d8160",
-   "title": "Tanzania seeks stakeholders\u2019 proposals on tax policy reforms before the 2027/28 budget",
-   "url": "https://dailynews.co.tz/tanzania-seeks-stakeholders-proposals-on-tax-policy-reforms-before-the-2027-28-budget",
-   "summary": "DODOMA: THE Tanzanian government has invited stakeholders from the public and private sectors, academic institutions, civil society organisations and other groups to submit proposals on tax policy reforms ahead of the preparation of the 2027/28 national budget. The Ministry of Finance said the Task Force on Tax Reforms will begin its work in February 2027, \u2026 The post Tanzania seeks stakeholders\u2019 p",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "rooms",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a602761c6ea6",
-   "title": "Trilogy Hotels Appointed by CapitaLand Ascott Trust to Operate Pullman and Mercure Melbourne Albert Park",
-   "url": "https://www.hospitalitynet.org/news/4135831/trilogy-hotels-appointed-by-capitaland-ascott-trust-to-operate-pullman-and-mercure-melbourne-albert-park",
-   "summary": "Trilogy Hotels will manage the 378-room dual-branded Pullman and Mercure Melbourne Albert Park under franchise agreements with Accor, expanding its Australian portfolio to over 4,700 rooms.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "booking",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "ad482709fa7a",
-   "title": "How 3 California Hotels Raised Their Booking.com and Expedia Scores With Dextr AI Guest Messaging",
-   "url": "https://www.hospitalitynet.org/casestudy/4135826/how-3-california-hotels-raised-their-bookingcom-and-expedia-scores-with-dextr-ai-guest-messaging",
-   "summary": "Three California hotels using Dextr AI's Alfred SMS concierge saw OTA scores rise on both Booking.com and Expedia, with gains of up to 0.4 points within months of deployment.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1e8dc77722b8",
-   "title": "Toast\u2019s 2026 Restaurant Reservation Trends: Solo Dining up 25% and 6 p.m. and Saturdays Remain Primetime",
-   "url": "https://www.hospitalitynet.org/news/4135824/toasts-2026-restaurant-reservation-trends-solo-dining-up-25-and-6-pm-and-saturdays-remain-primetime",
-   "summary": "Toast Tables data from Q1-Q3 2026 shows reservations up 3% YoY, single-diner bookings up 25%, Saturdays dominating at 29% of all reservations, and 6 p.m. the most popular slot.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "8aeca10fec73",
-   "title": "Senate Suspends Ksh2.45 Billion Govt Procurement Plan",
-   "url": "https://www.kenyans.co.ke/news/129986-senate-halts-national-procurement-caip-equipment-after-county-objections",
-   "summary": "A Senate Committee has stepped in after counties raised concerns over a national government decision that could shift control of a major procurement exercise.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "e8c1cb4f4e78",
-   "title": "KURA Announces Road Closures in Nairobi CBD for 3 Months",
-   "url": "https://www.kenyans.co.ke/news/129982-kura-announces-3-month-partial-closure-kenyatta-avenue-junctions-upgrades",
-   "summary": "The agency urged motorists to follow the alternative routes provided in its traffic management plan and adhere to instructions from traffic police officers.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-03T14:39+03:00",
-   "published": "2026-12-03",
-   "verdict": "weak"
   }
  ]
 }
