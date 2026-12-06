@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-06T21:06:36+03:00",
- "slot": "evening",
- "window_start": 1796472000,
- "observations_in_window": 558,
+ "generated": "2026-12-07T00:43:18+03:00",
+ "slot": "morning",
+ "window_start": 1796569200,
+ "observations_in_window": 126,
  "deduped_against": 8,
  "candidates": [
   {
-   "score": 65.2,
+   "score": 61.2,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "undated": -6,
     "page_change": -4
    },
@@ -40,124 +40,79 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 48.8,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 3.2,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2ef240e05723",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 1020000190998224273-418232649652110571",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T06:00+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 45.6,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3da3db79f4d4",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 79000490416216283-633441782776925302",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T15:04+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 105.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 52,
-    "freshness": 13.1,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "advisory",
-    "terror",
-    "kidnap",
-    "level 4",
-    "tourism"
-   ],
-   "shock_terms": [
-    "level 4",
-    "do not travel"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "abe97e92667d",
-   "title": "US Renews Level 4 Do Not Travel Advisory for Haiti After Six Years of Warnings",
-   "url": "https://www.travelandtourworld.com/news/article/us-renews-level-4-do-not-travel-advisory-for-haiti-after-six-years-of-warnings",
-   "summary": "US renews Level 4 Do Not Travel Advisory for Haiti after six years of warnings due to widespread gang violence, kidnapping, terrorism, civil unrest, deteriorating healthcare infrastructure and limited emergency assistance for American travellers. Haiti, a Caribbean nation known for its mountainous landscapes, cultural heritage, historic landmarks and tropical coastline, continues to face a securit",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:03+03:00",
-   "published": "2026-12-06",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.2,
+   "score": 81.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 19.7,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "4aa5822f2445",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":109,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-07T00:40+03:00",
+   "published": "2026-12-02",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ba74f4e475aa",
+   "title": "Environmental and Social Impact Assessments -...",
+   "url": "https://egpuganda.go.ug/index/432704976_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.2,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 15.6,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -184,13 +139,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 80.4,
+   "score": 76.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "undated": -6
    },
    "keywords": [],
@@ -217,13 +172,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.4,
+   "score": 76.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "undated": -6
    },
    "keywords": [],
@@ -250,13 +205,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.4,
+   "score": 76.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "undated": -6
    },
    "keywords": [],
@@ -283,13 +238,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.4,
+   "score": 76.4,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "undated": -6
    },
    "keywords": [],
@@ -316,262 +271,46 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 70.7,
    "components": {
     "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 24,
-    "freshness": 0.0,
-    "stale_trap": -10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "resort",
-    "rooms",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "fccafb5efa17",
-   "title": "Meguro\u2019s Iconic Gajoen Tokyo Opens as LXR Hotels & Resorts, Beginning a New Chapter for a Storied Tokyo Original",
-   "url": "https://stories.hilton.com/releases/meguros-iconic-gajoen-tokyo-opens-as-lxr-hotels-resorts",
-   "summary": "TOKYO, Japan \u2013 Hilton (Nasdaq: HLT) has announced Gajoen Tokyo, a storied Meguro landmark, officially opens as Gajoen Tokyo, LXR Hotels & Resorts, Hilton\u2019s first LXR Hotels & Resorts property in Tokyo, bringing together nearly a century of Japanese artistry and hospitality with LXR\u2019s deeply personalised, place-led approach to luxury. From newly renovated guest rooms to experiences [\u2026] The post Meg",
-   "kind": "item",
-   "source": "Hilton stories/newsroom",
-   "source_id": "dev-hilton",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T15:04+03:00",
-   "published": "2026-12-03",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 79.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 13.1,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "curfew"
-   ],
-   "shock_terms": [
-    "curfew"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1a5b6fd4e820",
-   "title": "State hit with Sh20.8m bill over police killings during Covid-19 curfew",
-   "url": "https://nation.africa/kenya/news/state-hit-with-sh20-8m-bill-over-police-killings-during-covid-19-curfew-11241088",
-   "summary": "Six years later, court finds that police used excessive force against unarmed civilians.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:02+03:00",
-   "published": "2026-12-06",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
+    "category": 5,
+    "lead": 12.0,
     "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "736f9dc9f841",
-   "title": "SitRep N\u00b0204/MVE-BDBV/04/12/2026",
-   "url": "https://insp.cd/sitrep-n204-mve-bdbv-04-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-06T00:46+03:00",
-   "published": "2026-12-05",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "f19448951cf2",
-   "title": "SitRep N\u00b0203/MVE-BDBV/03/12/2026",
-   "url": "https://insp.cd/sitrep-n203-mve-bdbv-03-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-05T15:05+03:00",
-   "published": "2026-12-05",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.7,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 13.1,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e271a7305560",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":109,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-06T15:02+03:00",
-   "published": "2026-12-02",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 74.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "evacuat",
-    "eta"
-   ],
-   "shock_terms": [
-    "evacuat"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7c08b2c57af3",
-   "title": "NPS Reveals Details of Lamu Helicopter Crash Carrying GSU Officers",
-   "url": "https://www.kenyans.co.ke/news/130031-police-confirm-lamu-helicopter-crash-forward-case-accident-investigators",
-   "summary": "NPS confirmed that a specialised operations team was dispatched from Malindi to secure the crash site and facilitate the evacuation of the officers.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T15:05+03:00",
-   "published": "2026-12-05",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 0.0,
+    "freshness": 19.7,
     "undated": -6
    },
-   "keywords": [
-    "vat",
-    "investment"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "d198225531a9",
-   "title": "Private Sector Urged to Drive Health Reforms and Investment",
-   "url": "https://www.health.go.ke/private-sector-urged-drive-health-reforms-and-investment",
+   "id": "91d1f4185170",
+   "title": "\ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc0a\ud835\udc04\ud835\udc0d\ud835\udc18\ud835\udc00 \ud835\udc12\ud835\udc07\ud835\udc0e\ud835\udc16\ud835\udc12 \ud835\udc11\ud835\udc04\ud835\udc12\ud835\udc08\ud835\udc0b\ud835\udc08\ud835\udc04\ud835\udc0d\ud835\udc02\ud835\udc04 \ud835\udc08\ud835\udc0d \ud835\udc0d\ud835\udc04\ud835\udc13\ud835\udc01\ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc02\ud835\udc0b\ud835\udc00\ud835\udc12\ud835\udc07 \ud835\udc00\ud835\udc06\ud835\udc00\ud835\udc08\ud835\udc0d\ud835\udc12\ud835\udc13 \ud835\udc13\ud835\udc00\ud835\udc0d\ud835\udc19\ud835\udc00\ud835\udc0d\ud835\udc08\ud835\udc00",
+   "url": "https://www.parliament.go.ke/node/26793",
    "summary": "",
    "kind": "item",
-   "source": "Kenya Ministry of Health",
-   "source_id": "ke-moh",
+   "source": "Senate Committee on Delegated Legislation (Kenya) \u2014 the committee that annuls or accedes to statutory instruments",
+   "source_id": "ke-senate-delegated-legislation",
    "tier": 1,
    "country": "KE",
-   "category": "health",
+   "category": "REG",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-05T21:02+03:00",
+   "first_seen": "2026-12-07T00:40+03:00",
    "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 70.0,
+   "score": 66.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -601,16 +340,16 @@
    ],
    "first_seen": "2026-12-06T20:54+03:00",
    "published": "2026-12-06",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.0,
+   "score": 66.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -640,16 +379,16 @@
    ],
    "first_seen": "2026-12-06T20:54+03:00",
    "published": "2026-12-06",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.0,
+   "score": 66.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -679,127 +418,51 @@
    ],
    "first_seen": "2026-12-06T20:54+03:00",
    "published": "2026-12-06",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "capacity",
-    "airport",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "d3f2cbfe6243",
-   "title": "Fly748 increases flight frequencies to Mombasa ahead of the festive season",
-   "url": "https://katakenya.org/fly748-increases-flight-frequencies-to-mombasa-ahead-of-the-festive-season",
-   "summary": "Fly748 has announced an expanded flight schedule on its Nairobi\u2013Mombasa route for December 2026, increasing capacity to meet the growing demand for travel to the Coast during the festive season. The expanded schedule will offer passengers three daily departures from Jomo Kenyatta International Airport (JKIA) Terminal 2, providing greater flexibility and convenience for families, holidaymakers [\u2026]",
-   "kind": "item",
-   "source": "Kenya Association of Travel Agents news",
-   "source_id": "tp-kata",
-   "tier": 2,
-   "country": "KE",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T15:05+03:00",
-   "published": "2026-12-05",
    "verdict": "weak"
   },
   {
-   "score": 68.4,
+   "score": 65.8,
    "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 0.0,
-    "undated": -6
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
    },
    "keywords": [
-    "vat"
+    "ebola"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "ad50da395f49",
-   "title": "Young Medical Professionals Challenged to Drive Healthcare Innovation and Transformation",
-   "url": "https://www.health.go.ke/young-medical-professionals-challenged-drive-healthcare-innovation-and-transformation",
-   "summary": "",
+   "id": "e0910e489e06",
+   "title": "DR Congo Has Traced Only 27% of 750,000 Suspected Ebola Contacts",
+   "url": "https://www.ktpress.rw/2026/12/dr-congo-has-traced-only-27-of-750000-suspected-ebola-contacts",
+   "summary": "KINSHASA \u2013 Health authorities in the Democratic Republic of Congo (DRC) have identified only 200,000 people who may have been exposed to Ebola, according to the Africa Centres for Disease\u2026 The post DR Congo Has Traced Only 27% of 750,000 Suspected Ebola Contacts appeared first on KT PRESS .",
    "kind": "item",
-   "source": "Kenya Ministry of Health",
-   "source_id": "ke-moh",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T21:02+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 68.4,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "75b31f6385a3",
-   "title": "Hainan Airlines Japan Capacity Increases From Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261204-hunw26jp",
-   "summary": "Published at 2130PCT 04DEC26 / 0430GMT 05DEC26 Hainan Airlines later this month plans to expand capacity between Beijing and Japan. Planned changes include the following. Beijing Capital \u2013 Osaka Kansai eff 19DEC26 A330-300 replaces A321neo, 5 weekly Beijing Capital \u2013 Tokyo Narita eff 19DEC26 A330-300 replaces 737-800, 3 weekly (except 14JAN27 \u2013 23JAN27) The airline also operates Haikou \u2013 Tokyo Nar",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "KT Press (Rwanda)",
+   "source_id": "np-ktpress-rw",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "country": "RW",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-05T15:05+03:00",
-   "published": "2026-12-05",
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
    "verdict": "weak"
   },
   {
-   "score": 68.0,
+   "score": 64.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -829,227 +492,48 @@
    "verdict": "weak"
   },
   {
-   "score": 66.4,
+   "score": 61.8,
    "components": {
     "tier": 20,
     "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "524456b8f08e",
-   "title": "Nairobi Water Explains Reports of Contaminated Piped Water Supply",
-   "url": "https://www.kenyans.co.ke/news/130033-nairobi-water-denies-hepatitis-outbreak-linked-piped-water-supply",
-   "summary": "Some Nairobi residents have been circulating warnings against drinking tap water following claims that the city's water supply is linked to a Hepatitis A outbreak.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T15:05+03:00",
-   "published": "2026-12-05",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "grounded"
-   ],
-   "shock_terms": [
-    "grounded"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "1b2ea904249d",
-   "title": "Stella Mambo on how discipline and work ethic can open doors",
-   "url": "https://nation.africa/kenya/life-and-style/saturday-magazine/stella-mambo-on-how-discipline-and-work-ethic-can-open-doors-11239802",
-   "summary": "Her leadership approach is grounded in humility and a willingness to learn.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T15:05+03:00",
-   "published": "2026-12-05",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 13.1,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "tariff",
-    "electricity"
+    "eta"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "3e7b1b757dd4",
-   "title": "Inside New Proposal That Could Lower Electricity Bills for Kenyan Businesses",
-   "url": "https://www.kenyans.co.ke/news/130050-kncci-urges-government-cut-electricity-costs-ksh12-unit",
-   "summary": "President Ruto has pledged cheaper electricity for households and manufacturers, alongside preferential tariffs for businesses operating in special economic zones.",
+   "id": "6c44fd9cc51e",
+   "title": "Food prices sour as supplies dwindle",
+   "url": "https://dailynews.co.tz/food-prices-sour-as-supplies-dwindle",
+   "summary": "DAR ES SALAAM: FOOD prices have increased across major markets in Dar es Salaam, forcing consumers, particularly low-income households, to spend more on basic food items, with a kilogramme of beans reaching 5,000/- in some markets. Beans, tomatoes, onions and vegetables have also become more expensive. Traders attribute the rising prices to changing weather patterns, \u2026 The post Food prices sour as",
    "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
    "tier": 2,
-   "country": "KE",
+   "country": "TZ",
    "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-06T15:02+03:00",
+   "first_seen": "2026-12-07T00:41+03:00",
    "published": "2026-12-06",
    "verdict": "weak"
   },
   {
-   "score": 65.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 13.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tariff",
-    "electricity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "26a14edb2935",
-   "title": "Electricity price set to jump from Sh87 to sh99.60 in 2027",
-   "url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027",
-   "summary": "UEDCL seeks 14% electricity tariff increase in 2027 Kampala, Uganda | URN | Consumer power tariffs may be increased if the Electricity Regulatory Authority approves a 14 per cent increase by Uganda Electricity Distribution Company Limited\u2019s (UEDCL). UEDCL on Friday said it needed the tariffs hiked because it needs to invest in an \u2026 The post Electricity price set to jump from Sh87 to sh99.60 in 202",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:02+03:00",
-   "published": "2026-12-06",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.8,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 3.2,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "97b46a0924f7",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":109,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-06T06:01+03:00",
-   "published": "2026-12-02",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 64.1,
-   "components": {
-    "tier": 40,
-    "category": 5,
-    "lead": 12.0,
-    "relevance": 0,
-    "freshness": 13.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e1f9ef18b88b",
-   "title": "\ud835\udc13\ud835\udc04\ud835\udc00\ud835\udc0c \ud835\udc0a\ud835\udc04\ud835\udc0d\ud835\udc18\ud835\udc00 \ud835\udc12\ud835\udc07\ud835\udc0e\ud835\udc16\ud835\udc12 \ud835\udc11\ud835\udc04\ud835\udc12\ud835\udc08\ud835\udc0b\ud835\udc08\ud835\udc04\ud835\udc0d\ud835\udc02\ud835\udc04 \ud835\udc08\ud835\udc0d \ud835\udc0d\ud835\udc04\ud835\udc13\ud835\udc01\ud835\udc00\ud835\udc0b\ud835\udc0b \ud835\udc02\ud835\udc0b\ud835\udc00\ud835\udc12\ud835\udc07 \ud835\udc00\ud835\udc06\ud835\udc00\ud835\udc08\ud835\udc0d\ud835\udc12\ud835\udc13 \ud835\udc13\ud835\udc00\ud835\udc0d\ud835\udc19\ud835\udc00\ud835\udc0d\ud835\udc08\ud835\udc00",
-   "url": "https://www.parliament.go.ke/index.php/node/26793",
-   "summary": "",
-   "kind": "item",
-   "source": "Senate Committee on Delegated Legislation (Kenya) \u2014 the committee that annuls or accedes to statutory instruments",
-   "source_id": "ke-senate-delegated-legislation",
-   "tier": 1,
-   "country": "KE",
-   "category": "REG",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:02+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 64.0,
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -1078,13 +562,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.0,
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -1113,13 +597,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.0,
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "undated": -6,
     "page_change": -4
    },
@@ -1149,13 +633,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.0,
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -1184,230 +668,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.0,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 3.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "faf0249575c6",
-   "title": "\ud835\udc00\ud835\udc11\ud835\udc14\ud835\udc12\ud835\udc07\ud835\udc00 \ud835\udc02\ud835\udc0e\ud835\udc0c\ud835\udc04\ud835\udc12 \ud835\udc00\ud835\udc0b\ud835\udc08\ud835\udc15\ud835\udc04 \ud835\udc00\ud835\udc12 \ud835\udc0f\ud835\udc00\ud835\udc11\ud835\udc0b\ud835\udc08\ud835\udc00\ud835\udc0c\ud835\udc04\ud835\udc0d\ud835\udc13\ud835\udc00\ud835\udc11\ud835\udc18 \ud835\udc03\ud835\udc04\ud835\udc0b\ud835\udc04\ud835\udc06\ud835\udc00\ud835\udc13\ud835\udc08\ud835\udc0e\ud835\udc0d\ud835\udc12 \ud835\udc13\ud835\udc00\ud835\udc0a\ud835\udc04 \ud835\udc13\ud835\udc0e \ud835\udc13\ud835\udc07\ud835\udc04 \ud835\udc12\ud835\udc13\ud835\udc11\ud835\udc04\ud835\udc04\ud835\udc13\ud835\udc12 \ud835\udc05\ud835\udc0e\ud835\udc11 \ud835\udfcf\ud835\udfd4\ud835\udc13\ud835\udc07 \ud835\udc04\ud835\udc00\ud835\udc02 \ud835\udc08\ud835\udc0d\ud835\udc13\ud835\udc04\ud835\udc11-\ud835\udc0f\ud835\udc00\ud835\udc11\ud835\udc0b\ud835\udc08\ud835\udc00\ud835\udc0c\ud835\udc04\ud835\udc0d\ud835\udc13\ud835\udc00\ud835\udc11\ud835\udc18 \ud835\udc06\ud835\udc00\ud835\udc0c\ud835\udc04\ud835\udc12",
-   "url": "https://www.parliament.go.ke/node/26792",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Kenya \u2014 bills & papers",
-   "source_id": "ke-parliament",
-   "tier": 1,
-   "country": "KE",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T06:00+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 64.0,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 3.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "8e6d7f680f58",
-   "title": "KINGI AONGOZA TIMU KENYA KATIKA GWARIDE LA UFUNGUZI WA MICHEZO YA EALA, ATOA WITO WA KUHARAKISHWA KWA UTEKELEZAJI WA AJENDA YA JUMUIYA YA AFRIKA MASHARIKI",
-   "url": "https://www.parliament.go.ke/kingi-aongoza-timu-kenya-katika-gwaride-la-ufunguzi-wa-michezo-ya-eala-atoa-wito-wa-kuharakishwa",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Kenya \u2014 bills & papers",
-   "source_id": "ke-parliament",
-   "tier": 1,
-   "country": "KE",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T06:00+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 63.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 13.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "resort"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6eda895ecdb9",
-   "title": "Alila Kothaifaru Maldives, A Hyatt Resort, Invites Families to Stay Longer and Discover More Together",
-   "url": "https://www.hospitalitynet.org/news/4135869/alila-kothaifaru-maldives-a-hyatt-resort-invites-families-to-stay-longer-and-discover-more-together",
-   "summary": "Alila Kothaifaru Maldives promotes the Boduge Residence with exclusive perks for stays of 7+ nights, targeting multigenerational families with private pool parties, dolphin cruises, and spa savings.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:02+03:00",
-   "published": "2026-12-06",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 13.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "hotel",
-    "tourism",
-    "beach",
-    "operator",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "ada47d801223",
-   "title": "Miami and Several US Ports Bye Bye Cruises Boosting Tourism to Mexico and More Nations",
-   "url": "https://www.travelandtourworld.com/news/article/miami-and-several-us-ports-bye-bye-cruises-boosting-tourism-to-mexico-and-more-nations",
-   "summary": "Miami and several US ports are bidding farewell to cruise ships carrying holidaymakers towards Mexico and other international destinations, creating fresh opportunities for tourism growth. As cruise passengers embark on voyages to tropical beaches, historic cities and vibrant coastal communities, international destinations stand to benefit from increased visitor spending. Hotels, restaurants, loca",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:03+03:00",
-   "published": "2026-12-06",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 13.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "resort"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7538b6d504b0",
-   "title": "Alila Kothaifaru Maldives, A Hyatt Resort, Invites Families to Stay Longer and Discover More Together",
-   "url": "https://www.hospitalitynet.org/news/4135869/alila-kothaifaru-maldives-a-hyatt-resort-invites-families-to-stay-longer-and-discover-more-together",
-   "summary": "Alila Kothaifaru Maldives promotes the Boduge Residence with exclusive perks for stays of 7+ nights, targeting multigenerational families with private pool parties, dolphin cruises, and spa savings.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T15:02+03:00",
-   "published": "2026-12-06",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "hotel",
-    "tourist"
-   ],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "07e8f7b9f377",
-   "title": "Cost of goonism: Homa Bay hotel closes down after August attack",
-   "url": "https://nation.africa/kenya/counties/homa-bay/cost-of-goonism-homa-bay-hotel-closes-down-after-august-attack-11240434",
-   "summary": "Armed goons stormed Tourist Hotel ahead of Linda Mwananchi rally, causing losses and trauma.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-05T21:02+03:00",
-   "published": "2026-12-05",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.0,
+   "score": 58.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.6,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -1428,6 +695,697 @@
    "tier": 3,
    "country": "GLOBAL",
    "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.0,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "resort",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "20c222ff65cd",
+   "title": "Crete Welcomes Rosewood Blue Palace in 2027 With Exclusive Luxury Experiences",
+   "url": "https://www.travelandtourworld.com/news/article/crete-welcomes-rosewood-blue-palace-in-2027-with-exclusive-luxury-experiences",
+   "summary": "Image source: Rosewood Hotels Rosewood Hotels & Resorts launches into Greece with Rosewood Blue Palace Crete, due to open in summer 2027. Situated on the north-eastern coast of Crete, nestled between the villages of Plaka and Elounda, the new luxury resort will feature 154 rooms and suites, an array of dining experiences, private residences, and an extensive Wellness centre facing out over Mirabel",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 57.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5e9427566eee",
+   "title": "Youth told to embrace investment, technology over job hunting",
+   "url": "https://dailynews.co.tz/youth-told-to-embrace-investment-technology-over-job-hunting",
+   "summary": "YOUNG Tanzanians have been urged to abandon the mindset of relying solely on formal employment after graduating from universities and instead embrace entrepreneurship, investment and asset ownership as pathways to financial independence. Mkuyu Africa Director, Juneid Othman said graduates should use even the little income they earn while waiting for employment to start investing and \u2026 The post You",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 57.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f7a9b755496b",
+   "title": "Government targets bankable investment projects",
+   "url": "https://dailynews.co.tz/government-targets-bankable-investment-projects",
+   "summary": "COAST REGION: THE government has directed regional authorities and local councils to translate identified investment opportunities into viable projects, to attract capital, create jobs and accelerate economic growth. Minister for Lands, Housing and Human Settlements Development David Silinde said local authorities must move beyond simply identifying and advertising investment areas and ensure that",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 57.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "42feef8d36fd",
+   "title": "EdTech: How Rwanda Is Moving Beyond Digital Devices to Integrate Technology Into Classrooms",
+   "url": "https://www.ktpress.rw/2026/12/edtech-how-rwanda-is-moving-beyond-digital-devices-to-integrate-technology-into-classrooms",
+   "summary": "KIGALI \u2013 Rwanda is shifting its education technology strategy from investing in computers, internet connectivity and digital learning platforms to ensuring that teachers and students use these tools effectively in\u2026 The post EdTech: How Rwanda Is Moving Beyond Digital Devices to Integrate Technology Into Classrooms appeared first on KT PRESS .",
+   "kind": "item",
+   "source": "KT Press (Rwanda)",
+   "source_id": "np-ktpress-rw",
+   "tier": 2,
+   "country": "RW",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 57.6,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 24,
+    "freshness": 15.6,
+    "undated": -6
+   },
+   "keywords": [
+    "fee",
+    "eta",
+    "fuel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "5544d98fcee8",
+   "title": "Poor dietary habits Poor feeding fuelling NCDs in Uganda, experts warn",
+   "url": "https://www.newvision.co.ug/category/health/poor-feeding-fuelling-ncds-in-uganda-experts",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "02a166fc2c2d",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sun Dec 06 2026 \u0417\u0430\u0440\u0443\u0431\u0435\u0436\u043d\u043e\u0435 \u044d\u043f\u0438\u0434\u043e\u0431\u043e\u0437\u0440\u0435\u043d\u0438\u0435 - \u0431\u043e\u043b\u0435\u0437\u043d\u044c, \u0432\u044b\u0437\u0432\u0430\u043d\u043d\u0430\u044f \u0432\u0438\u0440\u0443\u0441\u043e\u043c \u042d\u0431\u043e\u043b\u0430 - \u0414\u0435\u043c\u043e\u043a\u0440\u0430\u0442\u0438\u0447\u0435\u0441",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "a688c6c430e5",
+   "title": "British Chamber of Commerce sets 2027 Uganda agenda on trade and investment",
+   "url": "https://www.independent.co.ug/british-chamber-of-commerce-sets-2027-uganda-agenda-on-trade-and-investment",
+   "summary": "Kampala, Uganda | URN | The British Chamber of Commerce Uganda (BCCU) has set targets on trade, investment and increased business advocacy with deeper commercial connections for 2027. The chamber, which was launched in 2024, says its next phase will focus on connecting businesses to commercial opportunities, strengthening its voice in policy discussions and facilitating \u2026 The post British Chamber ",
+   "kind": "item",
+   "source": "The Independent (Uganda)",
+   "source_id": "ug-independent",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "opening"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b96fc6df34bf",
+   "title": "Grade 11 Textbook Distribution Face Uncertainty Ahead of School Re-Opening",
+   "url": "https://www.kenyans.co.ke/news/130052-publishers-warn-grade-11-textbook-shortage-over-ksh72-billion-state-debt",
+   "summary": "With schools scheduled to reopen in January 2027, Grade 11 learners and teachers risk starting the term without essential learning materials.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.0,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "resort",
+    "tourism",
+    "beach",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a9c2348cae35",
+   "title": "Vietnam\u2019s Da Nang Sparks a British Travel Boom With 83% Surge in Flight Searches",
+   "url": "https://www.travelandtourworld.com/news/article/vietnams-da-nang-sparks-a-british-travel-boom-with-83-surge-in-flight-searches",
+   "summary": "Vietnam's Da Nang is sparking a British travel boom as flight searches surge by 83%, making the spectacular coastal destination one of the most talked-about choices for 2027 holidays. British travellers are increasingly attracted by its beautiful beaches, luxury resorts, affordable restaurants and distinctive cultural experiences. KAYAK's travel research identifies Da Nang as the fastest-rising in",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "4ef16826f688",
+   "title": "News By Agencies | Dec 06, 2026 10. US military executes Fort Hood attacker by firing squad",
+   "url": "https://nilepost.co.ug/news/393010/us-military-executes-fort-hood-attacker-by-firing-squad",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "a20c7cb19f39",
+   "title": "Four Tanzanian clubs, one point out of twelve, and a very quiet whatsApp",
+   "url": "https://dailynews.co.tz/four-tanzanian-clubs-one-point-out-of-twelve-and-a-very-quiet-whatsapp",
+   "summary": "DAR ES SALAAAM: BY half-time, Simba supporters had begun drafting messages of condolence to Orlando Pirates. By full-time, they were deleting them one by one, which is delicate work when your cousins already have screenshots. Elsewhere, Yanga held out until the 90th minute in Zanzibar, Azam lost at home and Singida Black Stars went to \u2026 The post Four Tanzanian clubs, one point out of twelve, and a",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "ebc5872eda91",
+   "title": "Media must inform citizens, scrutinise power and educate",
+   "url": "https://dailynews.co.tz/media-must-inform-citizens-scrutinise-power-and-educate",
+   "summary": "DAR ES SALAAM: YES, journalism is not a public-relations department for those in authority, nor a fault-finding exercise in which criticism is mistaken for courage. Its purpose is to tell the truth, recognise achievements, question shortcomings and hold institutions accountable while helping society find solutions. This balance captures the spirit of \u201cKalamu kwa Maendeleo\u201d (The \u2026 The post Media mu",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8e69ba00f5fe",
+   "title": "PM calls for stronger EAC ties",
+   "url": "https://dailynews.co.tz/pm-calls-for-stronger-eac-ties",
+   "summary": "ARUSHA: PRIME Minister Dr Mwigulu Nchemba has called on East African Community (EAC) member states to prioritise collective interests over individual national agendas to accelerate regional economic integration and maximise shared development opportunities. He said cooperation should focus on removing trade barriers, strengthening domestic production, adding value to products and developing infras",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:41+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "levy",
+    "fuel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "3d2dbdace363",
+   "title": "Economy State seeks Sh140bn against fuel levy to revive roads 4 hours ago - 3 min read",
+   "url": "https://www.businessdailyafrica.com/bd/economy/state-seeks-sh140bn-against-fuel-levy-to-revive-roads-11241662",
+   "summary": "",
+   "kind": "item",
+   "source": "Business Daily Africa",
+   "source_id": "np-businessdaily",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T00:40+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "843d241bad91",
+   "title": "Otukei, Komugisha bask in glory at Equity Bank-NARO Open",
+   "url": "https://www.independent.co.ug/otukei-komugisha-bask-in-glory-at-equity-bank-naro-open",
+   "summary": "Kampala, Uganda | PHILLIP CORRY | Anthony Otukei andJudith Komugisha have claimed the top titles at the fifth edition of the Equity Naro Golf Open. National junior golfer Otukei, claimed his first major tournament with a score of 9 under 201 over 54 holes with rounds of 68, 68 and 65 on the par 71, \u2026 The post Otukei, Komugisha bask in glory at Equity Bank-NARO Open appeared first on The Independen",
+   "kind": "item",
+   "source": "The Independent (Uganda)",
+   "source_id": "ug-independent",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "8d3e7f81564c",
+   "title": "Two arrested for being in possession of 39 AK-47 cartridges",
+   "url": "https://www.independent.co.ug/two-arrested-for-being-in-possession-of-39-ak-47-cartridges",
+   "summary": "Hoima, Uganda | URN | The Police at Hoima City Central police station have arrested two persons whom they accuse of unlawful possession of 39 AK-47 cartridges, police uniforms and army shoes among other military items. The suspects were arrested following an intelligence-led security operation conducted by police and the Uganda People\u2019s Defence Forces (UPDF). \u2026 The post Two arrested for being in p",
+   "kind": "item",
+   "source": "The Independent (Uganda)",
+   "source_id": "ug-independent",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "13a781e88307",
+   "title": "Bwambale and Komugisha win debut UCAA Seniors Open titles",
+   "url": "https://www.independent.co.ug/bwambale-and-komugisha-win-debut-ucaa-seniors-open-titles",
+   "summary": "Kampala, Uganda | PHILLIP CORRY | Amon Bwambale and Judith Komugisha have won their first titles at the UCAA Seniors Open that ended Saturday at the Uganda Golf Club. Bwambale, returned with an even score of 216 over 54 holes with scores of 73, 70 and 73, winning his first major tournament \u2026 The post Bwambale and Komugisha win debut UCAA Seniors Open titles appeared first on The Independent Uganda",
+   "kind": "item",
+   "source": "The Independent (Uganda)",
+   "source_id": "ug-independent",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "c6dd101e27e1",
+   "title": "Ruto Confirms Date for Ksh50,000 Payout to 200,000 Youths",
+   "url": "https://www.kenyans.co.ke/news/130053-ruto-sets-monday-announcement-nyota-phase-two-targets-200000-youth",
+   "summary": "The payout is part of the government's efforts to empower young people by supporting entrepreneurship and helping them become economically self-reliant amid rising unemployment.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "2beceb372729",
+   "title": "State Announces Major Expansion of Baringo's Largest Farming Project",
+   "url": "https://www.kenyans.co.ke/news/130054-govt-expand-perkerra-irrigation-scheme-2000-5000-hectares",
+   "summary": "The expansion of the project comes as Kenya faces serious, ongoing food insecurity, with roughly 2.7 million people in arid and semi-arid lands (ASALs) hit the hardest.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-06T20:54+03:00",
+   "published": "2026-12-06",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "451a4bb6a248",
+   "title": "KEBS Introduces New Food Standards Affecting Consumers, Manufacturers",
+   "url": "https://www.kenyans.co.ke/news/130051-kebs-introduces-new-standards-food-medical-and-consumer-products",
+   "summary": "The standards cover areas including food labelling, food safety, medical equipment, cosmetics, plastic products, and water storage tanks.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
