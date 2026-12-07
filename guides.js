@@ -1,5 +1,23 @@
 window.GUIDES = [
  {
+  "slug": "east-africa-cheaper-seat-bill-points-at-the-room",
+  "title": "East Africa wants a cheaper seat. Hotels are being handed the bill.",
+  "description": "A second airline took the Entebbe to Kigali fare down by a third in a fortnight, with no tax touched. East Africa's lobby still wants aviation levies scrapped, and shifted onto hotel beds.",
+  "category": "Big Read",
+  "updated": "2026-12-07",
+  "readMins": 8,
+  "image": "img/editions/east-africa-cheaper-seat-bill-points-at-the-room.jpg"
+ },
+ {
+  "slug": "mara-visitors-halved-gate-revenue-held",
+  "title": "The Mara lost half its visitors in two years. Narok's revenue did not go with them.",
+  "description": "Kenya's flagship reserve took 420,100 visitors in 2023 and 213,300 in 2025, while gate fees that account for 86 per cent of Narok County's own-source revenue held up. The county's low-volume, high-value conversion is working at the barrier. Every other business in the Mara is still priced per head.",
+  "category": "Big Read",
+  "updated": "2026-12-05",
+  "readMins": 9,
+  "image": "img/editions/mara-visitors-halved-gate-revenue-held.jpg"
+ },
+ {
   "slug": "tripadvisor-breakup-east-africa-review-page-grade",
   "title": "Tripadvisor is being taken apart. East Africa's independents built their credibility on it.",
   "description": "On 30 November the board adopted a poison pill while running a portfolio review. The segment that carries the review pages has been written down by $369.5m and cut; the one charging a mid-20s commission is getting the money. For a Kenyan independent whose official star grade expired a decade ago, that is not finance news.",

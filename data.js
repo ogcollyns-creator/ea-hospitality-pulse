@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "foresight-2026-12-06",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, 6 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight",
+  "summary": "KENYA'S GRID RUNS SHORT AFTER 6PM",
+  "bodyHtml": "<p><strong>Kenya Power is seeking 360MW for the 6pm–10pm peak because its grid runs short in the evening, and Uganda&#x27;s distributor wants 14% more for 2027: East Africa&#x27;s hotel power bill is now an evening problem that rooftop solar does not fix</strong><br><em>🏨 EA Hospitality Pulse · Sunday Foresight · Sun 6 Dec 2026</em></p>\n<p>Kenya Power wants 360MW of supply for 6pm–10pm by 2027 because &quot;the grid has surplus power during the day but is short in the evening&quot; <strong>(Kenya Power EOI, via Kenyans.co.ke, 1 Dec)</strong>. Uganda&#x27;s UEDCL asked the regulator for 14% more in 2027 <strong>(The Independent, 6 Dec)</strong>.</p>\n<p><strong>What everyone is missing:</strong> this was reported as a manufacturing story. For a hotel, the scarce hour is the busy one: guests back in rooms, kitchen on dinner. Daytime solar does not cover it; storage does. And the money to pay for storage got dearer this week. <strong>(Our inference from the documents.)</strong><br>━━━━━━━━━<br>THE WEEK&#x27;S SIGNALS</p>\n<p><span class=\"item-head\">1️⃣ KENYA&#x27;S GRID RUNS SHORT AFTER 6PM</span><br>360MW by 2027, 500MW by 2028; storage preferred; bids close 17 Dec <strong>(Kenya Power, 1 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: meter your 6–10pm load this month; price a battery against generator diesel.</span><br><span class=\"tagline\">🏷 City, Beach | 🇰🇪 | Confirmed (tender) / Inference (hotel load) | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ KENYA OPENS A DOOR TO BUYING POWER DIRECT</span><br>EPRA&#x27;s draft wheeling charge: KSh1.55/kWh plus a 5% rural levy and KSh0.08 <strong>(Kenyans.co.ke, 28 Nov)</strong>; forums 7–11 Dec; eligibility not stated. KNCCI puts effective commercial power at KSh18–26/kWh against base tariffs of KSh12.06–14.70 <strong>(Kenyans.co.ke, 6 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: hotel groups, attend a forum and ask the threshold.</span><br><span class=\"tagline\">🏷 City, Beach | 🇰🇪 | Reported | impact:watch</span></p>\n<p><span class=\"item-head\">3️⃣ UGANDA&#x27;S DISTRIBUTOR ASKS FOR 14% MORE</span><br>UGX 87 to 99.60/kWh; outage target cut from 140 to 100 hours a customer a year <strong>(The Independent, 6 Dec)</strong>. TANESCO cut parts of Dar 07:00–14:00 on 5–6 Dec <strong>(Daily News, 4 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: budget 2027 power at +14% until ERA rules.</span><br><span class=\"tagline\">🏷 City, Bush | 🇺🇬 🇹🇿 | Confirmed | impact:margin</span></p>\n<p><span class=\"item-head\">4️⃣ THE MONEY TO FIX IT GOT DEARER</span><br>Kenya&#x27;s November inflation 7.6%, above the ceiling <strong>(Business Daily, 30 Nov)</strong>; Uganda&#x27;s 7.2% <strong>(Daily Monitor, 30 Nov)</strong>. BNR raised to 9.5% <strong>(New Times, 26 Nov)</strong>. CBK decides on 9 Dec.<br><span class=\"sowhat\">🎯 So what: get the battery quote and the loan quote in the same week.</span><br><span class=\"tagline\">🏷 All segments | 🇰🇪 🇺🇬 🇷🇼 | Confirmed | impact:margin</span></p>\n<p><span class=\"item-head\">5️⃣ TANZANIA&#x27;S RECEIPTS GROWTH FLATTENS</span><br>US$4,570.5m in the year to October, +3.2%; the previous reading was US$4,565.8m <strong>(BoT review, via TanzaniaInvest, 4 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: don&#x27;t fund 2027 costs from rate rises.</span><br><span class=\"tagline\">🏷 Bush, Beach | 🇹🇿 | Confirmed | impact:watch</span><br>━━━━━━━━━<br>✅ Ledger: Kenya&#x27;s Ebola count held at 9 in November (P249); BNR hiked, not cut (P164); Tanzania receipts rose (P269).<br>🔎 Blind spots: France&#x27;s Kenya advice, OCGS Sept–Oct arrivals, CBK 4 Dec bulletin.</p>\n<p><span class=\"meta-line\">📡 30/90-DAY DEMAND CALENDAR</span><br>🇰🇪 7–11 Dec — EPRA wheeling forums<br>🇰🇪 9 Dec — CBK rate decision<br>🇺🇸 ~10 Dec — CDC Ebola entry order ends unless renewed<br>🇰🇪 12 Dec — JKIA/Wilson restricted 10:30–12:30<br>🇹🇿 12 Dec — WTA Grand Final, Serengeti<br>🇰🇪 14–18 Dec — UN IGF, KICC<br>🇰🇪 17 Dec — Kenya Power peak bids close<br>🇰🇪 23 Dec — earliest Ebola-free date<br>🇰🇪 5 Jan — Bayern v Ajax, Nairobi<br>🇺🇬 17–19 Feb — AFCA, Munyonyo</p>\n<p>What does your property draw between 6pm and 10pm?</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/foresight-2026-12-06.html\" rel=\"noopener\">eahospitalitypulse.com/editions/foresight-2026-12-06.html</a><br>💼 This week&#x27;s Big Read on LinkedIn: <a href=\"https://www.linkedin.com/company/ea-hospitality-pulse/\" rel=\"noopener\">linkedin.com/company/ea-hospitality-pulse/</a><br>— EA Hospitality Pulse | Daily intelligence for city, bush &amp; beach properties</p>"
+ },
+ {
   "id": "pulse-2026-11-30-evening",
   "date": "2026-11-30",
   "dateDisplay": "Monday, 30 November 2026",
@@ -1495,6 +1504,107 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "KENYA'S GRID RUNS SHORT AFTER 6PM",
+  "body": "360MW by 2027, 500MW by 2028; storage preferred; bids close 17 Dec *(Kenya Power, 1 Dec)*.",
+  "sowhat": "🎯 So what: meter your 6–10pm load this month; price a battery against generator diesel.",
+  "segments": [
+   "city",
+   "beach"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Confirmed (tender) / Inference (hotel load)",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-06",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, 6 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "KENYA OPENS A DOOR TO BUYING POWER DIRECT",
+  "body": "EPRA's draft wheeling charge: KSh1.55/kWh plus a 5% rural levy and KSh0.08 *(Kenyans.co.ke, 28 Nov)*; forums 7–11 Dec; eligibility not stated. KNCCI puts effective commercial power at KSh18–26/kWh against base tariffs of KSh12.06–14.70 *(Kenyans.co.ke, 6 Dec)*.",
+  "sowhat": "🎯 So what: hotel groups, attend a forum and ask the threshold.",
+  "segments": [
+   "city",
+   "beach"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Reported",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "foresight-2026-12-06",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, 6 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "UGANDA'S DISTRIBUTOR ASKS FOR 14% MORE",
+  "body": "UGX 87 to 99.60/kWh; outage target cut from 140 to 100 hours a customer a year *(The Independent, 6 Dec)*. TANESCO cut parts of Dar 07:00–14:00 on 5–6 Dec *(Daily News, 4 Dec)*.",
+  "sowhat": "🎯 So what: budget 2027 power at +14% until ERA rules.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "🇺🇬 🇹🇿",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-06",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, 6 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "THE MONEY TO FIX IT GOT DEARER",
+  "body": "Kenya's November inflation 7.6%, above the ceiling *(Business Daily, 30 Nov)*; Uganda's 7.2% *(Daily Monitor, 30 Nov)*. BNR raised to 9.5% *(New Times, 26 Nov)*. CBK decides on 9 Dec.",
+  "sowhat": "🎯 So what: get the battery quote and the loan quote in the same week.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪 🇺🇬 🇷🇼",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-06",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, 6 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "TANZANIA'S RECEIPTS GROWTH FLATTENS",
+  "body": "US$4,570.5m in the year to October, +3.2%; the previous reading was US$4,565.8m *(BoT review, via TanzaniaInvest, 4 Dec)*.",
+  "sowhat": "🎯 So what: don't fund 2027 costs from rate rises.",
+  "segments": [
+   "bush",
+   "beach"
+  ],
+  "countries": "🇹🇿",
+  "confidence": "Confirmed",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-06",
+  "date": "2026-12-06",
+  "dateDisplay": "Sunday, 6 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
  {
   "headline": "Ol Pejeta's CEO is in custody; the board says the conservancy is \"fully operational\"",
   "body": "**What happened.** DCI and KWS officers searched a residence inside Ol Pejeta on 29 Nov: seven firearms, 800+ rounds, tusks of 31.1kg and 28.5kg and a lion skin, none declared to KWS *(DCI via Kenyans.co.ke, 29 Nov)*. Heath awaits arraignment in Nanyuki; nothing is proven *(HapaKenya, 30 Nov)*. The board met today; operations continue *(Ol Pejeta, 30 Nov)*. **Read.** Inference: a governance story, not a safety one. Guests will ask \"is it open?\" The answer is yes.",
@@ -9220,4 +9330,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-02 06:46";
+window.BUILT_AT = "2026-12-07 07:01";

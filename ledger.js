@@ -1,14 +1,14 @@
 window.LEDGER = {
- "updated": "2026-12-02 06:47",
+ "updated": "2026-12-07 07:03",
  "stats": {
-  "total": 278,
-  "open": 146,
-  "resolved": 129,
-  "correct": 93,
+  "total": 279,
+  "open": 144,
+  "resolved": 132,
+  "correct": 96,
   "partial": 1,
   "incorrect": 35,
   "void": 3,
-  "accuracy": 72
+  "accuracy": 73
  },
  "open": [
   {
@@ -73,22 +73,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "CHECKED 2026-11-10, STILL OPEN: no OCGS September 2026 arrivals release or press report found (searched The Citizen, Daily News, TanzaniaInvest, zanzibarism.com, allAfrica). Latest published month is August (124,481; Jan-Aug 633,228). Test requires a release on or before 31 Oct; void eligible from 2026-12-01 if none existed by then. RE-CHECKED 2026-11-17, STILL OPEN: no OCGS September 2026 release or press report found (Citizen, Daily News, TanzaniaInvest, zanzibarism.com - latest 2026 month listed there is May; Sept results returned 2024/2025 stories only). Void eligible from 2026-12-01. RE-CHECKED 2026-11-18, STILL OPEN: no new primary data found in tonight's sweep. Void eligible from 2026-12-01. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched Citizen, Daily News, TanzaniaInvest, allAfrica, zanzibarism.com for OCGS September 2026 arrivals; 'September' stories found (Citizen 9 Oct 2025, Daily News 10 Oct 2025: 84,154) cover September 2025 only. Latest 2026 month published is August (124,481). Void eligible from 2026-12-01.",
    "source_url": "https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-tourism-arrivals-hit-record-124-481-in-august-5590494",
-   "overdue": true
-  },
-  {
-   "id": "P164",
-   "made_date": "2026-09-08",
-   "edition": "Evening Wrap",
-   "claim": "The National Bank of Rwanda will not cut the Central Bank Rate below 8.75% at its next MPC — it has raised three consecutive times and forecasts inflation inside the 2-8% band only in H2 2027",
-   "resolution_criteria": "BNR MPC decision published after the August 2026 meeting shows the Central Bank Rate at 8.75% or higher. Any rate below 8.75% makes the call incorrect",
-   "resolve_by": "2026-11-30",
-   "market": "RW",
-   "segment": "City/Bush",
-   "confidence": "Reported",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "SUPPORTING EVIDENCE (11 Sep 2026), not a resolution. NISR August 2026 (rel. 10 Sep) shows Rwanda urban CPI at 15.7% y/y and core at 11.5%, both accelerating — urban annual change has risen every month since March (9.2 to 15.7). A BNR cut below 8.75% against that path is materially less likely than when the call was written. Resolution still requires the post-August MPC decision.",
-   "source_url": "https://www.bnr.rw/",
    "overdue": true
   },
   {
@@ -169,22 +153,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html",
-   "overdue": true
-  },
-  {
-   "id": "P249",
-   "made_date": "2026-10-31",
-   "edition": "Evening Wrap",
-   "claim": "Kenya's confirmed Ebola count stays at nine through November",
-   "resolution_criteria": "Kenya Ministry of Health situation updates show no new confirmed case between 1 Nov and 30 Nov 2026 (total remains 9)",
-   "resolve_by": "2026-11-30",
-   "market": "KE",
-   "segment": "All",
-   "confidence": "Early signal",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
    "overdue": true
   },
   {
@@ -409,22 +377,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.aeroroutes.com/eng/260904-etnw26jroznz",
-   "overdue": false
-  },
-  {
-   "id": "P269",
-   "made_date": "2026-11-18",
-   "edition": "pulse-2026-11-18-evening",
-   "claim": "Tanzania's 12-month tourism receipts will keep rising in the next BoT Monthly Economic Review",
-   "resolution_criteria": "BoT Monthly Economic Review for November 2026 (covering year ending October 2026) reports travel/tourism receipts above US$4,565.8m = CORRECT; at or below = INCORRECT",
-   "resolve_by": "2026-12-20",
-   "market": "Tanzania",
-   "segment": "City| Bush| Beach",
-   "confidence": "medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
    "overdue": false
   },
   {
@@ -1404,6 +1356,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P279",
+   "made_date": "2026-12-06",
+   "edition": "foresight-2026-12-06",
+   "claim": "Uganda's Electricity Regulatory Authority will approve less than the 14% 2027 tariff increase UEDCL requested at the 2027 annual tariff review hearing (UGX 87 to 99.60/kWh)",
+   "resolution_criteria": "ERA decision or tariff schedule published on or before 28 Feb 2027 showing UEDCL's approved 2027 increase below 14% resolves CORRECT; 14% or more resolves INCORRECT; no decision published by 28 Feb 2027 resolves VOID",
+   "resolve_by": "2027-02-28",
+   "market": "UG",
+   "segment": "City|Bush",
+   "confidence": "Medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/",
+   "overdue": false
+  },
+  {
    "id": "P004",
    "made_date": "2026-07-24",
    "edition": "Morning Brief",
@@ -2349,6 +2317,54 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P164",
+   "made_date": "2026-09-08",
+   "edition": "Evening Wrap",
+   "claim": "The National Bank of Rwanda will not cut the Central Bank Rate below 8.75% at its next MPC — it has raised three consecutive times and forecasts inflation inside the 2-8% band only in H2 2027",
+   "resolution_criteria": "BNR MPC decision published after the August 2026 meeting shows the Central Bank Rate at 8.75% or higher. Any rate below 8.75% makes the call incorrect",
+   "resolve_by": "2026-11-30",
+   "market": "RW",
+   "segment": "City/Bush",
+   "confidence": "Reported",
+   "status": "correct",
+   "resolved_date": "2026-12-06",
+   "evidence": "BNR raised the Central Bank Rate from 8.75% to 9.5% (+75bp), its fourth hike of 2026 (The New Times, 26 Nov 2026); no cut",
+   "source_url": "https://www.newtimes.co.rw/article/40760/news/economy/central-bank-raises-key-interest-rate-to-95",
+   "overdue": false
+  },
+  {
+   "id": "P249",
+   "made_date": "2026-10-31",
+   "edition": "Evening Wrap",
+   "claim": "Kenya's confirmed Ebola count stays at nine through November",
+   "resolution_criteria": "Kenya Ministry of Health situation updates show no new confirmed case between 1 Nov and 30 Nov 2026 (total remains 9)",
+   "resolve_by": "2026-11-30",
+   "market": "KE",
+   "segment": "All",
+   "confidence": "Early signal",
+   "status": "correct",
+   "resolved_date": "2026-12-06",
+   "evidence": "WHO AFRO Week 48 situation report (data to 29 Nov 2026): Kenya cumulative 9 confirmed, 2 deaths, no new confirmed case since 19 Oct; Africa CDC briefing ~3 Dec (Xinhua, 5 Dec) points to end-of-outbreak ~23 Dec",
+   "source_url": "https://www.afro.who.int/sites/default/files/2026-12/Week%2048%20Situation%20Report.pdf",
+   "overdue": false
+  },
+  {
+   "id": "P269",
+   "made_date": "2026-11-18",
+   "edition": "pulse-2026-11-18-evening",
+   "claim": "Tanzania's 12-month tourism receipts will keep rising in the next BoT Monthly Economic Review",
+   "resolution_criteria": "BoT Monthly Economic Review for November 2026 (covering year ending October 2026) reports travel/tourism receipts above US$4,565.8m = CORRECT; at or below = INCORRECT",
+   "resolve_by": "2026-12-20",
+   "market": "Tanzania",
+   "segment": "City| Bush| Beach",
+   "confidence": "medium",
+   "status": "correct",
+   "resolved_date": "2026-12-06",
+   "evidence": "BoT Monthly Economic Review November 2026: travel receipts for the year ending October 2026 US$4,570.5m (+3.2%), above the US$4,565.8m prior reading (TanzaniaInvest, 4 Dec 2026)",
+   "source_url": "https://www.tanzaniainvest.com/?p=35676",
+   "overdue": false
+  },
   {
    "id": "P116",
    "made_date": "2026-08-24",
