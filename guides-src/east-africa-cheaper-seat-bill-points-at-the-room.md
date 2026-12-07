@@ -4,8 +4,9 @@ slug: east-africa-cheaper-seat-bill-points-at-the-room
 description: A second airline took the Entebbe to Kigali fare down by a third in a fortnight, with no tax touched. East Africa's lobby still wants aviation levies scrapped, and shifted onto hotel beds.
 category: Big Read
 updated: 2026-12-07
+image: "img/editions/east-africa-cheaper-seat-bill-points-at-the-room.jpg"
+image_credit: "Photograph: Njeri Mwangi / Reuters"
 ---
-
 A 76-seat Bombardier CRJ900 lifted off from Entebbe for Kigali on the morning of Wednesday 18 November, and the most consequential thing about the flight was the price of the ticket. Uganda Airlines had come on sale against RwandAir on a sector the Rwandan carrier had largely to itself, advertising returns from $370 against RwandAir's $450. Within a fortnight, fares on the route were being reported at around $250.
 
 No tax or charge change accompanied it. No levy was repealed, no treaty article was ratified and no budget cycle was waited out. A second airline was permitted to fly a route between two capitals an hour apart, and on the advertised fares the drop works out at a third against Uganda Airlines' own launch price and nearer a half against RwandAir's.

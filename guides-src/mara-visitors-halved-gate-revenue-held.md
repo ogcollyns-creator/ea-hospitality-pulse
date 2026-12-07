@@ -4,6 +4,8 @@ slug: mara-visitors-halved-gate-revenue-held
 description: Kenya's flagship reserve took 420,100 visitors in 2023 and 213,300 in 2025, while gate fees that account for 86 per cent of Narok County's own-source revenue held up. The county's low-volume, high-value conversion is working at the barrier. Every other business in the Mara is still priced per head.
 category: Big Read
 updated: 2026-12-05
+image: "img/editions/mara-visitors-halved-gate-revenue-held.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
 A non-resident adult who drives through the Sekenani gate this morning pays 200 US dollars for twelve hours inside the Maasai Mara National Reserve. That is the migration-season rate. It runs from July to the last day of December, and the herds it is named for have mostly gone. Asilia Africa's own guidance puts the southward movement in November and December, when fresh grass on the southern plains draws the animals out of the Mara and the northern Serengeti, and notes that by December many have already reached the southern short-grass country where the cycle restarts. December in the Mara is therefore the month in which Kenya charges its highest gate price for the thinnest version of the spectacle that price was written for. Nobody in Narok disputes the calendar. The season band was set as a revenue instrument, not as a wildlife forecast.
 
