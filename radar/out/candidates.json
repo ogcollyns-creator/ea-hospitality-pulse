@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-07T01:25:16+03:00",
+ "generated": "2026-12-07T06:05:14+03:00",
  "slot": "morning",
  "window_start": 1796569200,
- "observations_in_window": 162,
- "deduped_against": 8,
+ "observations_in_window": 208,
+ "deduped_against": 3,
  "candidates": [
   {
-   "score": 60.4,
+   "score": 55.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +40,85 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 82.2,
+   "score": 86.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "587531d1951b",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Mon Dec 07 2026 INFLUENZA - THAILAND: (NAKHON RATCHASIMA) OUTBREAK, ALERT Mon Dec 07 2026 ",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T06:03+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "970f7d7f34b6",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":109,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-07T06:03+03:00",
+   "published": "2026-12-02",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 77.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 40,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -80,13 +152,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.6,
+   "score": 75.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.0,
+    "freshness": 13.8,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -113,13 +185,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 76.8,
+   "score": 71.6,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.0,
+    "freshness": 13.8,
     "undated": -6
    },
    "keywords": [],
@@ -146,13 +218,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.4,
+   "score": 71.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -179,13 +251,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 75.6,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6
    },
    "keywords": [],
@@ -212,13 +284,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.6,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6
    },
    "keywords": [],
@@ -245,13 +317,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.6,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6
    },
    "keywords": [],
@@ -278,13 +350,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.6,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6
    },
    "keywords": [],
@@ -311,13 +383,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 70.2,
+   "score": 65.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -346,16 +418,16 @@
    ],
    "first_seen": "2026-12-07T01:25+03:00",
    "published": "2026-12-07",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.0,
+   "score": 64.8,
    "components": {
     "tier": 40,
     "category": 5,
     "lead": 12.0,
     "relevance": 0,
-    "freshness": 19.0,
+    "freshness": 13.8,
     "undated": -6
    },
    "keywords": [],
@@ -379,16 +451,50 @@
    ],
    "first_seen": "2026-12-07T00:40+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 65.2,
+   "score": 61.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "d3275ab9d848",
+   "title": "Jose Chameleone\u2019s Body to Lie in State at Kololo as Uganda Prepares for National Requiem",
+   "url": "https://softpower.ug/jose-chameleones-body-to-lie-in-state-at-kololo-as-uganda-prepares-for-national-requiem",
+   "summary": "The body of Ugandan music star Joseph Mayanja, popularly known as Jose Chameleone, will be taken to Kololo Ceremonial Grounds on Monday for public viewing, eulogies and a national requiem Mass ahead of his burial in Mityana District on Tuesday. The Ministry of Gender, Labour and Social Development Permanent Secretary, Catherine Bitarakwate Musingwiire, said the [\u2026] The post Jose Chameleone\u2019s Body ",
+   "kind": "item",
+   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
+   "source_id": "ug-softpower-tourism",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-07T06:04+03:00",
+   "published": "2026-12-07",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -421,13 +527,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.2,
+   "score": 60.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -439,7 +545,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.2,
+   "dedupe_similarity": 0.0,
    "id": "b9aa929a3783",
    "title": "Thailand\u2019s Amari Don Muang Airport Bangkok Reveals Upgraded Hotel Experience",
    "url": "https://www.travelandtourworld.com/news/article/thailands-amari-don-muang-airport-bangkok-reveals-upgraded-hotel-experience",
@@ -460,13 +566,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.2,
+   "score": 60.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -499,13 +605,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.0,
+   "score": 59.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 19.0,
+    "freshness": 13.9,
     "corroborated": 10
    },
    "keywords": [
@@ -534,13 +640,50 @@
    "verdict": "weak"
   },
   {
-   "score": 63.2,
+   "score": 58.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "tourism",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "099f46f323ef",
+   "title": "Austria And Venezuela Target Tourism Growth And Recovery In High-Level Trade Mission",
+   "url": "https://www.travelandtourworld.com/news/article/austria-and-venezuela-target-tourism-growth-and-recovery-in-high-level-trade-mission",
+   "summary": "Trade links between Austria and Venezuela aim at promoting tourism and post-disaster economic recovery. The beginning of a new era in transatlantic diplomatic relations and cooperation was marked on December 3, 2026, in Caracas, as leading representatives of Austrian and Venezuelan political and business communities gathered at an important trade and investment forum. In the context of post-disast",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T06:04+03:00",
+   "published": "2026-12-07",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.1,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -570,13 +713,13 @@
    "verdict": "weak"
   },
   {
-   "score": 62.2,
+   "score": 57.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -608,13 +751,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.0,
+   "score": 55.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 19.0,
+    "freshness": 13.9,
     "corroborated": 10
    },
    "keywords": [
@@ -643,13 +786,85 @@
    "verdict": "weak"
   },
   {
-   "score": 59.2,
+   "score": 54.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "63b0743aabf3",
+   "title": "Vietnam to Transform Hue\u2019s Perfume River With Spectacular Drone and Light Shows",
+   "url": "https://www.travelandtourworld.com/news/article/vietnam-to-transform-hues-perfume-river-with-spectacular-drone-and-light-shows",
+   "summary": "Vietnam is preparing to introduce a major new cultural tourism attraction as Hue City plans its inaugural Hue International Light Festival from 11 to 13 June 2027. According to Voice of Vietnam, which published festival details on 6 December 2026, the three-day event will feature water projections, drone performances and international artistic competitions on the Huong River, also known as the Per",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T06:04+03:00",
+   "published": "2026-12-07",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "afd8dd23792e",
+   "title": "Hawaii Faces a New Travel Shake-Up as Soaring Costs Force Shorter Vacations",
+   "url": "https://www.travelandtourworld.com/news/article/hawaii-faces-a-new-travel-shake-up-as-soaring-costs-force-shorter-vacations",
+   "summary": "A noticeable change in travel behaviour has been recorded across Hawaii in 2026, as shorter vacations have increasingly been preferred amid rising travel expenses. Although the Hawaiian Islands continue to be regarded as a desirable holiday destination among domestic and international travellers, fewer days are being spent in the archipelago compared with the previous year. Through the latest stat",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T06:04+03:00",
+   "published": "2026-12-07",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.1,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -657,7 +872,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.2,
+   "dedupe_similarity": 0.14,
    "id": "968b0a8563f9",
    "title": "Katakwi coffee farmers battle drought, call for expanded irrigation",
    "url": "https://www.independent.co.ug/katakwi-coffee-farmers-battle-drought-call-for-expanded-irrigation",
@@ -678,13 +893,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.2,
+   "score": 54.1,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -692,7 +907,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
+   "dedupe_similarity": 0.0,
    "id": "5220fc0c05df",
    "title": "Governor Explains Whereabouts of Ruto's Ksh3 Million Pledge to University Students After Uproar",
    "url": "https://www.kenyans.co.ke/news/130055-governor-njuki-hands-over-rutos-ksh3-million-pledge-chuka-university",
@@ -713,13 +928,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.2,
+   "score": 54.1,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6,
     "page_change": -4
    },
@@ -749,13 +964,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.2,
+   "score": 54.1,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -784,13 +999,81 @@
    "verdict": "weak"
   },
   {
-   "score": 58.2,
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "a1980cb2c39f",
+   "title": "Museveni Tells UPDF Trainees to Champion Africa\u2019s Five Historical Missions",
+   "url": "https://softpower.ug/museveni-tells-updf-trainees-to-champion-africas-five-historical-missions",
+   "summary": "President Yoweri Kaguta Museveni has urged 1,062 Uganda People\u2019s Defence Forces (UPDF) trainees and instructors to understand Africa\u2019s historical challenges and contribute to the continent\u2019s transformation through what he described as five historical missions. The President made the remarks while delivering a Lecture of Opportunity at the Mechanised Warfare College in Kalama, where the personnel [",
+   "kind": "item",
+   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
+   "source_id": "ug-softpower-tourism",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-07T06:04+03:00",
+   "published": "2026-12-07",
+   "verdict": "weak"
+  },
+  {
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "levy",
+    "fuel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "c522186f42d0",
+   "title": "Economy State seeks Sh140bn against fuel levy to revive roads 9 hours ago - 3 min read",
+   "url": "https://www.businessdailyafrica.com/bd/economy/state-seeks-sh140bn-against-fuel-levy-to-revive-roads-11241662",
+   "summary": "",
+   "kind": "item",
+   "source": "Business Daily Africa",
+   "source_id": "np-businessdaily",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-07T06:03+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 53.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -801,7 +1084,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
+   "dedupe_similarity": 0.0,
    "id": "3b872311be7a",
    "title": "Karibu set to open 12-room Infinity Camp in the Serengeti in April 2027",
    "url": "https://www.tanzaniatourism.uk/post/karibu-set-to-open-12-room-infinity-camp-in-the-serengeti-in-april-2027",
@@ -822,13 +1105,13 @@
    "verdict": "weak"
   },
   {
-   "score": 58.2,
+   "score": 53.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -838,7 +1121,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.2,
+   "dedupe_similarity": 0.17,
    "id": "83c6eec293a2",
    "title": "Neela Zanzibar offering free upgrades till May 2027",
    "url": "https://www.tanzaniatourism.uk/post/neela-zanzibar-offering-free-upgrades-till-may-2027",
@@ -859,13 +1142,13 @@
    "verdict": "weak"
   },
   {
-   "score": 58.2,
+   "score": 53.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -876,7 +1159,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
+   "dedupe_similarity": 0.11,
    "id": "fbdc6bf8bd2f",
    "title": "Costa Rica Gets Major Tourism Boost With More Flights From United States and Canada",
    "url": "https://www.travelandtourworld.com/news/article/costa-rica-gets-major-tourism-boost-with-more-flights-from-united-states-and-canada",
@@ -897,13 +1180,13 @@
    "verdict": "weak"
   },
   {
-   "score": 58.2,
+   "score": 53.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 14.7,
     "corroborated": 10
    },
    "keywords": [
@@ -934,13 +1217,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.2,
+   "score": 52.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -971,13 +1254,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.2,
+   "score": 52.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "corroborated": 10
    },
    "keywords": [
@@ -1009,13 +1292,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.0,
+   "score": 51.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 4,
-    "freshness": 19.0,
+    "freshness": 13.9,
     "corroborated": 10
    },
    "keywords": [
@@ -1044,13 +1327,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.0,
+   "score": 51.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 4,
-    "freshness": 19.0,
+    "freshness": 13.9,
     "corroborated": 10
    },
    "keywords": [
@@ -1079,13 +1362,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.0,
+   "score": 51.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 4,
-    "freshness": 19.0,
+    "freshness": 13.9,
     "corroborated": 10
    },
    "keywords": [
@@ -1114,13 +1397,13 @@
    "verdict": "weak"
   },
   {
-   "score": 56.8,
+   "score": 51.7,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 24,
-    "freshness": 14.8,
+    "freshness": 9.7,
     "undated": -6
    },
    "keywords": [
@@ -1130,7 +1413,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.2,
+   "dedupe_similarity": 0.14,
    "id": "5544d98fcee8",
    "title": "Poor dietary habits Poor feeding fuelling NCDs in Uganda, experts warn",
    "url": "https://www.newvision.co.ug/category/health/poor-feeding-fuelling-ncds-in-uganda-experts",
@@ -1148,279 +1431,6 @@
    ],
    "first_seen": "2026-12-06T20:54+03:00",
    "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [
-    "tax",
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2d8db97ca262",
-   "title": "Health By Rhonet Atwiine | Dec 06, 2026 7. Baryomunsi Proposes Tax Relief, Private Practice Restrictions for Health Workers",
-   "url": "https://nilepost.co.ug/health-2/393103/baryomunsi-proposes-tax-relief-private-practice-restrictions-for-health-workers",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T01:25+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [
-    "tax",
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3336e7c8425c",
-   "title": "Baryomunsi Proposes Tax Relief, Private Practice Restrictions for Health Workers",
-   "url": "https://nilepost.co.ug/health/393103/baryomunsi-proposes-tax-relief-private-practice-restrictions-for-health-workers",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T01:25+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "6f5682d3a790",
-   "title": "Gone too soon: Silent crisis killing fathers",
-   "url": "https://nation.africa/kenya/blogs-opinion/blogs/gone-too-soon-silent-crisis-killing-fathers-11241706",
-   "summary": "Kenya's reported life expectancy figures suggest that men live considerably shorter lives than...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T01:25+03:00",
-   "published": "2026-12-07",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "e078afe42a21",
-   "title": "Unity key to Olympic success",
-   "url": "https://nation.africa/kenya/blogs-opinion/editorials/unity-key-to-olympic-success-11241702",
-   "summary": "All stakeholders should work in tandem to provide adequate preparations, including exposure to...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T01:25+03:00",
-   "published": "2026-12-07",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b2353b5979a8",
-   "title": "Sh100m recovered from public job cheats laudable",
-   "url": "https://nation.africa/kenya/blogs-opinion/editorials/sh100m-recovered-from-public-job-cheats-laudable-11241698",
-   "summary": "Accounting officers will be held personally liable for losses arising from irregular recruitment.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T01:25+03:00",
-   "published": "2026-12-07",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "de68cf4bd30f",
-   "title": "Eight killed in head-on collision in Kilimanjaro",
-   "url": "https://nation.africa/kenya/news/africa/eight-killed-in-head-on-collision-in-kilimanjaro-11241752",
-   "summary": "The accident occurred on Sunday afternoon in the Buffalo area of Mangara Village, Lembeni Ward.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T01:25+03:00",
-   "published": "2026-12-06",
-   "verdict": "weak"
-  },
-  {
-   "score": 55.4,
-   "components": {
-    "tier": 20,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "02a166fc2c2d",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sun Dec 06 2026 \u0417\u0430\u0440\u0443\u0431\u0435\u0436\u043d\u043e\u0435 \u044d\u043f\u0438\u0434\u043e\u0431\u043e\u0437\u0440\u0435\u043d\u0438\u0435 - \u0431\u043e\u043b\u0435\u0437\u043d\u044c, \u0432\u044b\u0437\u0432\u0430\u043d\u043d\u0430\u044f \u0432\u0438\u0440\u0443\u0441\u043e\u043c \u042d\u0431\u043e\u043b\u0430 - \u0414\u0435\u043c\u043e\u043a\u0440\u0430\u0442\u0438\u0447\u0435\u0441",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-07T00:41+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 55.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 14.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "a688c6c430e5",
-   "title": "British Chamber of Commerce sets 2027 Uganda agenda on trade and investment",
-   "url": "https://www.independent.co.ug/british-chamber-of-commerce-sets-2027-uganda-agenda-on-trade-and-investment",
-   "summary": "Kampala, Uganda | URN | The British Chamber of Commerce Uganda (BCCU) has set targets on trade, investment and increased business advocacy with deeper commercial connections for 2027. The chamber, which was launched in 2024, says its next phase will focus on connecting businesses to commercial opportunities, strengthening its voice in policy discussions and facilitating \u2026 The post British Chamber ",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-06T20:54+03:00",
-   "published": "2026-12-06",
    "verdict": "weak"
   }
  ]
