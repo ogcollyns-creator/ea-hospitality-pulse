@@ -4,6 +4,8 @@ slug: ota-cancellation-rate-east-africa-costlier-than-commission
 description: A survey of 2,713 European hotels found bookings made on Booking.com cancel at 19.0 per cent against 9.1 per cent on a hotel's own website. East African camps sell a two-night minimum six months out and charge the full stay inside 30 days. The gap between those two contracts is where the region's real distribution cost sits, and almost nobody in the region measures it.
 category: Big Read
 updated: 2026-12-08
+image: "img/editions/ota-cancellation-rate-east-africa-costlier-than-commission.jpg"
+image_credit: "Illustration: EA Hospitality Pulse"
 ---
 The table runs to three lines. On a hotel's own website, 9.1 per cent of bookings are cancelled. On Expedia, 11.7 per cent. On Booking.com, 19.0 per cent.
 
