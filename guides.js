@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "ota-cancellation-rate-east-africa-costlier-than-commission",
+  "title": "East Africa's hotels negotiate the commission. The costlier number in the new European study is 19 per cent.",
+  "description": "A survey of 2,713 European hotels found bookings made on Booking.com cancel at 19.0 per cent against 9.1 per cent on a hotel's own website. East African camps sell a two-night minimum six months out and charge the full stay inside 30 days. The gap between those two contracts is where the region's real distribution cost sits, and almost nobody in the region measures it.",
+  "category": "Big Read",
+  "updated": "2026-12-08",
+  "readMins": 8,
+  "image": "img/editions/ota-cancellation-rate-east-africa-costlier-than-commission.jpg"
+ },
+ {
   "slug": "east-africa-cheaper-seat-bill-points-at-the-room",
   "title": "East Africa wants a cheaper seat. Hotels are being handed the bill.",
   "description": "A second airline took the Entebbe to Kigali fare down by a third in a fortnight, with no tax touched. East Africa's lobby still wants aviation levies scrapped, and shifted onto hotel beds.",
