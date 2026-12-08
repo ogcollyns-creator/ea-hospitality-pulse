@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-08-evening",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, 8 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "RwandAir opens Frankfurt on 24 February, three flights a week",
+  "bodyHtml": "<p><strong>RwandAir will fly Kigali to Frankfurt three times a week from 24 February 2027, Rwanda&#x27;s first direct air link to Germany</strong><br><em>🌆 Evening Wrap · Tue 8 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ RwandAir opens Frankfurt on 24 February, three flights a week</span></p>\n<p><strong>What happened.</strong> Kigali-Frankfurt starts 24 Feb 2027, Mondays, Wednesdays and Fridays. It is RwandAir&#x27;s fourth European city after Brussels, London and Paris, and the only direct Rwanda-Germany service <strong>(RwandAir via Aviation Week, 8 Dec; The New Times, 8 Dec)</strong>. Fares and aircraft are not yet published.</p>\n<p><strong>Read.</strong> Inference: German gorilla and Akagera clients lose the Brussels or Doha connection. Bwindi lodges that sell a Kigali arrival by road gain the same seat.<br><span class=\"sowhat\">🎯 So what: email your German wholesalers this week with a Kigali-arrival 2027 rate sheet and a Monday or Friday transfer slot, before they lock March brochures.</span><br><span class=\"tagline\">🏷 Bush, City | Rwanda, Uganda | Confirmed (RwandAir) / Inference | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ The US embassy in Kampala warns of holiday crime around Munyonyo, Entebbe and Jinja</span></p>\n<p>The 7 Dec alert names the Northern Bypass, Kira, Kyaliwajjala and Munyonyo, where attackers kick pedestrians or throw blocks at cars, then rob them. It reports similar trends in Entebbe, Jinja and Kasese and advises against walking alone at night <strong>(US Embassy Kampala, 7 Dec)</strong>. No end date.</p>\n<p><strong>Read.</strong> US agents will forward this to clients booked over Christmas.<br><span class=\"sowhat\">🎯 So what: Munyonyo, Entebbe and Kasese properties, add a line to pre-arrival emails offering a hotel car for every transfer, and stop front desks recommending boda-bodas after dark.</span><br><span class=\"tagline\">🏷 City, Bush | Uganda | Confirmed (alert) | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ Africa&#x27;s arrivals grew 4% to September, three times the world&#x27;s 1.3%</span></p>\n<p>UN Tourism&#x27;s barometer: global arrivals +1.3% in January-September, Africa +4%, Middle East about -15% (Q2 -26%, Q3 -7%) <strong>(UN Tourism, 8 Dec)</strong>. It gives no figure for any East African country.</p>\n<p><strong>Read.</strong> Inference: weak Gulf demand does not mean weak Gulf hubs. Watch Emirates and Qatar fares into Nairobi and Zanzibar, not their home markets.<br><span class=\"sowhat\">🎯 So what: when a European operator asks for a 2027 rate cut, put the 4% against the 1.3% on the table.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Regional | Confirmed (UN Tourism) | impact:watch</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified EA opening, signing or sale in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>✈️ KAA&#x27;s festive rules: arrive 3 hours before international and 2 before domestic flights; fireworks and party poppers banned in all bags; wrapped gifts may be opened <strong>(Kenyans.co.ke, 8 Dec)</strong>.<br>🇪🇹 Ethiopia opened Mizan Aman airport (2,260m runway) on 7 Dec, Ethiopian&#x27;s 29th domestic point; Gore-Metu opened 4 Dec <strong>(Xinhua via The Star, 8 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇰🇪 Marriott Executive Apartments Nairobi, 129 units on Church Road, Westlands, signed with KNP Investments, due to open this month <strong>(Sokodirectory, 2 Dec)</strong>.<br>🇷🇼 A&amp;K Sanctuary&#x27;s Rugari Lodge, 12 suites below Karisimbi, 10 minutes from Volcanoes park HQ; opening date not stated <strong>(Sanctuary Retreats via ATTA, 1 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 9 Dec: CBK MPC (8.75%). 10 Dec: US Ebola entry order lapses 4:59pm EST; no renewal found by our check. 12 Dec: WTA final, Serengeti; Nairobi airspace curbs. 14 Dec: EPRA. 15 Dec: Zanzibar CCTV deadline.</p>\n<p><strong>🔍 BLIND SPOTS</strong> German and French Kenya advice; Tanzania and Rwanda gazettes (the gazettes.africa mirror has closed); live travel.state.gov.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-08-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-08-evenin…</a></p>"
+ },
+ {
   "id": "foresight-2026-12-06",
   "date": "2026-12-06",
   "dateDisplay": "Sunday, 6 December 2026",
@@ -1504,6 +1513,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "RwandAir opens Frankfurt on 24 February, three flights a week",
+  "body": "**What happened.** Kigali-Frankfurt starts 24 Feb 2027, Mondays, Wednesdays and Fridays. It is RwandAir's fourth European city after Brussels, London and Paris, and the only direct Rwanda-Germany service *(RwandAir via Aviation Week, 8 Dec; The New Times, 8 Dec)*. Fares and aircraft are not yet published. **Read.** Inference: German gorilla and Akagera clients lose the Brussels or Doha connection. Bwindi lodges that sell a Kigali arrival by road gain the same seat.",
+  "sowhat": "🎯 So what: email your German wholesalers this week with a Kigali-arrival 2027 rate sheet and a Monday or Friday transfer slot, before they lock March brochures.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Rwanda, Uganda",
+  "confidence": "Confirmed (RwandAir) / Inference",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-08-evening",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, 8 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "The US embassy in Kampala warns of holiday crime around Munyonyo, Entebbe and Jinja",
+  "body": "The 7 Dec alert names the Northern Bypass, Kira, Kyaliwajjala and Munyonyo, where attackers kick pedestrians or throw blocks at cars, then rob them. It reports similar trends in Entebbe, Jinja and Kasese and advises against walking alone at night *(US Embassy Kampala, 7 Dec)*. No end date. **Read.** US agents will forward this to clients booked over Christmas.",
+  "sowhat": "🎯 So what: Munyonyo, Entebbe and Kasese properties, add a line to pre-arrival emails offering a hotel car for every transfer, and stop front desks recommending boda-bodas after dark.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed (alert)",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-08-evening",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, 8 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Africa's arrivals grew 4% to September, three times the world's 1.3%",
+  "body": "UN Tourism's barometer: global arrivals +1.3% in January-September, Africa +4%, Middle East about -15% (Q2 -26%, Q3 -7%) *(UN Tourism, 8 Dec)*. It gives no figure for any East African country. **Read.** Inference: weak Gulf demand does not mean weak Gulf hubs. Watch Emirates and Qatar fares into Nairobi and Zanzibar, not their home markets.",
+  "sowhat": "🎯 So what: when a European operator asks for a 2027 rate cut, put the 4% against the 1.3% on the table.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Regional",
+  "confidence": "Confirmed (UN Tourism)",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-08-evening",
+  "date": "2026-12-08",
+  "dateDisplay": "Tuesday, 8 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "KENYA'S GRID RUNS SHORT AFTER 6PM",
   "body": "360MW by 2027, 500MW by 2028; storage preferred; bids close 17 Dec *(Kenya Power, 1 Dec)*.",
@@ -9330,4 +9400,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-08 07:08";
+window.BUILT_AT = "2026-12-08 13:49";
