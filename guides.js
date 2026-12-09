@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "tanzania-dollar-exemption-written-for-the-payer",
+  "title": "Tanzania has put the dollar back into tourism. It wrote the permission for the tour operator, not the lodge.",
+  "description": "For sixteen months the legal basis on which Tanzania's safari industry handled dollars was a letter from a deputy governor. On 20 November it became a gazetted regulation. Government Notice No. 372 lets a resident tour operator pay in foreign currency on a visitor's behalf. It leaves the price itself in shillings, and it hands the list of who may use dollars to one ministry.",
+  "category": "Big Read",
+  "updated": "2026-12-09",
+  "readMins": 8,
+  "image": "img/editions/tanzania-dollar-exemption-written-for-the-payer.jpg"
+ },
+ {
   "slug": "ota-cancellation-rate-east-africa-costlier-than-commission",
   "title": "East Africa's hotels negotiate the commission. The costlier number in the new European study is 19 per cent.",
   "description": "A survey of 2,713 European hotels found bookings made on Booking.com cancel at 19.0 per cent against 9.1 per cent on a hotel's own website. East African camps sell a two-night minimum six months out and charge the full stay inside 30 days. The gap between those two contracts is where the region's real distribution cost sits, and almost nobody in the region measures it.",
