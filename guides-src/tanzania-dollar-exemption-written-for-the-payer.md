@@ -4,8 +4,9 @@ slug: tanzania-dollar-exemption-written-for-the-payer
 description: For sixteen months the legal basis on which Tanzania's safari industry handled dollars was a letter from a deputy governor. On 20 November it became a gazetted regulation. Government Notice No. 372 lets a resident tour operator pay in foreign currency on a visitor's behalf. It leaves the price itself in shillings, and it hands the list of who may use dollars to one ministry.
 category: Big Read
 updated: 2026-12-09
+image: "img/editions/tanzania-dollar-exemption-written-for-the-payer.jpg"
+image_credit: "Illustration: AI-generated for EA Hospitality Pulse — synthetic image"
 ---
-
 On 8 July 2025 a letter left the Bank of Tanzania, signed by Dr Yamungu M. Kayandabila, Deputy Governor for Economic and Financial Policies. It answered the Tanzania Association of Tour Operators, which had written on 2 May under reference T-26/06/60 to ask what had become of the industry's right to take dollars. Kayandabila's reply was that resident tour operators could carry on using United States dollars on behalf of non-resident tourists, and could buy specialised tourism vehicles from local suppliers in foreign currency. TATO published its own account the same day and called the outcome a precedent. "This exemption sets a precedent for how future policy frameworks can be more inclusive," the association said.
 
 For the next sixteen months that letter was the basis on which Tanzania's safari industry handled the world's reserve currency. Not a statute. Not a gazette notice. A reply to correspondence.
