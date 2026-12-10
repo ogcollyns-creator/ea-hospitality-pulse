@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-10 08:27",
+ "updated": "2026-12-10 09:12",
  "stats": {
-  "total": 281,
-  "open": 137,
+  "total": 283,
+  "open": 139,
   "resolved": 138,
   "correct": 100,
   "partial": 1,
@@ -55,7 +55,7 @@ window.LEDGER = {
    "confidence": "Medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-12-08, STILL OPEN (verdict 'correct' issued earlier today WITHDRAWN): ugandawildlife.org/uwa-rates/ links a UWA document titled 'Tariff changes 2026-2027' (uploaded 2026/03, i.e. before the 1 Dec deadline). The PDF is a scanned image with no machine-readable text and could not be opened here, so whether it states US$1,800 for gorilla habituation (FNR) is unverified. Other UWA PDFs on the page (2022-24; July 2024-June/Dec 2026) show US$1,500. If the 'Tariff changes 2026-2027' PDF lists US$1,800 the call resolves INCORRECT; if not, CORRECT. Needs a manual read of the PDF.",
+   "evidence": "CHECKED 2026-12-08, STILL OPEN (verdict 'correct' issued earlier today WITHDRAWN): ugandawildlife.org/uwa-rates/ links a UWA document titled 'Tariff changes 2026-2027' (uploaded 2026/03, i.e. before the 1 Dec deadline). The PDF is a scanned image with no machine-readable text and could not be opened here, so whether it states US$1,800 for gorilla habituation (FNR) is unverified. Other UWA PDFs on the page (2022-24; July 2024-June/Dec 2026) show US$1,500. If the 'Tariff changes 2026-2027' PDF lists US$1,800 the call resolves INCORRECT; if not, CORRECT. Needs a manual read of the PDF. CHECKED 2026-12-09: Tariff-changes-2026-2027.pdf still returns no machine-readable text and the sandbox proxy refuses the host (403); homepage links only the July 2024-June 2026 tariff. STILL OPEN pending a manual read.",
    "source_url": "https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf",
    "overdue": true
   },
@@ -972,6 +972,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P287",
+   "made_date": "2026-12-09",
+   "edition": "pulse-2026-12-09-evening",
+   "claim": "Kenya's headline inflation for December 2026 will print at or above 7.5% - the CBK held at 8.75% on 9 Dec with November at 7.6% and called the rise temporary",
+   "resolution_criteria": "KNBS December 2026 CPI release: year-on-year headline inflation at or above 7.5% resolves CORRECT; below 7.5% resolves INCORRECT",
+   "resolve_by": "2027-01-05",
+   "market": "Kenya",
+   "segment": "City|Bush|Beach",
+   "confidence": "Medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.kenyans.co.ke/news/130148-cbk-retains-central-bank-rate-875-inflation-rises-76",
+   "overdue": false
+  },
+  {
    "id": "P270",
    "made_date": "2026-11-19",
    "edition": "Evening Wrap",
@@ -1241,6 +1257,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.independent.co.ug/uedcl-seeks-14-electricity-tariff-increase-in-2027/",
+   "overdue": false
+  },
+  {
+   "id": "P288",
+   "made_date": "2026-12-09",
+   "edition": "pulse-2026-12-09-evening",
+   "claim": "The CBK will not cut the Central Bank Rate at its February 2027 MPC meeting",
+   "resolution_criteria": "CBK MPC press release for the February 2027 meeting: CBR held at 8.75% or raised resolves CORRECT; any cut below 8.75% resolves INCORRECT; no February meeting by 28 Feb 2027 resolves VOID",
+   "resolve_by": "2027-02-28",
+   "market": "Kenya",
+   "segment": "City",
+   "confidence": "Medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.kenyans.co.ke/news/130148-cbk-retains-central-bank-rate-875-inflation-rises-76",
    "overdue": false
   },
   {

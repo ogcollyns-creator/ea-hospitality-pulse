@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-09-evening",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, 9 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "CBK holds at 8.75% and names international airfares as a cause of 7.6% inflation",
+  "bodyHtml": "<p><strong>Kenya&#x27;s central bank held its rate at 8.75% on 9 December and named international airfares as one cause of 7.6% inflation</strong><br><em>🌆 Evening Wrap · Wed 9 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ CBK holds at 8.75% and names international airfares as a cause of 7.6% inflation</span></p>\n<p><strong>What happened.</strong> The Monetary Policy Committee held the Central Bank Rate at 8.75% on 9 Dec, its fifth hold in a row. November inflation was 7.6%, up from 7.3% and just over the 7.5% ceiling. The committee blamed milk, maize products and transport costs linked to international flights. Next meeting: February <strong>(Kenyans.co.ke, 9 Dec; Dawan Africa, 9 Dec)</strong>.</p>\n<p><strong>Read.</strong> Inference: the bank is counting on cheaper oil to ease fares. Until that happens your guest pays more before reaching your gate, and there is no rate cut before February.<br><span class=\"sowhat\">🎯 So what: price 2027 corporate contracts against 7.6% inflation, not September&#x27;s 6.8%, and sign any refurbishment finance now rather than waiting for a February cut.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya | Confirmed (two reports of CBK statement) / Inference | impact:margin</span></p>\n<p><span class=\"item-head\">2️⃣ The US ban covering Uganda expires at 4:59pm EST on 10 December, with no renewal on file</span></p>\n<p>CDC order 2026-23114 bars non-US citizens who were in DRC, Uganda or South Sudan in the previous 21 days <strong>(Federal Register, 13 Nov)</strong>. We found no successor on the public-inspection list on 9 Dec, and none had been reported by 12:00 EAT on 10 Dec. WHO&#x27;s director-general said on 7 Dec that fighting in DRC makes containment &quot;nearly impossible&quot;: 12,550 cases and 6,209 deaths to 2 Dec <strong>(Al Jazeera, 8 Dec)</strong>.</p>\n<p><strong>Read.</strong> Inference: a lapse is not a lift. CDC can reissue at any hour, and DRC&#x27;s numbers argue for it.<br><span class=\"sowhat\">🎯 So what: don&#x27;t tell US agents Uganda is clear until a Federal Register check on Friday morning EAT confirms the lapse.</span><br><span class=\"tagline\">🏷 Bush, City | Uganda | Confirmed (Federal Register) / Inference | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ Karibu will open Raha, an adults-only luxury tented camp in the Serengeti, on 1 February 2027</span></p>\n<p>It sits in the central western Serengeti. Karibu already runs camps in Tarangire, on the Ngorongoro rim and in the Serengeti <strong>(Tourism Update, 9 Dec; Karibu Camps website)</strong>.</p>\n<p><strong>Read.</strong> Inference: the target is the honeymoon trade that Seronera camps already sell to.<br><span class=\"sowhat\">🎯 So what: central Serengeti camps, get 2027 honeymoon rates signed with agents before Karibu&#x27;s launch offer reaches them.</span><br><span class=\"tagline\">🏷 Bush | Tanzania | Confirmed (Karibu) | impact:watch</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>🇹🇿 Karibu&#x27;s second new camp, Infinity, opens in the central western Serengeti on 15 Apr 2027 <strong>(Karibu Camps, checked 9 Dec)</strong>.<br>No other verified EA opening, signing or sale in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>✈️ Migori&#x27;s Lichota airstrip upgrade is due to finish by end-December <strong>(Tourism Update, 8 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇺🇬 Cabinet moved 32 forest reserves to the Tourism Ministry: Mabira becomes a national park, Budongo joins Murchison, Kalinzu and Maramagambo join Queen Elizabeth; UGX 103.88bn allocated <strong>(Uganda Media Centre, 1 Dec)</strong>.<br>🇹🇿 Latitude Hotels and SF Group plan a Dodoma hotel; no size or date <strong>(company release, 2 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 12 Dec: JKIA and Wilson civil flights paused for the Jamhuri flypast (KCAA); WTA gala, Serengeti. 14 Dec: EPRA. 15 Dec: Zanzibar CCTV deadline. 18 Dec: US DRC attestation order ends. About 23 Dec: Kenya&#x27;s 42-day Ebola countdown ends if no new case (WHO AFRO, week 48).</p>\n<p><strong>🔍 BLIND SPOTS</strong> German and French Kenya advice; Tanzania and Rwanda gazettes; live travel.state.gov.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-09-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-09-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-08-evening",
   "date": "2026-12-08",
   "dateDisplay": "Tuesday, 8 December 2026",
@@ -1513,6 +1522,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "CBK holds at 8.75% and names international airfares as a cause of 7.6% inflation",
+  "body": "**What happened.** The Monetary Policy Committee held the Central Bank Rate at 8.75% on 9 Dec, its fifth hold in a row. November inflation was 7.6%, up from 7.3% and just over the 7.5% ceiling. The committee blamed milk, maize products and transport costs linked to international flights. Next meeting: February *(Kenyans.co.ke, 9 Dec; Dawan Africa, 9 Dec)*. **Read.** Inference: the bank is counting on cheaper oil to ease fares. Until that happens your guest pays more before reaching your gate, and there is no rate cut before February.",
+  "sowhat": "🎯 So what: price 2027 corporate contracts against 7.6% inflation, not September's 6.8%, and sign any refurbishment finance now rather than waiting for a February cut.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed (two reports of CBK statement) / Inference",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-09-evening",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, 9 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "The US ban covering Uganda expires at 4:59pm EST on 10 December, with no renewal on file",
+  "body": "CDC order 2026-23114 bars non-US citizens who were in DRC, Uganda or South Sudan in the previous 21 days *(Federal Register, 13 Nov)*. We found no successor on the public-inspection list on 9 Dec, and none had been reported by 12:00 EAT on 10 Dec. WHO's director-general said on 7 Dec that fighting in DRC makes containment \"nearly impossible\": 12,550 cases and 6,209 deaths to 2 Dec *(Al Jazeera, 8 Dec)*. **Read.** Inference: a lapse is not a lift. CDC can reissue at any hour, and DRC's numbers argue for it.",
+  "sowhat": "🎯 So what: don't tell US agents Uganda is clear until a Federal Register check on Friday morning EAT confirms the lapse.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed (Federal Register) / Inference",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-09-evening",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, 9 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Karibu will open Raha, an adults-only luxury tented camp in the Serengeti, on 1 February 2027",
+  "body": "It sits in the central western Serengeti. Karibu already runs camps in Tarangire, on the Ngorongoro rim and in the Serengeti *(Tourism Update, 9 Dec; Karibu Camps website)*. **Read.** Inference: the target is the honeymoon trade that Seronera camps already sell to.",
+  "sowhat": "🎯 So what: central Serengeti camps, get 2027 honeymoon rates signed with agents before Karibu's launch offer reaches them.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Tanzania",
+  "confidence": "Confirmed (Karibu)",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-09-evening",
+  "date": "2026-12-09",
+  "dateDisplay": "Wednesday, 9 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "RwandAir opens Frankfurt on 24 February, three flights a week",
   "body": "**What happened.** Kigali-Frankfurt starts 24 Feb 2027, Mondays, Wednesdays and Fridays. It is RwandAir's fourth European city after Brussels, London and Paris, and the only direct Rwanda-Germany service *(RwandAir via Aviation Week, 8 Dec; The New Times, 8 Dec)*. Fares and aircraft are not yet published. **Read.** Inference: German gorilla and Akagera clients lose the Brussels or Doha connection. Bwindi lodges that sell a Kigali arrival by road gain the same seat.",
@@ -9400,4 +9469,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-10 08:26";
+window.BUILT_AT = "2026-12-10 09:11";
