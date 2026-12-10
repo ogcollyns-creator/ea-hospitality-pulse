@@ -4,6 +4,8 @@ slug: kenya-counting-folded-into-selling-tourism-bill
 description: The Tourism (Amendment) Bill cleared the National Assembly's committee stage on 12 November with exactly one amendment carried, about Parliament's own oversight of the money. It dissolves the Tourism Research Institute and moves tourism statistics to the Kenya Tourism Board. Kenya's own official arrival figures already move between editions, and the hotel remitting the 2 per cent levy that funds all of it is the one filing the return.
 category: Big Read
 updated: 2026-12-10
+image: "img/editions/kenya-counting-folded-into-selling-tourism-bill.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
 Somewhere in a back office in Mombasa this morning, a finance manager is logging into eLevy to file a November return. The Tourism Fund wants 2 per cent of the month's accommodation and food revenue, and it wants it by the tenth, which is today. It is the most routine act in Kenyan hospitality. It is also a payment into a fund whose spending the Cabinet Secretary is about to control, and towards the upkeep of a research institute that is about to cease to exist.
 
