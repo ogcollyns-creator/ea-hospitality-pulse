@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-counting-folded-into-selling-tourism-bill",
+  "title": "The body that counts Kenya's visitors is being folded into the body that sells them",
+  "description": "The Tourism (Amendment) Bill cleared the National Assembly's committee stage on 12 November with exactly one amendment carried, about Parliament's own oversight of the money. It dissolves the Tourism Research Institute and moves tourism statistics to the Kenya Tourism Board. Kenya's own official arrival figures already move between editions, and the hotel remitting the 2 per cent levy that funds all of it is the one filing the return.",
+  "category": "Big Read",
+  "updated": "2026-12-10",
+  "readMins": 9,
+  "image": "img/editions/kenya-counting-folded-into-selling-tourism-bill.jpg"
+ },
+ {
   "slug": "tanzania-dollar-exemption-written-for-the-payer",
   "title": "Tanzania has put the dollar back into tourism. It wrote the permission for the tour operator, not the lodge.",
   "description": "For sixteen months the legal basis on which Tanzania's safari industry handled dollars was a letter from a deputy governor. On 20 November it became a gazetted regulation. Government Notice No. 372 lets a resident tour operator pay in foreign currency on a visitor's behalf. It leaves the price itself in shillings, and it hands the list of who may use dollars to one ministry.",
