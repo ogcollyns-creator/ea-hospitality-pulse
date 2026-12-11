@@ -4,8 +4,9 @@ slug: zanzibar-zuri-sale-two-thirds-more-a-key
 description: On 30 November a Czech investment group handed over Zuri Zanzibar, 56 villas on Kendwa beach, to Beachcomber for a figure reported at about US$79 million. Ten months earlier the buyer's own Royal Palm in Mauritius changed hands internally at about €733,000 a key. Kendwa went for roughly €1.21 million a key. East Africa has spent the year arguing about rate. The price says capital is not buying rate at all.
 category: Big Read
 updated: 2026-12-11
+image: "img/editions/zanzibar-zuri-sale-two-thirds-more-a-key.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 The signing was on a Monday, the last Monday of November, and it closed an eight-year position. RSJ, a Czech investment group founded in 1994, had spent four years building Zuri Zanzibar on twelve hectares at Kendwa, opened it in 2018, run it through a pandemic that shut most of the beaches it competed with, and has now sold the whole thing to a Mauritian hotel company. "We built the hotel over four years, and since opening it has been among the best the island offers," said Václav Dejčmar, the RSJ shareholder who drove the original investment. Lukáš Musil, who sits on the group's board, was drier about it. The sale, he said, was "a logical and successful conclusion to our presence in Africa."
 
 Neither party's press release explains why this deal matters to East Africa. The number does.
