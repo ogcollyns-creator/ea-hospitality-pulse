@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "zanzibar-zuri-sale-two-thirds-more-a-key",
+  "title": "Zanzibar's room rate fell 18 per cent. A Mauritian group just paid two thirds more a key there than at home.",
+  "description": "On 30 November a Czech investment group handed over Zuri Zanzibar, 56 villas on Kendwa beach, to Beachcomber for a figure reported at about US$79 million. Ten months earlier the buyer's own Royal Palm in Mauritius changed hands internally at about €733,000 a key. Kendwa went for roughly €1.21 million a key. East Africa has spent the year arguing about rate. The price says capital is not buying rate at all.",
+  "category": "Big Read",
+  "updated": "2026-12-11",
+  "readMins": 8,
+  "image": "img/editions/zanzibar-zuri-sale-two-thirds-more-a-key.jpg"
+ },
+ {
   "slug": "kenya-counting-folded-into-selling-tourism-bill",
   "title": "The body that counts Kenya's visitors is being folded into the body that sells them",
   "description": "The Tourism (Amendment) Bill cleared the National Assembly's committee stage on 12 November with exactly one amendment carried, about Parliament's own oversight of the money. It dissolves the Tourism Research Institute and moves tourism statistics to the Kenya Tourism Board. Kenya's own official arrival figures already move between editions, and the hotel remitting the 2 per cent levy that funds all of it is the one filing the return.",
