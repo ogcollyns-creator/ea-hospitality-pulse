@@ -1,10 +1,10 @@
 window.LEDGER = {
- "updated": "2026-12-11 07:01",
+ "updated": "2026-12-11 08:04",
  "stats": {
-  "total": 283,
-  "open": 139,
-  "resolved": 138,
-  "correct": 100,
+  "total": 285,
+  "open": 140,
+  "resolved": 139,
+  "correct": 101,
   "partial": 1,
   "incorrect": 37,
   "void": 6,
@@ -23,24 +23,8 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027.",
+   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027.",
    "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P237",
-   "made_date": "2026-10-20",
-   "edition": "pulse-2026-10-20-evening",
-   "claim": "The US State Department will keep Kenya at Level 3 or higher through 30 November 2026 - the 19 Oct rise was driven by Ebola and cases are still rising",
-   "resolution_criteria": "travel.state.gov Kenya advisory read on or after 30 Nov 2026 showing Level 3 or 4 resolves CORRECT; Level 2 or lower resolves INCORRECT",
-   "resolve_by": "2026-11-30",
-   "market": "KE",
-   "segment": "City|Bush|Beach",
-   "confidence": "Medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "CHECKED 2026-12-08, STILL OPEN: the test needs travel.state.gov read on or after 30 Nov 2026. travel.state.gov still serves a stale 28 Jul 2026 Level 2 copy (both URL formats) and blocks direct fetch; ke.usembassy.gov unreachable. Secondary signals: Level 3 since 19 Oct 2026 (Pulse.co.ke 20 Oct; Fox/Sinclair 20-21 Oct); no reissue or downgrade reported in any search to 8 Dec; site advisory tracker 7 Dec cites davemanuel.com State-feed tracker showing KE L3. Resolve CORRECT once the live page is read showing Level 3 or 4.",
-   "source_url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html",
    "overdue": true
   },
   {
@@ -55,7 +39,7 @@ window.LEDGER = {
    "confidence": "Medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-12-08, STILL OPEN (verdict 'correct' issued earlier today WITHDRAWN): ugandawildlife.org/uwa-rates/ links a UWA document titled 'Tariff changes 2026-2027' (uploaded 2026/03, i.e. before the 1 Dec deadline). The PDF is a scanned image with no machine-readable text and could not be opened here, so whether it states US$1,800 for gorilla habituation (FNR) is unverified. Other UWA PDFs on the page (2022-24; July 2024-June/Dec 2026) show US$1,500. If the 'Tariff changes 2026-2027' PDF lists US$1,800 the call resolves INCORRECT; if not, CORRECT. Needs a manual read of the PDF. CHECKED 2026-12-09: Tariff-changes-2026-2027.pdf still returns no machine-readable text and the sandbox proxy refuses the host (403); homepage links only the July 2024-June 2026 tariff. STILL OPEN pending a manual read.",
+   "evidence": "CHECKED 2026-12-08, STILL OPEN (verdict 'correct' issued earlier today WITHDRAWN): ugandawildlife.org/uwa-rates/ links a UWA document titled 'Tariff changes 2026-2027' (uploaded 2026/03, i.e. before the 1 Dec deadline). The PDF is a scanned image with no machine-readable text and could not be opened here, so whether it states US$1,800 for gorilla habituation (FNR) is unverified. Other UWA PDFs on the page (2022-24; July 2024-June/Dec 2026) show US$1,500. If the 'Tariff changes 2026-2027' PDF lists US$1,800 the call resolves INCORRECT; if not, CORRECT. Needs a manual read of the PDF. CHECKED 2026-12-09: Tariff-changes-2026-2027.pdf still returns no machine-readable text and the sandbox proxy refuses the host (403); homepage links only the July 2024-June 2026 tariff. STILL OPEN pending a manual read. CHECKED 2026-12-10: Tariff-changes-2026-2027.pdf still returns no machine-readable text; operator sites (4x4uganda, safarifind) cite US$1,800 from 1 Jan 2027 but are not UWA documents. STILL OPEN pending a manual read.",
    "source_url": "https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf",
    "overdue": true
   },
@@ -1276,6 +1260,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P290",
+   "made_date": "2026-12-10",
+   "edition": "pulse-2026-12-10-evening",
+   "claim": "Entebbe's full-year 2026 international passenger total will come in below 2025's 2,486,893 - January to October was 1,637,566, down 19.5%",
+   "resolution_criteria": "UCAA full-year 2026 Entebbe international passenger figure (caa.go.ug or press citing UCAA) below 2,486,893 = CORRECT; at or above = INCORRECT; no figure by 31 Mar 2027 = leave open",
+   "resolve_by": "2027-02-28",
+   "market": "UG",
+   "segment": "City|Bush",
+   "confidence": "High",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.monitor.co.ug/uganda/news/national/uganda-registers-decline-in-passenger-traffic-11244354",
+   "overdue": false
+  },
+  {
    "id": "P285",
    "made_date": "2026-12-08",
    "edition": "pulse-2026-12-08-evening",
@@ -2140,6 +2140,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P289",
+   "made_date": "2026-12-10",
+   "edition": "pulse-2026-12-10-evening",
+   "claim": "andBeyond Ngorongoro Crater Lodge will not take paying guests before 1 December 2027 - andBeyond's 10 Dec release sets a December 2027 return, eleven months after the January 2027 date agents still list",
+   "resolution_criteria": "CORRECT if no andBeyond release, andbeyond.com booking page or trade report (Hospitality Net, Tourism Update) shows the lodge open to guests before 1 Dec 2027. INCORRECT if any of those shows guests staying before 1 Dec 2027",
+   "resolve_by": "2027-12-15",
+   "market": "Tanzania",
+   "segment": "Bush",
+   "confidence": "Medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.hospitalitynet.org/announcement/41015584/legacies-take-time-andbeyond-ngorongoro-crater-lodge-returns-december-2027",
+   "overdue": false
+  },
+  {
    "id": "P016",
    "made_date": "2026-07-26",
    "edition": "Midday Pulse",
@@ -2237,6 +2253,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P237",
+   "made_date": "2026-10-20",
+   "edition": "pulse-2026-10-20-evening",
+   "claim": "The US State Department will keep Kenya at Level 3 or higher through 30 November 2026 - the 19 Oct rise was driven by Ebola and cases are still rising",
+   "resolution_criteria": "travel.state.gov Kenya advisory read on or after 30 Nov 2026 showing Level 3 or 4 resolves CORRECT; Level 2 or lower resolves INCORRECT",
+   "resolve_by": "2026-11-30",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "Medium",
+   "status": "correct",
+   "resolved_date": "2026-12-10",
+   "evidence": "CHECKED 2026-12-08, STILL OPEN: the test needs travel.state.gov read on or after 30 Nov 2026. travel.state.gov still serves a stale 28 Jul 2026 Level 2 copy (both URL formats) and blocks direct fetch; ke.usembassy.gov unreachable. Secondary signals: Level 3 since 19 Oct 2026 (Pulse.co.ke 20 Oct; Fox/Sinclair 20-21 Oct); no reissue or downgrade reported in any search to 8 Dec; site advisory tracker 7 Dec cites davemanuel.com State-feed tracker showing KE L3. Resolve CORRECT once the live page is read showing Level 3 or 4. RESOLVED 2026-12-10: travel.state.gov Kenya advisory read 10 Dec 2026 (copy retrieved 10:09 UTC) shows Level 3 Reconsider Travel, raised 19 Oct 2026; stated test (Level 3 or 4 on a read on or after 30 Nov) met. Corroborated by Kenyans.co.ke 10 Dec ('Kenya remains under a Level 3').",
+   "source_url": "https://travel.state.gov/content/travel/en/traveladvisories/traveladvisories/kenya-travel-advisory.html",
+   "overdue": false
+  },
   {
    "id": "P184",
    "made_date": "2026-09-15",

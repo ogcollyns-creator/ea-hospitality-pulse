@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-10-evening",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, 10 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Entebbe lost almost 400,000 international passengers in ten months",
+  "bodyHtml": "<p><strong>Entebbe handled 19.5% fewer international passengers in January to October 2026, Uganda&#x27;s aviation regulator says, as the US Ebola entry ban reaches its expiry date</strong><br><em>🌆 Evening Wrap · Thu 10 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Entebbe lost almost 400,000 international passengers in ten months</span></p>\n<p><strong>What happened.</strong> UCAA&#x27;s director general, Fred Bamwesigye, told the regulator&#x27;s stakeholder breakfast on 9 Dec that Entebbe handled 1,637,566 international passengers from January to October, against 2,034,067 a year earlier. Arrivals fell 16.5%, departures 22.3%, cargo exports 20.4%. He blamed Q1 Middle East airspace closures and Ebola restrictions on Ugandans <strong>(Daily Monitor, The Independent, 10 Dec)</strong>. UWA&#x27;s FY2025/26 report shows park visits down 8.3% to 865,805; Queen Elizabeth fell 27%, Kidepo 23% <strong>(Nile Post, 9 Dec)</strong>.</p>\n<p><strong>Read.</strong> Inference: inbound held up better than outbound, so lodges took a real hit but a smaller one than the total. The US order barring non-citizens who were in Uganda ends at 00:59 EAT on 11 Dec; CDC&#x27;s order page showed no successor at 11:09 EAT today.<br><span class=\"sowhat\">🎯 So what: hold 2027 US allotments at Queen Elizabeth and Kidepo lodges on option, without deposits, until the CDC decision posts. Put this week&#x27;s sales calls into Doha, where Qatar eased its rules on 22 Nov.</span><br><span class=\"tagline\">🏷 Bush, City | Uganda | Confirmed (UCAA via two reports) / Inference | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ andBeyond&#x27;s Ngorongoro Crater Lodge will reopen in December 2027, not January</span></p>\n<p>andBeyond says the 30-suite lodge returns in December 2027 after a rebuild on its existing footprint <strong>(andBeyond via Hospitality Net, 10 Dec)</strong>. Agent listings, which date the closure to January 2025, still give January 2027 <strong>(Chalo Africa, Discover Africa, checked 10 Dec)</strong>.</p>\n<p><strong>Read.</strong> Inference: the rim&#x27;s top-priced lodge now misses the whole 2027 dry season, and Elewana&#x27;s Ngorongoro Explorer opens on the same rim in June 2027 <strong>(Hospitality Net, 24 Sep)</strong>.<br><span class=\"sowhat\">🎯 So what: rim lodges, ask your UK and US agents this week which July to October 2027 Crater Lodge enquiries they now need to place, and quote them.</span><br><span class=\"tagline\">🏷 Bush | Tanzania | Confirmed (andBeyond) / Inference | impact:demand</span></p>\n<p><span class=\"item-head\">3️⃣ Discover Collection will open nine villas south of Amboseli in May 2027</span></p>\n<p>Lemomo sits in Kitenden Conservancy, with eight one-bedroom villas and one two-bedroom; Conservation Equity owns it <strong>(Discover Collection via Hospitality Net, 10 Dec)</strong>.</p>\n<p><strong>Read.</strong> Small, but aimed squarely at the top of the Amboseli market.<br><span class=\"sowhat\">🎯 So what: Amboseli camps, sign 2027 agent rates before Lemomo&#x27;s launch offer goes out.</span><br><span class=\"tagline\">🏷 Bush | Kenya | Confirmed (Discover Collection) | impact:watch</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No other verified EA opening, signing, sale or senior appointment in the window beyond 2️⃣ and 3️⃣.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 US holiday security alert, 9 Dec; Kenya stays at Level 3 <strong>(travel.state.gov, read 10 Dec)</strong>.<br>🇹🇿 WTA Grand Final, Serengeti, Sat 12 Dec: 500+ delegates <strong>(TTB via The Citizen, 10 Dec)</strong>.<br>🇺🇬 UTB signs DJ Khaled for a 12-month US campaign, announced 3 Dec <strong>(Matooke Republic, 10 Dec)</strong>.<br>🇰🇪 Tourism Fund certified 400+ staff on 10 Dec; 10,000+ trained since 2024 <strong>(The Star, 10 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 11 Dec 00:59 EAT: US order lapses unless renewed. 12 Dec: Nairobi airspace shut 10:30 to 12:30 (KCAA). 14 Dec: EPRA. 15 Dec: Zanzibar CCTV deadline. About 23 Dec: Kenya Ebola-free if no new case.</p>\n<p><strong>🔍 BLIND SPOTS</strong> French Kenya advice; Tanzania&#x27;s November CPI; Africa CDC sitrep PDFs.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-10-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-10-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-09-evening",
   "date": "2026-12-09",
   "dateDisplay": "Wednesday, 9 December 2026",
@@ -1522,6 +1531,64 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Entebbe lost almost 400,000 international passengers in ten months",
+  "body": "**What happened.** UCAA's director general, Fred Bamwesigye, told the regulator's stakeholder breakfast on 9 Dec that Entebbe handled 1,637,566 international passengers from January to October, against 2,034,067 a year earlier. Arrivals fell 16.5%, departures 22.3%, cargo exports 20.4%. He blamed Q1 Middle East airspace closures and Ebola restrictions on Ugandans *(Daily Monitor, The Independent, 10 Dec)*. UWA's FY2025/26 report shows park visits down 8.3% to 865,805; Queen Elizabeth fell 27%, Kidepo 23% *(Nile Post, 9 Dec)*. **Read.** Inference: inbound held up better than outbound, so lodges took a real hit but a smaller one than the total. The US order barring non-citizens who were in Uganda ends at 00:59 EAT on 11 Dec; CDC's order page showed no successor at 11:09 EAT today.",
+  "sowhat": "🎯 So what: hold 2027 US allotments at Queen Elizabeth and Kidepo lodges on option, without deposits, until the CDC decision posts. Put this week's sales calls into Doha, where Qatar eased its rules on 22 Nov.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed (UCAA via two reports) / Inference",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-10-evening",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, 10 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "andBeyond's Ngorongoro Crater Lodge will reopen in December 2027, not January",
+  "body": "andBeyond says the 30-suite lodge returns in December 2027 after a rebuild on its existing footprint *(andBeyond via Hospitality Net, 10 Dec)*. Agent listings, which date the closure to January 2025, still give January 2027 *(Chalo Africa, Discover Africa, checked 10 Dec)*. **Read.** Inference: the rim's top-priced lodge now misses the whole 2027 dry season, and Elewana's Ngorongoro Explorer opens on the same rim in June 2027 *(Hospitality Net, 24 Sep)*.",
+  "sowhat": "🎯 So what: rim lodges, ask your UK and US agents this week which July to October 2027 Crater Lodge enquiries they now need to place, and quote them.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Tanzania",
+  "confidence": "Confirmed (andBeyond) / Inference",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-10-evening",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, 10 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Discover Collection will open nine villas south of Amboseli in May 2027",
+  "body": "Lemomo sits in Kitenden Conservancy, with eight one-bedroom villas and one two-bedroom; Conservation Equity owns it *(Discover Collection via Hospitality Net, 10 Dec)*. **Read.** Small, but aimed squarely at the top of the Amboseli market.",
+  "sowhat": "🎯 So what: Amboseli camps, sign 2027 agent rates before Lemomo's launch offer goes out.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed (Discover Collection)",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-10-evening",
+  "date": "2026-12-10",
+  "dateDisplay": "Thursday, 10 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "CBK holds at 8.75% and names international airfares as a cause of 7.6% inflation",
   "body": "**What happened.** The Monetary Policy Committee held the Central Bank Rate at 8.75% on 9 Dec, its fifth hold in a row. November inflation was 7.6%, up from 7.3% and just over the 7.5% ceiling. The committee blamed milk, maize products and transport costs linked to international flights. Next meeting: February *(Kenyans.co.ke, 9 Dec; Dawan Africa, 9 Dec)*. **Read.** Inference: the bank is counting on cheaper oil to ease fares. Until that happens your guest pays more before reaching your gate, and there is no rate cut before February.",
@@ -9469,4 +9536,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-11 06:59";
+window.BUILT_AT = "2026-12-11 08:03";
