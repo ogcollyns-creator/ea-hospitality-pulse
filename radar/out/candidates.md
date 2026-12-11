@@ -1,305 +1,241 @@
-# Radar candidates — morning slot
-_Window opens Thu 10 Dec 18:00 EAT · 442 observations in window · 11 headlines deduped against_
+# Radar candidates — midday slot
+_Window opens Fri 11 Dec 07:00 EAT · 182 observations in window · 14 headlines deduped against_
 
 Ranked by first-seen recency, source tier and hospitality relevance. `first seen` is when the radar observed the item, which is the date the recency gate runs on. `published` is what the source claims — where the two disagree, the disagreement is the story.
 
-### 🔴 [103.5] Bundibugyo Virus Disease Outbreak | Situation Report, December 10, 2026 SitRep
-- **Verdict:** LEAD CANDIDATE — tier-1 shock language
-- **Source:** Africa CDC downloads (sit reps & EIW) · tier 1 · REG · health
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-10-2026
-- **Shock language:** outbreak
-- **Score parts:** tier +40, category +24, lead +4.8, relevance +12, freshness +10.7, undated -6, shock +18
-
-### 🚨 [89.8] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
+### 🚨 [91.3] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
 - **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
 - **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-09
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** 2026-12-09
 - **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
 - **Extract:** {"count":120,"results":[{"agencies":[{"raw_name":"CONSUMER PRODUCT SAFETY COMMISSION","name":"Consumer Product Safety Commission","id":84,"url":"https://www.federalregister.gov/agencies/consumer-product-safety-commission","json_url":"https://www.federalregiste
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +18.2, page_change -4
+- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +19.7, page_change -4
 
-### 🚨 [82.3] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** 2026-12-09
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":114,"results":[{"agencies":[{"raw_name":"CONSUMER PRODUCT SAFETY COMMISSION","name":"Consumer Product Safety Commission","id":84,"url":"https://www.federalregister.gov/agencies/consumer-product-safety-commission","json_url":"https://www.federalregiste
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +10.7, page_change -4
-
-### 🚨 [56.3] [page changed] Airlink news
+### 🚨 [65.3] [page changed] Airlink news
 - **Verdict:** OPEN THIS — tier-1 airline page moved; content not auto-parsed, read it manually
 - **Source:** Airlink news · tier 1 · REG · airline
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
 - **URL:** https://www.flyairlink.com/
-- **Extract:** Request unsuccessful. Incapsula incident ID: 260000170114235353-132157651248481394
-- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +10.7, undated -6, page_change -4
+- **Extract:** Request unsuccessful. Incapsula incident ID: 491000150000709656-1492797520282613
+- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +19.7, undated -6, page_change -4
 
-### 🟠 [104.7] Solicitation of Nominations for Appointment to the Advisory Committee to the Director
+### 🟠 [91.5] Business events sector calls for recognition in the EU tourism strategy
 - **Verdict:** STRONG — tier-1, upstream
-- **Source:** Federal Register — CDC documents (newest first) · tier 1 · GLOBAL · advisory
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.federalregister.gov/documents/2026/12/10/2026-25059/solicitation-of-nominations-for-appointment-to-the-advisory-committee-to-the-director
-- **Extract:** In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC), within the Department of Health and Human Services (HHS), is seeking nominations for membership on the Advisory Committee to the Director (ACD). ACD co
-- **Score parts:** tier +40, category +32, lead +0, relevance +12, freshness +10.7, corroborated +10
+- **Source:** EU Tourism Transition Pathway — legislation & guidance · tier 1 · REG · regulator
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://transition-pathways.europa.eu/tourism/news/business-events-sector-calls-recognition-eu-tourism-strategy
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +4, freshness +19.7, undated -6
 
-### 🟠 [94.6] SitRep N°209/MVE-BDBV/09/12/2026
+### 🟠 [91.5] French sustainable tourism network proposes national plan to 2035
 - **Verdict:** STRONG — tier-1, upstream
-- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://insp.cd/sitrep-n209-mve-bdbv-09-12-2026
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +18.2, corroborated +10
+- **Source:** EU Tourism Transition Pathway — legislation & guidance · tier 1 · REG · regulator
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://transition-pathways.europa.eu/tourism/news/french-sustainable-tourism-network-proposes-national-plan-2035
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +4, freshness +19.7, undated -6
 
-### 🟠 [93.5] here
+### 🟠 [91.5] ESA funds feasibility studies for space-enabled smart tourism services
 - **Verdict:** STRONG — tier-1, upstream
-- **Source:** CDC port health — s.362 Ebola entry orders · tier 1 · REG · advisory
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.cdc.gov/port-health/media/pdfs/2026/12/December-T42-Order_FinalSigned.pdf
-- **Extract:** 1 U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC) ORDER UNDER SECTIONS 362 & 365 OF THE PUBLIC HEALTH SERVICE ACT (42 U.S.C. 265, 268) and 42 C.F.R. 71.40 CONTINUING THE SUSPENSION OF THE RIGHT TO INTRODUCE CERTAIN
-- **Score parts:** tier +40, category +32, lead +16.8, relevance +0, freshness +10.7, undated -6
+- **Source:** EU Tourism Transition Pathway — legislation & guidance · tier 1 · REG · regulator
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://transition-pathways.europa.eu/tourism/funding-calls/esa-funds-feasibility-studies-space-enabled-smart-tourism-services
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +4, freshness +19.7, undated -6
 
-### 🟡 [90.6] Air Arabia Resumes Kabul Service From mid-Jan 2027
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-g9jan27af
-- **Extract:** Published at 1800PCT 10DEC26 / 0100GMT 11DEC26 Air Arabia from January 2027 plans to resume service to Afghanistan, with the Sharjah – Kabul route resuming on 18JAN27. This route was suspended since mid-February 2026. The carrier will serve this route 6 weekly
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +20, freshness +18.2, corroborated +10
-
-### 🟡 [90.6] Qatar Airways Expands Manila Flights From late-Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-qrdec26mnl
-- **Extract:** Published at 1630PCT / 2330GMT 10DEC26 Qatar Airways later this month is expanding service on Doha – Manila route, as overall service to increase from 18 to 21 weekly. Planned frequency increase will commence from 19DEC26, with 777-300ER. QR932 DOH0240 – 1605M
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +20, freshness +18.2, corroborated +10
-
-### 🟡 [90.6] Qatar Airways Schedules Western Sydney Dec 2027 Launch
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-qrnw27wsi
-- **Extract:** Published at 1600PCT / 2300GMT 10DEC26 Qatar Airways this week filed operational schedule for its planned Doha – Western Sydney route, scheduled to commence on 15DEC27. Reflected in the airline’s announcement on 20OCT26, the airline will serve this route 3 tim
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +20, freshness +18.2, corroborated +10
-
-### 🟡 [89.7] Six in Ten People in the EAC Live in Multidimensional Poverty, New EAC Report Finds
-- **Verdict:** CONSIDER
-- **Source:** East African Community — Secretariat news · tier 1 · Regional · body
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.eac.int/press-releases/3643-six-in-ten-people-in-the-eac-live-in-multidimensional-poverty,-new-eac-report-finds
-- **Extract:** East African Community Headquarters, Arusha, Tanzania, 10th December, 2026: An estimated 60.7 percent of the region's population, experience several forms of deprivation at the same time, according to the 2026 EAC Multidimensional Poverty Index (MPI) Report , 
-- **Score parts:** tier +40, category +7, lead +6, relevance +16, freshness +10.7, corroborated +10
-
-### 🟡 [87.1] SriLankan Airlines 1Q27 Gan Island Frequency Changes
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-ul1q27gan
-- **Extract:** Published at 0600PCT / 1300GMT 10DEC26 SriLankan Airlines in the first quarter of 2027 is adjusting service on Colombo – Gan Island route, as the carrier schedules 2 weekly flights from 21JAN27 to 26MAR27, instead of 3 weekly. Airbus A320 aircraft operates thi
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +24, freshness +10.7, corroborated +10
-
-### 🟡 [87.1] Ethiopian Expands Durban Capacity in Dec 2026/Jan 2027
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-etdec26dur
-- **Extract:** Published at 0400PCT / 1100GMT 10DEC26 Ethiopian Airlines this week is resuming Addis Ababa – Durban service, last served until July 2017. Previously reported on AeroRoutes , Ethiopian will operate 1 daily flight from 11DEC26. In recent schedule update, the ai
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +24, freshness +10.7, corroborated +10
-
-### 🟡 [87.1] Wizz Air Expands Spain Domestic Service From mid-Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-w4dec26es
-- **Extract:** Published at 0000PCT / 0700GMT 10DEC26 Wizz Air starting next week is expanding domestic service in Spain, including the addition of 2 domestic routes. Madrid – Almeria eff 14DEC26 3 weekly A321neo Madrid – Jerez de la Frontera eff 14DEC26 3 weekly A321neo On 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +24, freshness +10.7, corroborated +10
-
-### 🟡 [87.1] SitRep N°208/MVE-BDBV/08/12/2026
-- **Verdict:** CONSIDER
-- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://insp.cd/sitrep-n208-mve-bdbv-08-12-2026
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +10.7, corroborated +10
-
-### 🟡 [86.6] Wizz Air Adds Bucharest – Cluj Service From mid-Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-w4dec26otpclj
-- **Extract:** Published at 1500PCT / 2200GMT 10DEC26 Wizz Air from mid-December 2026 is adding service on domestic routes in Romania, as the carrier schedules Bucharest – Cluj-Napaca inaugural on 18DEC26. The airline operates 12 weekly flights on this route. W43444 OTP0910 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +18.2, corroborated +10
-
-### 🟡 [84.6] [page changed] ProMED-mail
-- **Verdict:** CONSIDER
-- **Source:** ProMED-mail · tier 2 · GLOBAL · health
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** — none stated
-- **URL:** https://promedmail.org/
-- **Shock language:** outbreak
-- **Extract:** Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the 
-- **Score parts:** tier +20, category +24, lead +2.4, relevance +12, freshness +18.2, undated -6, shock +18, page_change -4
-
-### 🟡 [84.5] TRA HONOURS TAXPAYERS FOR POWERING TANZANIA’S 65-YEAR INDEPENDENCE JOURNEY 09 December, 2026 The Tanzania Revenue Author
-- **Verdict:** CONSIDER
-- **Source:** Tanzania Revenue Authority · tier 1 · TZ · fiscal
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.tra.go.tz/news/tra-honours-taxpayers-for-powering-tanzanias-65-year-independence-journey
-- **Score parts:** tier +40, category +15, lead +16.8, relevance +8, freshness +10.7, undated -6
-
-### 🟡 [84.5] INTEGRITY IS THE FOUNDATION OF QUALITY SERVICE AND TAXPAYER FAIRNESS
-- **Verdict:** CONSIDER
-- **Source:** Tanzania Revenue Authority · tier 1 · TZ · fiscal
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.tra.go.tz/news/integrity-is-the-foundation-of-quality-service-and-taxpayer-fairness
-- **Score parts:** tier +40, category +15, lead +16.8, relevance +8, freshness +10.7, undated -6
-
-### 🟡 [84.5] ITA TO BECOME A WORLD-CLASS CENTRE OF EXCELLENCE IN CUSTOMS AND TAX STUDIES – TRA COMMISSIONER GENERAL
-- **Verdict:** CONSIDER
-- **Source:** Tanzania Revenue Authority · tier 1 · TZ · fiscal
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.tra.go.tz/news/ita-to-become-a-world-class-centre-of-excellence-in-customs-and-tax-studies-tra-commissioner-general
-- **Score parts:** tier +40, category +15, lead +16.8, relevance +8, freshness +10.7, undated -6
-
-### 🟡 [82.6] Wizz Air 1Q27 Budapest – Brussels Service Changes
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-w61q27budbru
-- **Extract:** Published at 1530PCT / 2230GMT 10DEC26 Wizz Air from February 2027 plans to adjust service between Budapest and Brussels. From 04FEB27, the airline will operate Budapest – Brussels Zaventem (BRU) replacing existing Budapest – Brussels South Charleroi route. Ai
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +18.2, corroborated +10
-
-### 🟡 [79.1] Starlux Increases Taipei – Phoenix Flights in NS27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-jxns27phx
-- **Extract:** Published at 0500PCT / 1200GMT 10DEC26 Starlux Airlines this week filed service increase on Taipei Taoyuan – Phoenix route, where the airline plans to increase from 4 to 5 weekly from 28MAR27. This route is operated by Airbus A350-1000 aircraft. JX026 TPE2010 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +10.7, corroborated +10
-
-### 🟡 [79.1] Volotea NS27 Network Additions – 06DEC26
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-v7ns27
-- **Extract:** Published at 0300PCT / 1000GMT 10DEC26 Volotea during Northern summer 2027 season schedules 4 new seasonal routes, recently opened for reservations. Montpellier – Bari 25JUN27 – 03SEP27 2 weekly A320 Montpellier – Malaga 27JUN27 – 05SEP27 2 weekly A320 Palma d
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +10.7, corroborated +10
-
-### 🟡 [79.1] Iberia 3Q27 European Routes Additions – 06DEC26
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-ib3q27eu
-- **Extract:** Published at 0200PCT / 0900GMT 10DEC26 Iberia in the third quarter of 2027 schedules 2 additional seasonal European routes, with service to Kefallinia and Malta. Planned operations as follows. Madrid – Kefallinia 18JUL27 – 12SEP27 3 weekly A320 IB887 MAD0625 –
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +10.7, corroborated +10
-
-### 🟡 [78.6] flynas Dec 2026 Egypt Network Additions
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-xydec26eg
-- **Extract:** Published at 1730PCT 10DEC26 / 0030GMT 11DEC26 Saudi low-cost carrier flynas at the end of December 2026 is adding a pair of routes to Egypt from Jeddah. Planned operational schedule as follows. Jeddah – Alexandria eff 26DEC26 3 weekly A320neo XY691 JED1545 – 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +18.2, corroborated +10
-
-### 🟡 [78.5] 10 Dec 26 TO ALL INSURANCE LICENSEES - ANNUAL MAINTANANCE AND RENEWAL... annualmaintancerequirements Read More
-- **Verdict:** CONSIDER
-- **Source:** Tanzania Insurance Regulatory Authority (TIRA) · tier 1 · TZ · regulator
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.tira.go.tz/news/to-all-insurance-licensees-annual-maintanance-and-renewal-requirements-for-the-year-2027
-- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [78.5] Batteries inspire positive solution for lithium recovery
-- **Verdict:** CONSIDER
-- **Source:** European Commission — green claims / EmpCo · tier 1 · REG · regulator
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://environment.ec.europa.eu/news/batteries-inspire-positive-solution-lithium-recovery-2026-12-10_en
-- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [78.5] How a disused car dealership became a new model for the circular economy
-- **Verdict:** CONSIDER
-- **Source:** European Commission — green claims / EmpCo · tier 1 · REG · regulator
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://environment.ec.europa.eu/news/how-disused-car-dealership-became-new-model-circular-economy-2026-12-10_en
-- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [77.1] [page changed] ProMED-mail
-- **Verdict:** CONSIDER
-- **Source:** ProMED-mail · tier 2 · GLOBAL · health
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** — none stated
-- **URL:** https://promedmail.org/
-- **Shock language:** outbreak
-- **Extract:** Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the 
-- **Score parts:** tier +20, category +24, lead +2.4, relevance +12, freshness +10.7, undated -6, shock +18, page_change -4
-
-### 🟡 [75.1] Iberia Adds Mahon – Girona in 3Q27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.aeroroutes.com/eng/261210-ib3q27mahgro
-- **Extract:** Published at 0100PCT / 0800GMT 10DEC26 Iberia in the third quarter of 2027 plans to add seasonal service on Mahon – Girona route, on board Air Nostrum ATR72 aircraft. The airline will operate this route twice weekly from 15JUL27 to 29AUG27. IB2416 MAH1140 – 12
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +10.7, corroborated +10
-
-### 🟡 [74.6] TransNusa Boosts Denpasar – Perth Flights From Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.aeroroutes.com/eng/261210-8bdec26per
-- **Extract:** Published at 1701PCT 10DEC26 / 0001GMT 11DEC26 Indonesian carrier TransNusa starting next week is expanding Denpasar – Perth flights, with additional 3 weekly flights scheduled from 16DEC26. Overall service will increase from 21 to 24 weekly, with Airbus A320 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +4, freshness +18.2, corroborated +10
-
-### 🟡 [74.4] Skift Global Forum East 2026: The Gulf’s Next Growth Cycle Is Taking Shape
-- **Verdict:** CONSIDER
-- **Source:** Skift · tier 2 · GLOBAL · trade
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://skift.com/2026/12/10/skift-global-forum-east-2026-the-gulfs-next-growth-cycle-is-taking-shape
-- **Extract:** Gulf tourism leaders are entering 2027 with an optimistic outlook on recovery and growth after a war-torn 2026. The longer-term test will be how investment priorities respond to changing traveler demographics, via shifts in hotel development pipelines, efforts
-- **Score parts:** tier +20, category +5, lead +1.2, relevance +20, freshness +18.2, corroborated +10
-
-### 🟡 [73.5] AWiDH Guidelines for Gender Mainstreaming in National Digital Health Strategies in Africa Manuals, Guidelines & Framewor
-- **Verdict:** CONSIDER
-- **Source:** Africa CDC downloads (sit reps & EIW) · tier 1 · REG · health
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://africacdc.org/download/awidh-guidelines-for-gender-mainstreaming-in-national-digital-health-strategies-in-africa
-- **Score parts:** tier +40, category +24, lead +4.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [72.6] Oman Tourism Slump See Tourist Arrivals Hit June Low as Aviation and Hotels Suffer
-- **Verdict:** CONSIDER
-- **Source:** Travel And Tour World · tier 3 · GLOBAL · trade
-- **First seen:** 2026-12-11T04:13+03:00 EAT · **Source date:** 2026-12-11
-- **URL:** https://www.travelandtourworld.com/news/article/oman-tourism-slump-see-tourist-arrivals-hit-june-low-as-aviation-and-hotels-suffer
-- **Extract:** As of December 11, 2026 , the latest official data from Oman's National Centre for Statistics and Information (NCSI)—published on December 6, 2026 , covering preliminary statistics through October 2026 —identifies June 2026 as the month with the lowest confirm
-- **Score parts:** tier +5, category +5, lead +2.4, relevance +32, freshness +18.2, corroborated +10
-
-### 🟡 [71.5] Govt Adopts Blockchain, AI to Combat Land Sale Fraud Thursday, 10 December 2026
-- **Verdict:** CONSIDER
-- **Source:** Parliament of Uganda · tier 1 · UG · legislature
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.parliament.go.ug/news/4793/govt-adopts-blockchain-ai-combat-land-sale-fraud
-- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [71.5] Vets Caution MPs Over Transfer Of Regulatory Functions To New Authority Thursday, 10 December 2026
-- **Verdict:** CONSIDER
-- **Source:** Parliament of Uganda · tier 1 · UG · legislature
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.parliament.go.ug/news/4792/vets-caution-mps-over-transfer-regulatory-functions-new-authority
-- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [71.5] MPs demand uniform road construction costs under UCMID Thursday, 10 December 2026
-- **Verdict:** CONSIDER
-- **Source:** Parliament of Uganda · tier 1 · UG · legislature
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.parliament.go.ug/news/4791/mps-demand-uniform-road-construction-costs-under-ucmid
-- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [71.5] MPs push for professional licensing of motor vehicle mechanics Thursday, 10 December 2026
-- **Verdict:** CONSIDER
-- **Source:** Parliament of Uganda · tier 1 · UG · legislature
-- **First seen:** 2026-12-10T21:23+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.parliament.go.ug/news/4790/mps-push-professional-licensing-motor-vehicle-mechanics
-- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +10.7, undated -6
-
-### 🟡 [71.1] State Sets Timeline for Proposed 4-Lane Nairobi-Mombasa Expressway
+### 🟡 [90.1] Disruptions Loom at JKIA, Other Airports as Workers Plan Fresh Strike
 - **Verdict:** CONSIDER
 - **Source:** Kenyans.co.ke news · tier 2 · KE · press
-- **First seen:** 2026-12-10T21:24+03:00 EAT · **Source date:** 2026-12-10
-- **URL:** https://www.kenyans.co.ke/news/130185-kenha-sets-2-year-timeline-proposed-4-lane-nairobi-mombasa-expressway
-- **Extract:** The project will operate under a 30-year concession arrangement, meaning it will be managed by a private investor with motorists required to pay toll fees.
-- **Score parts:** tier +20, category +4, lead +2.4, relevance +24, freshness +10.7, corroborated +10
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.kenyans.co.ke/news/130199-jkia-other-airports-face-flight-disruptions-workers-plan-fresh-strike
+- **Shock language:** strike
+- **Extract:** The planned industrial action comes weeks before Christmas, raising concerns over possible disruptions to holiday travel across Kenya.
+- **Score parts:** tier +20, category +4, lead +2.4, relevance +16, freshness +19.7, corroborated +10, shock +18
+
+### 🟡 [88.1] China Airlines NS27 Long-Haul Service Changes – 11DEC26
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-cins27
+- **Extract:** Published at 2200PCT 10DEC26 / 0500GMT 11DEC26 China Airlines as of Friday 11DEC26 filed initial changes to long-haul operations for Northern summer 2027 season. The following only covers those being revised as of 11DEC26. Taipei Taoyuan – Frankfurt eff 28MAR2
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [88.1] KM Malta Airlines Adds Cairo in NS27
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-kmns27cai
+- **Extract:** Published at 1900PCT 10DEC26 / 0200GMT 11DEC26 KM Malta Airlines yesterday (09DEC26) announced new service to Egypt, where it plans to operate Malta – Cairo route. The airline will operate 3 weekly flights from 28MAR27, on board Airbus A320neo aircraft. KM710 
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [87.5] Ireland opens national register for short-term letting
+- **Verdict:** CONSIDER
+- **Source:** EU Tourism Transition Pathway — legislation & guidance · tier 1 · REG · regulator
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://transition-pathways.europa.eu/tourism/news/ireland-opens-national-register-short-term-letting
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [85.5] ITEGEKO N’ITEKA RYA MINISITIRI BIGENGA AMASOKO YA LETA BIVUGURUYE MU NZIRA YO GUKEMURA IBIBAZO
+- **Verdict:** CONSIDER
+- **Source:** Rwanda public procurement (RPPA) · tier 1 · RW · tender
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.rppa.gov.rw/1/itegeko-niteka-rya-minisitiri-bigenga-amasoko-ya-leta-bivuguruye-mu-nzira-yo-gukemura-ibibazo
+- **Score parts:** tier +40, category +7, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟡 [84.9] Tooro King Presides Over Pass-out of 154 Community Health Extension Workers
+- **Verdict:** CONSIDER
+- **Source:** Uganda Ministry of Health — news · tier 1 · UG · health
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-09
+- **URL:** http://localhost:8080/Tooro-King-Presides-Over-Pass-out-of-154-Community-Health-Extension-Workers
+- **Score parts:** tier +40, category +24, lead +1.2, relevance +0, freshness +19.7
+
+### 🟡 [84.9] Tooro King Presides Over Pass-out of 154 Community Health Extension Workers
+- **Verdict:** CONSIDER
+- **Source:** Uganda Ministry of Health · tier 1 · UG · health
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-09
+- **URL:** http://localhost:8080/Tooro-King-Presides-Over-Pass-out-of-154-Community-Health-Extension-Workers
+- **Score parts:** tier +40, category +24, lead +1.2, relevance +0, freshness +19.7
+
+### 🟡 [83.5] Minor Hotels makes DISCOVERY Dollars easier to use with online redemption
+- **Verdict:** CONSIDER
+- **Source:** Minor Hotels newsroom · tier 1 · GLOBAL · hotel-group
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://media.minorhotels.com/en-GLO/278131-minor-hotels-makes-discovery-dollars-easier-to-use-with-online-redemption
+- **Score parts:** tier +40, category +9, lead +16.8, relevance +4, freshness +19.7, undated -6
+
+### 🟡 [81.1] The Ritz-Carlton, Amelia Island Completes Property Transformation
+- **Verdict:** CONSIDER
+- **Source:** HVS — market reports and event-impact studies (via Hotel News Resource) · tier 2 · GLOBAL · trade
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.hotelnewsresource.com/article144106.html
+- **Extract:** The Ritz-Carlton, Amelia Island has completed a multiyear renovation that refreshed guest rooms and suites, Coast restaurant and more than 11,000 square feet of meeting and event space, including the Ritz-Carlton Ballroom.
+- **Score parts:** tier +20, category +5, lead +2.4, relevance +24, freshness +19.7, corroborated +10
+
+### 🟡 [80.5] Govt defends Dei BioPharma on land acquisition Friday, 11 December 2026
+- **Verdict:** CONSIDER
+- **Source:** Parliament of Uganda · tier 1 · UG · legislature
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.parliament.go.ug/news/4794/govt-defends-dei-biopharma-land-acquisition
+- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [80.1] Korean Air NS27 Washington Service Increases
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-kens27iad
+- **Extract:** Published at 1930PCT 10DEC26 / 0230GMT 11DEC26 Korean Air during Northern summer 2027 season plans service increases on Seoul Incheon – Washington Dulles route, as overall service increases from 7 to 10 weekly, during the period of 10MAY27 – 30AUG27. Boeing 77
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +19.7, corroborated +10
+
+### 🟡 [80.1] SATENA Dec 2026 Network Additions
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-9rdec26
+- **Extract:** Published at 1830PCT 10DEC26 / 0130GMT 11DEC26 Colombian carrier SATENA this month (December 2026) launches 5 new routes. Planned network additions as follows. Medellin Olaya Herrera – Armenia eff 21DEC26 2 weekly ATR72 (3 weekly from 08JAN27) Medellin Olaya H
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +19.7, corroborated +10
+
+### 🟡 [79.5] Choice Hotels International Announces Quarterly Cash Dividend
+- **Verdict:** CONSIDER
+- **Source:** Choice Hotels newsroom · tier 2 · GLOBAL · hotel-group
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-10
+- **URL:** https://media.choicehotels.com/2026-12-10-Choice-Hotels-International-Announces-Quarterly-Cash-Dividend
+- **Score parts:** tier +20, category +9, lead +16.8, relevance +4, freshness +19.7, corroborated +10
+
+### 🟡 [79.5] People Who Inspire: Of Mountains and Men
+- **Verdict:** CONSIDER
+- **Source:** Minor Hotels newsroom · tier 1 · GLOBAL · hotel-group
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://media.minorhotels.com/en-GLO/277371-people-who-inspire-of-mountains-and-men
+- **Score parts:** tier +40, category +9, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [79.5] Atwell Brings Locally Inspired Lifestyle Stays to More Cities in Greater China
+- **Verdict:** CONSIDER
+- **Source:** IHG news · tier 1 · GLOBAL · hotel-group
+- **First seen:** 2026-12-11T10:40+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.ihgplc.com/en/news-and-media/news-releases/2026/atwell-brings-locally-inspired-lifestyle-stays-to-more-cities-in-greater-china
+- **Score parts:** tier +40, category +9, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [76.1] China Airlines Moves Boeing 787 Service Entry to early-2H27
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-cins27789
+- **Extract:** Published at 2100PCT 10DEC26 / 0400GMT 11DEC26 China Airlines as of Friday 11DEC26 once again filed Boeing 787-9 preliminary operations, now tentatively scheduled to enter service on 01JUL27, instead of initially filed 01FEB27. Planned operations as of 11DEC26
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +4, freshness +19.7, corroborated +10
+
+### 🟡 [76.1] Turkish Airlines Expands Nairobi Service in NS27
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-tkns27nbo
+- **Extract:** Published at 2030PCT 10DEC26 / 0330GMT 11DEC26 Turkish Airlines during Northern summer 2027 season plans to expand service to Kenya, with Istanbul – Nairobi service being increased from 7 to 11 weekly from 28MAR27. This will be further increased to 14 weekly b
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +4, freshness +19.7, corroborated +10
+
+### 🟡 [76.1] Turkish Airlines Plans Ouagadougou / Conakry NS27 Increases
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.aeroroutes.com/eng/261210-tkns27ouacky
+- **Extract:** Published at 2000PCT 10DEC26 / 0300GMT 11DEC26 Turkish Airlines in Northern summer 2027 season plans to increase overall service to Conakry and Ouagadougou . From 28MAR27, overall service will increase from 4 to 6 weekly, with a mix of 737 MAX 8 and A330-200 a
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +4, freshness +19.7, corroborated +10
+
+### 🟡 [74.3] Sweat Synergy. When Fitness Becomes a Way to Connect, Exploring New Possibilities for Hospitality.
+- **Verdict:** CONSIDER
+- **Source:** Hospitality Net — Africa announcements · tier 2 · REG · trade
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.hospitalitynet.org/news/4136007/sweat-synergy-when-fitness-becomes-a-way-to-connect-exploring-new-possibilities-for-hospitality
+- **Extract:** Inspired by Booking.com's 2027 "Sweat Synergy" travel prediction, this piece outlines three levels of fitness-focused strategy hotels can adopt to attract active, socially motivated travelers.
+- **Score parts:** tier +20, category +5, lead +3.6, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [74.3] Am Denver International Airport (DIA): Southwest plant größte Lounge Nordamerikas
+- **Verdict:** CONSIDER
+- **Source:** FVW / German travel trade · tier 2 · GLOBAL · source-market
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-10
+- **URL:** https://www.fvw.de/touristik/verkehr/am-denver-airport-southwest-plant-groesste-lounge-nordamerikas-266743
+- **Extract:** Southwest Airlines plant nach eigenen Angaben am Flughafen Denver die Eröffnung der größten Airline-Lounge in ganz Nordamerika.
+- **Score parts:** tier +20, category +9, lead +3.6, relevance +12, freshness +19.7, corroborated +10
+
+### 🟡 [73.1] Sweat Synergy. When Fitness Becomes a Way to Connect, Exploring New Possibilities for Hospitality.
+- **Verdict:** CONSIDER
+- **Source:** Hospitality Net: Africa openings · tier 2 · AFRICA · trade
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.hospitalitynet.org/news/4136007/sweat-synergy-when-fitness-becomes-a-way-to-connect-exploring-new-possibilities-for-hospitality
+- **Extract:** Inspired by Booking.com's 2027 "Sweat Synergy" travel prediction, this piece outlines three levels of fitness-focused strategy hotels can adopt to attract active, socially motivated travelers.
+- **Score parts:** tier +20, category +5, lead +2.4, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [73.1] Virgin Hotels Collection Names Commercial and Finance Chiefs
+- **Verdict:** CONSIDER
+- **Source:** HVS — market reports and event-impact studies (via Hotel News Resource) · tier 2 · GLOBAL · trade
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-11
+- **URL:** https://www.hotelnewsresource.com/article144107.html
+- **Extract:** Virgin Hotels Collection named John Burke chief commercial officer to oversee a newly unified function spanning global sales, revenue management, marketing, digital, distribution and reservations, and appointed former Marriott finance executive Gabriel Dalmau 
+- **Score parts:** tier +20, category +5, lead +2.4, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [73.1] Travel Tech, AHLA, and NCL Urge Congress to Include the Hotel Fees Transparency Act in a Year-End Legislative Package
+- **Verdict:** CONSIDER
+- **Source:** HVS — market reports and event-impact studies (via Hotel News Resource) · tier 2 · GLOBAL · trade
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-10
+- **URL:** https://www.hotelnewsresource.com/article144104.html
+- **Extract:** The Travel Tech Association, American Hotel & Lodging Association and National Consumers League urged congressional leaders to include the bipartisan Hotel Fees Transparency Act in a year-end legislative package, a measure that has passed the House and cleared
+- **Score parts:** tier +20, category +5, lead +2.4, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [73.1] US Hotels Led on Rate and Guests Spent More Once They Arrived
+- **Verdict:** CONSIDER
+- **Source:** HVS — market reports and event-impact studies (via Hotel News Resource) · tier 2 · GLOBAL · trade
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-10
+- **URL:** https://www.hotelnewsresource.com/article144103.html
+- **Extract:** U.S. hotels led 12 markets in average daily rate growth at 9.7% in the 12 months through November 2026, ahead of Canada at 9.4%, according to Mews data showing that revenue per available room rose in both countries despite lower occupancy, while U.S. upsell va
+- **Score parts:** tier +20, category +5, lead +2.4, relevance +16, freshness +19.7, corroborated +10
+
+### 🟡 [70.3] Destinationen aus Videospielen: Das Potenzial des Gaming-Tourismus
+- **Verdict:** CONSIDER
+- **Source:** FVW / German travel trade · tier 2 · GLOBAL · source-market
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-10
+- **URL:** https://www.fvw.de/touristik/destination/destinationen-aus-videospielen-das-potenzial-des-gaming-tourismus-266470
+- **Extract:** Mit der Veröffentlichung des Videospiels GTA 6 steht die Welt still. Doch der Tourismus profitiert. Miami und Panama City Beach, die Schauplätze im Spiel, verzeichnen einen erheblichen Zuwachs an Suchanfragen. Wie weit reicht der Trend des Gaming-Tourismus?
+- **Score parts:** tier +20, category +9, lead +3.6, relevance +8, freshness +19.7, corroborated +10
+
+### 🟡 [70.3] "Museum City" Cartersville: Kleinstadt in Georgia bemüht sich um deutsche Gäste
+- **Verdict:** CONSIDER
+- **Source:** FVW / German travel trade · tier 2 · GLOBAL · source-market
+- **First seen:** 2026-12-11T10:41+03:00 EAT · **Source date:** 2026-12-10
+- **URL:** https://www.fvw.de/touristik/destination/georgia-georgia-266622
+- **Extract:** Atlanta und Savannah: Das sind die beiden Aushängeschilder von Georgia im internationalen Geschäft. Nun will der US-Südstaat auch andere Regionen als Hauptstadt oder Küste pushen und in den Routen von Veranstaltern unterbringen. Warum das mit dem Nordwesten vo
+- **Score parts:** tier +20, category +9, lead +3.6, relevance +8, freshness +19.7, corroborated +10
