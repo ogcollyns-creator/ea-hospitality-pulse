@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "tui-winter-order-book-zanzibar-own-beds",
+  "title": "TUI's winter book is down 6 per cent. It is still adding seats to Zanzibar, and beds of its own to fill with them.",
+  "description": "TUI published its full year results on 9 December. Winter booked revenue is down 6 per cent, the UK down 9 and Germany down 5, and Sebastian Ebel has said plainly where the margin is not: third-party product, under extreme pressure, low or even zero margin. The same company is putting a Gatwick to Zanzibar programme on sale against eight hotels of its own.",
+  "category": "Big Read",
+  "updated": "2026-12-12",
+  "readMins": 8,
+  "image": "img/editions/tui-winter-order-book-zanzibar-own-beds.jpg"
+ },
+ {
   "slug": "zanzibar-zuri-sale-two-thirds-more-a-key",
   "title": "Zanzibar's room rate fell 18 per cent. A Mauritian group just paid two thirds more a key there than at home.",
   "description": "On 30 November a Czech investment group handed over Zuri Zanzibar, 56 villas on Kendwa beach, to Beachcomber for a figure reported at about US$79 million. Ten months earlier the buyer's own Royal Palm in Mauritius changed hands internally at about €733,000 a key. Kendwa went for roughly €1.21 million a key. East Africa has spent the year arguing about rate. The price says capital is not buying rate at all.",

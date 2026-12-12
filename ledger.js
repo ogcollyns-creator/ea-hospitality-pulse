@@ -1,5 +1,5 @@
 window.LEDGER = {
- "updated": "2026-12-11 08:04",
+ "updated": "2026-12-12 07:25",
  "stats": {
   "total": 285,
   "open": 140,
@@ -57,7 +57,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P286",
@@ -73,7 +73,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.lexfed.com/federal-register/2026-23114",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P260",
