@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-11T22:44:03+03:00",
- "slot": "evening",
- "window_start": 1796904000,
- "observations_in_window": 892,
+ "generated": "2026-12-12T05:37:13+03:00",
+ "slot": "morning",
+ "window_start": 1797001200,
+ "observations_in_window": 314,
  "deduped_against": 14,
  "candidates": [
   {
-   "score": 110.4,
+   "score": 102.9,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 12,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "undated": -6,
     "shock": 18
    },
@@ -44,14 +44,45 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 99.2,
+   "score": 91.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.6,
-    "corroborated": 10,
+    "freshness": 19.7,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b48f3a79c15d",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":128,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T05:30+03:00",
+   "published": "2026-12-10",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 81.7,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 10.1,
     "page_change": -4
    },
    "keywords": [],
@@ -77,147 +108,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 92.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 4.8,
-    "relevance": 12,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "ee59125e16ab",
-   "title": "Bundibugyo Virus Disease Outbreak | Situation Report, December 10, 2026 SitRep",
-   "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-10-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "Africa CDC downloads (sit reps & EIW)",
-   "source_id": "africacdc-downloads",
-   "tier": 1,
-   "country": "REG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-10T21:23+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 78.1,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 6.5,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d12310e70e2a",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":120,\"results\":[{\"agencies\":[{\"raw_name\":\"CONSUMER PRODUCT SAFETY COMMISSION\",\"name\":\"Consumer Product Safety Commission\",\"id\":84,\"url\":\"https://www.federalregister.gov/agencies/consumer-product-safety-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/84\",\"parent_id\":null,\"slug\":\"consumer-product-safety-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Consumer Produ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-11T10:40+03:00",
-   "published": "2026-12-09",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 71.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b6dae6a30ebe",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":120,\"results\":[{\"agencies\":[{\"raw_name\":\"CONSUMER PRODUCT SAFETY COMMISSION\",\"name\":\"Consumer Product Safety Commission\",\"id\":84,\"url\":\"https://www.federalregister.gov/agencies/consumer-product-safety-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/84\",\"parent_id\":null,\"slug\":\"consumer-product-safety-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Consumer Produ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-11T04:13+03:00",
-   "published": "2026-12-09",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 71.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "89cd7199b5a0",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":114,\"results\":[{\"agencies\":[{\"raw_name\":\"CONSUMER PRODUCT SAFETY COMMISSION\",\"name\":\"Consumer Product Safety Commission\",\"id\":84,\"url\":\"https://www.federalregister.gov/agencies/consumer-product-safety-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/84\",\"parent_id\":null,\"slug\":\"consumer-product-safety-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Consumer Produ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-10T21:23+03:00",
-   "published": "2026-12-09",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 65.4,
+   "score": 57.8,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "undated": -6,
     "page_change": -4
    },
@@ -245,81 +142,86 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 52.1,
+   "score": 94.1,
    "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 6.5,
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
     "undated": -6,
+    "shock": 18,
     "page_change": -4
    },
-   "keywords": [],
-   "shock_terms": [],
+   "keywords": [
+    "outbreak",
+    "eta"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ca67f79cd9ff",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 491000150000709656-1492797520282613",
+   "dedupe_similarity": 0.14,
+   "id": "a78421f2c5b9",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 12 2026 AVIAN INFLUENZA - BANGLADESH: (CHATTOGRAM) CHICKEN Sat Dec 12 2026 JAPANES",
    "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T10:40+03:00",
+   "first_seen": "2026-12-12T05:31+03:00",
    "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 45.6,
+   "score": 89.3,
    "components": {
     "tier": 40,
-    "category": 12,
+    "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6,
-    "page_change": -4
+    "freshness": 19.7,
+    "undated": -6
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ef1105574658",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 260000170114235353-132157651248481394",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
+   "dedupe_similarity": 0.25,
+   "id": "c4d665e43eee",
+   "title": "JOINT STATEMENT FOR THE FOURTH SESSION OF THE KENYA \u2013 UNITED STATES BILATERAL STRATEGIC DIALOGUE (BSD IV)",
+   "url": "https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv",
+   "summary": "",
+   "kind": "item",
+   "source": "US Embassy Nairobi \u2014 travel advisory & alerts",
+   "source_id": "adv-us-embassy-kenya",
    "tier": 1,
-   "country": "REG",
-   "category": "airline",
+   "country": "KE",
+   "category": "advisory",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-10T21:23+03:00",
+   "first_seen": "2026-12-12T05:30+03:00",
    "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 96.8,
+   "score": 89.2,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "corroborated": 10
    },
    "keywords": [
@@ -345,16 +247,16 @@
    ],
    "first_seen": "2026-12-11T22:43+03:00",
    "published": "2026-12-11",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 95.8,
+   "score": 88.3,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 24,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -389,13 +291,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 94.3,
+   "score": 86.7,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 20,
-    "freshness": 17.7,
+    "freshness": 10.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -429,48 +331,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 94.0,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 0.0,
-    "relevance": 12,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "advisory"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "46d4848422b8",
-   "title": "Solicitation of Nominations for Appointment to the Advisory Committee to the Director",
-   "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25059/solicitation-of-nominations-for-appointment-to-the-advisory-committee-to-the-director",
-   "summary": "In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC), within the Department of Health and Human Services (HHS), is seeking nominations for membership on the Advisory Committee to the Director (ACD). ACD consists of up to 15 members in areas pertinent to the CDC strategic initiatives and mission.",
-   "kind": "item",
-   "source": "Federal Register \u2014 CDC documents (newest first)",
-   "source_id": "fr-cdc-agency-feed",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "advisory",
-   "segments": [
-    "Bush",
-    "City",
-    "Beach"
-   ],
-   "first_seen": "2026-12-10T21:23+03:00",
-   "published": "2026-12-10",
-   "verdict": "STRONG \u2014 tier-1, upstream"
-  },
-  {
-   "score": 93.6,
+   "score": 86.0,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "corroborated": 10
    },
    "keywords": [],
@@ -494,16 +361,16 @@
    ],
    "first_seen": "2026-12-11T22:43+03:00",
    "published": "2026-12-11",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 93.0,
+   "score": 85.5,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -537,13 +404,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 92.8,
+   "score": 85.2,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 4,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "corroborated": 10
    },
    "keywords": [
@@ -569,16 +436,16 @@
    ],
    "first_seen": "2026-12-11T22:43+03:00",
    "published": "2026-12-11",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 89.6,
+   "score": 82.0,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 16.8,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "stale_trap": -10
    },
    "keywords": [
@@ -608,13 +475,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 88.8,
+   "score": 81.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 4,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "undated": -6
    },
    "keywords": [
@@ -643,13 +510,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.6,
+   "score": 81.1,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 6.0,
     "relevance": 8,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "corroborated": 10
    },
    "keywords": [
@@ -676,13 +543,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.6,
+   "score": 80.0,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "undated": -6
    },
    "keywords": [],
@@ -709,13 +576,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.0,
+   "score": 78.5,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "undated": -6
    },
    "keywords": [],
@@ -742,13 +609,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.4,
+   "score": 77.9,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 4.8,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -775,45 +642,50 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.8,
+   "score": 75.9,
    "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "fee",
+    "park fee",
+    "operator"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e528900ee7a8",
-   "title": "here",
-   "url": "https://www.cdc.gov/port-health/media/pdfs/2026/12/December-T42-Order_FinalSigned.pdf",
-   "summary": "1 U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES CENTERS FOR DISEASE CONTROL AND PREVENTION (CDC) ORDER UNDER SECTIONS 362 & 365 OF THE PUBLIC HEALTH SERVICE ACT (42 U.S.C. 265, 268) and 42 C.F.R. 71.40 CONTINUING THE SUSPENSION OF THE RIGHT TO INTRODUCE CERTAIN PERSONS FROM COUNTRIES WHERE A QUARANTINABLE COMMUNICABLE DISEASE EXISTS I. Executive Summary The Centers for Disease Control and Preventio",
-   "kind": "doc",
-   "source": "CDC port health \u2014 s.362 Ebola entry orders",
-   "source_id": "us-cdc-evdorder",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
+   "dedupe_similarity": 0.14,
+   "id": "f6eb3f8d61ef",
+   "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
+   "url": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups",
+   "summary": "The Department of the Interior says international visitors will pay the new park fees. Trade groups say tour contracts signed months in advance mean U.S. operators could absorb much of the cost in 2027.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
    "segments": [
     "city",
-    "bush"
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-10T21:23+03:00",
-   "published": null,
+   "first_seen": "2026-12-12T05:31+03:00",
+   "published": "2026-12-12",
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 73.9,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 4.8,
     "relevance": 16,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "stale_trap": -10
    },
    "keywords": [
@@ -843,13 +715,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 80.3,
+   "score": 72.7,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.1,
     "corroborated": 10
    },
    "keywords": [
@@ -881,13 +753,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.1,
+   "score": 72.5,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 17.7,
+    "freshness": 10.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -919,13 +791,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.1,
+   "score": 71.5,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.1,
     "corroborated": 10
    },
    "keywords": [
@@ -957,13 +829,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.0,
+   "score": 71.5,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "corroborated": 10
    },
    "keywords": [
@@ -995,47 +867,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.0,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 6.0,
-    "relevance": 16,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "c14a421207e8",
-   "title": "Six in Ten People in the EAC Live in Multidimensional Poverty, New EAC Report Finds",
-   "url": "https://www.eac.int/press-releases/3643-six-in-ten-people-in-the-eac-live-in-multidimensional-poverty,-new-eac-report-finds",
-   "summary": "East African Community Headquarters, Arusha, Tanzania, 10th December, 2026: An estimated 60.7 percent of the region's population, experience several forms of deprivation at the same time, according to the 2026 EAC Multidimensional Poverty Index (MPI) Report , published today by the EAC Secretariat. The MPI shows how many people live in multidimensional poverty and how many hardships they face at t",
-   "kind": "item",
-   "source": "East African Community \u2014 Secretariat news",
-   "source_id": "eac-secretariat",
-   "tier": 1,
-   "country": "Regional",
-   "category": "body",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-10T21:23+03:00",
-   "published": "2026-12-10",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.8,
+   "score": 71.2,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 12.0,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "undated": -6
    },
    "keywords": [],
@@ -1062,13 +900,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.8,
+   "score": 71.2,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 12.0,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 12.2,
     "undated": -6
    },
    "keywords": [],
@@ -1095,118 +933,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.3,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 6.5,
-    "undated": -6
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "52949eb3b4fb",
-   "title": "Business events sector calls for recognition in the EU tourism strategy",
-   "url": "https://transition-pathways.europa.eu/tourism/news/business-events-sector-calls-recognition-eu-tourism-strategy",
-   "summary": "",
-   "kind": "item",
-   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
-   "source_id": "eu-tourism-pathway",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-11T10:40+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.3,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 6.5,
-    "undated": -6
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "37f35bfb6d18",
-   "title": "French sustainable tourism network proposes national plan to 2035",
-   "url": "https://transition-pathways.europa.eu/tourism/news/french-sustainable-tourism-network-proposes-national-plan-2035",
-   "summary": "",
-   "kind": "item",
-   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
-   "source_id": "eu-tourism-pathway",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-11T10:40+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.3,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 6.5,
-    "undated": -6
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d0cd2ca32c81",
-   "title": "ESA funds feasibility studies for space-enabled smart tourism services",
-   "url": "https://transition-pathways.europa.eu/tourism/funding-calls/esa-funds-feasibility-studies-space-enabled-smart-tourism-services",
-   "summary": "",
-   "kind": "item",
-   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
-   "source_id": "eu-tourism-pathway",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-11T10:40+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.0,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "undated": -6
    },
    "keywords": [],
@@ -1233,13 +966,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.0,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "undated": -6
    },
    "keywords": [],
@@ -1266,13 +999,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.0,
+   "score": 70.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.6,
+    "freshness": 10.1,
     "undated": -6
    },
    "keywords": [],
@@ -1299,32 +1032,366 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 77.0,
+   "score": 70.3,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "4e66c97a6598",
+   "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
+   "url": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
+   "summary": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T05:31+03:00",
+   "published": "2026-12-11",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 69.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "8d4a302c3810",
+   "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
+   "url": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
+   "summary": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T05:31+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.7,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 20,
+    "freshness": 10.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "camp",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "932a4acbdc4b",
+   "title": "How The Point Hotel drove over AUD 460K through data activation with SevenRooms & Revinate",
+   "url": "https://www.hospitalitynet.org/casestudy/4136018/how-the-point-hotel-drove-over-aud-460k-through-data-activation-with-sevenrooms-revinate",
+   "summary": "The Point Hotel Brisbane unified SevenRooms dining data with Revinate's CDP, generating AUD 464K in room revenue across 7 campaigns without discounting rates.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 67.5,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 10.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "flight",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "c903bb39e128",
+   "title": "What Does It Really Mean to Be a Professional Travel Agent?",
+   "url": "https://katakenya.org/what-does-it-really-mean-to-be-a-professional-travel-agent",
+   "summary": "In an industry where almost anyone can search for a flight, compare hotel prices and make an online reservation, an important question deserves attention: what truly distinguishes a professional travel agent from someone who simply knows how to make a booking? For many consumers, the work of a travel agent may appear straightforward. A client [\u2026]",
+   "kind": "item",
+   "source": "Kenya Association of Travel Agents news",
+   "source_id": "tp-kata",
+   "tier": 2,
+   "country": "KE",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 67.5,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 10.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "camp",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "7b52c2b58fd7",
+   "title": "How The Point Hotel drove over AUD 460K through data activation with SevenRooms & Revinate",
+   "url": "https://www.hospitalitynet.org/casestudy/4136018/how-the-point-hotel-drove-over-aud-460k-through-data-activation-with-sevenrooms-revinate",
+   "summary": "The Point Hotel Brisbane unified SevenRooms dining data with Revinate's CDP, generating AUD 464K in room revenue across 7 campaigns without discounting rates.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "4956df24b907",
+   "title": "US Winter Travel Builds Momentum with American Airlines Planning Nearly 130,000 Flights",
+   "url": "https://www.travelandtourworld.com/news/article/us-winter-travel-builds-momentum-as-american-airlines-plans-nearly-130000-flights",
+   "summary": "Image Credit : Charlotte Douglas International Airport American Airlines heads into its winter holiday operation on Dec. 17 after flying its largest number of flights in seven years over Thanksgiving, a week when delays across the US fell 31% from 2025. Through Jan. 5, 2027, the airline and its regional partners expect nearly 12.4 million customers on nearly 130,000 flights. At 11 a.m. Central on ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T05:31+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.7,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 10.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "cancel",
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "a0ceae6f2d82",
+   "title": "Majority of Americans with Holiday Travel Plans Would Change or Cancel Them if Government Shuts Down",
+   "url": "https://www.hospitalitynet.org/news/4136015/majority-of-americans-with-holiday-travel-plans-would-change-or-cancel-them-if-government-shuts-down",
+   "summary": "An AHLA-commissioned Morning Consult survey finds 52% of Americans with holiday travel plans would change or cancel them in a government shutdown, costing hotels $31M daily.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.7,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 10.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "guest",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b3528f6332b1",
+   "title": "Cold Glass, Not Cold Air: What Guests Feel Near a Winter Window",
+   "url": "https://www.hospitalitynet.org/opinion/4135987/cold-glass-not-cold-air-what-guests-feel-near-a-winter-window",
+   "summary": "Cold window glass causes radiant heat loss and convective downdrafts that make guests feel chilled even when thermostats are set correctly, with upgrade options and interim fixes for operators.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.5,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 10.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "airline",
+    "flight",
+    "traffic",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "2216a37e41c3",
+   "title": "Flair Airlines Relaunches Toronto\u2013Saskatoon Flights from April as YXE Traffic Holds Steady",
+   "url": "https://www.travelandtourworld.com/news/article/flair-airlines-relaunches-toronto-saskatoon-flights-from-april-as-yxe-traffic-holds-steady",
+   "summary": "Flair Airlines will fly between Toronto Pearson (YYZ) and Saskatoon John G. Diefenbaker International Airport (YXE) three times a week from April 8, 2027, with introductory fares from $149 each way. Service will increase to five weekly flights from May 16 and continue until October 20. It arrives as Saskatoon's airport reports steady demand: the Saskatoon Airport Authority (SAA) counted 1,516,840 ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.5,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
-    "relevance": 16,
-    "freshness": 6.6,
+    "relevance": 0,
+    "freshness": 10.1,
     "corroborated": 10,
     "shock": 18
    },
-   "keywords": [
-    "airport",
-    "strike"
-   ],
+   "keywords": [],
    "shock_terms": [
-    "strike"
+    "attack"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "ec7052a729d6",
-   "title": "Disruptions Loom at JKIA, Other Airports as Workers Plan Fresh Strike",
-   "url": "https://www.kenyans.co.ke/news/130199-jkia-other-airports-face-flight-disruptions-workers-plan-fresh-strike",
-   "summary": "The planned industrial action comes weeks before Christmas, raising concerns over possible disruptions to holiday travel across Kenya.",
+   "dedupe_similarity": 0.0,
+   "id": "fc9398357edb",
+   "title": "Ruto, Kindiki sustain attacks on Gachagua",
+   "url": "https://nation.africa/kenya/news/politics/ruto-kindiki-sustain-attacks-on-gachagua-11246410",
+   "summary": "'Mr Rigathi Gachagua, I am not your enemy. If you want to know your enemy, go look for a...",
    "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
    "tier": 2,
    "country": "KE",
    "category": "press",
@@ -1333,79 +1400,46 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T10:41+03:00",
+   "first_seen": "2026-12-11T20:46+03:00",
    "published": "2026-12-11",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 76.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ea8121beae8f",
-   "title": "SitRep N\u00b0209/MVE-BDBV/09/12/2026",
-   "url": "https://insp.cd/sitrep-n209-mve-bdbv-09-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-11T04:13+03:00",
-   "published": "2026-12-10",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.4,
+   "score": 64.1,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 0.0,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 20,
+    "freshness": 10.1,
     "corroborated": 10
    },
    "keywords": [
-    "route",
-    "frequency",
-    "airline",
-    "flight"
+    "capacity",
+    "seat",
+    "investment"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "51b8fc6852d5",
-   "title": "SriLankan Airlines 1Q27 Gan Island Frequency Changes",
-   "url": "https://www.aeroroutes.com/eng/261210-ul1q27gan",
-   "summary": "Published at 0600PCT / 1300GMT 10DEC26 SriLankan Airlines in the first quarter of 2027 is adjusting service on Colombo \u2013 Gan Island route, as the carrier schedules 2 weekly flights from 21JAN27 to 26MAR27, instead of 3 weekly. Airbus A320 aircraft operates this route. UL119 CMB1220 \u2013 1340GAN 320 26 UL120 GAN1440 \u2013 1700CMB 320 26",
+   "dedupe_similarity": 0.12,
+   "id": "5a098b859f99",
+   "title": "Construction of 32,500-capacity Dodoma Stadium hits 21 percent heading to completion in Nov 2027",
+   "url": "https://dailynews.co.tz/construction-of-32500-capacity-dodoma-stadium-hits-21-percent-heading-to-completion-in-nov-2027",
+   "summary": "DODOMA: THE construction of the modern Dodoma Stadium has reached 21 per cent and is expected to be completed in November 2027, with a seating capacity of more than 32,500 spectators. The stadium is part of the government\u2019s investment in strengthening sports infrastructure across the country and is being constructed using modern technology described as \u2026 The post Construction of 32,500-capacity Do",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "country": "TZ",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-10T21:24+03:00",
-   "published": "2026-12-10",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-11T20:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
   }
  ]
 }
