@@ -1,63 +1,60 @@
 {
- "generated": "2026-12-12T05:37:13+03:00",
- "slot": "morning",
- "window_start": 1797001200,
- "observations_in_window": 314,
+ "generated": "2026-12-12T10:47:06+03:00",
+ "slot": "midday",
+ "window_start": 1797048000,
+ "observations_in_window": 119,
  "deduped_against": 14,
  "candidates": [
   {
-   "score": 102.9,
+   "score": 117.8,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 4.8,
-    "relevance": 12,
-    "freshness": 10.1,
-    "undated": -6,
-    "shock": 18
+    "category": 32,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "page_change": -4
    },
    "keywords": [
-    "outbreak"
+    "fee"
    ],
-   "shock_terms": [
-    "outbreak"
-   ],
+   "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "ed64adfb17a6",
-   "title": "Bundibugyo Virus Disease Outbreak | Situation Report, December 10, 2026 SitRep",
-   "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-10-2026-2",
-   "summary": "",
-   "kind": "item",
-   "source": "Africa CDC downloads (sit reps & EIW)",
-   "source_id": "africacdc-downloads",
+   "dedupe_similarity": 0.12,
+   "id": "bed89513a6b2",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/12/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Thu, 10 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
    "tier": 1,
    "country": "REG",
-   "category": "health",
+   "category": "advisory",
    "segments": [
     "city",
-    "bush",
-    "beach"
+    "bush"
    ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": "2026-12-11",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 91.3,
+   "score": 91.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 19.8,
     "page_change": -4
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "b48f3a79c15d",
+   "id": "f2c4129bd956",
    "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
    "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
    "summary": "{\"count\":128,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
@@ -71,50 +68,18 @@
     "city",
     "bush"
    ],
-   "first_seen": "2026-12-12T05:30+03:00",
+   "first_seen": "2026-12-12T10:45+03:00",
    "published": "2026-12-10",
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 81.7,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 10.1,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5caeccc5550e",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":125,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": "2026-12-10",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 57.8,
+   "score": 65.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 12.2,
+    "freshness": 19.8,
     "undated": -6,
     "page_change": -4
    },
@@ -122,10 +87,10 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "ed5858c018f0",
+   "id": "a9a02517a8de",
    "title": "[page changed] Airlink news",
    "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 1017000160290804926-84285464780538913",
+   "summary": "Request unsuccessful. Incapsula incident ID: 915000140364951216-442748778237330356",
    "kind": "page-change",
    "source": "Airlink news",
    "source_id": "air-airlink",
@@ -137,35 +102,103 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T22:43+03:00",
+   "first_seen": "2026-12-12T10:45+03:00",
    "published": null,
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 94.1,
+   "score": 96.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "911c0588db0d",
+   "title": "SitRep N\u00b0210/MVE-BDBV/10/12/2026",
+   "url": "https://insp.cd/sitrep-n210-mve-bdbv-10-12-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "0613c796b0e0",
+   "title": "Qatar Airways Resumes Malta Service in late-1Q27",
+   "url": "https://www.aeroroutes.com/eng/261212-qrns27mla",
+   "summary": "Published at 0000PCT / 0700GMT 12DEC26 Qatar Airways in March 2027 plans to resume Doha \u2013 Malta route, where the airline schedules 4 weekly flights. Upon service resumption on 22MAR27, the carrier will serve this route with Airbus A320 aircraft. QR381 DOH0220 \u2013 0645MLA 320 136 QR382 MLA1020 \u2013 1635DOH 320 136",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.2,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.7,
+    "relevance": 12,
+    "freshness": 19.8,
     "undated": -6,
     "shock": 18,
     "page_change": -4
    },
    "keywords": [
-    "outbreak",
-    "eta"
+    "outbreak"
    ],
    "shock_terms": [
     "outbreak"
    ],
    "dedupe_match": null,
    "dedupe_similarity": 0.14,
-   "id": "a78421f2c5b9",
+   "id": "4a52f91a6961",
    "title": "[page changed] ProMED-mail",
    "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 12 2026 AVIAN INFLUENZA - BANGLADESH: (CHATTOGRAM) CHICKEN Sat Dec 12 2026 JAPANES",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 12 2026 AFRICAN SWINE FEVER - VIET NAM (72): (DAK LAK) DOMESTIC, MULTIPLE OUTBREAK",
    "kind": "page-change",
    "source": "ProMED-mail",
    "source_id": "promed",
@@ -177,108 +210,106 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-12T05:31+03:00",
+   "first_seen": "2026-12-12T10:46+03:00",
    "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 89.3,
+   "score": 85.6,
    "components": {
     "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.7,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 19.8,
     "undated": -6
+   },
+   "keywords": [
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b06ed32ae3d4",
+   "title": "SUPPLY OF TARPULINS FOR COFFEE HARVESTING AND...",
+   "url": "https://egpuganda.go.ug/index/426509468_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 85.6,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.8
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "c4d665e43eee",
-   "title": "JOINT STATEMENT FOR THE FOURTH SESSION OF THE KENYA \u2013 UNITED STATES BILATERAL STRATEGIC DIALOGUE (BSD IV)",
-   "url": "https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv",
-   "summary": "",
+   "dedupe_similarity": 0.0,
+   "id": "c049b48fba8d",
+   "title": "Waldorf Astoria Kuala Lumpur Reimagines a Storied Address Through Malaysian Art, Craft and Contemporary Design",
+   "url": "https://stories.hilton.com/releases/waldorf-astoria-kuala-lumpur-malaysian-art-contemporary-design",
+   "summary": "KUALA LUMPUR, Malaysia \u2013 Waldorf Astoria Kuala Lumpur reimagines a storied Golden Triangle address, combining Waldorf Astoria\u2019s design legacy with Malaysia\u2019s rich traditions of art, architecture and craft. Across the all-suite property, familiar signatures of the brand are interpreted through a distinctly local lens, from a monumental Peacock Alley clock inspired by historic Islamic astrolabes to ",
    "kind": "item",
-   "source": "US Embassy Nairobi \u2014 travel advisory & alerts",
-   "source_id": "adv-us-embassy-kenya",
+   "source": "Hilton stories/newsroom",
+   "source_id": "dev-hilton",
    "tier": 1,
-   "country": "KE",
-   "category": "advisory",
+   "country": "GLOBAL",
+   "category": "hotel-group",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-12T05:30+03:00",
-   "published": null,
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": "2026-12-09",
    "verdict": "CONSIDER"
   },
   {
-   "score": 89.2,
+   "score": 78.2,
    "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 8,
-    "freshness": 12.2,
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 36,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "charter"
+    "arrivals",
+    "route",
+    "airport",
+    "flight",
+    "operator",
+    "passenger"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ce848346346e",
-   "title": "Chapman Freeborn celebrates double win at Aviation Business Middle East Awards 2026",
-   "url": "https://www.afraa.org/chapman-freeborn-celebrates-double-win-at-aviation-business-middle-east-awards-2026",
-   "summary": "2026/12/11 | Press Release Global air charter specialist Chapman Freeborn has secured two awards at the Aviation Business Middle East Awards 2026 in Dubai, with Nicolas Nowacki named Unsung Hero [\u2026]",
+   "dedupe_similarity": 0.25,
+   "id": "869b1356b9ca",
+   "title": "Norway\u2019s Troms\u00f8 Beats Oslo and Bergen in Passenger Growth as Arctic Travel Booms",
+   "url": "https://www.travelandtourworld.com/news/article/norways-tromso-beats-oslo-and-bergen-in-passenger-growth-as-arctic-travel-booms",
+   "summary": "Skipping Norway\u2019s southern hubs for a direct flight above the Arctic Circle is officially Europe\u2019s hottest winter travel trend. In November 2026, Troms\u00f8 Airport added 29,324 passengers\u2014outgaining both Oslo and Bergen in raw traveller numbers despite handling less than one-sixth of the capital\u2019s total volume. Powered by a 31.39% surge in international arrivals, Troms\u00f8 generated 95.7% of state opera",
    "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 88.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 24,
-    "freshness": 10.1,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "occupancy",
-    "strike",
-    "hotel",
-    "operator"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "19eb940aeb4f",
-   "title": "UAE Hotels Are Trading Rate for Occupancy as Europe Stays Away",
-   "url": "https://skift.com/2026/12/11/uae-hotels-are-trading-rate-for-occupancy-as-europe-stays-away",
-   "summary": "Operators say occupancy has held since May on domestic and Gulf demand. Rates have not, and a Houthi strike on Riyadh\u2019s Kingdom Tower gives European travelers another reason to stay away.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
    "country": "GLOBAL",
    "category": "trade",
    "segments": [
@@ -286,495 +317,230 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 20,
-    "freshness": 10.1,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "grounded",
-    "hotel",
-    "lodge"
-   ],
-   "shock_terms": [
-    "grounded"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "e461bed82dca",
-   "title": "2027 Opportunity Report for Luxury Hotels & Lodges",
-   "url": "https://www.hospitalitynet.org/opinion/4136014/2027-opportunity-report-for-luxury-hotels-lodges",
-   "summary": "The author argues that boutique luxury hotels need a clear, operationally grounded positioning to stand out, using 2025-2026 industry data and a Beckons lodge collection case study to illustrate the point.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.0,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 12.2,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "5782c70b843f",
-   "title": "KAA extends comment period on the draft Commercial Charges Order, 2026 to 18 December",
-   "url": "https://www.kaa.go.ke/kaa-extends-comment-period-on-the-draft-commercial-charges-order-2026-to-18-december",
-   "summary": "Businesses and members of the public now have until 18 December 2026 to send in their views on the draft Commercial Charges Order, 2026.",
-   "kind": "item",
-   "source": "KAA tenders",
-   "source_id": "ke-kaa-tenders",
-   "tier": 1,
-   "country": "KE",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 85.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 10.1,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "grounded",
-    "hotel",
-    "lodge"
-   ],
-   "shock_terms": [
-    "grounded"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "7b447df4814c",
-   "title": "2027 Opportunity Report for Luxury Hotels & Lodges",
-   "url": "https://www.hospitalitynet.org/opinion/4136014/2027-opportunity-report-for-luxury-hotels-lodges",
-   "summary": "The author argues that boutique luxury hotels need a clear, operationally grounded positioning to stand out, using 2025-2026 industry data and a Beckons lodge collection case study to illustrate the point.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 85.2,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 4,
-    "freshness": 12.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.38,
-   "id": "2b64ebf9d0f9",
-   "title": "Uganda Airlines, Boeing and East African Civil Aviation Academy Champion STEM Education to Develop Future Aviation Talent",
-   "url": "https://www.afraa.org/uganda-airlines-boeing-and-east-african-civil-aviation-academy-champion-stem-education-to-develop-future-aviation-talent",
-   "summary": "ENTEBBE, Uganda, December 10, 2026 \u2013 Uganda Airlines, Boeing [NYSE: BA] and the East African Civil Aviation Academy (EACAA), also known as Soroti Flying School, hosted an Aviation STEM Career [\u2026]",
-   "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.0,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 16,
-    "freshness": 12.2,
-    "stale_trap": -10
-   },
-   "keywords": [
-    "capacity",
-    "airport"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "08902ba84f81",
-   "title": "KAA secures Korean partnership to build safety management capacity at JKIA",
-   "url": "https://www.kaa.go.ke/kaa-koica-and-korea-airports-corporation-begin-safety-management-project-at-jkia",
-   "summary": "Project with KOICA and Korea Airports Corporation follows a successful KAA application and builds on 15 years of cooperation",
-   "kind": "item",
-   "source": "KAA tenders",
-   "source_id": "ke-kaa-tenders",
-   "tier": 1,
-   "country": "KE",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": "2026-12-07",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 81.3,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 10.1,
-    "undated": -6
-   },
-   "keywords": [
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "216c65f009e1",
-   "title": "Barbados - Level 2: Exercise Increased Caution",
-   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.brb.html",
-   "summary": "Exercise increased caution in Barbados due to risk of crime . Crime Violent crime can occur in Barbados. U.S. citizens in Barbados have been victims of armed robbery, serious assault, burglary, and rape. Petty crime is common, especially in popular tourist locations. Stay aware of your surroundings. Most crimes against foreigners are crimes of opportunity, like purse snatching and pickpocketing. P",
-   "kind": "item",
-   "source": "US State Dept travel advisories (EA feed)",
-   "source_id": "adv-us-ea",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.1,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 6.0,
-    "relevance": 8,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "e683f9572dfd",
-   "title": "East Africa's Infrastructure Push to Cut Transport Costs and Unlock Trade",
-   "url": "https://www.eac.int/press-releases/150-infrastructure/3644-east-africa-s-infrastructure-push-to-cut-transport-costs-and-unlock-trade",
-   "summary": "From highways and modern railways to new airports, energy networks and inland ports, East Africa is investing in infrastructure to make movement cheaper, faster and safer for millions. East African Community Headquarters, Arusha, Tanzania, 11 th December, 2026: A farmer in Uganda wants to sell produce in Kenya. A manufacturer in Rwanda needs to transport goods to the Port of Dar es Salaam. A trade",
-   "kind": "item",
-   "source": "East African Community \u2014 Secretariat news",
-   "source_id": "eac-secretariat",
-   "tier": 1,
-   "country": "Regional",
-   "category": "body",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.0,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 12.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d9ac87c9d9dd",
-   "title": "2030 environmental goals remain a work in progress",
-   "url": "https://environment.ec.europa.eu/news/2030-environmental-goals-remain-work-progress-2026-12-11_en",
-   "summary": "",
-   "kind": "item",
-   "source": "European Commission \u2014 green claims / EmpCo",
-   "source_id": "eu-green-claims",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.5,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "fcf6b6c5b97d",
-   "title": "JOINT STATEMENT FOR THE FOURTH SESSION OF THE KENYA \u2013 UNITED STATES BILATERAL STRATEGIC DIALOGUE (BSD IV)",
-   "url": "https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv",
-   "summary": "",
-   "kind": "item",
-   "source": "US Embassy Nairobi \u2014 alerts & messages",
-   "source_id": "ke-usembassy-alerts",
-   "tier": 1,
-   "country": "KE",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.9,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 4.8,
-    "relevance": 0,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "60af13d8a44e",
-   "title": "KAA extends comment period on the draft Commercial Charges Order, 2026 to 18 December",
-   "url": "https://www.kaa.go.ke/kaa-extends-comment-period-on-the-draft-commercial-charges-order-2026-to-18-december",
-   "summary": "Businesses and members of the public now have until 18 December 2026 to send in their views on the draft Commercial Charges Order, 2026.",
-   "kind": "item",
-   "source": "Kenya Airports Authority",
-   "source_id": "ke-kaa",
-   "tier": 1,
-   "country": "KE",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 75.9,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 20,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "park fee",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "f6eb3f8d61ef",
-   "title": "Tour Operators Scramble as International Groups Lose Break on $100 Park Fee",
-   "url": "https://skift.com/2026/12/11/tour-operators-react-national-park-fee-change-international-groups",
-   "summary": "The Department of the Interior says international visitors will pay the new park fees. Trade groups say tour contracts signed months in advance mean U.S. operators could absorb much of the cost in 2027.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-12T05:31+03:00",
+   "first_seen": "2026-12-12T10:46+03:00",
    "published": "2026-12-12",
    "verdict": "CONSIDER"
   },
   {
-   "score": 73.9,
+   "score": 77.6,
    "components": {
     "tier": 40,
-    "category": 13,
-    "lead": 4.8,
-    "relevance": 16,
-    "freshness": 10.1,
-    "stale_trap": -10
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
    },
-   "keywords": [
-    "capacity",
-    "airport"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "755d95feb24c",
-   "title": "KAA secures Korean partnership to build safety management capacity at JKIA",
-   "url": "https://www.kaa.go.ke/kaa-koica-and-korea-airports-corporation-begin-safety-management-project-at-jkia",
-   "summary": "Project with KOICA and Korea Airports Corporation follows a successful KAA application and builds on 15 years of cooperation",
+   "id": "67d64acc8d40",
+   "title": "Request for for Land Acquisition in Hoima cit...",
+   "url": "https://egpuganda.go.ug/index/433053448_egp",
+   "summary": "",
    "kind": "item",
-   "source": "Kenya Airports Authority",
-   "source_id": "ke-kaa",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
    "tier": 1,
-   "country": "KE",
-   "category": "aviation",
+   "country": "UG",
+   "category": "tender",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": "2026-12-07",
-   "verdict": "CHECK \u2014 source date older than the window"
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
   },
   {
-   "score": 72.7,
+   "score": 77.6,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "95cd5a471a79",
+   "title": "New framework contract for general laboratory...",
+   "url": "https://egpuganda.go.ug/index/433663274_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.6,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "831658dcc4e3",
+   "title": "SUPPLY AND DELIVERY OF UV TREATED TARPLIN (7x...",
+   "url": "https://egpuganda.go.ug/index/431785172_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.2,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 8.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "31c5a9b3226d",
+   "title": "Young Europe 2026: Optimistic, but no longer carefree Public Policy December 11, 2026",
+   "url": "https://www.tuigroup.com/en/newsroom/news/young-europe-2026-optimistic-but-no-longer-carefree",
+   "summary": "",
+   "kind": "item",
+   "source": "TUI Group press",
+   "source_id": "sm-tui",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:45+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.4,
    "components": {
     "tier": 20,
-    "category": 5,
+    "category": 9,
     "lead": 3.6,
-    "relevance": 24,
-    "freshness": 10.1,
+    "relevance": 8,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "occupancy",
-    "adr",
-    "hotel",
-    "guest"
+    "tourist",
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "19c156e3fba6",
-   "title": "2026: US hotels led on rate and guests spent more once they arrived",
-   "url": "https://www.hospitalitynet.org/news/4136012/2026-us-hotels-led-on-rate-and-guests-spent-more-once-they-arrived",
-   "summary": "Mews data from 1,781 hotels shows US ADR rose 9.7% in 2026 while occupancy fell 1.8%, with hotels using Mews RMS capturing stronger ancillary revenue during the FIFA World Cup.",
+   "dedupe_similarity": 0.12,
+   "id": "0bc0a53754e7",
+   "title": "\u00c4gypten-Fl\u00fcge aus D-A-CH-Region: Flyplus verbindet auch Linz mit Hurghada",
+   "url": "https://www.fvw.de/touristik/verkehr/d-a-ch-region-flyplus-verbindet-auch-linz-mit-hurghada-266784",
+   "summary": "Flyplus, ehemals Nesma Airlines, baut ihr touristisches Flugangebot im deutschsprachigen Raum weiter aus. Zum Sommer 2027 gibt es zwei w\u00f6chentliche Verbindungen zwischen Linz und Hurghada.",
    "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
    "tier": 2,
-   "country": "REG",
-   "category": "trade",
+   "country": "GLOBAL",
+   "category": "source-market",
    "segments": [
-    "city",
-    "bush",
-    "beach"
+    "beach",
+    "bush"
    ],
-   "first_seen": "2026-12-11T20:46+03:00",
+   "first_seen": "2026-12-12T10:46+03:00",
    "published": "2026-12-11",
    "verdict": "CONSIDER"
   },
   {
-   "score": 72.5,
+   "score": 70.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e743c43e2bcf",
+   "title": "ABTA writes to CMA and Government over AI concerns",
+   "url": "https://www.abta.com/news/abta-writes-cma-and-government-over-ai-concerns",
+   "summary": "ABTA writes to CMA and Government over AI concerns Full Page image dhewitt@abta.co.uk Fri, 12/11/2026 - 15:35 ABTA and ABTOT have written to Sarah Cardell, Chief Executive of the Competition and Markets Authority (CMA) and Kate Dearden MP, Minister of State at the Department for Business, Innovation, Science and Trade (BIST), urging the government and regulator to make a clear statement on the obl",
+   "kind": "item",
+   "source": "ABTA (UK) news",
+   "source_id": "sm-abta",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 68.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
-    "relevance": 8,
-    "freshness": 10.1,
-    "corroborated": 10,
-    "shock": 18
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
    },
    "keywords": [
-    "strike"
+    "suspend"
    ],
-   "shock_terms": [
-    "strike"
-   ],
+   "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "0977b322a0af",
-   "title": "Lecturers Issues Fresh Strike Notice, List 9 Demands",
-   "url": "https://www.kenyans.co.ke/news/130214-uasu-issues-fresh-strike-notice-after-delegates-meeting",
-   "summary": "The latest strike notice comes weeks after the lecturers and the government signed a Collective Bargaining Agreement (CBA) on issues affecting its members.",
+   "dedupe_similarity": 0.12,
+   "id": "24ba45be9481",
+   "title": "KSL Sets New Deadline for 2027/2028 Advocates Training Applications",
+   "url": "https://www.kenyans.co.ke/news/130222-ksl-announces-new-dates-20272028-atp-applications-after-court-lifts-suspension",
+   "summary": "KSL had suspended applications for the programme after the High Court barred admissions under new criteria that were disputed by petitioners.",
    "kind": "item",
    "source": "Kenyans.co.ke news",
    "source_id": "ke-kenyans",
@@ -786,609 +552,30 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity",
-    "airport",
-    "safari",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "c2c2a5dcc05d",
-   "title": "Safarilink adds 13th Cessna Grand Caravan as it completes 2026 fleet expansion",
-   "url": "https://katakenya.org/safarilink-adds-13th-cessna-grand-caravan-as-it-completes-2026-fleet-expansion",
-   "summary": "Safarilink Aviation has taken delivery of its 13th Cessna Grand Caravan EX, further strengthening its capacity to serve Kenya\u2019s safari destinations and remote airstrips as demand for domestic and regional air travel continues to grow. The new aircraft arrived at the airline\u2019s Wilson Airport hub in Nairobi on 9 December 2026, completing its planned fleet [\u2026]",
-   "kind": "item",
-   "source": "Kenya Association of Travel Agents news",
-   "source_id": "tp-kata",
-   "tier": 2,
-   "country": "KE",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "adr",
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "d1d93f8c8a30",
-   "title": "2026: US hotels led on rate and guests spent more once they arrived",
-   "url": "https://www.hospitalitynet.org/news/4136012/2026-us-hotels-led-on-rate-and-guests-spent-more-once-they-arrived",
-   "summary": "Mews data from 1,781 hotels shows US ADR rose 9.7% in 2026 while occupancy fell 1.8%, with hotels using Mews RMS capturing stronger ancillary revenue during the FIFA World Cup.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.2,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 12.0,
-    "relevance": 0,
-    "freshness": 12.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c1cc20e66b7f",
-   "title": "Commission Implementing Regulation amending Regulation (EC) No 474/2006 as regards the list of air carriers which are banned from operating or are subject to operational restrictions within the Union",
-   "url": "https://transport.ec.europa.eu/document/download/ce240c5a-8607-41d0-843b-3a59a96c144b_en?filename=C_2026_9227.pdf",
-   "summary": "",
-   "kind": "item",
-   "source": "European Commission \u2014 EU Air Safety List",
-   "source_id": "eu-air-safety-list",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.2,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 12.0,
-    "relevance": 0,
-    "freshness": 12.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "43799e375448",
-   "title": "Questions & answers: EU Air Safety List",
-   "url": "https://transport.ec.europa.eu/document/download/9f7846cb-ef08-40b6-b843-1f53b223512b_en?filename=QA_EU_Air_Safety_List_December_2026.pdf",
-   "summary": "",
-   "kind": "item",
-   "source": "European Commission \u2014 EU Air Safety List",
-   "source_id": "eu-air-safety-list",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-11T22:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.5,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "c736d311b391",
-   "title": "11 December 2026 | News Release WHO Supports Induction of the Sierra Leone\u2019s Tobacco and Nicotine Control Council",
-   "url": "https://www.afro.who.int/news/who-supports-induction-sierra-leones-tobacco-and-nicotine-control-council",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Kenya country newsroom",
-   "source_id": "who-afro-kenya",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.5,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "1f846ac10a1a",
-   "title": "11 December 2026 | News Release WHO Supports Induction of the Sierra Leone\u2019s Tobacco and Nicotine Control Council",
-   "url": "https://www.afro.who.int/news/who-supports-induction-sierra-leones-tobacco-and-nicotine-control-council",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Rwanda country newsroom",
-   "source_id": "who-afro-rwanda",
-   "tier": 1,
-   "country": "RW",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.5,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "70a94b8d51fb",
-   "title": "11 December 2026 | News Release WHO Supports Induction of the Sierra Leone\u2019s Tobacco and Nicotine Control Council",
-   "url": "https://www.afro.who.int/news/who-supports-induction-sierra-leones-tobacco-and-nicotine-control-council",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Uganda country newsroom",
-   "source_id": "who-afro-uganda",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:45+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "4e66c97a6598",
-   "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
-   "url": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
-   "summary": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-12T05:31+03:00",
-   "published": "2026-12-11",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "8d4a302c3810",
-   "title": "JK Place Unifies Guest Payments Across Its Luxury Portfolio With Canary's Digital Authorizations",
-   "url": "https://www.hospitalitynet.org/casestudy/4135992/jk-place-unifies-guest-payments-across-its-luxury-portfolio-with-canarys-digital-authorizations",
-   "summary": "JK Place's cluster reservations manager describes how Canary's Digital Authorizations replaced manual phone-based payment collection across properties in Capri, Rome and Paris with a PCI Level 1-compliant workflow.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-12T05:31+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 20,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "camp",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "932a4acbdc4b",
-   "title": "How The Point Hotel drove over AUD 460K through data activation with SevenRooms & Revinate",
-   "url": "https://www.hospitalitynet.org/casestudy/4136018/how-the-point-hotel-drove-over-aud-460k-through-data-activation-with-sevenrooms-revinate",
-   "summary": "The Point Hotel Brisbane unified SevenRooms dining data with Revinate's CDP, generating AUD 464K in room revenue across 7 campaigns without discounting rates.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "flight",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "c903bb39e128",
-   "title": "What Does It Really Mean to Be a Professional Travel Agent?",
-   "url": "https://katakenya.org/what-does-it-really-mean-to-be-a-professional-travel-agent",
-   "summary": "In an industry where almost anyone can search for a flight, compare hotel prices and make an online reservation, an important question deserves attention: what truly distinguishes a professional travel agent from someone who simply knows how to make a booking? For many consumers, the work of a travel agent may appear straightforward. A client [\u2026]",
-   "kind": "item",
-   "source": "Kenya Association of Travel Agents news",
-   "source_id": "tp-kata",
-   "tier": 2,
-   "country": "KE",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "camp",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7b52c2b58fd7",
-   "title": "How The Point Hotel drove over AUD 460K through data activation with SevenRooms & Revinate",
-   "url": "https://www.hospitalitynet.org/casestudy/4136018/how-the-point-hotel-drove-over-aud-460k-through-data-activation-with-sevenrooms-revinate",
-   "summary": "The Point Hotel Brisbane unified SevenRooms dining data with Revinate's CDP, generating AUD 464K in room revenue across 7 campaigns without discounting rates.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airport",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "4956df24b907",
-   "title": "US Winter Travel Builds Momentum with American Airlines Planning Nearly 130,000 Flights",
-   "url": "https://www.travelandtourworld.com/news/article/us-winter-travel-builds-momentum-as-american-airlines-plans-nearly-130000-flights",
-   "summary": "Image Credit : Charlotte Douglas International Airport American Airlines heads into its winter holiday operation on Dec. 17 after flying its largest number of flights in seven years over Thanksgiving, a week when delays across the US fell 31% from 2025. Through Jan. 5, 2027, the airline and its regional partners expect nearly 12.4 million customers on nearly 130,000 flights. At 11 a.m. Central on ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-12T05:31+03:00",
+   "first_seen": "2026-12-12T10:46+03:00",
    "published": "2026-12-12",
    "verdict": "weak"
   },
   {
-   "score": 64.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 16,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "cancel",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "a0ceae6f2d82",
-   "title": "Majority of Americans with Holiday Travel Plans Would Change or Cancel Them if Government Shuts Down",
-   "url": "https://www.hospitalitynet.org/news/4136015/majority-of-americans-with-holiday-travel-plans-would-change-or-cancel-them-if-government-shuts-down",
-   "summary": "An AHLA-commissioned Morning Consult survey finds 52% of Americans with holiday travel plans would change or cancel them in a government shutdown, costing hotels $31M daily.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 16,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "guest",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b3528f6332b1",
-   "title": "Cold Glass, Not Cold Air: What Guests Feel Near a Winter Window",
-   "url": "https://www.hospitalitynet.org/opinion/4135987/cold-glass-not-cold-air-what-guests-feel-near-a-winter-window",
-   "summary": "Cold window glass causes radiant heat loss and convective downdrafts that make guests feel chilled even when thermostats are set correctly, with upgrade options and interim fixes for operators.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 10.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airport",
-    "airline",
-    "flight",
-    "traffic",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "2216a37e41c3",
-   "title": "Flair Airlines Relaunches Toronto\u2013Saskatoon Flights from April as YXE Traffic Holds Steady",
-   "url": "https://www.travelandtourworld.com/news/article/flair-airlines-relaunches-toronto-saskatoon-flights-from-april-as-yxe-traffic-holds-steady",
-   "summary": "Flair Airlines will fly between Toronto Pearson (YYZ) and Saskatoon John G. Diefenbaker International Airport (YXE) three times a week from April 8, 2027, with introductory fares from $149 each way. Service will increase to five weekly flights from May 16 and continue until October 20. It arrives as Saskatoon's airport reports steady demand: the Saskatoon Airport Authority (SAA) counted 1,516,840 ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-11T20:46+03:00",
-   "published": "2026-12-11",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.5,
+   "score": 68.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.1,
-    "corroborated": 10,
-    "shock": 18
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
    },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
+   "keywords": [
+    "cancel"
    ],
+   "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "fc9398357edb",
-   "title": "Ruto, Kindiki sustain attacks on Gachagua",
-   "url": "https://nation.africa/kenya/news/politics/ruto-kindiki-sustain-attacks-on-gachagua-11246410",
-   "summary": "'Mr Rigathi Gachagua, I am not your enemy. If you want to know your enemy, go look for a...",
+   "id": "f04f0906c551",
+   "title": "Why Smartmatic wants IEBC to cancel Sh1.12bn voter kits tender",
+   "url": "https://nation.africa/kenya/news/politics/why-smartmatic-wants-iebc-to-cancel-sh1-12bn-voter-kits-tender-11247126",
+   "summary": "Smartmatic says IEBC\u2019s calculation of tender prices was erroneous and higher than those submitted.",
    "kind": "item",
    "source": "Nation Africa: Kenya business",
    "source_id": "ke-nation-business",
@@ -1400,44 +587,782 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T20:46+03:00",
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "6067499e9a17",
+   "title": "Adventskalender | Zafiro Hotels: \"Creating Memories\" mit Zafiro",
+   "url": "https://www.fvw.de/counter/expi-welt/adventskalender--zafiro-hotels-creating-memories-mit-zafiro-265758",
+   "summary": "F\u00fcr unvergessliche Urlaubserlebnisse \u2013 ob zu zweit oder mit der Familie: Zafiro Hotels ist eine familiengef\u00fchrte Hotelgruppe mit 14 H\u00e4usern an zehn Standorten auf Mallorca und Menorca.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "4e9df8c26386",
+   "title": "Facebook-Debatte \u00fcber Qualifikation: So w\u00e4hlt der mobile Vertrieb seine Berater aus",
+   "url": "https://www.fvw.de/touristik/vertrieb/diskussion-auf-facebook-mangelnde-qualifikation-wie-die-mobilen-ihre-berater-auswaehlen-266766",
+   "summary": "Ein Facebook-Post \u00fcber angebliche Qualifikationsdefizite mobiler Berater hat eine rege Debatte unter Touristikern ausgel\u00f6st. W\u00e4hrend einige strengere Zugangsvoraussetzungen fordern, zeigen die Strategien der gro\u00dfen Vertriebsorganisationen ein differenzierteres Bild. Wer mobil ber\u00e4t, kommt h\u00e4ufig aus der Branche. Gleichzeitig entstehen Quereinsteiger-Modelle.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
    "published": "2026-12-11",
    "verdict": "weak"
   },
   {
-   "score": 64.1,
+   "score": 66.4,
    "components": {
     "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 20,
-    "freshness": 10.1,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "capacity",
-    "seat",
-    "investment"
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "5a098b859f99",
-   "title": "Construction of 32,500-capacity Dodoma Stadium hits 21 percent heading to completion in Nov 2027",
-   "url": "https://dailynews.co.tz/construction-of-32500-capacity-dodoma-stadium-hits-21-percent-heading-to-completion-in-nov-2027",
-   "summary": "DODOMA: THE construction of the modern Dodoma Stadium has reached 21 per cent and is expected to be completed in November 2027, with a seating capacity of more than 32,500 spectators. The stadium is part of the government\u2019s investment in strengthening sports infrastructure across the country and is being constructed using modern technology described as \u2026 The post Construction of 32,500-capacity Do",
+   "id": "bb809fbb36d3",
+   "title": "Internationale Airline-Branche 2027: 2,70 statt 8,90 US-Dollar Gewinn pro Passagier",
+   "url": "https://www.fvw.de/touristik/vertrieb/internationale-airline-branche-2027-270-statt-890-us-dollar-gewinn-pro-passagier-266788",
+   "summary": "Im Jahr 2025 lag der Gewinn pro Passagier noch bei 8,90 US-Dollar. Im aktuellen Jahr ist er gesunken und im kommenden Jahr wird der Gewinn pro Passagier erneut sinken.",
    "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
    "tier": 2,
-   "country": "TZ",
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "fdd2d8aebc0b",
+   "title": "Provinz Malanje: Angola investiert ins Landesinnere",
+   "url": "https://www.fvw.de/touristik/destination/provinz-malanje-angola-investiert-ins-landesinnere-266757",
+   "summary": "Angola, 2026 Gastland der ITB Berlin, r\u00fcckt zunehmend auch seine Regionen abseits der K\u00fcste in den touristischen Fokus. In der Provinz Malanje sollen Infrastrukturprojekte und ein neues Kulturdenkmal zus\u00e4tzliche Reiseanreize schaffen.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "deb066edd9f6",
+   "title": "Pl\u00e4ne von Condor-CCO Pr\u00fcmm: \"Jetzt muss die Maschine brummen\"",
+   "url": "https://www.fvw.de/touristik/verkehr/die-plaene-von-condor-cco-pruemm-jetzt-muss-die-maschine-brummen-266587",
+   "summary": "Der CCO Dominique Pr\u00fcmm soll aus Condor mehr Ertrag herausholen. Dabei setzt er auf das Zusammenspiel von touristischem Gesch\u00e4ft und Business Travel, neue Partnerschaften und die M\u00f6glichkeiten des Frankfurter Terminals 3. Nicht alles wird bleiben wie bisher.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "seat",
+    "franc",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "5bafdaa1c520",
+   "title": "Europe Can Be Visited Through Rail Journeys Without Getting Up from the Seat in 2027",
+   "url": "https://www.travelandtourworld.com/news/article/europe-can-be-visited-through-rail-journeys-without-getting-up-from-the-seat-in-2027",
+   "summary": "European rail travel enters 2027 with strong momentum, as Eurostat reported a record 457 billion passenger-kilometres in 2025, up 2.6% from 2024, marking the highest level since 2004. Hungary, France and Austria led per-capita rail travel, while Germany recorded 2.954 billion passengers. Travellers seeking scenic journeys without disembarking can explore Switzerland\u2019s Glacier Express, with second-",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "visa",
+    "airport",
+    "tourism",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "90c5d5e37d1f",
+   "title": "China Sees Russian Tourism Boom as Visa-Free Travel Drives Passenger Growth in Urumqi",
+   "url": "https://www.travelandtourworld.com/news/article/china-sees-russian-tourism-boom-as-visa-free-travel-drives-passenger-growth-in-urumqi",
+   "summary": "One year after Russia opened its borders to visa-free travel for Chinese citizens, the skies above northwestern China are busier than ever. At the center of this cross-border surge stands Urumqi Tianshan International Airport, a rapidly expanding aviation gateway in Xinjiang that has transformed into a primary bridge between the two nations. So far this year, the airport has handled 115,000 cross-",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourism",
+    "safari",
+    "airline",
+    "flight",
+    "signing",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "679fff2414fe",
+   "title": "Uganda Tourism Eyes a New South American Market With Landmark Guyana Air Travel Deal",
+   "url": "https://www.travelandtourworld.com/news/article/uganda-tourism-guyana-air-travel-deal",
+   "summary": "Uganda is exploring new international tourism opportunities after signing a bilateral Air Services Agreement with Guyana on 9 December 2026 in Malabo, Equatorial Guinea. The agreement establishes a framework for future aviation services, commercial partnerships and international connectivity. Following eight years of negotiations, the deal supports Uganda tourism ambitions to diversify its interna",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "91023b8fb4b3",
+   "title": "Inside KDF\u2019s Unique 44-Aircraft Display Set for Jamhuri Day Celebrations",
+   "url": "https://www.kenyans.co.ke/news/130223-kdf-unveils-details-unique-44-aircraft-jamhuri-day-display",
+   "summary": "KDF has offered a glimpse into the work behind its Jamhuri Day aerial display, detailing preparations at Laikipia Airbase ahead of the flypast set for Nyayo National Stadium.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
    "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-11T20:46+03:00",
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "protest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8c2ed02a4515",
+   "title": "Kilifi residents protest against alleged land encroachment at the Galana Kulalu irrigation project",
+   "url": "https://nation.africa/kenya/videos/kilifi-residents-protest-against-alleged-land-encroachment-at-the-galana-kulalu-irrigation-project-11247532",
+   "summary": "",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fuel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "57a687564d91",
+   "title": "Ndindi Nyoro challenges government to drastically lower fuel prices in December 14 review",
+   "url": "https://nation.africa/kenya/videos/ndindi-nyoro-challenges-government-to-drastically-lower-fuel-prices-in-december-14-review-11247526",
+   "summary": "",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-12",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "39fa94ab9b5d",
+   "title": "Baubeginn 2027: In Gibraltar entsteht ein neues Kreuzfahrtterminal",
+   "url": "https://www.fvw.de/touristik/kreuzfahrt/baubeginn-2027-in-gibraltar-entsteht-ein-neueskreuzfahrtterminal-266809",
+   "summary": "Die Regierung hat mit CTL Maritime und der Tallit Alliance eine Vereinbarung \u00fcber die Entwicklung und den Betrieb eines neuen Kreuzfahrtterminals im Hafen von Gibraltar unterzeichnet.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "7d59c3108338",
+   "title": "Rotor Act (+Video): US-Senat verabschiedet Gesetz f\u00fcr Flugsicherheit",
+   "url": "https://www.fvw.de/touristik/verkehr/rotor-act-us-senat-verabschiedet-gesetz-fuer-flugsicherheit-266805",
+   "summary": "Der US-Senat hat einstimmig einen partei\u00fcbergreifenden Gesetzesentwurf verabschiedet, der den Luftraum sicherer machen soll. Er geht nun zur Abstimmung ins Repr\u00e4sentantenhaus.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ec89cb34d3ba",
+   "title": "Reiseabsicherung: Sonderregeln f\u00fcr Aurum Tours? VUSR will Antworten",
+   "url": "https://www.fvw.de/touristik/veranstalter/absicherung-sonderregeln-fuer-aurum-tours-vusr-will-antworten-266799",
+   "summary": "Der VUSR setzt den Deutschen Reisesicherungsfonds (DRSF) unter Druck: Er will wissen, wie Aurum Tours, Veranstalter von Check24, abgesichert ist. Wie der DRSF darauf reagiert.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e64735e60cfd",
+   "title": "Passdaten betroffen: Hacker erbeuten Daten von 1,7 Mio. Passagieren",
+   "url": "https://www.fvw.de/touristik/verkehr/passdaten-betroffen-hacker-ergattern-daten-von-17-mio.-passagieren-266800",
+   "summary": "Bei einem Hackerangriff auf die Systeme des Flughafens Changi in Singapur wurden beh\u00f6rdlichen Angaben zufolge die pers\u00f6nlichen Daten von etwa 1,7 Mio. Reiseg\u00e4sten gestohlen. Die Daten betreffen Flugbuchungen und Passinformationen.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "85466838ebe5",
+   "title": "Bilanz 2026: Kreuzfahrtanl\u00e4ufe \u2013 Kiel gewinnt, Warnem\u00fcnde nicht",
+   "url": "https://www.fvw.de/touristik/kreuzfahrt/bilanz-2026-kreuzfahrtanlaeufe--hamburg-und-kiel-gewinnen-warnemuende-verliert-266772",
+   "summary": "Die Kreuzfahrt boomt \u2013 weltweit und auch in Deutschland. Doch die drei wichtigsten Kreuzfahrth\u00e4fen hierzulande profitieren nicht gleicherma\u00dfen. W\u00e4hrend Hamburg und Kiel zulegen, verzeichnet Warnem\u00fcnde im demn\u00e4chst beendeten 2026 einen R\u00fcckgang.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "166c4bdafb0e",
+   "title": "Bu\u00dfgelder I Entgelte I Flugl\u00e4rm: ADV begr\u00fc\u00dft Novelle des Luftverkehrsgesetzes",
+   "url": "https://www.fvw.de/touristik/verkehr/bussgelder-i-entgelte-i-fluglaerm-adv-begruesst-novelle-des-luftverkehrsgesetzes-266797",
+   "summary": "Der Flughafenverband ADV begr\u00fc\u00dft die Verabschiedung der 17. \u00c4nderung des Luftverkehrsgesetzes durch den Deutschen Bundestag.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "d401ccbd95e4",
+   "title": "Auftritt bei der Fleetopia-Premiere (+Video): TUI Cruises angelt sich Helene Fischer",
+   "url": "https://www.fvw.de/touristik/kreuzfahrt/auftritt-bei-der-fleetopia-premiere-tui-cruises-angelt-sich-helene-fischer-266794",
+   "summary": "Im September 2027 feiert das Fleetopia-Event mit drei Schiffen der Mein-Schiff-Flotte und Konzert-Event an Land Premiere. Mit Helene Fischer verpflichtet TUI Cruises dabei den Top Act der deutschen Schlagerszene als Headliner. Buchungsstart f\u00fcr die Reisen samt Event ist der 17. Dezember.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "babbc4cd1621",
+   "title": "Royal Caribbean: Baustart f\u00fcr das sechste Mega-Schiff der Icon Class",
+   "url": "https://www.fvw.de/touristik/kreuzfahrt/royal-caribbean-baustart-fuer-das-sechste-mega-schiff-der-icon-class-266791",
+   "summary": "Royal Caribbean feiert den Baubeginn seines sechsten Schiffes der Icon-Klasse. Der offizielle Startschuss fiel mit der traditionellen Stahlschnitt-Zeremonie auf der Meyer-Turku-Werft im finnischen Turku.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "014f022ccb29",
+   "title": "An US-Unternehmen: Lufthansa verkauft Gro\u00dfteil der Cityline-Flotte",
+   "url": "https://www.fvw.de/touristik/verkehr/an-us-unternehmen-lufthansa-verkauft-grossteil-der-cityline-flotte-266790",
+   "summary": "Die Lufthansa Group verkauft 18 ihrer 23 Cityline-Regionaljets an den US-Triebwerksvermieter Beautech, der die Vereinbarung best\u00e4tigt hat. Mit den Flugzeugen will das Unternehmen vor allem seinen Triebwerksbestand ausbauen. Einige Maschinen sollen aber weiter fliegen.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5bdaad07fd17",
+   "title": "Nach Fam Trip (+Galerie): Gebeco bietet Verl\u00e4ngerung nach Macao und Hongkong",
+   "url": "https://www.fvw.de/touristik/veranstalter/nach-fam-trip-galerie-gebeco-bietet-verlaengerung-nach-macao-und-hongkong-266752",
+   "summary": "Ende November begleitete Gebeco einen fvw|TravelTalk Fam Trip nach Macao. Nun nimmt der Veranstalter eine neue Verl\u00e4ngerung nach Macao und Hongkong ins Angebot auf, die mit vielen China-Reisen kombiniert werden kann.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "200847bf139a",
+   "title": "All Stars of the Sea (+Galerie): MSC Cruises zeichnet Top-Vertriebspartner aus",
+   "url": "https://www.fvw.de/touristik/kreuzfahrt/all-stars-of-the-sea-msc-cruises-zeichnet-top-vertriebspartner-aus-266740",
+   "summary": "MSC Cruises hat an Bord der neuen MSC World Asia ihre Top-Partner in verschiedenen Kategorien w\u00e4hrend einer Kreuzfahrt von Barcelona bis Civitavecchia ausgezeichnet. Die erste Auszeichnung in diesem Jahr ist es nicht. Wer die neuen \"All Stars of the Sea\"-Preistr\u00e4ger sind.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
+   "published": "2026-12-11",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "538b8a3cdaab",
+   "title": "Vom 27. bis 30. September 2027: LCC-Vollversammlung findet in Istrien statt",
+   "url": "https://www.fvw.de/touristik/vertrieb/vom-27.-bis-30.-september-2027-lcc-vollversammlung-findet-in-istrien-statt-266792",
+   "summary": "Vom 27. bis 30. September 2027 findet die Vollversammlung von Lufthansa City Center (LCC) in der kroatischen K\u00fcstenstadt Pore\u010d statt.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-12T10:46+03:00",
    "published": "2026-12-11",
    "verdict": "weak"
   }
