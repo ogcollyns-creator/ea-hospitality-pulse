@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-13-evening",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, 13 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Congo's outbreak is still growing; Kenya's ends on 23 Dec if no case appears",
+  "bodyHtml": "<p><strong>Congo added 472 confirmed Ebola cases in the week to 8 December, as Kenya enters the last ten days of its countdown to an Ebola-free declaration on 23 December</strong><br><em>🌆 Evening Wrap · Sun 13 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Congo&#x27;s outbreak is still growing; Kenya&#x27;s ends on 23 Dec if no case appears</span></p>\n<p><strong>What happened.</strong> ECDC&#x27;s 10 Dec update puts DRC at 12,956 confirmed cases and 6,445 deaths, up 472 cases and 283 deaths in a week <strong>(ECDC, 10 Dec)</strong>. Kenya&#x27;s nine cases have all recovered; the 42-day count began on 12 Nov and ends on 23 Dec <strong>(MoH via WHO AFRO, 11 Nov)</strong>. Nigeria was declared free on 7 Dec <strong>(ECDC)</strong>. The renewed US order, printing in the Federal Register on Mon 14 Dec, covers DRC, Uganda and South Sudan, not Kenya <strong>(FR 2026-25288)</strong>.</p>\n<p><strong>Read.</strong> Inference: a declaration moves no advisory by itself. Uganda, clear since 27 Aug, is still on the US list.<br><span class=\"sowhat\">🎯 So what: draft a dated two-line note citing the MoH declaration for German, Canadian and US agents, and send it on 24 Dec, not before.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda | Confirmed | impact:watch</span></p>\n<p><span class=\"item-head\">2️⃣ Kenya aviation has two deadlines inside 48 hours</span></p>\n<p>Everest listed Kenya Airways at 19:45 EAT on 10 Dec with a three-day countdown, so its leak timer runs out around 19:45 tonight <strong>(TechTrendsKE, 11 Dec)</strong>. KQ says it contained unauthorised activity on an internal platform and found no customer data affected <strong>(Kenyans.co.ke, 11 Dec)</strong>. KAWU says it will serve a seven-day strike notice on Tue 15 Dec unless KCAA signs three CBAs <strong>(Kenyans.co.ke, 11 Dec; single source)</strong>.</p>\n<p><strong>Read.</strong> A notice served on Tuesday afternoon expires on 22 Dec, the start of Christmas arrivals week.<br><span class=\"sowhat\">🎯 So what: brief transfer drivers on a JKIA wait policy for 22 to 27 Dec arrivals now, and tell reservations to verify any &quot;KQ&quot; payment request by phone.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya | Reported | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ The coast and Rift Valley routes are fragile for the peak</span></p>\n<p>A Madaraka Express stood more than two hours at Emali on 11 Dec <strong>(Kenyans.co.ke, 11 Dec)</strong>; the extra festive train runs to 4 Jan. Kibwezi riders threaten Nairobi-Mombasa highway protests over delayed dualling <strong>(Kenyans.co.ke, 11 Dec)</strong>. Treasury says selected Rironi-Naivasha sections open by 20 Dec <strong>(PS Kiptoo, 29 Nov)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: coast resorts, hold late check-in and dinner for SGR guests through 4 Jan; Mara and Naivasha lodges, keep Mai Mahiu timings until the sections actually open.</span><br><span class=\"tagline\">🏷 Beach, Bush | Kenya | Reported | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified EA opening, signing, sale or senior appointment in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇹🇿 Zanzibar named World&#x27;s Leading Wedding Destination at the WTA Grand Final, Serengeti, 12 Dec <strong>(Daily News TZ, The Citizen, 13 Dec)</strong>.<br>🇺🇸 The CDC notice&#x27;s summary misprints the order&#x27;s end as 9 Jan &quot;2026&quot; <strong>(federalregister.gov)</strong>.<br>🇰🇪 Light to moderate rain in several counties to 16 Dec <strong>(KMSA via Kenyans.co.ke, 12 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇹🇿 November inflation 4.3%, transport 13.5% <strong>(NBS, 8 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 14 Dec: EPRA prices for 15 Dec to 14 Jan; last cycle held diesel at KSh 227.76 in Nairobi with KSh 4.6bn from the levy fund <strong>(EPRA, 14 Nov)</strong>. 15 Dec: KAWU deadline. 20 Dec: Rironi-Naivasha. 23 Dec: Kenya Ebola-free if no case.</p>\n<p><strong>🔍 BLIND SPOTS</strong> French Kenya advice; Tier C rotation sources not opened individually.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-13-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-13-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-10-evening",
   "date": "2026-12-10",
   "dateDisplay": "Thursday, 10 December 2026",
@@ -1531,6 +1540,68 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Congo's outbreak is still growing; Kenya's ends on 23 Dec if no case appears",
+  "body": "**What happened.** ECDC's 10 Dec update puts DRC at 12,956 confirmed cases and 6,445 deaths, up 472 cases and 283 deaths in a week *(ECDC, 10 Dec)*. Kenya's nine cases have all recovered; the 42-day count began on 12 Nov and ends on 23 Dec *(MoH via WHO AFRO, 11 Nov)*. Nigeria was declared free on 7 Dec *(ECDC)*. The renewed US order, printing in the Federal Register on Mon 14 Dec, covers DRC, Uganda and South Sudan, not Kenya *(FR 2026-25288)*. **Read.** Inference: a declaration moves no advisory by itself. Uganda, clear since 27 Aug, is still on the US list.",
+  "sowhat": "🎯 So what: draft a dated two-line note citing the MoH declaration for German, Canadian and US agents, and send it on 24 Dec, not before.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda",
+  "confidence": "Confirmed",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-13-evening",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, 13 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya aviation has two deadlines inside 48 hours",
+  "body": "Everest listed Kenya Airways at 19:45 EAT on 10 Dec with a three-day countdown, so its leak timer runs out around 19:45 tonight *(TechTrendsKE, 11 Dec)*. KQ says it contained unauthorised activity on an internal platform and found no customer data affected *(Kenyans.co.ke, 11 Dec)*. KAWU says it will serve a seven-day strike notice on Tue 15 Dec unless KCAA signs three CBAs *(Kenyans.co.ke, 11 Dec; single source)*. **Read.** A notice served on Tuesday afternoon expires on 22 Dec, the start of Christmas arrivals week.",
+  "sowhat": "🎯 So what: brief transfer drivers on a JKIA wait policy for 22 to 27 Dec arrivals now, and tell reservations to verify any \"KQ\" payment request by phone.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-13-evening",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, 13 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "The coast and Rift Valley routes are fragile for the peak",
+  "body": "A Madaraka Express stood more than two hours at Emali on 11 Dec *(Kenyans.co.ke, 11 Dec)*; the extra festive train runs to 4 Jan. Kibwezi riders threaten Nairobi-Mombasa highway protests over delayed dualling *(Kenyans.co.ke, 11 Dec)*. Treasury says selected Rironi-Naivasha sections open by 20 Dec *(PS Kiptoo, 29 Nov)*.",
+  "sowhat": "🎯 So what: coast resorts, hold late check-in and dinner for SGR guests through 4 Jan; Mara and Naivasha lodges, keep Mai Mahiu timings until the sections actually open.",
+  "segments": [
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-13-evening",
+  "date": "2026-12-13",
+  "dateDisplay": "Sunday, 13 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Entebbe lost almost 400,000 international passengers in ten months",
   "body": "**What happened.** UCAA's director general, Fred Bamwesigye, told the regulator's stakeholder breakfast on 9 Dec that Entebbe handled 1,637,566 international passengers from January to October, against 2,034,067 a year earlier. Arrivals fell 16.5%, departures 22.3%, cargo exports 20.4%. He blamed Q1 Middle East airspace closures and Ebola restrictions on Ugandans *(Daily Monitor, The Independent, 10 Dec)*. UWA's FY2025/26 report shows park visits down 8.3% to 865,805; Queen Elizabeth fell 27%, Kidepo 23% *(Nile Post, 9 Dec)*. **Read.** Inference: inbound held up better than outbound, so lodges took a real hit but a smaller one than the total. The US order barring non-citizens who were in Uganda ends at 00:59 EAT on 11 Dec; CDC's order page showed no successor at 11:09 EAT today.",
@@ -9536,4 +9607,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-13 08:15";
+window.BUILT_AT = "2026-12-13 13:18";
