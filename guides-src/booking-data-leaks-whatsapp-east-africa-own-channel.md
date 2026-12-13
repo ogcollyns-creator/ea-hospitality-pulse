@@ -4,8 +4,9 @@ slug: booking-data-leaks-whatsapp-east-africa-own-channel
 description: Lighthouse, the Ghent company whose channel manager pushes rooms to Booking.com and Expedia, told up to 1,200 hotels on 9 December that guest names, phone numbers, email addresses and stay dates had been copied for every reservation arriving on or after 7 December. No card data went. That is now the pattern across at least thirteen booking-software suppliers since September, and it is a pattern built for East Africa, where WhatsApp is not a suspicious way for a lodge to contact a guest but the normal one, and where the money leaves on a rail that comes back only if the recipient agrees.
 category: Big Read
 updated: 2026-12-13
+image: "img/editions/booking-data-leaks-whatsapp-east-africa-own-channel.jpg"
+image_credit: "Illustration: AI-generated for EA Hospitality Pulse — synthetic image"
 ---
-
 Four fields. That is what left Lighthouse, the Ghent software company whose channel manager pushes rooms out to Booking.com and Expedia for a long tail of independent European hotels. A guest's name, a phone number, an email address, the dates of the stay. Nothing else, on the company's account so far, and specifically not the card data sitting in its own payment service.
 
 The window is as narrow as the data is thin. Lighthouse told customers to treat as affected every reservation in its Channel Manager or Reservation Manager with a stay falling on or after 7 December, including cancellations, whatever channel the booking arrived through. Intrusion on the 7th, detection on the 8th, access blocked within minutes of detection, a notification email to hotels on the 9th and another on the 11th. Up to 1,200 properties, concentrated in the Benelux and Scandinavia. Image uploads and card processing came back at a quarter to six on the evening of the 10th. The company has not said how many guests sit behind the 1,200 hotels.
