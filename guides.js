@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "booking-data-leaks-whatsapp-east-africa-own-channel",
+  "title": "Thirteen suppliers leaked the same four fields. In East Africa the scam arrives on the channel the lodge already uses.",
+  "description": "Lighthouse, the Ghent company whose channel manager pushes rooms to Booking.com and Expedia, told up to 1,200 hotels on 9 December that guest names, phone numbers, email addresses and stay dates had been copied for every reservation arriving on or after 7 December. No card data went. That is now the pattern across at least thirteen booking-software suppliers since September, and it is a pattern built for East Africa, where WhatsApp is not a suspicious way for a lodge to contact a guest but the normal one, and where the money leaves on a rail that comes back only if the recipient agrees.",
+  "category": "Big Read",
+  "updated": "2026-12-13",
+  "readMins": 8,
+  "image": "img/editions/booking-data-leaks-whatsapp-east-africa-own-channel.jpg"
+ },
+ {
   "slug": "tui-winter-order-book-zanzibar-own-beds",
   "title": "TUI's winter book is down 6 per cent. It is still adding seats to Zanzibar, and beds of its own to fill with them.",
   "description": "TUI published its full year results on 9 December. Winter booked revenue is down 6 per cent, the UK down 9 and Germany down 5, and Sebastian Ebel has said plainly where the margin is not: third-party product, under extreme pressure, low or even zero margin. The same company is putting a Gatwick to Zanzibar programme on sale against eight hotels of its own.",
