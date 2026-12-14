@@ -4,8 +4,9 @@ slug: kenya-airways-capacity-gap-who-carried-the-difference
 description: Kenya Airways told the market on 26 November that 2026 earnings will be at least 25 per cent below 2025, a year in which it lost KSh17.2 billion while cutting available seat kilometres by 18 per cent. Kenya's own ministry counted 2.7 million international arrivals over the same period. The Treasury's deadline for a strategic investor falls this month, and the fleet target that matters to the 2027 season is 30 aircraft by May.
 category: Big Read
 updated: 2026-12-14
+image: "img/editions/kenya-airways-capacity-gap-who-carried-the-difference.jpg"
+image_credit: "Handout: Kenya Airways - editorial use"
 ---
-
 The notice ran to a few hundred words and used the formula the regulations require. Kenya Airways told the market on Thursday 26 November that earnings for the financial year ending 31 December 2026 are expected to be "at least 25% lower" than the previous year. Board chairman Kiprono Kittony attributed the pressure to fuel, naming "a surge in fuel costs driven by the escalating Middle East conflict", and to global supply chain constraints that have kept aircraft on the ground. He also said the underlying commercial performance remains encouraging, with strong demand and revenue growth, which is the part of the statement an East African hotelier should read twice.
 
 The year being used as the comparison was not a good one. Kenya Airways lost KSh17.2 billion in 2025, against a profit the year before. Revenue fell 14 per cent to KSh161 billion. The operating line went from positive to a KSh5.6 billion loss. And the number that belongs on a lodge owner's wall rather than a stockbroker's: available seat kilometres fell 18 per cent to 13.3 billion, and passengers carried fell 13 per cent. Kittony's explanation at the time was that the loss was "driven primarily by global supply chain disruptions and not a lack of demand."
