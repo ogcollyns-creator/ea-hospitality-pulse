@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-airways-capacity-gap-who-carried-the-difference",
+  "title": "Kenya's arrivals grew nine per cent. Its national carrier flew eighteen per cent less. Somebody else carried the difference.",
+  "description": "Kenya Airways told the market on 26 November that 2026 earnings will be at least 25 per cent below 2025, a year in which it lost KSh17.2 billion while cutting available seat kilometres by 18 per cent. Kenya's own ministry counted 2.7 million international arrivals over the same period. The Treasury's deadline for a strategic investor falls this month, and the fleet target that matters to the 2027 season is 30 aircraft by May.",
+  "category": "Big Read",
+  "updated": "2026-12-14",
+  "readMins": 8,
+  "image": "img/editions/kenya-airways-capacity-gap-who-carried-the-difference.jpg"
+ },
+ {
   "slug": "booking-data-leaks-whatsapp-east-africa-own-channel",
   "title": "Thirteen suppliers leaked the same four fields. In East Africa the scam arrives on the channel the lodge already uses.",
   "description": "Lighthouse, the Ghent company whose channel manager pushes rooms to Booking.com and Expedia, told up to 1,200 hotels on 9 December that guest names, phone numbers, email addresses and stay dates had been copied for every reservation arriving on or after 7 December. No card data went. That is now the pattern across at least thirteen booking-software suppliers since September, and it is a pattern built for East Africa, where WhatsApp is not a suspicious way for a lodge to contact a guest but the normal one, and where the money leaves on a rail that comes back only if the recipient agrees.",
