@@ -1,18 +1,52 @@
 {
- "generated": "2026-12-14T03:58:30+03:00",
+ "generated": "2026-12-14T08:50:31+03:00",
  "slot": "morning",
  "window_start": 1797174000,
- "observations_in_window": 258,
+ "observations_in_window": 359,
  "deduped_against": 12,
  "candidates": [
   {
-   "score": 55.2,
+   "score": 65.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 9.6,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "59c39f6c75f8",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 2108000640131994062-226118582184710161",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:44+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 49.8,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 4.2,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +74,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.2,
+   "score": 90.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -72,13 +106,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 94.2,
+   "score": 88.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -111,13 +145,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 91.6,
+   "score": 86.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 0.0,
     "relevance": 44,
-    "freshness": 9.6,
+    "freshness": 4.2,
     "corroborated": 10,
     "shock": 18
    },
@@ -157,13 +191,85 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.0,
+   "score": 86.1,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "69350f3a9405",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Mon Dec 14 2026 DENGUE - BANGLADESH (35): UPDATE Mon Dec 14 2026 NIPAH VIRUS - INDIA (07):",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "b54c4b55e373",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":128,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-10",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 80.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 9.6,
+    "freshness": 4.2,
     "corroborated": 10
    },
    "keywords": [],
@@ -189,13 +295,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.0,
+   "score": 77.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "cancel",
+    "hotel",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "7041d71c2f71",
+   "title": "AHLA Welcomes Agreement to Avert Government Shutdown, Protect Holiday Travel",
+   "url": "https://www.hotelnewsresource.com/article144114.html",
+   "summary": "Congress reached an agreement to avert a government shutdown, a decision the American Hotel & Lodging Association said gives hotel operators more certainty during the holiday season after its poll found that 52% of Americans with holiday travel plans would change or cancel them if the federal government shut down.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.6,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 9.6,
+    "freshness": 4.2,
     "corroborated": 10
    },
    "keywords": [
@@ -226,13 +367,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 76.0,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -259,13 +400,52 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 78.2,
+   "score": 74.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "cancel",
+    "airport",
+    "airline",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "cb640351fd4b",
+   "title": "IndiGo Flight Cancellations Affect Delhi and Other Airports After Azure Disruption",
+   "url": "https://www.travelandtourworld.com/news/article/indigo-flight-cancellations-affect-delhi-and-other-airports-after-azure-disruption",
+   "summary": "Courtesy of FlightAware IndiGo cancelled 281 flights by 8.15 am on Monday, 14 December 2026 , following a global Microsoft Azure service disruption affecting some of its operational systems. The disruption affected passengers travelling through Delhi, Mumbai, Kolkata, Bengaluru, Hyderabad, Chennai and other Indian airports. Several additional services experienced delays as the airline adjusted its",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 72.8,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -300,13 +480,49 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 73.6,
+   "score": 69.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "d4c57498a024",
+   "title": "WWF promotes forest-friendly livelihoods",
+   "url": "https://dailynews.co.tz/wwf-promotes-forest-friendly-livelihoods",
+   "summary": "MOROGORO: THE World Wide Fund for Nature (WWF) is promoting alternative income-generating activities among communities in Kisarawe and Kibaha districts, Coast Region, to reduce dependence on practices that contribute to forest destruction. The initiative supports vegetable farming, beekeeping, poultry keeping and other environmentally friendly enterprises to improve household incomes while strengt",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 12.0,
+    "freshness": 6.7,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -333,13 +549,51 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 72.4,
+   "score": 67.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "121b684fd54f",
+   "title": "Health Sh3bn budget gap threatens disease surveillance, action outbreak response 13 hours ago - 3 min read",
+   "url": "https://www.businessdailyafrica.com/bd/corporate/health/sh3bn-budget-gap-threatens-disease-surveillance-response-11248982",
+   "summary": "",
+   "kind": "item",
+   "source": "Business Daily Africa",
+   "source_id": "np-businessdaily",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 67.1,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 12.0,
+    "freshness": 6.7,
     "undated": -6
    },
    "keywords": [],
@@ -363,16 +617,93 @@
    ],
    "first_seen": "2026-12-13T20:53+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 71.2,
+   "score": 66.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "capacity",
+    "hotel",
+    "tourism",
+    "tourist",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "2f4cc6537cf9",
+   "title": "Jamaica Prepares for Christmas Travel as Winter Tourism Season Opens on 15 December",
+   "url": "https://www.travelandtourworld.com/news/article/jamaica-prepares-for-christmas-travel-as-winter-tourism-season-opens-on-15-december",
+   "summary": "Image: Visit Jamaica Jamaica is preparing for its 2026\u20132027 winter tourist season, which officially begins on 15 December 2026, with the Ministry of Tourism expecting more than one million visitors and projected earnings of US$2.1 billion. The Jamaica Tourist Board continues to promote family holidays, outdoor adventures, traditional Christmas dining and cultural experiences to attract internation",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "ede1e963a893",
+   "title": "United Airlines Flight UA477 Squawks 7700, Diverts to Denver After Austin Stop",
+   "url": "https://www.travelandtourworld.com/news/article/united-airlines-flight-ua477-squawks-7700-diverts-to-denver-after-austin-stop",
+   "summary": "Courtesy of FlightAware United Airlines Flight UA477 broadcast emergency transponder code 7700 and diverted to Denver on Sunday, December 13, 2026, following an earlier unplanned stop in Austin, according to preliminary Flightradar24 and FlightAware data, disrupting Eagle-bound travelers with hours of delays and leaving onward plans publicly unconfirmed. Operating under callsign UAL477 on its sche",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.8,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 9.6,
+    "freshness": 4.2,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -399,13 +730,50 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 70.2,
+   "score": 65.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "camp",
+    "tourism",
+    "conference"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2e02dcd2c72c",
+   "title": "Govt plans conference tourism at Kilimanjaro National Park",
+   "url": "https://dailynews.co.tz/govt-plans-conference-tourism-at-kilimanjaro-national-park",
+   "summary": "KILIMANJARO: THE government is planning to introduce conference tourism within Kilimanjaro National Park (KINAPA) to diversify tourism activities, attract more visitors and increase revenue from the sector. Deputy Minister for Natural Resources and Tourism, Mr Hamad Hassan Chande, announced the plan while receiving more than 170 climbers who participated in the annual Twenzetu Kileleni campaign \u2026 ",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.8,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -435,16 +803,16 @@
    ],
    "first_seen": "2026-12-14T03:57+03:00",
    "published": "2026-12-13",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.2,
+   "score": 64.8,
    "components": {
     "tier": 20,
     "category": 9,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 9.6,
+    "freshness": 4.2,
     "corroborated": 10,
     "shock": 18
    },
@@ -470,16 +838,16 @@
    ],
    "first_seen": "2026-12-13T18:41+03:00",
    "published": "2026-12-12",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 69.8,
+   "score": 64.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -510,13 +878,13 @@
    "verdict": "weak"
   },
   {
-   "score": 69.8,
+   "score": 64.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -546,13 +914,118 @@
    "verdict": "weak"
   },
   {
-   "score": 68.2,
+   "score": 64.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d2bcd32f7c38",
+   "title": "From Form Four leaver to village innovator: How a 21-year-old built a network mast in Murang'a",
+   "url": "https://nation.africa/kenya/counties/muranga/from-form-four-leaver-to-village-innovator-how-a-21-year-old-built-a-network-mast-in-murang-a-11248988",
+   "summary": "John Mwangi salvaged motherboards and other parts, experimenting with connections to build the...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fuel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "3173aec587ea",
+   "title": "How goons use social media to fuel political violence",
+   "url": "https://nation.africa/kenya/news/how-goons-use-social-media-to-fuel-political-violence--11248758",
+   "summary": "TikTok accounts openly advertise gangs for hire, court political patrons and issue threats.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "4a128da99a46",
+   "title": "Meta Apps Experience Disruptions as Facebook, WhatsApp Users Report Problems",
+   "url": "https://www.kenyans.co.ke/news/130254-facebook-whatsapp-and-instagram-users-report-outage-across-meta-apps",
+   "summary": "Hundreds of users were up in arms online on Monday, December 14, lamenting about a possible outage across Meta apps.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -582,13 +1055,13 @@
    "verdict": "weak"
   },
   {
-   "score": 68.0,
+   "score": 62.6,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -618,13 +1091,13 @@
    "verdict": "weak"
   },
   {
-   "score": 67.8,
+   "score": 62.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "undated": -6,
     "shock": 18
    },
@@ -656,13 +1129,158 @@
    "verdict": "weak"
   },
   {
-   "score": 65.8,
+   "score": 62.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "resort",
+    "tourism",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "3963e3061ffb",
+   "title": "China\u2019s Trillion-Yuan Snow Economy Puts Five Winter Tourism Hotspots in Global Spotlight",
+   "url": "https://www.travelandtourworld.com/news/article/chinas-trillion-yuan-snow-economy-puts-five-winter-tourism-hotspots-in-global-spotlight",
+   "summary": "The winter tourism sector of China has become the focus of international attention with the presence of five winter tourist destinations that provide free skiing and Olympic-calibre facilities along with other attractions for tourists. With the support of a trillion yuan snow economy, Altay, Chongli, Inner Mongolia, Changbai Mountain and Aba displayed their winter tourism attractions at the China ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "adr",
+    "route",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "c30b5c8d7e02",
+   "title": "Italy Plans a Canal Upgrade to Restore Access for Larger Ships at Venice Cruise Terminal",
+   "url": "https://www.travelandtourworld.com/news/article/italy-plans-a-canal-upgrade-to-restore-access-for-larger-ships-at-venice-cruise-terminal",
+   "summary": "Italian maritime authorities are moving forward with a \u20ac32.7 million dredging initiative designed to restore access for medium-sized cruise vessels to Venice\u2019s Stazione Marittima passenger terminal. Announced by the North Adriatic Sea Port Authority on 1 December 2026 and backed by a Veneto regional government agreement published on 11 December, the plan focuses on deepening the Vittorio Emanuele ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "1ea918fe3665",
+   "title": "TADB invests 17.5bn/- in Zanzibar agricultural projects",
+   "url": "https://dailynews.co.tz/tadb-invests-17-5bn-in-zanzibar-agricultural-projects",
+   "summary": "ZANZIBAR: THE Tanzania Agricultural Development Bank (TADB) has invested 17.5bn/- in 59 agricultural and livestock projects in Zanzibar since beginning operations in the islands in 2023, benefiting 721 people. The financing covers poultry farming, dairy cattle, vegetable and fruit production, as well as clove farming, with the aim of increasing agricultural output, improving livelihoods and \u2026 The ",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.7,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "666e442e9bcb",
+   "title": "CCM members warned against using money for leadership positions",
+   "url": "https://dailynews.co.tz/ccm-members-warned-against-using-money-for-leadership-positions",
+   "summary": "IRINGA: CCM members have been urged to reject financial inducements and elect leaders on merit, integrity and ability as the ruling party prepares for its 2027 internal elections. CCM National Executive Committee and Central Committee member Salim Abri, popularly known as ASAS, said using money to secure leadership positions threatened good governance and the party\u2019s \u2026 The post CCM members warned ",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -693,13 +1311,83 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 60.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d8ad5b47ee6a",
+   "title": "Soil compaction: The hidden threat choking crop yields",
+   "url": "https://nation.africa/kenya/business/seeds-of-gold/soil-compaction-the-hidden-threat-choking-crop-yields-11248618",
+   "summary": "Experts are calling for greater investment in soil health management.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 59.9,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ccf0365cb61e",
+   "title": "Why Indonesians Are Searching for Thailand but Not Booking",
+   "url": "https://skift.com/2026/12/13/why-indonesians-are-searching-for-thailand-but-not-booking",
+   "summary": "More Indonesians than ever are searching for Thailand, but a weaker rupiah and patchy halal options are keeping them from booking. Thailand has made Indonesia a priority market. To win it, it needs to match the Muslim-friendly basics that Malaysia already offers.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-14T08:45+03:00",
+   "published": "2026-12-14",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -728,13 +1416,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 58.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -760,679 +1448,6 @@
    ],
    "first_seen": "2026-12-14T03:57+03:00",
    "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "3fd2d9ae4947",
-   "title": "Opposition leaders pledge unity in bid to unseat Ruto in 2027",
-   "url": "https://nation.africa/kenya/news/politics/opposition-leaders-pledge-unity-bid-unseat-ruto-in-2027-11248968",
-   "summary": "Show of unity as leaders downplay claims of individual political ambitions within opposition.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "electricity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "514e3a1f2a8d",
-   "title": "Petition seeks freeze of Kenya Power short-term electricity credit plan",
-   "url": "https://nation.africa/kenya/business/petition-freeze-kenya-power-short-term-electricity-credit-plan-11248824",
-   "summary": "Petitioner cites unfair bid terms for firms invited to participate in the scheme.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "2fef237598f9",
-   "title": "Deputy, ex-MPs lead crowded race to unseat Governor Nyaribo",
-   "url": "https://nation.africa/kenya/counties/nyamira/deputy-ex-mps-lead-crowded-race-to-unseat-governor-nyaribo-11248424",
-   "summary": "Nyaribo faces growing opposition as nine aspirants plot to take over Nyamira's top seat.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 9.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "arrivals",
-    "airport",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "11df0f5bc530",
-   "title": "Chile Prepares for Summer Tourism With Diverse Experiences Across Ten Destinations",
-   "url": "https://www.travelandtourworld.com/news/article/chile-prepares-for-summer-tourism-with-diverse-experiences-across-ten-destinations",
-   "summary": "Chile is preparing for its 2026\u201327 summer tourism season, with authorities projecting approximately 26.1 million domestic overnight trips and between 1.88 million and 2.23 million international tourist arrivals. The National Tourism Service of Chile (SERNATUR) officially launched the summer tourism season on 3 December 2026 at Santiago International Airport. Authorities encouraged advance reservat",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-13T18:41+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "0cc2f5202ebc",
-   "title": "DP World supports national emergency care with 500m/- ambulance donation",
-   "url": "https://dailynews.co.tz/dp-world-supports-national-emergency-care-with-500m-ambulance-donation",
-   "summary": "DAR ES SALAAM: DP World has handed over two advanced ambulances worth over 500m/- to Muhimbili National Hospital (MNH) in support of ongoing national efforts to strengthen emergency healthcare and improve access to specialised medical services. The donation enhances the hospital\u2019s capacity to provide medical care during patient transfers and comes as the government works \u2026 The post DP World suppor",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "6983cbc0c030",
-   "title": "Tanzanian takes continental role to boost tourism investment, cooperation",
-   "url": "https://dailynews.co.tz/tanzanian-takes-continental-role-to-boost-tourism-investment-cooperation",
-   "summary": "DAR ES SALAAM: Tanzania\u2019s Veronica James Amasi has been appointed Director of Partnerships and Resource Mobilisation at the Pan Africa Tourism Board (PATBOARD), taking up a strategic continental position focused on strengthening cooperation, attracting investment and mobilising resources for tourism development across Africa. The appointment, which took effect on December 1, 2026, is for an initia",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "summit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "b35505428800",
-   "title": "Why Trump invited Ruto to G20 Summit in Miami",
-   "url": "https://nation.africa/kenya/news/why-trump-invited-ruto-to-g20-summit-in-miami--11248704",
-   "summary": "President Ruto to attend grouping of the world\u2019s biggest economies as South Africa is excluded.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "camp"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "4adadbb43a89",
-   "title": "Wheelchair-bound son fights on after father's murder suspect walks free",
-   "url": "https://nation.africa/kenya/counties/kilifi/wheelchair-bound-son-father-murder-suspect-walks-free--11248594",
-   "summary": "He camped for days and nights at Malindi Police Station in quest for justice only to suffer...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2f5d2c55d58f",
-   "title": "Sierra Leone launches Taste of Salone guide to showcase its culinary heritage",
-   "url": "https://voyagesafriq.com/2026/12/13/sierra-leone-launches-taste-of-salone-guide-to-showcase-its-culinary-heritage",
-   "summary": "The Minister of Tourism and Cultural Affairs, Mrs. Nabeela Farida Tunis, has launched the first edition of Taste of Salone, a publication dedicated to documenting and promoting Sierra Leone\u2019s culinary heritage [\u2026] The post Sierra Leone launches Taste of Salone guide to showcase its culinary heritage<gwmw style=\"display:none;\"></gwmw> appeared first on Voyages Afriq .",
-   "kind": "item",
-   "source": "VoyagesAfriq",
-   "source_id": "tp-voyagesafriq",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 12,
-    "freshness": 12.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "54e3e92a49a2",
-   "title": "Health Sh3bn budget gap threatens disease surveillance, action outbreak response 2 hours ago - 3 min read",
-   "url": "https://www.businessdailyafrica.com/bd/corporate/health/sh3bn-budget-gap-threatens-disease-surveillance-response-11248982",
-   "summary": "",
-   "kind": "item",
-   "source": "Business Daily Africa",
-   "source_id": "np-businessdaily",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-13T20:53+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 58.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "permit",
-    "visa"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "2c7e97e9dae9",
-   "title": "South Korea Plans Visa-Free Group Travel for Filipinos as China and Taiwan Sustain Access",
-   "url": "https://www.travelandtourworld.com/news/article/south-korea-plans-visa-free-group-travel-for-filipinos-as-china-and-taiwan-sustain-access",
-   "summary": "Filipino travelers planning an Asian vacation in 2027 could soon have another reason to consider South Korea. The country plans to introduce visa-free entry for Filipino tour groups in September 2027. The move forms part of its strategy to attract 30 million international visitors annually by 2028. Meanwhile, China already offers regional visa exemptions for eligible organized groups, while Taiwan",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-14",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat",
-    "hotel",
-    "beach"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "a8e273e86a46",
-   "title": "Chicago Prepares to Welcome 2027 With Fireworks, Drone Shows and Midnight Countdowns",
-   "url": "https://www.travelandtourworld.com/news/article/chicago-prepares-to-welcome-2027-with-fireworks-drone-shows-and-midnight-countdowns",
-   "summary": "US cities are preparing to welcome 2027 with distinctive fireworks displays, drone performances, waterfront festivities and midnight countdowns. Las Vegas, Chicago, Seattle, Dallas, Philadelphia and Honolulu will offer contrasting celebrations that reflect their local attractions and entertainment traditions. Las Vegas will illuminate hotel rooftops, while Dallas will combine fireworks with advanc",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-14",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "tourism",
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "e70bdb187cb4",
-   "title": "US\u2013Canada Border Crossings Face Temporary Closures in Vermont and New York Until 2028",
-   "url": "https://www.travelandtourworld.com/news/article/us-canada-border-crossings-face-temporary-closures-in-vermont-and-new-york-until-2028",
-   "summary": "US\u2013Canada border crossings face temporary closures in Vermont and New York until 2028, forcing travelers to reconsider familiar road routes. The United States has initiated infrastructure modernization projects at two historic border facilities to improve inspection capabilities, operational efficiency, and officer safety. Vermont\u2019s Alburg Springs crossing is fully closed, while New York\u2019s Trout R",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a8ec8a165fb1",
-   "title": "Kasese Woman Left Critical After Attackers Storm Her Home",
-   "url": "https://nilepost.co.ug/crime/394636/kasese-woman-left-critical-after-attackers-storm-her-home",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 58.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 9.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "collapse"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a10c8b7335f3",
-   "title": "2 Counties Face Power Disruptions After Collapse of 4 Transmission Towers",
-   "url": "https://www.kenyans.co.ke/news/130248-kenya-power-moves-reconnect-customers-after-vandalism-disrupts-electricity-supply",
-   "summary": "The outage plunged affected areas into darkness, disrupting normal activities and raising security concerns among residents.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-13T18:41+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "1d05e19efc64",
-   "title": "Serengeti, Kilimanjaro crowned world\u2019s best in double WTA\u2019s triumph",
-   "url": "https://dailynews.co.tz/serengeti-kilimanjaro-crowned-worlds-best-in-double-wtas-triumph",
-   "summary": "SERENGETI: TANZANIA has secured a major endorsement of its global tourism credentials, with Serengeti and Kilimanjaro national parks capturing two prestigious titles at the 2026 World Travel Awards, reinforcing the country\u2019s position among the world\u2019s leading nature-based tourism destinations. Serengeti National Park was named the World\u2019s Leading National Park, while Kilimanjaro National Park won ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-13",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6e7d961f05e7",
-   "title": "Biotechnology strategy needs more work",
-   "url": "https://nation.africa/kenya/blogs-opinion/blogs/biotechnology-strategy-needs-more-work-11248952",
-   "summary": "The joint regulation will replace the fragmented frameworks that have resulted in regulatory...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-14",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "51a8a0b892aa",
-   "title": "Rein in rogue matatu crews to curb deaths",
-   "url": "https://nation.africa/kenya/blogs-opinion/editorials/rein-in-rogue-matatu-crews-to-curb-deaths-11249214",
-   "summary": "Reckless driving, overtaking, and other dangerous manoeuvres continue to claim lives on the roads",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-14",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "606f44b2dccd",
-   "title": "Time to revive motorsport",
-   "url": "https://nation.africa/kenya/blogs-opinion/editorials/time-to-revive-motorsport-11249216",
-   "summary": "Ganatra, Muturi and Kahumbura, as well as their supporters, must now bury the hatchet and...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-14T03:57+03:00",
-   "published": "2026-12-14",
    "verdict": "weak"
   }
  ]
