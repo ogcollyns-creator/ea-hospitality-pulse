@@ -1,14 +1,14 @@
 window.LEDGER = {
- "updated": "2026-12-14 06:25",
+ "updated": "2026-12-14 13:27",
  "stats": {
-  "total": 287,
+  "total": 288,
   "open": 140,
-  "resolved": 141,
-  "correct": 103,
+  "resolved": 142,
+  "correct": 104,
   "partial": 1,
   "incorrect": 37,
   "void": 6,
-  "accuracy": 73
+  "accuracy": 74
  },
  "open": [
   {
@@ -42,22 +42,6 @@ window.LEDGER = {
    "evidence": "CHECKED 2026-12-08, STILL OPEN (verdict 'correct' issued earlier today WITHDRAWN): ugandawildlife.org/uwa-rates/ links a UWA document titled 'Tariff changes 2026-2027' (uploaded 2026/03, i.e. before the 1 Dec deadline). The PDF is a scanned image with no machine-readable text and could not be opened here, so whether it states US$1,800 for gorilla habituation (FNR) is unverified. Other UWA PDFs on the page (2022-24; July 2024-June/Dec 2026) show US$1,500. If the 'Tariff changes 2026-2027' PDF lists US$1,800 the call resolves INCORRECT; if not, CORRECT. Needs a manual read of the PDF. CHECKED 2026-12-09: Tariff-changes-2026-2027.pdf still returns no machine-readable text and the sandbox proxy refuses the host (403); homepage links only the July 2024-June 2026 tariff. STILL OPEN pending a manual read. CHECKED 2026-12-10: Tariff-changes-2026-2027.pdf still returns no machine-readable text; operator sites (4x4uganda, safarifind) cite US$1,800 from 1 Jan 2027 but are not UWA documents. STILL OPEN pending a manual read.",
    "source_url": "https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf",
    "overdue": true
-  },
-  {
-   "id": "P260",
-   "made_date": "2026-11-11",
-   "edition": "pulse-2026-11-11-evening",
-   "claim": "The CDC will continue its Title 42 Ebola entry order at the next renewal (due about 10 Dec 2026) with Uganda still listed",
-   "resolution_criteria": "A CDC continuation order dated 7-14 Dec 2026 (cdc.gov/port-health evdorder page or Federal Register) that still names Uganda resolves CORRECT; Uganda removed or order allowed to lapse resolves INCORRECT",
-   "resolve_by": "2026-12-14",
-   "market": "UG",
-   "segment": "Bush",
-   "confidence": "Medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
-   "overdue": false
   },
   {
    "id": "P026",
@@ -985,6 +969,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.the-star.co.ke/news/2026-11-19-pain-for-travellers-as-kaa-raises-airport-charges",
+   "overdue": false
+  },
+  {
+   "id": "P298",
+   "made_date": "2026-12-14",
+   "edition": "pulse-2026-12-14-evening",
+   "claim": "Kenya's Treasury will extend the reduced 8% VAT on petroleum products beyond its 90-day expiry (about 13 Jan 2027) - Energy CS Wandayi said on 13 Dec the rate would be maintained but only a Treasury gazette notice can extend it",
+   "resolution_criteria": "EPRA maximum retail prices notice for 15 Jan-14 Feb 2027 (epra.go.ke or Kenyan press quoting it) stating prices include VAT at 8% resolves CORRECT; notice stating 16% VAT (or a Treasury/Finance statement that the 8% rate lapsed) resolves INCORRECT; no notice by 16 Jan 2027 resolves VOID",
+   "resolve_by": "2027-01-16",
+   "market": "Kenya",
+   "segment": "Bush|City|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
    "overdue": false
   },
   {
@@ -2253,6 +2253,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P260",
+   "made_date": "2026-11-11",
+   "edition": "pulse-2026-11-11-evening",
+   "claim": "The CDC will continue its Title 42 Ebola entry order at the next renewal (due about 10 Dec 2026) with Uganda still listed",
+   "resolution_criteria": "A CDC continuation order dated 7-14 Dec 2026 (cdc.gov/port-health evdorder page or Federal Register) that still names Uganda resolves CORRECT; Uganda removed or order allowed to lapse resolves INCORRECT",
+   "resolve_by": "2026-12-14",
+   "market": "UG",
+   "segment": "Bush",
+   "confidence": "Medium",
+   "status": "correct",
+   "resolved_date": "2026-12-14",
+   "evidence": "CDC renewed the Title 42 Ebola entry order on 10 Dec 2026 (in force 5:00pm EST 10 Dec to 4:59pm EST 9 Jan 2027) and it still names Uganda alongside DRC and South Sudan; continuation order dated within the 7-14 Dec window named in the criteria (FR Doc 2026-25288 published 14 Dec; cdc.gov evdorder page last updated 10 Dec)",
+   "source_url": "https://www.cdc.gov/port-health/evdorder/index.html",
+   "overdue": false
+  },
   {
    "id": "P272",
    "made_date": "2026-11-20",

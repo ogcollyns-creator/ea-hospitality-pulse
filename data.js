@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-14-evening",
+  "date": "2026-12-14",
+  "dateDisplay": "Monday, 14 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Wandayi promises flat fuel for the festive month; the tax holding it down runs out first",
+  "bodyHtml": "<p><strong>Kenya&#x27;s Energy CS Opiyo Wandayi says pump prices will not rise for 15 December to 14 January, but the 8% fuel VAT behind Nairobi&#x27;s KSh 227.76 diesel lapses around 13 January</strong><br><em>🌆 Evening Wrap · Mon 14 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Wandayi promises flat fuel for the festive month; the tax holding it down runs out first</span></p>\n<p><strong>What happened.</strong> On Sun 13 Dec in Kisumu, Energy CS Opiyo Wandayi said the government would &quot;apply all possible instruments&quot; to stop petroleum prices rising, drawing on the Petroleum Development Levy Fund and keeping VAT on fuel at 8% <strong>(Eastleigh Voice, 13 Dec)</strong>. EPRA&#x27;s caps for 15 Dec to 14 Jan are due tonight. Nairobi now pays KSh 226.96 for petrol and 227.76 for diesel; last cycle took KSh 4.6bn from the fund and stopped a KSh 10.54 diesel rise <strong>(EPRA, 14 Nov)</strong>.</p>\n<p><strong>Read.</strong> Inference: the pledge covers the pump, not the tax. The 8% rate runs 90 days from 15 Oct, so it ends about 13 Jan, a day before the next review, and only a Treasury gazette notice extends it <strong>(Tax Laws (Amendment) Act 2026)</strong>. Back at 16%, Nairobi diesel would be about KSh 244.63 <strong>(our arithmetic)</strong>.<br><span class=\"sowhat\">🎯 So what: ask your fuel supplier to fix diesel to 14 Jan at tonight&#x27;s cap, and cost January transfers and game drives at KSh 245 a litre until the Treasury gazettes an extension.</span><br><span class=\"tagline\">🏷 Bush, City, Beach | Kenya | Reported | impact:margin</span></p>\n<p><span class=\"item-head\">2️⃣ The UN Internet Governance Forum puts 5,000 delegates into Nairobi in closing-school week</span></p>\n<p><strong>What happened.</strong> IGF 2026 opened at KICC today and runs to Fri 18 Dec; the government expects more than 5,000 delegates <strong>(Kenya government release via APO; Capital FM, 14 Dec)</strong>. Organisers run shuttles to KICC from partner hotels between Gigiri and Mombasa Road <strong>(igf2026.ke)</strong>.</p>\n<p><strong>Read.</strong> Nairobi usually empties this week. Departures bunch on 18 and 19 Dec; a KAWU notice served tomorrow expires on 22 Dec, after they fly.<br><span class=\"sowhat\">🎯 So what: Nairobi hotels, close discounted OTA and corporate rates to 18 Dec and keep F&amp;B open late for side events; sell in-house delegates a 19 to 20 Dec Nairobi National Park or Naivasha night.</span><br><span class=\"tagline\">🏷 City, Bush | Kenya | Confirmed | impact:demand</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified EA opening, signing, sale or senior appointment in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇹🇿 Zanzibar&#x27;s CCTV deadline is tomorrow, 15 Dec; inspections follow, with regulatory action for non-compliance <strong>(ZCT public notice, 7 Nov)</strong>.<br>🇰🇪 KAWU says it serves a seven-day strike notice on KCAA tomorrow afternoon unless three CBAs are signed <strong>(Kenyans.co.ke, 11 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇹🇿 Zanzibar took 815,545 visitors in January to October, up 9.7% <strong>(OCGS via Eastleigh Voice, 12 Dec)</strong>. A million needs 184,455 in November and December, 6.3% more than last year&#x27;s 173,562 <strong>(our arithmetic on OCGS)</strong>.<br>🌍 2026 Africa Visa Openness Index: Rwanda joint first, Kenya fifth, Tanzania 17th, Uganda outside the top 20 <strong>(AfDB/AUC, 10 Dec)</strong>.<br>🇨🇩 Congo&#x27;s confirmed Ebola cases passed 13,000 <strong>(Reuters via bdnews24, 11 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> Tonight: EPRA. 15 Dec: KAWU, Zanzibar CCTV. 18 Dec: IGF closes. About 23 Dec: Kenya Ebola-free if no case. About 13 Jan: 8% fuel VAT lapses unless gazetted.</p>\n<p><strong>🔍 BLIND SPOTS</strong> French Kenya advice; CBK 11 Dec bulletin; EPRA&#x27;s notice was not out at press time; INSP SitRep 212 unreadable.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-14-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-14-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-13-evening",
   "date": "2026-12-13",
   "dateDisplay": "Sunday, 13 December 2026",
@@ -1540,6 +1549,47 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Wandayi promises flat fuel for the festive month; the tax holding it down runs out first",
+  "body": "**What happened.** On Sun 13 Dec in Kisumu, Energy CS Opiyo Wandayi said the government would \"apply all possible instruments\" to stop petroleum prices rising, drawing on the Petroleum Development Levy Fund and keeping VAT on fuel at 8% *(Eastleigh Voice, 13 Dec)*. EPRA's caps for 15 Dec to 14 Jan are due tonight. Nairobi now pays KSh 226.96 for petrol and 227.76 for diesel; last cycle took KSh 4.6bn from the fund and stopped a KSh 10.54 diesel rise *(EPRA, 14 Nov)*. **Read.** Inference: the pledge covers the pump, not the tax. The 8% rate runs 90 days from 15 Oct, so it ends about 13 Jan, a day before the next review, and only a Treasury gazette notice extends it *(Tax Laws (Amendment) Act 2026)*. Back at 16%, Nairobi diesel would be about KSh 244.63 *(our arithmetic)*.",
+  "sowhat": "🎯 So what: ask your fuel supplier to fix diesel to 14 Jan at tonight's cap, and cost January transfers and game drives at KSh 245 a litre until the Treasury gazettes an extension.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-14-evening",
+  "date": "2026-12-14",
+  "dateDisplay": "Monday, 14 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "The UN Internet Governance Forum puts 5,000 delegates into Nairobi in closing-school week",
+  "body": "**What happened.** IGF 2026 opened at KICC today and runs to Fri 18 Dec; the government expects more than 5,000 delegates *(Kenya government release via APO; Capital FM, 14 Dec)*. Organisers run shuttles to KICC from partner hotels between Gigiri and Mombasa Road *(igf2026.ke)*. **Read.** Nairobi usually empties this week. Departures bunch on 18 and 19 Dec; a KAWU notice served tomorrow expires on 22 Dec, after they fly.",
+  "sowhat": "🎯 So what: Nairobi hotels, close discounted OTA and corporate rates to 18 Dec and keep F&B open late for side events; sell in-house delegates a 19 to 20 Dec Nairobi National Park or Naivasha night.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-14-evening",
+  "date": "2026-12-14",
+  "dateDisplay": "Monday, 14 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Congo's outbreak is still growing; Kenya's ends on 23 Dec if no case appears",
   "body": "**What happened.** ECDC's 10 Dec update puts DRC at 12,956 confirmed cases and 6,445 deaths, up 472 cases and 283 deaths in a week *(ECDC, 10 Dec)*. Kenya's nine cases have all recovered; the 42-day count began on 12 Nov and ends on 23 Dec *(MoH via WHO AFRO, 11 Nov)*. Nigeria was declared free on 7 Dec *(ECDC)*. The renewed US order, printing in the Federal Register on Mon 14 Dec, covers DRC, Uganda and South Sudan, not Kenya *(FR 2026-25288)*. **Read.** Inference: a declaration moves no advisory by itself. Uganda, clear since 27 Aug, is still on the US list.",
@@ -9607,4 +9657,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-14 06:24";
+window.BUILT_AT = "2026-12-14 13:25";
