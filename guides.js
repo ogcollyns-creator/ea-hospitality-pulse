@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "east-africa-power-pass-through-floating-half-bill",
+  "title": "The bigger the hotel, the more of its power bill floats. Kenya's December gazette shows by how much.",
+  "description": "On 11 December the regulator set Kenya's monthly electricity pass-through at Ksh4.3971 a unit. Measured against base energy charges that have not moved since July 2023, that is about 22 per cent of the rate a small property pays and a little over 30 per cent of the rate a large one pays. The scale discount applies only to the fixed half. Uganda's distributor wants 14.5 per cent more on its own slice from January, which is not 14.5 per cent on the bill. And the rate cards underneath all of it were signed in the middle of the year.",
+  "category": "Big Read",
+  "updated": "2026-12-15",
+  "readMins": 8,
+  "image": "img/editions/east-africa-power-pass-through-floating-half-bill.jpg"
+ },
+ {
   "slug": "kenya-airways-capacity-gap-who-carried-the-difference",
   "title": "Kenya's arrivals grew nine per cent. Its national carrier flew eighteen per cent less. Somebody else carried the difference.",
   "description": "Kenya Airways told the market on 26 November that 2026 earnings will be at least 25 per cent below 2025, a year in which it lost KSh17.2 billion while cutting available seat kilometres by 18 per cent. Kenya's own ministry counted 2.7 million international arrivals over the same period. The Treasury's deadline for a strategic investor falls this month, and the fleet target that matters to the 2027 season is 30 aircraft by May.",
