@@ -4,8 +4,9 @@ slug: east-africa-power-pass-through-floating-half-bill
 description: On 11 December the regulator set Kenya's monthly electricity pass-through at Ksh4.3971 a unit. Measured against base energy charges that have not moved since July 2023, that is about 22 per cent of the rate a small property pays and a little over 30 per cent of the rate a large one pays. The scale discount applies only to the fixed half. Uganda's distributor wants 14.5 per cent more on its own slice from January, which is not 14.5 per cent on the bill. And the rate cards underneath all of it were signed in the middle of the year.
 category: Big Read
 updated: 2026-12-15
+image: "img/editions/east-africa-power-pass-through-floating-half-bill.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 Two gazette notices went out in Nairobi on Friday 11 December, a fortnight before Christmas. Between them they set the price of a unit of electricity for every meter read in Kenya this month: a fuel energy cost charge of Ksh3.51 a kilowatt hour, worked out from November's generation, and a foreign exchange fluctuation adjustment of Ksh0.8871 under Clause 2 of Part III of the tariff schedule. Added together, Ksh4.3971. No water levy was reported alongside them, a line that in recent months has added just over a cent.
 
 Almost nobody in hospitality will have read them. They are not written for an audience, they carry no commentary, and the number they produce arrives folded into the total on the property's own bill, collected by Kenya Power against the property's own meter reading. There is no intermediary to absorb it. That is the problem with them. Ksh4.3971 is not the price of power. It is the part of the price that nobody has fixed, and the share of the bill it now represents depends, counter-intuitively, on how big your property is.
