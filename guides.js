@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-franchise-pipeline-brand-without-the-operator",
+  "title": "Kenya tops Africa's hotel franchise pipeline. The brand is arriving without the operator.",
+  "description": "Kenya has 19 franchised hotel projects and 2,737 rooms coming. It is only fourth on the continent for franchised hotels already built. The difference between those two rankings is operating risk, and it now sits with the owner.",
+  "category": "Big Read",
+  "updated": "2026-12-16",
+  "readMins": 7,
+  "image": "img/editions/kenya-franchise-pipeline-brand-without-the-operator.jpg"
+ },
+ {
   "slug": "east-africa-power-pass-through-floating-half-bill",
   "title": "The bigger the hotel, the more of its power bill floats. Kenya's December gazette shows by how much.",
   "description": "On 11 December the regulator set Kenya's monthly electricity pass-through at Ksh4.3971 a unit. Measured against base energy charges that have not moved since July 2023, that is about 22 per cent of the rate a small property pays and a little over 30 per cent of the rate a large one pays. The scale discount applies only to the fixed half. Uganda's distributor wants 14.5 per cent more on its own slice from January, which is not 14.5 per cent on the bill. And the rate cards underneath all of it were signed in the middle of the year.",
