@@ -4,8 +4,9 @@ slug: kenya-franchise-pipeline-brand-without-the-operator
 description: Kenya has 19 franchised hotel projects and 2,737 rooms coming. It is only fourth on the continent for franchised hotels already built. The difference between those two rankings is operating risk, and it now sits with the owner.
 category: Big Read
 updated: 2026-12-16
+image: "img/editions/kenya-franchise-pipeline-brand-without-the-operator.jpg"
+image_credit: "Graphic: EA Hospitality Pulse"
 ---
-
 At the North Eastern National Polytechnic in Garissa on Thursday 10 December, cooks, housekeepers and front office staff queued to collect certificates for work most of them had been doing for years. The Tourism Fund calls the scheme Recognition of Prior Learning. A worker's existing competence is assessed against an occupational standard, the gaps are filled with three weeks of training, and a national certificate is issued at the end of it. The trades on the list are the ones that keep a hotel open: culinary arts, food and beverage service, housekeeping, front office, bartending. On the same day, ceremonies ran in Siaya and Taita Taveta. Something over 400 practitioners were certificated across the three, bringing the total who have passed through the scheme to 7,109.
 
 Four days later, in Dubai, Aleph Hospitality published the Africa Hotel Franchise Report 2026, researched and written by the Lagos-based consultancy W Hospitality Group from data submitted by 53 international and regional chains. It is the first study dedicated to franchising on the continent, and Kenya comes top of it. Nineteen franchised hotel projects are in the Kenyan pipeline, carrying 2,737 rooms, ahead of Egypt on 16 projects, Nigeria on 15, Morocco on 13, Ethiopia on eight and Ghana on seven.
