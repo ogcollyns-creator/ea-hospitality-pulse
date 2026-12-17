@@ -1,14 +1,14 @@
 window.LEDGER = {
- "updated": "2026-12-17 06:42",
+ "updated": "2026-12-17 07:07",
  "stats": {
-  "total": 288,
-  "open": 136,
-  "resolved": 146,
+  "total": 292,
+  "open": 138,
+  "resolved": 148,
   "correct": 107,
   "partial": 1,
-  "incorrect": 38,
+  "incorrect": 40,
   "void": 6,
-  "accuracy": 74
+  "accuracy": 73
  },
  "open": [
   {
@@ -25,22 +25,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027.",
    "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P190",
-   "made_date": "2026-09-17",
-   "edition": "Evening Wrap",
-   "claim": "Uganda Wildlife Authority will NOT publish a tariff schedule on ugandawildlife.org confirming the US$1,800 gorilla habituation permit before 1 December 2026 - the US$1,500 to US$1,800 increase reported from a 26 February 2026 UWA announcement, stated to take effect 1 January 2027, has still not been matched to any primary UWA document, while eleven Ugandan operators contracted 2027 and 2028 business in Paris this week",
-   "resolution_criteria": "Search ugandawildlife.org (including its conservation tariff PDFs), the Uganda Tourism Board and the Ministry of Tourism, Wildlife and Antiquities to 1 December 2026. Any UWA-published tariff schedule, gazette notice or official press release stating a gorilla habituation permit price of US$1,800 for foreign non-residents resolves the call INCORRECT. Absence of any such primary UWA document at 1 December 2026 resolves it CORRECT",
-   "resolve_by": "2026-12-01",
-   "market": "Uganda",
-   "segment": "Bush",
-   "confidence": "Medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "CHECKED 2026-12-08, STILL OPEN (verdict 'correct' issued earlier today WITHDRAWN): ugandawildlife.org/uwa-rates/ links a UWA document titled 'Tariff changes 2026-2027' (uploaded 2026/03, i.e. before the 1 Dec deadline). The PDF is a scanned image with no machine-readable text and could not be opened here, so whether it states US$1,800 for gorilla habituation (FNR) is unverified. Other UWA PDFs on the page (2022-24; July 2024-June/Dec 2026) show US$1,500. If the 'Tariff changes 2026-2027' PDF lists US$1,800 the call resolves INCORRECT; if not, CORRECT. Needs a manual read of the PDF. CHECKED 2026-12-09: Tariff-changes-2026-2027.pdf still returns no machine-readable text and the sandbox proxy refuses the host (403); homepage links only the July 2024-June 2026 tariff. STILL OPEN pending a manual read. CHECKED 2026-12-10: Tariff-changes-2026-2027.pdf still returns no machine-readable text; operator sites (4x4uganda, safarifind) cite US$1,800 from 1 Jan 2027 but are not UWA documents. STILL OPEN pending a manual read. CHECKED 2026-12-15: ugandawildlife.org/uwa-rates/ still links 'Tariff changes 2026-2027' (uploaded 2026/03). The PDF still returns no machine-readable text, and the other linked tariffs (July 2024-Dec 2026, re-uploaded 2026/10) are the US$1,500-era schedules. STILL OPEN pending a manual read of the scanned PDF: US$1,800 listed = INCORRECT, absent = CORRECT.",
-   "source_url": "https://ugandawildlife.org/wp-content/uploads/2026/03/Tariff-changes-2026-2027.pdf",
    "overdue": true
   },
   {
@@ -73,22 +57,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "CHECKED 2026-12-15, STILL OPEN: the AFRAA news page's latest monthly performance update is August 2026 (released 15 Sep 2026: ADD 1,251,909 vs NBO 567,644). No AFRAA September or October 2026 monthly brief found on afraa.org or in Capital FM, Business Daily, The EastAfrican or ch-aviation. OAG (not AFRAA) puts ADD at c.1.19m vs NBO c.520k seats for September 2026, a gap of c.670k. That points to CORRECT but is not the named source. If no qualifying AFRAA brief dated on or before 15 Dec 2026 surfaces, void from 2027-01-14.",
    "source_url": "https://capitalfm.africa/jkia-ranks-sixth-in-africa-by-seat-capacity/",
-   "overdue": true
-  },
-  {
-   "id": "P296",
-   "made_date": "2026-12-13",
-   "edition": "pulse-2026-12-13-evening",
-   "claim": "EPRA's 14 Dec review will NOT cut Nairobi diesel below KSh 227.76 for 15 Dec 2026 to 14 Jan 2027 - the last cycle needed KSh 4.6bn from the Petroleum Development Levy fund just to hold prices",
-   "resolution_criteria": "EPRA maximum retail prices notice for 15 Dec 2026-14 Jan 2027 (epra.go.ke or Kenyan press quoting it). Nairobi diesel at or above KSh 227.76 resolves CORRECT; below KSh 227.76 resolves INCORRECT",
-   "resolve_by": "2026-12-16",
-   "market": "KE",
-   "segment": "Bush| Beach| City",
-   "confidence": "medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
    "overdue": true
   },
   {
@@ -169,6 +137,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.aeroroutes.com/eng/260909-6enw26dar",
+   "overdue": false
+  },
+  {
+   "id": "P301",
+   "made_date": "2026-12-16",
+   "edition": "pulse-2026-12-16-evening",
+   "claim": "Kenya will declare its Bundibugyo Ebola outbreak over on 23 or 24 Dec 2026 - the 42-day count began 12 Nov and no new case has been reported",
+   "resolution_criteria": "A Kenya Ministry of Health or WHO statement dated 23 or 24 Dec 2026 declaring the end of Kenya's outbreak resolves CORRECT; a new confirmed case in Kenya or no declaration by 27 Dec 2026 resolves INCORRECT",
+   "resolve_by": "2026-12-28",
+   "market": "Kenya",
+   "segment": "City|Bush|Beach",
+   "confidence": "high",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
    "overdue": false
   },
   {
@@ -924,6 +908,38 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P299",
+   "made_date": "2026-12-15",
+   "edition": "pulse-2026-12-15-evening",
+   "claim": "EPRA's 14 Jan review will NOT cut Nairobi diesel below KSh 224.76 for 15 Jan-14 Feb 2027",
+   "resolution_criteria": "EPRA maximum retail prices notice for 15 Jan-14 Feb 2027 (epra.go.ke or Kenyan press quoting it). Nairobi diesel at or above KSh 224.76 resolves CORRECT; below KSh 224.76 resolves INCORRECT",
+   "resolve_by": "2027-01-16",
+   "market": "Kenya",
+   "segment": "Bush|City|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
+   "overdue": false
+  },
+  {
+   "id": "P300",
+   "made_date": "2026-12-15",
+   "edition": "pulse-2026-12-15-evening",
+   "claim": "DRC's confirmed Bundibugyo Ebola cases will pass 14,000 by 15 Jan 2027",
+   "resolution_criteria": "WHO, Africa CDC or ECDC update with data to on or before 15 Jan 2027 showing DRC confirmed cases above 14,000 resolves CORRECT; at or below 14,000 in the update covering 15 Jan resolves INCORRECT",
+   "resolve_by": "2027-01-20",
+   "market": "DRC (EA spillover)",
+   "segment": "Bush|City|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
+   "overdue": false
+  },
+  {
    "id": "P006",
    "made_date": "2026-07-25",
    "edition": "Morning Brief",
@@ -1209,6 +1225,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.monitor.co.ug/uganda/news/national/uganda-registers-decline-in-passenger-traffic-11244354",
+   "overdue": false
+  },
+  {
+   "id": "P302",
+   "made_date": "2026-12-16",
+   "edition": "pulse-2026-12-16-evening",
+   "claim": "Schiphol's January 2027 passenger total will come in below January 2026 - the Dutch long-haul flight tax rises from EUR 30.25 to EUR 59.43 on 1 Jan",
+   "resolution_criteria": "Royal Schiphol Group monthly traffic figures for January 2027 (schiphol.nl or Dutch press quoting them) showing total passengers below January 2026 resolves CORRECT; at or above resolves INCORRECT; no figure published by 28 Feb 2027 resolves VOID",
+   "resolve_by": "2027-02-28",
+   "market": "Netherlands (source market)",
+   "segment": "Bush|Beach|City",
+   "confidence": "low",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
    "overdue": false
   },
   {
@@ -2190,6 +2222,22 @@ window.LEDGER = {
  ],
  "resolved": [
   {
+   "id": "P296",
+   "made_date": "2026-12-13",
+   "edition": "pulse-2026-12-13-evening",
+   "claim": "EPRA's 14 Dec review will NOT cut Nairobi diesel below KSh 227.76 for 15 Dec 2026 to 14 Jan 2027 - the last cycle needed KSh 4.6bn from the Petroleum Development Levy fund just to hold prices",
+   "resolution_criteria": "EPRA maximum retail prices notice for 15 Dec 2026-14 Jan 2027 (epra.go.ke or Kenyan press quoting it). Nairobi diesel at or above KSh 227.76 resolves CORRECT; below KSh 227.76 resolves INCORRECT",
+   "resolve_by": "2026-12-16",
+   "market": "KE",
+   "segment": "Bush| Beach| City",
+   "confidence": "medium",
+   "status": "incorrect",
+   "resolved_date": "2026-12-16",
+   "evidence": "EPRA notice of 14 Dec for 15 Dec 2026-14 Jan 2027 sets Nairobi diesel at KSh 224.76 (down KSh 3 from 227.76), below the KSh 227.76 threshold: the stated INCORRECT condition is met",
+   "source_url": "https://www.kenyans.co.ke/news/130269-epra-announces-new-fuel-prices-petrol-drops-ksh22396-diesel-ksh22476",
+   "overdue": false
+  },
+  {
    "id": "P026",
    "made_date": "2026-07-27",
    "edition": "Midday Pulse",
@@ -2219,6 +2267,22 @@ window.LEDGER = {
    "resolved_date": "2026-12-15",
    "evidence": "OCGS Tourism Statistical Release July 2026 (issued 13 Aug 2026): 107,801 international visitors in July 2026. OCGS August release (8 Sep 2026, reported by The Citizen): record 124,481 in August 2026. Two Q3 months at or above 100,000 (September 96,073 per OCGS as reported)",
    "source_url": "https://thecitizen.co.tz/tanzania/zanzibar/zanzibar-tourism-arrivals-hit-record-124-481-in-august-5590494",
+   "overdue": false
+  },
+  {
+   "id": "P190",
+   "made_date": "2026-09-17",
+   "edition": "Evening Wrap",
+   "claim": "Uganda Wildlife Authority will NOT publish a tariff schedule on ugandawildlife.org confirming the US$1,800 gorilla habituation permit before 1 December 2026 - the US$1,500 to US$1,800 increase reported from a 26 February 2026 UWA announcement, stated to take effect 1 January 2027, has still not been matched to any primary UWA document, while eleven Ugandan operators contracted 2027 and 2028 business in Paris this week",
+   "resolution_criteria": "Search ugandawildlife.org (including its conservation tariff PDFs), the Uganda Tourism Board and the Ministry of Tourism, Wildlife and Antiquities to 1 December 2026. Any UWA-published tariff schedule, gazette notice or official press release stating a gorilla habituation permit price of US$1,800 for foreign non-residents resolves the call INCORRECT. Absence of any such primary UWA document at 1 December 2026 resolves it CORRECT",
+   "resolve_by": "2026-12-01",
+   "market": "Uganda",
+   "segment": "Bush",
+   "confidence": "Medium",
+   "status": "incorrect",
+   "resolved_date": "2026-12-15",
+   "evidence": "UWA's 'Conservation Tariff January 2027 - June 2028' (uploaded to ugandawildlife.org in October 2026) lists gorilla habituation at US$1,800 FNR - a UWA-published tariff confirming the price before 1 Dec, which meets the stated failure condition",
+   "source_url": "https://ugandawildlife.org",
    "overdue": false
   },
   {

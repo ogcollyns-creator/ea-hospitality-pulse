@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-16-evening",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, 16 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Dutch travellers to East Africa pay €29.18 more in tax from 1 January",
+  "bodyHtml": "<p><strong>The Netherlands nearly doubles its flight tax on long-haul departures to €59.43 a passenger from 1 January, which takes in Amsterdam flights to Kenya and Tanzania</strong><br><em>🌆 Evening Wrap · Wed 16 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Dutch travellers to East Africa pay €29.18 more in tax from 1 January</span></p>\n<p><strong>What happened.</strong> The Dutch Senate passed Belastingplan 2027 on 15 Dec. From 1 Jan, departures flying more than 5,500 km pay €59.43 <strong>(KLM newsroom, 15 Dec; business.gov.nl)</strong>, against a flat €30.25 in 2026 <strong>(Belastingdienst, via Welingelichte Kringen)</strong>. KLM will refund anyone already ticketed at the €74.81 first proposed.</p>\n<p><strong>Read.</strong> Nairobi, Kilimanjaro, Entebbe and Kigali all sit in that band <strong>(our reading)</strong>. A family of four pays €116.72 more <strong>(our arithmetic)</strong>, on February-to-April quotes being written now.<br><span class=\"sowhat\">🎯 So what: ask each Dutch operator whether its 2027 quotes carry the €59.43. If not, hold your net rates and offer Dutch families who book by 31 Jan a free fourth night.</span><br><span class=\"tagline\">🏷 Bush, Beach, City | Kenya, Tanzania, Zanzibar, Uganda, Rwanda | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ KAWU&#x27;s strike deadline has passed, and no one has said publicly what happened</span></p>\n<p><strong>What happened.</strong> KAWU said it would serve KCAA a seven-day strike notice on Tue 15 Dec unless three CBAs dating to 2015 were signed <strong>(Capital FM, 11 Dec)</strong>. By 16:00 EAT today, the press we checked reported neither a signed deal nor a notice.</p>\n<p><strong>Read.</strong> A notice served yesterday would allow a strike from 22 Dec, the peak arrival week. KAWU&#x27;s last strike disrupted JKIA for two days from 30 Aug <strong>(The Star, 1 Sep)</strong>.<br><span class=\"sowhat\">🎯 So what: by Friday, list every guest landing at JKIA or Mombasa on 22 to 24 Dec with airline and handler, so transfers can be rebooked within an hour.</span><br><span class=\"tagline\">🏷 City, Beach, Bush | Kenya | Developing | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ JKIA opens ten e-gates, but they are for Kenyan passports only</span></p>\n<p><strong>What happened.</strong> Ten e-gates opened at Terminal 1A today, with two CT baggage scanners. The pilot covers enrolled Kenyan citizens aged 16 to 60 with chip passports; foreigners still queue, with no date set for them <strong>(tech-ish, 16 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: keep quoting foreign guests a full immigration wait at JKIA this Christmas, and tell Kenyan corporate guests to enrol when they next fly out.</span><br><span class=\"tagline\">🏷 City | Kenya | Reported | impact:watch</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>🇷🇼 Radisson names Ian Rydin district director for East Africa (Kenya, Rwanda and Ethiopia) and GM of Radisson Blu Kigali <strong>(New Times, 15 Dec)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 Kenya&#x27;s Ebola count ends 23 Dec if no case appears <strong>(Auswärtiges Amt, Stand 27 Nov)</strong>. Africa CDC counts 13,241 confirmed cases and 6,602 deaths in five countries <strong>(13 Dec, via allAfrica, 15 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇰🇪 KNBS&#x27;s first Wildlife Accounts find that cheetah in the Greater Mara fell 80% between 2021 and 2025, and impala fell 42.5%. Elephant rose 2.7% <strong>(KNBS, 9 Dec, via Kenyans.co.ke)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 18 Dec: CBK bulletin. 22 Dec: the earliest strike date if KAWU served its notice. 23 Dec: Kenya Ebola declaration. 1 Jan: the Dutch tax takes effect. 9 Jan: the US CDC order expires.</p>\n<p><strong>🔍 BLIND SPOTS</strong> French advice on Kenya; WHO DON (read through ECDC); KAWU and KCAA&#x27;s own channels.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-16-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-16-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-14-evening",
   "date": "2026-12-14",
   "dateDisplay": "Monday, 14 December 2026",
@@ -1549,6 +1558,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Dutch travellers to East Africa pay €29.18 more in tax from 1 January",
+  "body": "**What happened.** The Dutch Senate passed Belastingplan 2027 on 15 Dec. From 1 Jan, departures flying more than 5,500 km pay €59.43 *(KLM newsroom, 15 Dec; business.gov.nl)*, against a flat €30.25 in 2026 *(Belastingdienst, via Welingelichte Kringen)*. KLM will refund anyone already ticketed at the €74.81 first proposed. **Read.** Nairobi, Kilimanjaro, Entebbe and Kigali all sit in that band *(our reading)*. A family of four pays €116.72 more *(our arithmetic)*, on February-to-April quotes being written now.",
+  "sowhat": "🎯 So what: ask each Dutch operator whether its 2027 quotes carry the €59.43. If not, hold your net rates and offer Dutch families who book by 31 Jan a free fourth night.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Tanzania, Zanzibar, Uganda, Rwanda",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-16-evening",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, 16 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "KAWU's strike deadline has passed, and no one has said publicly what happened",
+  "body": "**What happened.** KAWU said it would serve KCAA a seven-day strike notice on Tue 15 Dec unless three CBAs dating to 2015 were signed *(Capital FM, 11 Dec)*. By 16:00 EAT today, the press we checked reported neither a signed deal nor a notice. **Read.** A notice served yesterday would allow a strike from 22 Dec, the peak arrival week. KAWU's last strike disrupted JKIA for two days from 30 Aug *(The Star, 1 Sep)*.",
+  "sowhat": "🎯 So what: by Friday, list every guest landing at JKIA or Mombasa on 22 to 24 Dec with airline and handler, so transfers can be rebooked within an hour.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Developing",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-16-evening",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, 16 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "JKIA opens ten e-gates, but they are for Kenyan passports only",
+  "body": "**What happened.** Ten e-gates opened at Terminal 1A today, with two CT baggage scanners. The pilot covers enrolled Kenyan citizens aged 16 to 60 with chip passports; foreigners still queue, with no date set for them *(tech-ish, 16 Dec)*.",
+  "sowhat": "🎯 So what: keep quoting foreign guests a full immigration wait at JKIA this Christmas, and tell Kenyan corporate guests to enrol when they next fly out.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-16-evening",
+  "date": "2026-12-16",
+  "dateDisplay": "Wednesday, 16 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Wandayi promises flat fuel for the festive month; the tax holding it down runs out first",
   "body": "**What happened.** On Sun 13 Dec in Kisumu, Energy CS Opiyo Wandayi said the government would \"apply all possible instruments\" to stop petroleum prices rising, drawing on the Petroleum Development Levy Fund and keeping VAT on fuel at 8% *(Eastleigh Voice, 13 Dec)*. EPRA's caps for 15 Dec to 14 Jan are due tonight. Nairobi now pays KSh 226.96 for petrol and 227.76 for diesel; last cycle took KSh 4.6bn from the fund and stopped a KSh 10.54 diesel rise *(EPRA, 14 Nov)*. **Read.** Inference: the pledge covers the pump, not the tax. The 8% rate runs 90 days from 15 Oct, so it ends about 13 Jan, a day before the next review, and only a Treasury gazette notice extends it *(Tax Laws (Amendment) Act 2026)*. Back at 16%, Nairobi diesel would be about KSh 244.63 *(our arithmetic)*.",
@@ -9657,4 +9727,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-17 06:41";
+window.BUILT_AT = "2026-12-17 07:06";
