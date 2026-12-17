@@ -1,18 +1,53 @@
 {
- "generated": "2026-12-17T01:41:20+03:00",
+ "generated": "2026-12-17T08:05:06+03:00",
  "slot": "morning",
  "window_start": 1797433200,
- "observations_in_window": 229,
- "deduped_against": 11,
+ "observations_in_window": 406,
+ "deduped_against": 8,
  "candidates": [
   {
-   "score": 104.7,
+   "score": 105.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 4,
-    "freshness": 19.1,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [
+    "pipeline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f3d2e18115ab",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":113,\"results\":[{\"agencies\":[{\"raw_name\":\"Pipeline and Hazardous Materials Safety Administration\",\"name\":\"Pipeline and Hazardous Materials Safety Administration\",\"id\":408,\"url\":\"https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/408\",\"parent_id\":492,\"slug\":\"pipeline-and-hazardous-mater",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-16",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 97.7,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 12.1,
     "corroborated": 10,
     "page_change": -4
    },
@@ -41,13 +76,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 101.9,
+   "score": 94.8,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 4,
-    "freshness": 16.3,
+    "freshness": 9.2,
     "corroborated": 10,
     "page_change": -4
    },
@@ -76,13 +111,82 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 105.3,
+   "score": 65.3,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "66a8caa40a18",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1007000230399876392-206028941304989166",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 99.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "signing"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "c546cc74bc16",
+   "title": "Hilton Expands Apartment Collection Signings in the Caribbean and Latin America",
+   "url": "https://stories.hilton.com/releases/hilton-expands-apartment-collection-signings-in-the-caribbean-and-latin-america",
+   "summary": "Three signings across the Dominican Republic, Mexico and Turks and Caicos mark the planned debut of Apartment Collection by Hilton in the region. Designed for both short- and long-term stays, Apartment Collection by Hilton offers fully furnished studios and apartments with chef-ready kitchens, separate living areas and dedicated team members available on-site 24/7. These signings [\u2026] The post Hilt",
+   "kind": "item",
+   "source": "Hilton stories/newsroom",
+   "source_id": "dev-hilton",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": "2026-12-16",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 98.2,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 6.0,
     "relevance": 16,
-    "freshness": 16.3,
+    "freshness": 9.2,
     "corroborated": 10
    },
    "keywords": [
@@ -115,79 +219,685 @@
    "score": 95.5,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 16.3,
-    "corroborated": 10
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 16,
+    "freshness": 19.7,
+    "undated": -6
    },
    "keywords": [
-    "investment"
+    "hotel",
+    "resort",
+    "signing",
+    "franc"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "0ed8ed8833ee",
-   "title": "MINISTRY OF HEALTH PUSHES FOR INVESTMENT IN MIDWIFERY TO IMPROVE MATERNAL AND NEWBORN HEALTH CARE.",
-   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-PUSHES-FOR-INVESTMENT-IN-MIDWIFERY-TO-IMPROVE-MATERNAL-AND-NEWBORN-HEALTH-CARE.",
+   "id": "7cc88615f447",
+   "title": "IHG Hotels & Resorts accelerates expansion in France with six signings in key growth market",
+   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market",
    "summary": "",
    "kind": "item",
-   "source": "Uganda Ministry of Health \u2014 news",
-   "source_id": "ug-moh-news",
+   "source": "IHG news",
+   "source_id": "dev-ihg",
    "tier": 1,
-   "country": "UG",
-   "category": "health",
+   "country": "GLOBAL",
+   "category": "hotel-group",
    "segments": [
     "city",
-    "bush"
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-15",
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 95.5,
+   "score": 93.5,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 16.3,
-    "corroborated": 10
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 19.7,
+    "undated": -6
    },
    "keywords": [
-    "investment"
+    "tax"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "346e30fa70a5",
-   "title": "MINISTRY OF HEALTH PUSHES FOR INVESTMENT IN MIDWIFERY TO IMPROVE MATERNAL AND NEWBORN HEALTH CARE.",
-   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-PUSHES-FOR-INVESTMENT-IN-MIDWIFERY-TO-IMPROVE-MATERNAL-AND-NEWBORN-HEALTH-CARE.",
+   "id": "1edbf1bb9679",
+   "title": "TRA HONOURS TAXPAYERS FOR POWERING TANZANIA\u2019S 65-YEAR INDEPENDENCE JOURNEY",
+   "url": "https://www.tra.go.tz/news/tra-honours-taxpayers-for-powering-tanzanias-65-year-independence-journey",
    "summary": "",
    "kind": "item",
-   "source": "Uganda Ministry of Health",
-   "source_id": "ug-moh",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
    "tier": 1,
-   "country": "UG",
+   "country": "TZ",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "seat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "18c1665087d3",
+   "title": "Vueling Adds A321neo Barcelona \u2013 Lisbon Service in 2027",
+   "url": "https://www.aeroroutes.com/eng/261216-vyyr27bcnlis",
+   "summary": "Published at 2000PCT 16DEC26 / 0300GMT 17DEC26 Vueling from January 2027 plans gradual service entry of Airbus A321neo aircraft on Barcelona \u2013 Lisbon route. The 236-seater aircraft will be operating on selected dates in the first quarter of 2027, ramping up to 1 daily round-trip at evening /nighttime hours from 28MAR27, the launch of summer schedule. Following schedule focuses on A321neo operation",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "916f3a736d42",
+   "title": "Air France April 2027 Limited Time A350 Cayenne Flights",
+   "url": "https://www.aeroroutes.com/eng/261216-afapr27cay",
+   "summary": "Published at 1900PCT 16DEC26 / 0200GMT 17DEC26 Air France in April 2027 schedules limited time Airbus A350-900 aircraft service on Paris Charles de Gaulle \u2013 Cayenne route. On 08APR27 and 15APR27, service is operated by Airbus A350-900, instead of 777-200ER. AF836 CDG1010 \u2013 1415CAY 359 4 AF836 CDG1010 \u2013 1425CAY 772 x4 AF837 CAY1635 \u2013 0605+1CDG 359 4 AF837 CAY1635 \u2013 0605+1CDG 772 x4",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "a7f89c31dfe8",
+   "title": "KLM 2Q27 Hong Kong Service Reductions",
+   "url": "https://www.aeroroutes.com/eng/261216-kl2q27hkg",
+   "summary": "Published at 1730PCT 16DEC26 / 0030GMT 17DEC26 KLM in the second quarter of 2027 schedules service reductions on Amsterdam \u2013 Hong Kong route, where the airline schedules 3 weekly flights, instead of 4. Planned service reductions will be in effect from 24MAY27 to 26JUN27. Boeing 787-9 operates this route. KL887 AMS2125 \u2013 1525+1HKG 789 246 KL888 HKG2220 \u2013 0605+1AMS 789 357",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "017c32d14602",
+   "title": "Ship recycling: Updated list includes first facilities located in non-OECD country",
+   "url": "https://environment.ec.europa.eu/news/new-ship-recycling-list-includes-first-non-oecd-facilities-2026-12-16_en",
+   "summary": "",
+   "kind": "item",
+   "source": "European Commission \u2014 green claims / EmpCo",
+   "source_id": "eu-green-claims",
+   "tier": 1,
+   "country": "REG",
+   "category": "regulator",
+   "segments": [
+    "bush",
+    "beach",
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "91915a9befda",
+   "title": "Commission seeks input on Environmental Footprint methods",
+   "url": "https://environment.ec.europa.eu/news/commission-seeks-input-environmental-footprint-methods-2026-12-16_en",
+   "summary": "",
+   "kind": "item",
+   "source": "European Commission \u2014 green claims / EmpCo",
+   "source_id": "eu-green-claims",
+   "tier": 1,
+   "country": "REG",
+   "category": "regulator",
+   "segments": [
+    "bush",
+    "beach",
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f6023ab9b0be",
+   "title": "16th European List of Ship Recycling Facilities",
+   "url": "https://environment.ec.europa.eu/publications/16th-european-list-ship-recycling-facilities_en",
+   "summary": "",
+   "kind": "item",
+   "source": "European Commission \u2014 green claims / EmpCo",
+   "source_id": "eu-green-claims",
+   "tier": 1,
+   "country": "REG",
+   "category": "regulator",
+   "segments": [
+    "bush",
+    "beach",
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "306c5e69e889",
+   "title": "Commission Delegated Regulation establishing a list of non-OECD countries to which exports of certain non-hazardous wastes from the EU for recovery are authorised",
+   "url": "https://environment.ec.europa.eu/publications/commission-delegated-regulation-establishing-list-non-oecd-countries-which-exports-certain-non_en",
+   "summary": "",
+   "kind": "item",
+   "source": "European Commission \u2014 green claims / EmpCo",
+   "source_id": "eu-green-claims",
+   "tier": 1,
+   "country": "REG",
+   "category": "regulator",
+   "segments": [
+    "bush",
+    "beach",
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.1,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "80286bad1a4b",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Thu Dec 17 2026 ANTHRAX - BANGLADESH (06): (KHULNA) HUMAN, UPDATE Thu Dec 17 2026 CLASSICA",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
    "category": "health",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-16T22:28+03:00",
-   "published": "2026-12-15",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
   },
   {
-   "score": 85.7,
+   "score": 86.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike",
+    "airline"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "bb784c78156a",
+   "title": "Aviation strike plan threatens festive travel",
+   "url": "https://nation.africa/kenya/news/aviation-strike-plan-threatens-festive-travel--11252508",
+   "summary": "Aviation workers threaten to ground airline operations from December 23.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 85.5,
+   "components": {
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "f3798e495bdc",
+   "title": "TRA, TBL STRENGTHEN PARTNERSHIP TO COMBAT COUNTERFEIT PRODUCTS AND PROTECT LEGITIMATE BUSINESSES 13 December, 2026 The Commissioner General of the Tanzania Revenue Authority (TRA), Mr. Yusuph Juma Mwenda, has visited Tanzania\u2026 -->",
+   "url": "https://www.tra.go.tz/news/tra-tbl-strengthen-partnership-to-combat-counterfeit-products-and-protect-legitimate-businesses",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "cf9bd1b7e6fe",
+   "title": "Etihad Adds Seasonal Malta Service in NS27",
+   "url": "https://www.aeroroutes.com/eng/261216-eyns27mla",
+   "summary": "Published at 1830PCT 16DEC26 / 0130GMT 17DEC26 Etihad Airways during Northern summer 2027 season plans to launch new route to Europe, where it schedules Abu Dhabi \u2013 Malta seasonal flight. Airbus A320neo to operate this route on daily basis from 18JUN27 to 30OCT27. EY095 AUH0250 \u2013 0705MLA 32N D EY096 MLA1105 \u2013 1900AUH 32N D",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 4,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "887857a42ecb",
+   "title": "Minor Hotels Brings Colbert Collection to Koh Lipe",
+   "url": "https://media.minorhotels.com/en-GLO/278441-minor-hotels-brings-colbert-collection-to-koh-lipe",
+   "summary": "",
+   "kind": "item",
+   "source": "Minor Hotels newsroom",
+   "source_id": "dev-minor",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.1,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "beach"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "98058caaca10",
+   "title": "From Bali's beaches to the Himalayas: TUI Hotels & Resorts signs five new hotels across Asia Hotels & Resorts December 16, 2026",
+   "url": "https://www.tuigroup.com/en/newsroom/news/from-balis-beaches-to-the-himalayas-tui-hotels-resorts-signs-five-new-hotels-across-asia",
+   "summary": "",
+   "kind": "item",
+   "source": "TUI Group press",
+   "source_id": "sm-tui",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "2468335db744",
+   "title": "Malkia Strikers get a lift for 2027 Volleyball World Cup",
+   "url": "https://nation.africa/kenya/sports/malkia-strikers-get-a-lift-for-2027-volleyball-world-cup-11252278",
+   "summary": "The world volleyball governing body has revived an empowerment programme with the Kenya...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "seat",
+    "hotel",
+    "booking",
+    "mice",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "25124927fa57",
+   "title": "From Lead to Loyalist: 5 Ways to Build a Better Guest Lifecycle",
+   "url": "https://www.hotelnewsresource.com/article144182.html",
+   "summary": "Venues that answered event inquiries within 30 minutes converted up to 60% of leads, compared with 44% for responses after 24 hours, according to VenueSuite\u2019s 2025 MICE Benchmark study, a finding Tripleseat cites in recommending that hotel event teams assign each inquiry an owner, automate initial acknowledgments and personalize follow-ups to encourage repeat bookings.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-16",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "1adbf60d101c",
+   "title": "Neos Adds Nairobi Service in 3Q27",
+   "url": "https://www.aeroroutes.com/eng/261216-no3q27nbo",
+   "summary": "Published at 1800PCT 16DEC26 / 0100GMT 17DEC26 Italian carrier Neos in the third quarter of 2027 plans to add service to Nairobi, with 1 weekly Milan Malpensa \u2013 Nairobi \u2013 Mombasa \u2013 Milan Malpensa routing scheduled from 20JUL27 to 28SEP27 (Italy departure). Boeing 787-9 to serve this route. NO250 MXP2100 \u2013 0525+1NBO0700+1 \u2013 0755+1MBA1000+1 \u2013 1720+1MXP 787 2",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "d4bf611c998a",
+   "title": "KLM NS27 A350 Operations \u2013 16DEC26",
+   "url": "https://www.aeroroutes.com/eng/261216-klns27359",
+   "summary": "Published at 1701PCT 16DEC26 / 0001GMT 17DEC26 KLM this week filed Airbus A350-900 aircraft operations during Northern summer 2027 season, between 28MAR27 and 30OCT27. Reservations for Business Class cabin during this period is also available. Planned operation as of 16DEC26 as follows. Amsterdam \u2013 Kilimanjaro \u2013 Dar es Salaam \u2013 Amsterdam 3 weekly (1 daily from 24MAY27) Amsterdam \u2013 Los Angeles eff ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.6,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 32,
-    "freshness": 16.3,
+    "freshness": 9.2,
     "corroborated": 10
    },
    "keywords": [
@@ -220,13 +930,80 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.7,
+   "score": 78.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 4,
+    "freshness": 9.2
+   },
+   "keywords": [
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "0ed8ed8833ee",
+   "title": "MINISTRY OF HEALTH PUSHES FOR INVESTMENT IN MIDWIFERY TO IMPROVE MATERNAL AND NEWBORN HEALTH CARE.",
+   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-PUSHES-FOR-INVESTMENT-IN-MIDWIFERY-TO-IMPROVE-MATERNAL-AND-NEWBORN-HEALTH-CARE.",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Ministry of Health \u2014 news",
+   "source_id": "ug-moh-news",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-16T22:29+03:00",
+   "published": "2026-12-15",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 4,
+    "freshness": 9.2
+   },
+   "keywords": [
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "346e30fa70a5",
+   "title": "MINISTRY OF HEALTH PUSHES FOR INVESTMENT IN MIDWIFERY TO IMPROVE MATERNAL AND NEWBORN HEALTH CARE.",
+   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-PUSHES-FOR-INVESTMENT-IN-MIDWIFERY-TO-IMPROVE-MATERNAL-AND-NEWBORN-HEALTH-CARE.",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Ministry of Health",
+   "source_id": "ug-moh",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-16T22:28+03:00",
+   "published": "2026-12-15",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.6,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 16.3,
+    "freshness": 9.2,
     "corroborated": 10
    },
    "keywords": [
@@ -256,13 +1033,290 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.1,
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "df59b79489f5",
+   "title": "SUPPLY OF NEW MOTOR VEHICLES TO THE PARLIAMEN...",
+   "url": "https://egpuganda.go.ug/index/437224982_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "910984f9f488",
+   "title": "Supply, Installation and Commissioning of Net...",
+   "url": "https://egpuganda.go.ug/index/435638624_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8298556b2a15",
+   "title": "Insurance Services - Medical insurance / staf...",
+   "url": "https://egpuganda.go.ug/index/435802730_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "c3a77740c9b7",
+   "title": "Agricultural Inputs, Equipment and Seedlings ...",
+   "url": "https://egpuganda.go.ug/index/427664288_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:58+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "capacity",
+    "hotel",
+    "pipeline",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "009f23e0a5e4",
+   "title": "Horwath HTL Italy Hotels & Chains Report 2026",
+   "url": "https://www.hotelnewsresource.com/article144188.html",
+   "summary": "Italy\u2019s hotel chains account for 20.0% of the country\u2019s hotel rooms including double counting, or 18.4% excluding it, according to the 2026 Italy Hotels & Chains Report, which found that international chains expanded room capacity by 5.2% compared with 1.5% for domestic chains and identified 40,539 rooms in the 2026\u20132028 pipeline including double counting, with 55% in the upscale segment.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-16",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "opening",
+    "signing",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "adab85160509",
+   "title": "IHG Hotels & Resorts Accelerates Expansion in France With Six Signings in Key Growth Market",
+   "url": "https://www.hotelnewsresource.com/article144185.html",
+   "summary": "IHG Hotels & Resorts announced six hotel conversion signings in France, with openings planned from 2027 to 2030, bringing Vignette Collection to Paris with two properties and debuting its midscale Garner brand in France with a 130-room hotel in Toulouse, alongside projects in Lyon, Lille and Bordeaux.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-16",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "occupancy",
+    "hotel",
+    "booking",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8e1583c69456",
+   "title": "Hotel Reputation Management: 10 Strategies to Win More Bookings [+12 Software to Know] - By Lana Cook",
+   "url": "https://www.hotelnewsresource.com/article144184.html",
+   "summary": "Cornell research found that hotels could raise rates by 11.2% without losing occupancy or market share when their review scores rose one point on a five-point scale, a finding Cloudbeds cites in recommending that operators automate post-stay review requests, respond promptly and personally, and use recurring complaints to prioritize service improvements.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-16",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "rooms",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "38106c3c4501",
+   "title": "Procaccianti Companies Completes Renovation and Brand Conversion of Downtown Providence Hotel",
+   "url": "https://www.hotelnewsresource.com/article144170.html",
+   "summary": "Procaccianti Companies has reopened its 274-room former Hilton Providence as the Hilton Garden Inn Downtown Providence Convention Center after a 2026 renovation that updated guest rooms, public areas, food and beverage outlets, and meeting and event space at the hotel adjacent to the Rhode Island Convention Center and Amica Mutual Pavilion.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-16",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.0,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 4.8,
     "relevance": 0,
-    "freshness": 16.3,
+    "freshness": 9.2,
     "corroborated": 10
    },
    "keywords": [],
@@ -289,13 +1343,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.7,
+   "score": 76.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "f205052019d4",
+   "title": "BA CityFlyer Adds London City \u2013 Asturias in NS27",
+   "url": "https://www.aeroroutes.com/eng/261216-bans27ovd",
+   "summary": "Published at 1930PCT 16DEC26 / 0230GMT 17DEC26 BA CityFlyer during Northern summer 2027 season plans to launch London City \u2013 Asturias service, the airline announced today. From 21MAY27 to 30AUG27, Embraer E190 aircraft will be served twice weekly. BA3290 LCY1340 \u2013 1640OVD E90 1 BA3290 LCY1435 \u2013 1735OVD E90 5 BA3289 OVD1725 \u2013 1825LCY E90 1 BA3289 OVD1820 \u2013 1920LCY E90 5",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T07:59+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.6,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 16.3,
+    "freshness": 9.2,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -326,1103 +1415,6 @@
    "first_seen": "2026-12-16T22:29+03:00",
    "published": null,
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.7,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "62e49ddb71a5",
-   "title": "Air France NS27 Europe Network Additions",
-   "url": "https://www.aeroroutes.com/eng/261216-afns27eu",
-   "summary": "Published at 1100PCT / 1800GMT 16DEC26 Air France during Northern summer 2027 season plans to add 3 seasonal European routes, mainly scheduled in the third quarter. Planned network additions include the following. Paris Charles de Gaulle \u2013 Genoa 03JUL27 \u2013 05SEP27 3 weekly Embraer E190 Paris Charles de Gaulle \u2013 Salzburg 02JUL27 \u2013 05SEP27 2 weekly Embraer E190 Paris Charles de Gaulle \u2013 Stavanger 19J",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.7,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "54b2e583440b",
-   "title": "Belavia Expands Minsk \u2013 Urumqi Flights in NS27",
-   "url": "https://www.aeroroutes.com/eng/261216-b2ns27urc",
-   "summary": "Published at 1000PCT / 1700GMT 16DEC26 Belavia in Northern summer 2027 season plans to expand service to China, with the launch of 2nd weekly Minsk \u2013 Urumqi flight, effective 31MAR27. This route is operated by Boeing 737 MAX 8 aircraft. B2751 MSQ1350 \u2013 0040+1URC 7M8 36 B2752 URC0200 \u2013 0320MSQ 7M8 47",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "3c9e14eb1e5f",
-   "title": "Aeroitalia NW26 Libya Operations",
-   "url": "https://www.aeroroutes.com/eng/261216-xznw26ly",
-   "summary": "Published at 1300PCT / 2000GMT 16DEC26 Aeroitalia during Northern winter 2026/27 season continues to offer service to Libya with leased Boeing 737-400 aircraft from 4Airways. Until 26MAR27, the carrier operates following routes to Libya with the leased 737. Milan Bergamo \u2013 Tripoli Mitiga 2 weekly Rome Fiumicino \u2013 Tripoli Mitiga 2 weekly",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:40+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "511ab084f89a",
-   "title": "Hundreds of patients pay the price as hospital strikes spread",
-   "url": "https://nation.africa/kenya/counties/hundreds-of-patients-pay-the-price-as-hospital-strikes-spread-11252342",
-   "summary": "Health workers have downed their tools in Kajiado County as similar crisis persists in Nyandarua.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 16.3,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f48f7e63f1f8",
-   "title": "Nipah Virus in India",
-   "url": "https://wwwnc.cdc.gov/travel/notices/level1/nipah-india",
-   "summary": "",
-   "kind": "item",
-   "source": "US CDC travel health notices",
-   "source_id": "cdc-travel-notices",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "bebd5ced32d3",
-   "title": "ITA Airways Moves Libya Service Resumption to mid-Jan 2027",
-   "url": "https://www.aeroroutes.com/eng/261216-azjan27mji",
-   "summary": "Published at 1200PCT / 1900GMT 16DEC26 ITA Airways in recent weeks continue to revise planned service resumption to Libya, where it plans to operate Rome Fiumicino \u2013 Tripoli Mitiga route. Previously scheduled from 03SEP26, the carrier now plans to operate this route from 17JAN27 at the earliest, on board Airbus A319 aircraft. AZ868 FCO0945 \u2013 1245MJI 319 47 AZ869 MJI1340 -1440FCO 319 47 Service to ",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "be4a43b93dac",
-   "title": "Lufthansa Adds Nuremberg \u2013 Zurich From April 2027",
-   "url": "https://www.aeroroutes.com/eng/261216-lhns27nuezrh",
-   "summary": "Published at 0900PCT / 1600GMT 16DEC26 Lufthansa in Northern summer 2027 season plans to add Nuremberg \u2013 Zurich route, on board Airbus A319/320 aircraft. This route will be served 5 times weekly from 05APR27. LH1211 NUE1515 \u2013 1610ZRH 319 15 LH1211 NUE1515 \u2013 1610ZRH 320 24 LH1211 NUE1515 \u2013 1610ZRH 32N 7 LH1210 ZRH1335 \u2013 1435NUE 319 15 LH1210 ZRH1335 \u2013 1435NUE 320 24 LH1210 ZRH1335 \u2013 1435NUE 32N 7",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "518ead0241d5",
-   "title": "Luxair Jan 2027 Leased A320 Operations",
-   "url": "https://www.aeroroutes.com/eng/261216-lgjan27320",
-   "summary": "Published at 0800PCT / 1500GMT 16DEC26 Luxair in recent schedule update filed leased Airbus A320 aircraft operation until 31JAN27 inclusive. The leased DAT A320 aircraft during the month of January 2027 to operate following routes (one-time operation excluded). Luxembourg \u2013 Lisbon 1 weekly Luxembourg \u2013 Porto 1 weekly Luxembourg \u2013 Rome Fiumicino 3 weekly",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 16.3,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "db0224f74b06",
-   "title": "BARAZA AFYA MAZINGIRA LAWEKA BAYANA VIPAUMBELE VYAKE; US...",
-   "url": "https://www.moh.go.tz/news-single/baraza-afya-mazingira-laweka-bayana-vipaumbele-vyake-usajili-usimamizi-wa-leseni",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Ministry of Health",
-   "source_id": "tz-moh",
-   "tier": 1,
-   "country": "TZ",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 16.3,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "0d9e87158d4e",
-   "title": "TIMU YA UTAYARI WA DHARURA ZA MAGONJWA MKOA WA KILIM...",
-   "url": "https://www.moh.go.tz/news-single/timu-ya-utayari-wa-dharura-za-magonjwa-mkoa-wa-kilimanjaro-kufanya-mafunzo-ya-vitendo-rombo-hospitali",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Ministry of Health",
-   "source_id": "tz-moh",
-   "tier": 1,
-   "country": "TZ",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 16.3,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f37f1b55f1b2",
-   "title": "SERIKALI YAIMARISHA USIMAMIZI MAGARI YA WAGONJWA (A...",
-   "url": "https://www.moh.go.tz/news-single/serikali-yaimarisha-usimamizi-magari-ya-wagonjwa-ambulance-kupitia-teknolojia-ya-ufuatiliaji",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Ministry of Health",
-   "source_id": "tz-moh",
-   "tier": 1,
-   "country": "TZ",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 16.3,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "20f48bbc16d7",
-   "title": "WHAS YAMTUNUKU TUZO RAIS SAMIA KWA MCHANGO WAKE KATI...",
-   "url": "https://www.moh.go.tz/news-single/whas-yamtunuku-tuzo-rais-samia-kwa-mchango-wake-katika-afya-ya-mama-na-mtoto",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Ministry of Health",
-   "source_id": "tz-moh",
-   "tier": 1,
-   "country": "TZ",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "resort",
-    "signing",
-    "pipeline",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "836d5caf046b",
-   "title": "IHG Hotels & Resorts accelerates expansion in France with six signings in key growth market",
-   "url": "https://www.hospitalitynet.org/news/4136108/ihg-hotels-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market",
-   "summary": "IHG signs six new properties in France across Paris, Lyon, Lille, Bordeaux and Toulouse, growing its French portfolio to 84 open and pipeline hotels via conversions and new brand debuts.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "714f748fc726",
-   "title": "IRIS ANNOUNCES A NEW INTEGRATION WITH THE TOAST PLATFORM",
-   "url": "https://www.hospitalitynet.org/news/4136120/iris-announces-a-new-integration-with-the-toast-platform",
-   "summary": "IRIS mobile ordering platform joins the Toast Partner Ecosystem, letting hotels sync menus and route digital F&B orders directly to Toast POS to cut wait times and reduce manual staff workload.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e6519f3e34da",
-   "title": "Guest-Centric Hotel Strategy: Lessons From 25 Years of Petit Palace",
-   "url": "https://www.hospitalitynet.org/podcast/4136110/guest-centric-hotel-strategy-lessons-from-25-years-of-petit-palace",
-   "summary": "Petit Palace COO Edurne V\u00e1zquez Mart\u00ednez shares how the 53-property Spanish urban hotel brand uses guest data, semantic feedback analysis, and local team autonomy to sustain a guest-centric strategy at scale.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 16,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "visa",
-    "tourism",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "7997dbe30c94",
-   "title": "The 48-Night Visitor: What Two Decades of Selling Canada to India Bought",
-   "url": "https://skift.com/2026/12/16/the-48-night-visitor-what-two-decades-of-selling-canada-to-india-bought",
-   "summary": "Canada has marketed itself to India for 20 years. Most Indian visitors still come to see family, stay for weeks, and spend little. Flights, visas, and diplomacy have changed how many Indians come. Tourism marketing has done little to change why they come. Meanwhile, a fast-growing group of wealthy Indian travelers is choosing Dubai, Japan, Australia, and Switzerland, and few of them are considerin",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.3,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "61763d15509b",
-   "title": "\u2018Academia-industry collaboration key to solving societal problems\u2019",
-   "url": "https://dailynews.co.tz/academia-industry-collaboration-key-to-solving-societal-problems",
-   "summary": "DAR ES SALAAM: EFFECTIVE collaboration between universities, industries and government is essential for translating scientific research into practical innovations capable of addressing societal challenges, a leading scientist has said. Professor Abiodun Adebayo, a Nigerian biochemist and Scientific Advisor to global wellness and lifestyle company QNET, said closer interaction between academic inst",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 19.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "d1b7f5d54a56",
-   "title": "Canary Powers a Luxury Experience at Hotel le Pashmina",
-   "url": "https://www.hospitalitynet.org/casestudy/4135996/canary-powers-a-luxury-experience-at-hotel-le-pashmina",
-   "summary": "Hotel le Pashmina adopted Canary's mobile check-in, tablet registration, dynamic upsells, guest messaging and smart checkout to blend digital efficiency with its hallmark personal hospitality.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 19.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "c9870cae51aa",
-   "title": "The Best Hotel Concierge Software in 2027: AI Concierges, Guest Apps and Desk Tools Compared",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136123/the-best-hotel-concierge-software-in-2027-ai-concierges-guest-apps-and-desk-tools-compared",
-   "summary": "A supplier-authored comparison of eight hotel concierge platforms, ranking AI messaging tools highest and covering guest apps, in-room devices and desk software, with Dextr AI's own product placed first.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "46c836a3cb4b",
-   "title": "IRIS ANNOUNCES A NEW INTEGRATION WITH THE TOAST PLATFORM",
-   "url": "https://www.hospitalitynet.org/news/4136120/iris-announces-a-new-integration-with-the-toast-platform",
-   "summary": "IRIS mobile ordering platform joins the Toast Partner Ecosystem, letting hotels sync menus and route digital F&B orders directly to Toast POS to cut wait times and reduce manual staff workload.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "8a0f1d24278e",
-   "title": "Kenya Ratifies 17 air agreement allowing KQ to expand routes",
-   "url": "https://nation.africa/kenya/business/kenya-ratifies-17-air-agreement-allowing-kq-to-expand-routes-11252280",
-   "summary": "The proposed deals provide for new routes and codeshare arrangements with international airlines.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.3,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 12,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "camp"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d50f9cc0f7e4",
-   "title": "Museveni Urges Bunyoro Residents to Leave Wetlands, Take Up Fish Farming",
-   "url": "https://softpower.ug/museveni-urges-bunyoro-residents-to-leave-wetlands-take-up-fish-farming",
-   "summary": "President Yoweri Kaguta Museveni has urged communities in the greater Bunyoro sub-region to stop cultivating and settling in wetlands, encouraging them to establish fish farms on dry land as an alternative source of income. The President made the call while launching a wetland protection campaign during a visit to a four-acre demonstration farm belonging to [\u2026] The post Museveni Urges Bunyoro Resi",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "266abf3772ec",
-   "title": "What Won\u2019t Happen in the Hospitality Industry in 2027",
-   "url": "https://www.hospitalitynet.org/opinion/4136119/what-wont-happen-in-the-hospitality-industry-in-2027",
-   "summary": "Four \"anti-predictions\" argue that AI will not erode OTA dominance, fix hotel operations alone, spawn viable start-ups, or reliably surface hotel content by 2027.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "abc1645cbb8d",
-   "title": "Paid OTA ranking didn't end with the AI agent",
-   "url": "https://www.hospitalitynet.org/opinion/4136115/paid-ota-ranking-didnt-end-with-the-ai-agent",
-   "summary": "OTA paid visibility programs like Booking.com's Preferred and Expedia's Accelerator carry over to AI agent searches, as agents often start from the OTA's default ranked list.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "45c0442725a9",
-   "title": "Canary Powers a Luxury Experience at Hotel le Pashmina",
-   "url": "https://www.hospitalitynet.org/casestudy/4135996/canary-powers-a-luxury-experience-at-hotel-le-pashmina",
-   "summary": "Hotel le Pashmina adopted Canary's mobile check-in, tablet registration, dynamic upsells, guest messaging and smart checkout to blend digital efficiency with its hallmark personal hospitality.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "58eb70c50dc3",
-   "title": "The Best Hotel Concierge Software in 2027: AI Concierges, Guest Apps and Desk Tools Compared",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136123/the-best-hotel-concierge-software-in-2027-ai-concierges-guest-apps-and-desk-tools-compared",
-   "summary": "A supplier-authored comparison of eight hotel concierge platforms, ranking AI messaging tools highest and covering guest apps, in-room devices and desk software, with Dextr AI's own product placed first.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "7d364f0a5c19",
-   "title": "Hoteliers to Capture a Greater Share of Traveler Spending with Eric Bibeau Now Serving as VP of Business Development for HCN",
-   "url": "https://www.hospitalitynet.org/news/4136098/hoteliers-to-capture-a-greater-share-of-traveler-spending-with-eric-bibeau-now-serving-as-vp-of-business-development-for-hcn",
-   "summary": "HCN appoints Eric Bibeau as VP of Business Development to grow its in-room tablet commerce network, targeting expansion from 15,000 to 28,000 advertising-enabled rooms by March 2027.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b54f25e359bd",
-   "title": "AHLA Assumes Rights to LODGING Magazine & Digital Properties",
-   "url": "https://www.hospitalitynet.org/news/4136109/ahla-assumes-rights-to-lodging-magazine-digital-properties",
-   "summary": "AHLA reclaims LODGING magazine and its digital assets via arbitration, will pause publication while exploring options; former publisher McNeill Group retains all prior commercial obligations.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "54e9b808f54b",
-   "title": "Newcastle keep captain Dan Burn until 2028",
-   "url": "https://www.independent.co.ug/newcastle-keep-captain-dan-burn-until-2028",
-   "summary": "Newcastle United have activated the option to extend Dan Burn\u2019s contract by one year, keeping their captain at the club until summer 2028. The decision was announced on 5 December 2026. His existing agreement had been due to expire at the end of the 2026/27 season. Clean-sheet analysis looks at the defensive unit expected \u2026 The post Newcastle keep captain Dan Burn until 2028 appeared first on The ",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "visa"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "8a4ed50866a5",
-   "title": "dfcu Bank and Visa Ink Five-Year Deal to Boost Digital Payments in Uganda",
-   "url": "https://www.independent.co.ug/dfcu-bank-and-visa-ink-five-year-deal-to-boost-digital-payments-in-uganda",
-   "summary": "Kampala, Uganda | THE INDEPENDENT | dfcu Bank and global digital payments leader Visa have signed a five-year Memorandum of Understanding (MoU) aimed at accelerating digital payment adoption, expanding cardholder access, and enhancing cashless banking experiences across Uganda. The agreement was signed today at dfcu Bank\u2019s head office in Nakasero, Kampala, by Margaret Karume, Executive \u2026 The post ",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 19.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ac314c4005e2",
-   "title": "United Taps Former American Airlines Exec Vasu Raja to Run MileagePlus",
-   "url": "https://skift.com/2026/12/16/united-taps-former-american-exec-vasu-raja-to-run-mileageplus",
-   "summary": "United is handing its most valuable asset to an executive known for challenging industry convention. Raja's job now is to bring that thinking to loyalty.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "weak"
   }
  ]
 }
