@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "asilia-nawiri-swiss-control-bed-count-test",
+  "title": "Kenya cleared the sale of 21 safari camps on a bed-count test. The beds were not the asset.",
+  "description": "The Competition Authority of Kenya has approved Swiss firm A Squared Holding AG taking sole control of Nawiri Group, owner of Asilia Africa, on findings that the buyer competes with nothing in Kenya and that safari lodging is fragmented in any case. Both are true, and both are horizontal. What changed hands is a demand channel, a set of community land leases and a development finance exit, and 15 of the 21 camps sit in a country whose own regulator opened its file in July.",
+  "category": "Big Read",
+  "updated": "2026-12-17",
+  "readMins": 7,
+  "image": "img/editions/asilia-nawiri-swiss-control-bed-count-test.jpg"
+ },
+ {
   "slug": "kenya-franchise-pipeline-brand-without-the-operator",
   "title": "Kenya tops Africa's hotel franchise pipeline. The brand is arriving without the operator.",
   "description": "Kenya has 19 franchised hotel projects and 2,737 rooms coming. It is only fourth on the continent for franchised hotels already built. The difference between those two rankings is operating risk, and it now sits with the owner.",
