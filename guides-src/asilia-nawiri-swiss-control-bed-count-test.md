@@ -4,6 +4,8 @@ slug: asilia-nawiri-swiss-control-bed-count-test
 description: The Competition Authority of Kenya has approved Swiss firm A Squared Holding AG taking sole control of Nawiri Group, owner of Asilia Africa, on findings that the buyer competes with nothing in Kenya and that safari lodging is fragmented in any case. Both are true, and both are horizontal. What changed hands is a demand channel, a set of community land leases and a development finance exit, and 15 of the 21 camps sit in a country whose own regulator opened its file in July.
 category: Big Read
 updated: 2026-12-17
+image: "img/editions/asilia-nawiri-swiss-control-bed-count-test.jpg"
+image_credit: "Graphic: EA Hospitality Pulse"
 ---
 The clearance ran as a corporate brief. On 9 December, Business Daily reported that the Competition Authority of Kenya had approved the acquisition of Nawiri Group Limited, a company registered in Mauritius, by A Squared Holding AG, a Swiss investment firm. Nawiri owns Asilia Africa. The filing, as reported, counts 21 lodges: four in the Maasai Mara National Reserve, one in Ol Pejeta Conservancy in Laikipia, 15 in Tanzania and one in Uganda. The Authority's reasoning, as reported, came in two parts. A Squared runs no competing business in Kenya, so the transaction adds nothing to anything, leaves market structure where it found it and costs no jobs. And the safari lodge segment is highly fragmented, with many independent operators.
 
