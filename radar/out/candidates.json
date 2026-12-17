@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-17T22:48:48+03:00",
- "slot": "evening",
- "window_start": 1797422400,
- "observations_in_window": 1057,
+ "generated": "2026-12-18T02:24:54+03:00",
+ "slot": "morning",
+ "window_start": 1797519600,
+ "observations_in_window": 355,
  "deduped_against": 11,
  "candidates": [
   {
-   "score": 109.2,
+   "score": 105.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "undated": -6,
     "shock": 18
    },
@@ -44,13 +44,13 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 108.2,
+   "score": 104.3,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 12,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "undated": -6,
     "shock": 18
    },
@@ -82,13 +82,46 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 100.4,
+   "score": 101.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "45599d47b892",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":107,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-18T02:24+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 96.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 14.8,
     "corroborated": 10,
     "page_change": -4
    },
@@ -115,13 +148,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 97.0,
+   "score": 93.1,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "corroborated": 10,
     "page_change": -4
    },
@@ -148,229 +181,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 94.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 9.0,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [
-    "pipeline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e43b9cc6115c",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":113,\"results\":[{\"agencies\":[{\"raw_name\":\"Pipeline and Hazardous Materials Safety Administration\",\"name\":\"Pipeline and Hazardous Materials Safety Administration\",\"id\":408,\"url\":\"https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/408\",\"parent_id\":492,\"slug\":\"pipeline-and-hazardous-mater",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-17T12:57+03:00",
-   "published": "2026-12-16",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 92.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 4.8,
-    "relevance": 12,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "78701bc0c65f",
-   "title": "Bundibugyo Virus Disease Outbreak | Situation Report, December 12, 2026 SitRep",
-   "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "Africa CDC downloads (sit reps & EIW)",
-   "source_id": "africacdc-downloads",
-   "tier": 1,
-   "country": "REG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T16:24+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 92.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 4.8,
-    "relevance": 12,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "e197714eb8e5",
-   "title": "Bundibugyo Virus Disease Outbreak | Situation Report, December 11, 2026 SitRep",
-   "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-11-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "Africa CDC downloads (sit reps & EIW)",
-   "source_id": "africacdc-downloads",
-   "tier": 1,
-   "country": "REG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T16:24+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 89.1,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 3.5,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [
-    "pipeline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f3d2e18115ab",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":113,\"results\":[{\"agencies\":[{\"raw_name\":\"Pipeline and Hazardous Materials Safety Administration\",\"name\":\"Pipeline and Hazardous Materials Safety Administration\",\"id\":408,\"url\":\"https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/408\",\"parent_id\":492,\"slug\":\"pipeline-and-hazardous-mater",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-17T07:59+03:00",
-   "published": "2026-12-16",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 85.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [
-    "pipeline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "40146b9f1a67",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":113,\"results\":[{\"agencies\":[{\"raw_name\":\"Pipeline and Hazardous Materials Safety Administration\",\"name\":\"Pipeline and Hazardous Materials Safety Administration\",\"id\":408,\"url\":\"https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/408\",\"parent_id\":492,\"slug\":\"pipeline-and-hazardous-mater",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-17T01:05+03:00",
-   "published": "2026-12-16",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 85.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [
-    "pipeline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d32cb2c5880d",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":113,\"results\":[{\"agencies\":[{\"raw_name\":\"Pipeline and Hazardous Materials Safety Administration\",\"name\":\"Pipeline and Hazardous Materials Safety Administration\",\"id\":408,\"url\":\"https://www.federalregister.gov/agencies/pipeline-and-hazardous-materials-safety-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/408\",\"parent_id\":492,\"slug\":\"pipeline-and-hazardous-mater",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-16T22:28+03:00",
-   "published": "2026-12-16",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 64.4,
+   "score": 60.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "undated": -6,
     "page_change": -4
    },
@@ -398,81 +215,51 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 49.1,
+   "score": 86.2,
    "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 3.5,
-    "undated": -6,
-    "page_change": -4
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
    },
-   "keywords": [],
-   "shock_terms": [],
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "66a8caa40a18",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 1007000230399876392-206028941304989166",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
+   "dedupe_similarity": 0.11,
+   "id": "b589acb3698d",
+   "title": "County Announces New Measures After Deaths from Eating Hippo Meat",
+   "url": "https://www.kenyans.co.ke/news/130375-kilifi-issues-fresh-warning-residents-after-anthrax-claims-5-lives",
+   "summary": "At least five people have died from suspected infected hippo meat, with thousands exposed to a potential anthrax outbreak.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-17T07:58+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+   "first_seen": "2026-12-18T02:24+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
   },
   {
-   "score": 45.6,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "68d8ec6e6195",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 2110000780258503532-321026080842322832",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T17:30+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 89.8,
+   "score": 85.9,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -506,88 +293,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 89.4,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 28,
-    "freshness": 9.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "route",
-    "airline",
-    "flight",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "c4ca1feafe90",
-   "title": "Hainan Airlines Closes Shenzhen \u2013 Auckland Bookings in March 2027",
-   "url": "https://www.aeroroutes.com/eng/261217-humar27akl",
-   "summary": "Published at 0200PCT / 0900GMT 17DEC26 Hainan Airlines in the last few days filed service changes for Shenzhen \u2013 Auckland route during the month of March 2027. Reservations for the 1 weekly flight is no longer available. Last flight for this route during Northern winter 2026/27 season is now scheduled on 27FEB27. HU7931 SZX0230 \u2013 1840AKL 789 6 HU7932 AKL2125 \u2013 0345+1SZX 789 6",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T12:58+03:00",
-   "published": "2026-12-17",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 89.0,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 6.0,
-    "relevance": 16,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "49e4ed6988d5",
-   "title": "RDB and African Wildlife Foundation Sign Eight-Year Agreement to Mobilise USD300million for Conservation Financing",
-   "url": "https://rdb.rw/rdb-and-african-wildlife-foundation-sign-eight-year-agreement-to-mobilise-usd300million-for-conservation-financing",
-   "summary": "The partnership aims to mobilise long-term funding for biodiversity conservation, ecosystem restoration and community development across Rwanda\u2019s Volcanoes landscape. Kigali, Rwanda, 16 December 2026: The Rwanda Development Board (RDB) and the African Wildlife Foundation (AWF) have signed an eight-year Fundraising Agreement to mobilise resources for the Volcanoes National Park Landscape (VNPL) Con",
-   "kind": "item",
-   "source": "Rwanda Development Board media",
-   "source_id": "rw-rdb",
-   "tier": 1,
-   "country": "RW",
-   "category": "regulator",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-16T22:29+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 88.4,
+   "score": 84.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 4,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -614,13 +326,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.4,
+   "score": 84.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 4,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -647,27 +359,26 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.4,
+   "score": 84.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 24,
-    "freshness": 9.0,
+    "relevance": 12,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "cancel",
     "route",
     "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "9a49e3ce9ed4",
-   "title": "AirAsia Cancels Kota Kinabalu \u2013 Seoul in NS27",
-   "url": "https://www.aeroroutes.com/eng/261217-akns27bkiicn",
-   "summary": "Published at 0000PCT / 0700GMT 17DEC26 AirAsia at the launch of Northern summer 2027 season is cancelling Kota Kinabalu \u2013 Seoul Incheon route, becoming the overall 11th route to be cancelled across AirAsia carriers. The 1 daily flight will be cancelled from 29MAR27, which was previously not included on AeroRoutes \u2019 update on 14DEC26 . AK1623 BKI2355 \u2013 0630+1ICN 32N D AK1624 ICN0730 \u2013 1155BKI 32N D",
+   "dedupe_similarity": 0.17,
+   "id": "6bf3132c852e",
+   "title": "Norwegian NS27 Network Expansion \u2013 17DEC26",
+   "url": "https://www.aeroroutes.com/eng/261217-dyns27",
+   "summary": "Published at 1600PCT / 2300GMT 17DEC26 Norwegian this week announced additional network expansion for Northern summer 2027 season. Planned network additions as follows. Note routes marked with ^ operated by D8-coded flight numbers. ^ Aalborg \u2013 Barcelona eff 02JUN27 2 weekly 737-800 (Last served until October 2024) Bergen \u2013 Dublin eff 02APR27 2 weekly 737-800 ^ Billund \u2013 Munich eff 04JUN27 2 weekly",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
@@ -679,50 +390,18 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-17T12:58+03:00",
-   "published": "2026-12-17",
+   "first_seen": "2026-12-18T02:24+03:00",
+   "published": "2026-12-18",
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 9.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f43a5be58295",
-   "title": "SitRep N\u00b0215/MVE-BDBV/15/12/2026",
-   "url": "https://insp.cd/sitrep-n215-mve-bdbv-15-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-17T12:58+03:00",
-   "published": "2026-12-17",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.4,
+   "score": 80.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [],
@@ -747,46 +426,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.4,
-   "components": {
-    "tier": 40,
-    "category": 18,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "9814be24bc6c",
-   "title": "KWS Wins the People\u2019s Award: A Victory Shared by Us All",
-   "url": "https://kws.go.ke/kws-wins-the-peoples-award-a-victory-shared-by-us-all",
-   "summary": "It is a proud and exciting moment for the Kenya Wildlife Service family. At the 2026 Public Service Annual Recognition and Awards (EOP-PSARA), KWS emerged with the highest number of votes in the People's Award category for Excellence in Public Service Discipline. Director General Prof. Erustus Kanga was announced the winner in the individual category. [...]",
-   "kind": "item",
-   "source": "Kenya Wildlife Service",
-   "source_id": "ke-kws",
-   "tier": 1,
-   "country": "KE",
-   "category": "parks",
-   "segments": [
-    "bush"
-   ],
-   "first_seen": "2026-12-16T16:24+03:00",
-   "published": "2026-12-16",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.2,
+   "score": 80.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -817,13 +463,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.8,
+   "score": 79.9,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "corroborated": 10
    },
    "keywords": [
@@ -854,48 +500,51 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.3,
+   "score": 77.2,
    "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 3.5,
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "signing"
+    "vat",
+    "hotel",
+    "resort",
+    "booking"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "c546cc74bc16",
-   "title": "Hilton Expands Apartment Collection Signings in the Caribbean and Latin America",
-   "url": "https://stories.hilton.com/releases/hilton-expands-apartment-collection-signings-in-the-caribbean-and-latin-america",
-   "summary": "Three signings across the Dominican Republic, Mexico and Turks and Caicos mark the planned debut of Apartment Collection by Hilton in the region. Designed for both short- and long-term stays, Apartment Collection by Hilton offers fully furnished studios and apartments with chef-ready kitchens, separate living areas and dedicated team members available on-site 24/7. These signings [\u2026] The post Hilt",
+   "dedupe_similarity": 0.0,
+   "id": "45f0de3384d2",
+   "title": "Google AI warned about a busy pool at a resort where every villa has its own",
+   "url": "https://www.hospitalitynet.org/opinion/4136145/google-ai-warned-about-a-busy-pool-at-a-resort-where-every-villa-has-its-own",
+   "summary": "A supplier audit of Google AI Mode found it flagged The Edge Bali's sky pool as crowded, while omitting that every villa includes a private pool, illustrating how AI search errors can cost hotels bookings.",
    "kind": "item",
-   "source": "Hilton stories/newsroom",
-   "source_id": "dev-hilton",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-17T07:58+03:00",
-   "published": "2026-12-16",
+   "first_seen": "2026-12-18T02:24+03:00",
+   "published": "2026-12-17",
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 76.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -926,13 +575,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 75.9,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "corroborated": 10
    },
    "keywords": [
@@ -962,13 +611,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 75.9,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "corroborated": 10
    },
    "keywords": [
@@ -998,13 +647,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 75.9,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "corroborated": 10
    },
    "keywords": [
@@ -1034,13 +683,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 75.9,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 15.4,
+    "freshness": 11.5,
     "corroborated": 10
    },
    "keywords": [
@@ -1070,13 +719,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.6,
+   "score": 75.6,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "undated": -6
    },
    "keywords": [],
@@ -1103,13 +752,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.6,
+   "score": 75.6,
    "components": {
     "tier": 40,
     "category": 10,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "undated": -6
    },
    "keywords": [],
@@ -1136,130 +785,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.4,
-   "components": {
-    "tier": 20,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 9.0,
-    "undated": -6,
-    "shock": 18,
-    "page_change": -4
-   },
-   "keywords": [
-    "outbreak",
-    "investment"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2f9b7a3db644",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Thu Dec 17 2026 INFLUENZA - IRAN: OUTBREAK / \u0623\u0646\u0641\u0644\u0648\u0646\u0632\u0627 - \u0627\u064a\u0631\u0627\u0646: \u0627\u0644\u0641\u0627\u0634\u064a\u0629 Thu Dec 17 2026 SUR",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T12:58+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 9.0,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "airport",
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "b9fb4d6a7ae6",
-   "title": "KCAA Takes Action as Aviation Workers Threaten Christmas Strike",
-   "url": "https://www.kenyans.co.ke/news/130350-kcaa-convenes-emergency-board-meeting-ahead-aviation-workers-strike",
-   "summary": "On Tuesday, aviation workers issued a seven-day strike notice, warning that its expiry could trigger industrial action that disrupts operations at JKIA and other major airports across the country during the festive season.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T12:58+03:00",
-   "published": "2026-12-17",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.3,
-   "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 16,
-    "freshness": 3.5,
-    "undated": -6
-   },
-   "keywords": [
-    "hotel",
-    "resort",
-    "signing",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7cc88615f447",
-   "title": "IHG Hotels & Resorts accelerates expansion in France with six signings in key growth market",
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-accelerates-expansion-in-france-with-six-signings-in-key-growth-market",
-   "summary": "",
-   "kind": "item",
-   "source": "IHG news",
-   "source_id": "dev-ihg",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T07:58+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.4,
+   "score": 73.4,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 20,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1292,48 +824,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 77.3,
-   "components": {
-    "tier": 40,
-    "category": 15,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 3.5,
-    "undated": -6
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1edbf1bb9679",
-   "title": "TRA HONOURS TAXPAYERS FOR POWERING TANZANIA\u2019S 65-YEAR INDEPENDENCE JOURNEY",
-   "url": "https://www.tra.go.tz/news/tra-honours-taxpayers-for-powering-tanzanias-65-year-independence-journey",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Revenue Authority",
-   "source_id": "tz-tra",
-   "tier": 1,
-   "country": "TZ",
-   "category": "fiscal",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T07:58+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.2,
+   "score": 72.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1363,13 +860,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.2,
+   "score": 72.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1399,13 +896,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.2,
+   "score": 72.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 18.8,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1433,6 +930,517 @@
    "first_seen": "2026-12-17T21:52+03:00",
    "published": "2026-12-17",
    "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.9,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 11.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "6b6a47b7bdbe",
+   "title": "Air Transat Feb 2027 Montreal \u2013 Rio de Janeiro Aircraft Changes",
+   "url": "https://www.aeroroutes.com/eng/261217-tsfeb27gig",
+   "summary": "Published at 0300PCT / 1000GMT 17DEC26 Air Transat during the month of February 2027 schedules aircraft changes on Montreal \u2013 Rio de Janeiro Galeao route. From 01FEB27 to 16FEB27, 1 of 2 weekly service to be operated by A330-300, instead of -200. TS274 YUL1810 \u2013 0630+1GIG 333 1 TS274 YUL1810 \u2013 0630+1GIG 332 4 TS275 GIG0930 \u2013 1815YUL 333 2 TS275 GIG0930 \u2013 1815YUL 332 5",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T18:51+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.7,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 24,
+    "freshness": 11.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "visa",
+    "camp",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "c0dc8cc09d03",
+   "title": "TOUGHA pays courtesy call on Asantehene, seeks support for visa fee reduction campaign",
+   "url": "https://voyagesafriq.com/2026/12/17/tougha-pays-courtesy-call-on-asantehene-seeks-support-for-visa-fee-reduction-campaign",
+   "summary": "The Tour Operators Union of Ghana (TOUGHA) has paid a courtesy call on the Asantehene, Otumfuo Osei Tutu II, who is the Life Patron of the Union, to express appreciation [\u2026] The post TOUGHA pays courtesy call on Asantehene, seeks support for visa fee reduction campaign appeared first on Voyages Afriq .",
+   "kind": "item",
+   "source": "VoyagesAfriq",
+   "source_id": "tp-voyagesafriq",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T18:51+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 69.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "tourism",
+    "inflation"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "f2b460c9aac8",
+   "title": "Tourism Growth, the Gulf Fall Behind, and Receipts Inflation Impact",
+   "url": "https://www.hospitalitynet.org/opinion/4136138/tourism-growth-the-gulf-fall-behind-and-receipts-inflation-impact",
+   "summary": "UN Tourism Barometer data for Jan\u2013Sep 2026 shows 1.3% arrivals growth globally, but regional divergence, inflation above 6%, and Middle East disruption demand market-by-market budget scrutiny for 2027.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.9,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 11.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "tourism",
+    "signing",
+    "guest",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "f2ee3dd67014",
+   "title": "Covivio Becomes a Hotel Operator Behind IHG\u2019s French Signings, Tourism Growth Slows to 1.3%, and Hotels Decide Where Guests Still Want a Person",
+   "url": "https://www.hospitalitynet.org/editorial/4136140/covivio-becomes-a-hotel-operator-behind-ihgs-french-signings-tourism-growth-slows-to-13-and-hotels-decide-where-guests-still-want-a-person",
+   "summary": "Thursday brought a Hospitality Net look at how Covivio is turning from hotel landlord into owner-operator behind IHG\u2019s French signings, and a reading of UN Tourism data that separates real growth from price.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T18:51+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "guest",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "70fc292b40d5",
+   "title": "EHL Innovation Hub: Open Innovation in Hospitality Report 2027",
+   "url": "https://www.hotelnewsresource.com/article144216.html",
+   "summary": "The EHL Innovation Hub\u2019s 2027 report examines how hospitality operators can use AI and external partnerships to improve service as they grow, highlighting decisions about which tasks to automate, how to use the time saved for personal guest service, and what results a pilot should deliver before a wider rollout.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "traffic",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "58bb84c03d8b",
+   "title": "Overseas Visitation to the U.S. Falls 7.2% in November As International Air Travel Declines 1%",
+   "url": "https://www.hotelnewsresource.com/article144211.html",
+   "summary": "Overseas visitor arrivals to the United States declined 7.2% in November 2026, bringing the year-to-date decline to 5.9%. International air passenger traffic fell 1% year over year, with growth in travel to and from Asia and Canada offsetting declines in other markets.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "hotel",
+    "opening"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "c14fdb999902",
+   "title": "Marriott International Announces the Opening of Marriott Guatemala City Cayal\u00e1 in Guatemala City",
+   "url": "https://www.hotelnewsresource.com/article144205.html",
+   "summary": "Marriott International has opened its first Marriott Hotels property in Guatemala City, the 159-room Marriott Guatemala City Cayal\u00e1, adding 16,150 square feet of flexible meeting and event space for corporate and social gatherings in the Ciudad Cayal\u00e1 district.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "signing",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "bc6bc957d0f6",
+   "title": "IHG strengthens Munich footprint with dual-hotel signing",
+   "url": "https://www.hotelnewsresource.com/article144198.html",
+   "summary": "IHG Hotels & Resorts has signed two Munich hotels with Brown Hotels, marking the companies\u2019 first signing. The properties have a combined 536 rooms and are expected to transition to IHG brands before the end of 2027.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "2a538a1b0c72",
+   "title": "LOT Polish Airlines Launches Direct Warsaw to Troms\u00f8 Winter Flights on 737 MAX 8",
+   "url": "https://www.travelandtourworld.com/news/article/lot-polish-airlines-launches-direct-warsaw-to-tromso-winter-flights-on-737-max-8",
+   "summary": "Image Source: LOT Polish Airlines LOT Polish Airlines operates a direct seasonal route between Warsaw Chopin Airport and Troms\u00f8 Airport using Boeing 737 MAX 8 aircraft, running twice weekly from 1 December 2026 until 13 February 2027. This three-hour link removes traditional layovers through Oslo or Helsinki, placing northern Norway\u2019s Arctic Circle directly within reach of Central European winter ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T02:24+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "adr",
+    "camp"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b18651bdb54e",
+   "title": "Cogwheel Marketing & Analytics Wins Three Adrian Awards as HSMAI Celebrates 70 Years of Travel Marketing Excellence",
+   "url": "https://www.hospitalitynet.org/news/4136125/cogwheel-marketing-analytics-wins-three-adrian-awards-as-hsmai-celebrates-70-years-of-travel-marketing-excellence",
+   "summary": "Cogwheel Marketing & Analytics won three 2026 Adrian Awards, including a Gold for website owned media and two Bronze awards, for campaigns spanning AI-driven search, full-funnel leisure marketing, and website redesign.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d2d47b534b99",
+   "title": "IHCL Strengthens Commitment to Skill Development with a Hospitality Training Centre in Gadchiroli, Maharashtra",
+   "url": "https://www.hospitalitynet.org/news/4136134/ihcl-strengthens-commitment-to-skill-development-with-a-hospitality-training-centre-in-gadchiroli-maharashtra",
+   "summary": "IHCL, Tata STRIVE and Lloyds Metals launch a Hospitality Academy in Gadchiroli targeting 1,500 learners over two years, with courses in culinary arts, F&B, housekeeping and tourism skills for tribal youth.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "resort",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "05875e9df7d7",
+   "title": "Planhotel Hospitality Group Modernizes Luxury All-Inclusive Stays and Grows Upsell Revenue with Canary Technologies",
+   "url": "https://www.hospitalitynet.org/news/4136132/planhotel-hospitality-group-modernizes-luxury-all-inclusive-stays-and-grows-upsell-revenue-with-canary-technologies",
+   "summary": "Planhotel\u2019s Diamonds Resorts brand is deploying Canary\u2019s AI platform across properties in the Maldives, Zanzibar and Kenya to automate check-in, upselling and guest communication.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.9,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 11.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "tourism",
+    "inflation"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "faef0b4d7a4c",
+   "title": "Tourism Growth, the Gulf Fall Behind, and Receipts Inflation Impact",
+   "url": "https://www.hospitalitynet.org/opinion/4136138/tourism-growth-the-gulf-fall-behind-and-receipts-inflation-impact",
+   "summary": "UN Tourism Barometer data for Jan\u2013Sep 2026 shows 1.3% arrivals growth globally, but regional divergence, inflation above 6%, and Middle East disruption demand market-by-market budget scrutiny for 2027.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T18:51+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.9,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 11.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d21d8fe02b5b",
+   "title": "Leonardo Hotels bolsters its footprint in Hamburg",
+   "url": "https://www.hospitalitynet.org/news/4136130/leonardo-hotels-bolsters-its-footprint-in-hamburg",
+   "summary": "Leonardo Hotels takes over two Hamburg properties, adding 480 rooms: the former HYPERION becomes Leonardo Royal Hamburg and the former M\u00f6venpick will relaunch as NYX Hotel Hamburg Schanze after renovation.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T18:51+03:00",
+   "published": "2026-12-17",
+   "verdict": "weak"
   }
  ]
 }
