@@ -1,269 +1,307 @@
-# Radar candidates — morning slot
-_Window opens Thu 17 Dec 18:00 EAT · 447 observations in window · 8 headlines deduped against_
+# Radar candidates — midday slot
+_Window opens Fri 18 Dec 07:00 EAT · 304 observations in window · 8 headlines deduped against_
 
 Ranked by first-seen recency, source tier and hospitality relevance. `first seen` is when the radar observed the item, which is the date the recency gate runs on. `published` is what the source claims — where the two disagree, the disagreement is the story.
 
+### 🚨 [101.7] [page changed] Federal Register — CDC notices
+- **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
+- **Source:** Federal Register — CDC notices · tier 1 · REG · advisory
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest
+- **Extract:** Federal Register Documents published on or after 11/18/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Fri, 18 
+- **Score parts:** tier +40, category +32, lead +12, relevance +8, freshness +19.7, undated -6, page_change -4
+
 ### 🚨 [101.3] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
+- **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
+- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-17
+- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
+- **Extract:** {"count":107,"results":[{"agencies":[{"raw_name":"Children and Families Administration","name":"Children and Families Administration","id":49,"url":"https://www.federalregister.gov/agencies/children-and-families-administration","json_url":"https://www.federalr
+- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +19.7, corroborated +10, page_change -4
+
+### 🚨 [95.5] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
 - **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
 - **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
 - **First seen:** 2026-12-18T07:22+03:00 EAT · **Source date:** 2026-12-17
 - **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
 - **Extract:** {"count":107,"results":[{"agencies":[{"raw_name":"Children and Families Administration","name":"Children and Families Administration","id":49,"url":"https://www.federalregister.gov/agencies/children-and-families-administration","json_url":"https://www.federalr
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +19.7, corroborated +10, page_change -4
+- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +13.9, corroborated +10, page_change -4
 
-### 🔴 [99.6] Kenya’s medicines regulator reaches WHO Maturity Level 3, a milestone for Kenyan-made medicines
-- **Verdict:** LEAD CANDIDATE — tier-1 shock language
-- **Source:** WHO AFRO — Kenya country newsroom · tier 1 · KE · health
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/kenya/news/kenyas-medicines-regulator-reaches-who-maturity-level-3-milestone-kenyan-made-medicines
-- **Shock language:** level 3
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +9.2, undated -6, shock +18
-
-### 🔴 [98.7] Bundibugyo Virus Disease Outbreak | Situation Report, December 15, 2026 SitRep
-- **Verdict:** LEAD CANDIDATE — tier-1 shock language
-- **Source:** Africa CDC downloads (sit reps & EIW) · tier 1 · REG · health
-- **First seen:** 2026-12-17T18:50+03:00 EAT · **Source date:** — none stated
-- **URL:** https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-15-2026
-- **Shock language:** outbreak
-- **Score parts:** tier +40, category +24, lead +4.8, relevance +12, freshness +5.9, undated -6, shock +18
-
-### 🚨 [95.8] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-18T02:24+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":107,"results":[{"agencies":[{"raw_name":"Children and Families Administration","name":"Children and Families Administration","id":49,"url":"https://www.federalregister.gov/agencies/children-and-families-administration","json_url":"https://www.federalr
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +14.2, corroborated +10, page_change -4
-
-### 🚨 [90.8] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":103,"results":[{"agencies":[{"raw_name":"Children and Families Administration","name":"Children and Families Administration","id":49,"url":"https://www.federalregister.gov/agencies/children-and-families-administration","json_url":"https://www.federalr
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +9.2, corroborated +10, page_change -4
-
-### 🚨 [87.5] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** OPEN THIS — tier-1 advisory page moved; content not auto-parsed, read it manually
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-17T18:50+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":102,"results":[{"agencies":[{"raw_name":"Children and Families Administration","name":"Children and Families Administration","id":49,"url":"https://www.federalregister.gov/agencies/children-and-families-administration","json_url":"https://www.federalr
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +5.9, corroborated +10, page_change -4
-
-### 🚨 [54.8] [page changed] Airlink news
+### 🚨 [65.3] [page changed] Airlink news
 - **Verdict:** OPEN THIS — tier-1 airline page moved; content not auto-parsed, read it manually
 - **Source:** Airlink news · tier 1 · REG · airline
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** — none stated
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
 - **URL:** https://www.flyairlink.com/
-- **Extract:** Request unsuccessful. Incapsula incident ID: 50000360019052870-3783660032624899
-- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +9.2, undated -6, page_change -4
+- **Extract:** Request unsuccessful. Incapsula incident ID: 71000350045089063-84622993313433810
+- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +19.7, undated -6, page_change -4
 
-### 🟡 [100.1] Qantas Suspends India Service in NS27
+### 🟠 [117.7] Meeting of the Advisory Board on Radiation and Worker Health, National Institute for Occupational Safety and Health
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Federal Register — CDC documents (newest first) · tier 1 · GLOBAL · advisory
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://www.federalregister.gov/documents/2026/12/18/2026-25818/meeting-of-the-advisory-board-on-radiation-and-worker-health-national-institute-for-occupational
+- **Extract:** In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC) announces the following meeting of the Advisory Board on Radiation and Worker Health (ABRWH). This meeting is open to the public, but without an oral pu
+- **Score parts:** tier +40, category +32, lead +0, relevance +16, freshness +19.7, corroborated +10
+
+### 🟠 [107.5] Airport Safety Fee Airport Safety Fee shall be payable by passengers departing…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/airport-safety-fee
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +20, freshness +19.7, undated -6
+
+### 🟠 [103.5] Value Added Tax (VAT) VAT Registration Threshold: Taxable turnover exceeding Tshs.…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/value-added-tax-vat
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +16, freshness +19.7, undated -6
+
+### 🟠 [103.5] Hotel Levy Hotel Levy imposed on the owner of a Hotel or Guest House or…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/hotel-levy
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +16, freshness +19.7, undated -6
+
+### 🟠 [103.5] Petroleum Levy Fuel or Petroleum Levy shall be paid on the petroleum…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/petroleum-levy
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +16, freshness +19.7, undated -6
+
+### 🟠 [99.5] Tour Operation Levy Tour Operation Levy imposed on the owner of a Tour Operator…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/tour-operation-levy
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +12, freshness +19.7, undated -6
+
+### 🟠 [99.5] Airport Service Charge Charge imposed on residents and non-residents passengers…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/airport-service-charge
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +12, freshness +19.7, undated -6
+
+### 🟠 [97.3] Agriculture Sector Survey of November 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** CBK weekly bulletin · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/agriculture-sector-survey-of-november-2026
+- **Extract:** The November 2026 Agriculture Sector Survey shows expectations of a moderation in inflation in the near term, mainly due to expected decline in food prices, attributed to the ongoing rainfall. Nevertheless, some respondents expect moderate upward pressure on i
+- **Score parts:** tier +40, category +12, lead +3.6, relevance +12, freshness +19.7, corroborated +10
+
+### 🟠 [96.1] Agriculture Sector Survey of November 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Central Bank of Kenya press releases · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/agriculture-sector-survey-of-november-2026
+- **Extract:** The November 2026 Agriculture Sector Survey shows expectations of a moderation in inflation in the near term, mainly due to expected decline in food prices, attributed to the ongoing rainfall. Nevertheless, some respondents expect moderate upward pressure on i
+- **Score parts:** tier +40, category +12, lead +2.4, relevance +12, freshness +19.7, corroborated +10
+
+### 🟠 [96.1] Agriculture Sector Survey of November 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** CBK Market Perception Surveys (96-hotel panel: forward bookings, occupancy, conferencing) · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/agriculture-sector-survey-of-november-2026
+- **Extract:** The November 2026 Agriculture Sector Survey shows expectations of a moderation in inflation in the near term, mainly due to expected decline in food prices, attributed to the ongoing rainfall. Nevertheless, some respondents expect moderate upward pressure on i
+- **Score parts:** tier +40, category +12, lead +2.4, relevance +12, freshness +19.7, corroborated +10
+
+### 🟡 [95.8] Dar reels from heavy rains
+- **Verdict:** CONSIDER
+- **Source:** Daily News (Tanzania) · tier 2 · TZ · press
+- **First seen:** 2026-12-18T12:44+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://dailynews.co.tz/dar-reels-from-heavy-rains
+- **Shock language:** evacuat
+- **Extract:** Floods submerge homes, disrupt transport and force road closures DAR ES SALAAM: HEAVY rains flooded homes, disrupted public transport and brought traffic to a standstill in several parts of Dar es Salaam yesterday, forcing some residents to evacuate their hous
+- **Score parts:** tier +20, category +4, lead +0, relevance +24, freshness +19.8, corroborated +10, shock +18
+
+### 🟠 [95.5] Infrastructure Tax Tax which shall be collected and allocated to be…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/infrastructure-tax
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟠 [95.5] Restaurant Levy Restaurant Levy imposed on the owner of a Restaurant or by…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/restaurant-levy
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟠 [95.5] Driving License A driver's license is an official document permitting a…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/driving-license
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟠 [95.5] Land Lease and Property Tax Land Lease and Property Tax
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/land-lease-and-property-tax
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟠 [95.5] VAT on Digital Service Obligation in registration and charging VAT is for all…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/vat-on-digital-service
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟡 [94.3] Qantas Suspends India Service in NS27
 - **Verdict:** CONSIDER
 - **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
 - **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
 - **URL:** https://www.aeroroutes.com/eng/261217-qfns27in
 - **Extract:** Published at 1800PCT 17DEC26 / 0100GMT 18DEC26 Qantas this week filed service changes on Sydney – Bangalore route in 2027, as the carrier converts this route to Northern winter seasonal service. The airline’s 6 weekly flights will not be offered from 28MAR27 t
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +28, freshness +19.7, corroborated +10
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +28, freshness +13.9, corroborated +10
 
-### 🟡 [88.1] Korean Air Feb/Mar 2027 A380 Barcelona Operations
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-kefeb27bcn
-- **Extract:** Published at 2000PCT 17DEC26 / 0300GMT 18DEC26 Korean Air in the first quarter of 2027 schedules limited time Airbus A380 operations on Seoul Incheon – Barcelona route, coinciding with Mobile World Congress. The 407-seater A380 will operate on 28FEB27 and 04MA
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +19.7, corroborated +10
+### 🟠 [93.3] Market Perceptions Survey of November 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** CBK weekly bulletin · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/market-perceptions-survey-of-november-2026
+- **Extract:** Most respondents to the November 2026 Market Perceptions Survey expect overall inflation to remain above the 5 percent midpoint of the target range over the next three months, reflecting higher energy and transport costs and seasonal demand pressures. Improved
+- **Score parts:** tier +40, category +12, lead +3.6, relevance +8, freshness +19.7, corroborated +10
 
-### 🟡 [88.1] United Removes Washington – Reykjavík Service in NS27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-uans27iadkef
-- **Extract:** Published at 1701PCT 17DEC26 / 0001GMT 18DEC26 United in recent schedule update adjusted service to Iceland, as the airline removed Washington Dulles – Reykjavík Keflavík route during Northern summer 2027 season. The carrier previously planned to operate 1 dai
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +19.7, corroborated +10
-
-### 🟡 [84.1] Sun PhuQuoc Plans Delhi Feb 2027 Launch
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-9g1q27del
-- **Extract:** Published at 1930PCT 17DEC26 / 0230GMT 18DEC26 Sun PhuQuoc Airways in February 2027 plans to launch new route to Delhi, as the carrier opened bookings for Phu Quoc – Delhi route. Airbus A321neo to serve this route from 20FEB27, 6 times weekly. 9G301 PQC0155 – 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +19.7, corroborated +10
-
-### 🟡 [84.1] HiSky Adds Chisinau – Sharm el Sheikh in NS27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-h7ns27rmossh
-- **Extract:** Published at 1630PCT / 2330GMT 17DEC26 HiSky at the launch of Northern summer 2027 season plans to launch Chisinau – Sharm el Sheikh route, on board Airbus A320 aircraft. The airline will serve this route twice weekly from 27MAR27. Schedule below focuses on th
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +19.7, corroborated +10
-
-### 🟡 [82.1] Crisis talks to avert aviation strike
-- **Verdict:** CONSIDER
-- **Source:** Nation Africa: Kenya business · tier 2 · KE · press
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://nation.africa/kenya/news/crisis-talks-to-avert-aviation-strike--11253728
-- **Shock language:** strike
-- **Extract:** Workers' union maintains that the December 23 industrial action notice remains in force.
-- **Score parts:** tier +20, category +4, lead +2.4, relevance +8, freshness +19.7, corroborated +10, shock +18
-
-### 🟡 [80.6] County Announces New Measures After Deaths from Eating Hippo Meat
-- **Verdict:** CONSIDER
-- **Source:** Kenyans.co.ke news · tier 2 · KE · press
-- **First seen:** 2026-12-18T02:24+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.kenyans.co.ke/news/130375-kilifi-issues-fresh-warning-residents-after-anthrax-claims-5-lives
-- **Shock language:** outbreak
-- **Extract:** At least five people have died from suspected infected hippo meat, with thousands exposed to a potential anthrax outbreak.
-- **Score parts:** tier +20, category +4, lead +2.4, relevance +12, freshness +14.2, corroborated +10, shock +18
-
-### 🟡 [80.3] [page changed] ProMED-mail
-- **Verdict:** CONSIDER
-- **Source:** ProMED-mail · tier 2 · GLOBAL · health
-- **First seen:** 2026-12-17T18:51+03:00 EAT · **Source date:** — none stated
-- **URL:** https://promedmail.org/
-- **Shock language:** outbreak
-- **Extract:** Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the 
-- **Score parts:** tier +20, category +24, lead +2.4, relevance +20, freshness +5.9, undated -6, shock +18, page_change -4
-
-### 🟡 [80.1] WestJet Adds Winnipeg – Detroit in NS27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-wsns27ywgdtw
-- **Extract:** Published at 1830PCT 17DEC26 / 0130GMT 18DEC26 WestJet in Northern summer 2027 season plans to add Winnipeg – Detroit service, on board Boeing 737-700/-800/MAX 8 aircraft. The airline currently lists 1 daily flight from 16APR27. WS1350 YWG1530 – 1850DTW 737 D 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +19.7, corroborated +10
-
-### 🟡 [80.1] SWISS NS27 Boston Aircraft Changes
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-lxns27bos
-- **Extract:** Published at 1730PCT 17DEC26 / 0030GMT 18DEC26 Swiss International Air Lines (SWISS) this week filed aircraft changes on Zurich – Boston route for Northern summer 2027 season, as the carrier once again schedules Airbus A350-900 aircraft on this route. From 28M
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +19.7, corroborated +10
-
-### 🟡 [78.8] Star Alliance zur weltbesten Airline-Allianz gekürt
-- **Verdict:** CONSIDER
+### 🟠 [93.3] Star Alliance eröffnet Lounge am Incheon International Airport, Südkorea
+- **Verdict:** STRONG — tier-1, upstream
 - **Source:** Lufthansa Group newsroom · tier 1 · GLOBAL · airline
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://newsroom.lufthansagroup.com/star-alliance-zur-weltbesten-airline-allianz-gekuert
-- **Extract:** Star Alliance wurde bei den World Travel Awards 2026 zur weltbesten Airline-Allianz ernannt und verteidigt damit den Titel zum siebten Mal in Folge. Die Auszeichnung würdigt die kontinuierliche Arbeit der Allianz, jeden Abschnitt der Kundenreise nahtloser zu g
-- **Score parts:** tier +40, category +12, lead +3.6, relevance +4, freshness +9.2, corroborated +10
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://newsroom.lufthansagroup.com/star-alliance-eroeffnet-lounge-am-incheon-international-airport-suedkorea
+- **Extract:** Gute Nachricht für Lufthansa Group Fluggäste, die von Europa nach Seoul fliegen: Star Alliance eröffnet am Incheon International Airport (ICN) eine Lounge für berechtigte Kunden der Mitgliedsfluglinien – zum Entspannen, Speisen und Arbeiten vor dem Abflug. Die
+- **Score parts:** tier +40, category +12, lead +3.6, relevance +8, freshness +19.7, corroborated +10
 
-### 🟡 [78.8] Wechsel im Top-Management bei Lufthansa Airlines und Lufthansa Technik
+### 🟡 [92.4] Abschied von Warenhausmarke (exklusiv): Aus Galeria Reisen wird ADAC Reisebüro
 - **Verdict:** CONSIDER
-- **Source:** Lufthansa Group newsroom · tier 1 · GLOBAL · airline
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://newsroom.lufthansagroup.com/wechsel-im-top-management-bei-lufthansa-airlines-und-lufthansa-technik
-- **Extract:** Führungswechsel auf zwei wichtigen Management-Positionen der Lufthansa Group. Marc-Dominic Nettesheim wird zum 15. Januar 2027 neuer Chief Financial Officer (CFO) von Lufthansa Airlines. Er folgt damit auf Jörg Beißel, der im kommenden Jahr eine neue Aufgabe i
-- **Score parts:** tier +40, category +12, lead +3.6, relevance +4, freshness +9.2, corroborated +10
+- **Source:** FVW / German travel trade · tier 2 · GLOBAL · source-market
+- **First seen:** 2026-12-18T12:44+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://www.fvw.de/touristik/vertrieb/abschied-von-warenhausmarke-aus-galeria-reisen-wird-adac-reisebuero-266962
+- **Shock language:** insolven
+- **Extract:** Die Galeria-Reisebüros treten künftig unter der Marke ADAC Reisebüro auf. So will der Eigner ADAC Hessen-Thüringen die Eigenständigkeit stärken und sichtbar machen, dass die Agenturen nicht zur Insolvenz des Warenhauskonzerns gehören. Offen ist die Frage der S
+- **Score parts:** tier +20, category +9, lead +3.6, relevance +12, freshness +19.8, corroborated +10, shock +18
 
-### 🟡 [78.6] Norwegian NS27 Network Expansion – 17DEC26
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-18T02:24+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.aeroroutes.com/eng/261217-dyns27
-- **Extract:** Published at 1600PCT / 2300GMT 17DEC26 Norwegian this week announced additional network expansion for Northern summer 2027 season. Planned network additions as follows. Note routes marked with ^ operated by D8-coded flight numbers. ^ Aalborg – Barcelona eff 02
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +14.2, corroborated +10
-
-### 🟡 [78.3] Google AI warned about a busy pool at a resort where every villa has its own
-- **Verdict:** CONSIDER
-- **Source:** Hospitality Net — Africa announcements · tier 2 · REG · trade
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.hospitalitynet.org/opinion/4136145/google-ai-warned-about-a-busy-pool-at-a-resort-where-every-villa-has-its-own
-- **Extract:** A supplier audit of Google AI Mode found it flagged The Edge Bali's sky pool as crowded, while omitting that every villa includes a private pool, illustrating how AI search errors can cost hotels bookings.
-- **Score parts:** tier +20, category +5, lead +3.6, relevance +20, freshness +19.7, corroborated +10
-
-### 🟡 [74.8] Lufthansa Group Wi-Fi powered by Starlink hebt auf der Langstrecke ab
-- **Verdict:** CONSIDER
-- **Source:** Lufthansa Group newsroom · tier 1 · GLOBAL · airline
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://newsroom.lufthansagroup.com/lufthansa-group-wi-fi-powered-by-starlink-hebt-auf-der-langstrecke-ab
-- **Extract:** Nach dem erfolgreichen Start des neuen Lufthansa Group Wi-Fi powered by Starlink auf der Kurzstrecke folgt nun die Ausstattung von Langstreckenflugzeugen. Bereits a m 3. Dezember ist der erste Airbus A350-1000 von Lufthansa, die „Deutschland“, ausgerüstet mit 
-- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +9.2, corroborated +10
-
-### 🟡 [74.6] Smarter Hotel Advertising in 2027: Connecting Paid Media, Metasearch, and Direct Revenue
-- **Verdict:** CONSIDER
-- **Source:** HVS — market reports and event-impact studies (via Hotel News Resource) · tier 2 · GLOBAL · trade
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.hotelnewsresource.com/article144199.html
-- **Extract:** Vizergy Digital Marketing recommends that hotels coordinate paid search, metasearch and remarketing with their distribution strategies in 2027, using booking value, acquisition costs and distribution fees alongside ad performance metrics to determine which cam
-- **Score parts:** tier +20, category +5, lead +2.4, relevance +28, freshness +9.2, corroborated +10
-
-### 🟡 [74.3] Starlux Expands Taipei – Ontario Flights From May 2027
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-17T18:51+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.aeroroutes.com/eng/261217-jxns27ont
-- **Extract:** Published at 0800PCT / 1500GMT 17DEC26 Starlux Airlines this week filed additional frequencies on Taipei Taoyuan – Ontario route for Northern summer 2027 season, with the addition of 5th weekly flight from 02MAY27. Airbus A350-900 aircraft operates this route.
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +5.9, corroborated +10
-
-### 🟡 [71.6] Google AI warned about a busy pool at a resort where every villa has its own
-- **Verdict:** CONSIDER
-- **Source:** Hospitality Net: Africa openings · tier 2 · AFRICA · trade
-- **First seen:** 2026-12-18T02:24+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.hospitalitynet.org/opinion/4136145/google-ai-warned-about-a-busy-pool-at-a-resort-where-every-villa-has-its-own
-- **Extract:** A supplier audit of Google AI Mode found it flagged The Edge Bali's sky pool as crowded, while omitting that every villa includes a private pool, illustrating how AI search errors can cost hotels bookings.
-- **Score parts:** tier +20, category +5, lead +2.4, relevance +20, freshness +14.2, corroborated +10
-
-### 🟡 [70.6] DoubleTree Scottsdale to Relaunch as Ranch House Resort After Renovation
-- **Verdict:** CONSIDER
-- **Source:** HVS — market reports and event-impact studies (via Hotel News Resource) · tier 2 · GLOBAL · trade
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.hotelnewsresource.com/article144209.html
-- **Extract:** DoubleTree Resort by Hilton Hotel Paradise Valley - Scottsdale will relaunch as Ranch House Scottsdale Resort, a DoubleTree by Hilton, in Q1 2027. The renovation of the 382-room property includes expanded meeting space, a restaurant and upgrades to guest rooms
-- **Score parts:** tier +20, category +5, lead +2.4, relevance +24, freshness +9.2, corroborated +10
-
-### 🟡 [70.3] China Airlines NS27 300/331-seater A350 Operations – 16DEC26
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-17T18:51+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.aeroroutes.com/eng/261217-cins27359
-- **Extract:** Published at 0700PCT / 1400GMT 17DEC26 China Airlines in last week’s schedule update adjusted planned 300-seater and 331-seater Airbus A350-900 operations for Northern summer 2027 season. As of 16DEC26, planned operations as follows. 300-seater Taipei Taoyuan 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +5.9, corroborated +10
-
-### 🟡 [70.3] China United Resumes Beijing – Vientiane in 1Q27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-17T18:51+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.aeroroutes.com/eng/261217-kn1q27pkxvte
-- **Extract:** Published at 0600PCT / 1300GMT 17DEC26 China United Airlines in January 2027 plans to resume Beijing Daxing – Vientiane service, after nearly 3-month hiatus. The airline will operate this route with 737-800 aircraft 4 times weekly from 14JAN27. KN895 PKX1000 –
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +5.9, corroborated +10
-
-### 🟡 [70.3] Croatia Airlines NS27 Network Expansion
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-17T18:51+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.aeroroutes.com/eng/261217-ouns27
-- **Extract:** Published at 0500PCT / 1200GMT 17DEC26 Croatia Airlines this week announced network expansion for summer 2027 season, featuring the launch of 11 routes, including 8 returning routes. Dubrovnik – Lyon eff 02MAY27 2 weekly A220-300 Dubrovnik – Milan Malpensa eff
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +5.9, corroborated +10
-
-### 🟡 [70.3] Philippine Airlines NS27 A350-1000 Los Angeles Service Expansion
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-17T18:51+03:00 EAT · **Source date:** 2026-12-17
-- **URL:** https://www.aeroroutes.com/eng/261217-prns27lax
-- **Extract:** Published at 0400PCT / 1100GMT 17DEC26 Philippine Airlines this week expands planned Airbus A350-1000 operations on Manila – Los Angeles route, scheduled during Northern summer 2027 season. From 29MAR27, overall A350-1000 operation increases from 7 to 9 weekly
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +5.9, corroborated +10
-
-### 🟡 [70.1] Vietnam Strives in Becoming One of Finest Spots for Experiential Tourism in 2027
+### 🟡 [92.2] Ireland Aer Lingus Christmas Strike Suspension Eases Travel Uncertainty
 - **Verdict:** CONSIDER
 - **Source:** Travel And Tour World · tier 3 · GLOBAL · trade
-- **First seen:** 2026-12-18T07:23+03:00 EAT · **Source date:** 2026-12-18
-- **URL:** https://www.travelandtourworld.com/news/article/vietnam-strives-in-becoming-one-of-finest-spots-for-experiential-tourism-in-2027
-- **Extract:** Despite elevated fuel costs and geopolitical uncertainty, Southeast Asian governments are turning toward cultural heritage, wellness, and nature-based experiential travel to drive growth in 2027. According to UN Tourism’s World Tourism Barometer (November 2026
-- **Score parts:** tier +5, category +5, lead +2.4, relevance +28, freshness +19.7, corroborated +10
+- **First seen:** 2026-12-18T12:44+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://www.travelandtourworld.com/news/article/singapore-to-showcase-tourism-experiences-at-asean-tourism-forum-2027
+- **Shock language:** strike
+- **Extract:** Image Credit: Aer Lingus Ireland's Christmas travellers can plan their festive journeys with greater confidence after Aer Lingus strike action scheduled for 23 and 26 December 2026 was reportedly suspended. The development, reported on 18 December, negotiation
+- **Score parts:** tier +5, category +5, lead +2.4, relevance +32, freshness +19.8, corroborated +10, shock +18
 
-### 🟡 [70.0] Govt moves to extend support to community primary schools Thursday, 17 December 2026
-- **Verdict:** CONSIDER
-- **Source:** Parliament of Uganda · tier 1 · UG · legislature
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.parliament.go.ug/news/4798/govt-moves-extend-support-community-primary-schools
-- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +9.2, undated -6
+### 🟠 [92.1] Market Perceptions Survey of November 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Central Bank of Kenya press releases · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/market-perceptions-survey-of-november-2026
+- **Extract:** Most respondents to the November 2026 Market Perceptions Survey expect overall inflation to remain above the 5 percent midpoint of the target range over the next three months, reflecting higher energy and transport costs and seasonal demand pressures. Improved
+- **Score parts:** tier +40, category +12, lead +2.4, relevance +8, freshness +19.7, corroborated +10
 
-### 🟡 [70.0] Govt Unveils Shs79.22 Trillion Budget, Focusing on Domestic Financing Thursday, 17 December 2026
+### 🟠 [92.1] Market Perceptions Survey of November 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** CBK Market Perception Surveys (96-hotel panel: forward bookings, occupancy, conferencing) · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/market-perceptions-survey-of-november-2026
+- **Extract:** Most respondents to the November 2026 Market Perceptions Survey expect overall inflation to remain above the 5 percent midpoint of the target range over the next three months, reflecting higher energy and transport costs and seasonal demand pressures. Improved
+- **Score parts:** tier +40, category +12, lead +2.4, relevance +8, freshness +19.7, corroborated +10
+
+### 🟠 [91.5] Seaport Service Charge Charge imposed on residents and non-residents passengers…
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/seaport-service-charge
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +4, freshness +19.7, undated -6
+
+### 🟡 [88.5] SPEAKER WETANG’ULA COMMENDS MPS FOR EAC-IPG PERFORMANCE, EMPHASIZES IMPORTANCE OF TOURNAMENT IN REGIONAL INTEGRATION
 - **Verdict:** CONSIDER
-- **Source:** Parliament of Uganda · tier 1 · UG · legislature
-- **First seen:** 2026-12-17T21:52+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.parliament.go.ug/news/4797/govt-unveils-shs7922-trillion-budget-focusing-domestic-financing
-- **Score parts:** tier +40, category +10, lead +16.8, relevance +0, freshness +9.2, undated -6
+- **Source:** Parliament of Kenya — bills & papers · tier 1 · KE · legislature
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.parliament.go.ke/index.php/speaker-wetangula-commends-mps-eac-ipg-performance-emphasizes-importance-tournament-regional
+- **Score parts:** tier +40, category +10, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟡 [88.1] Routine Message: U.S. Embassy Nairobi – Holiday Hours
+- **Verdict:** CONSIDER
+- **Source:** US Embassy Nairobi — alerts & messages · tier 1 · KE · advisory
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://ke.usembassy.gov/routine-message-u-s-embassy-nairobi-holiday-hours
+- **Score parts:** tier +40, category +32, lead +2.4, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [87.5] 18 Dec 26 TIRA Yajadili Mikakati ya Kuboresha Utendaji na Kuendeleza S... Mamlaka ya Usimamizi wa Bima Tanzania (TIRA) k
+- **Verdict:** CONSIDER
+- **Source:** Tanzania Insurance Regulatory Authority (TIRA) · tier 1 · TZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.tira.go.tz/news/tira-yajadili-mikakati-ya-kuboresha-utendaji-na-kuendeleza-soko-la-bima
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [87.5] Excise Duty Excise Duty is a duty charged on specific goods and services…
+- **Verdict:** CONSIDER
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/excise-duty
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [87.5] Stamp Duty Imposed on the supply in Zanzibar of goods and services by a…
+- **Verdict:** CONSIDER
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/stamp-duty
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [87.5] Motor Vehicle Registration Motor Vehicle Registration shall be payable to the licensing…
+- **Verdict:** CONSIDER
+- **Source:** Zanzibar Revenue Authority (ZRA, formerly ZRB) · tier 1 · ZNZ · regulator
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://zanrevenue.org/tax/motor-vehicle-registration
+- **Score parts:** tier +40, category +17, lead +16.8, relevance +0, freshness +19.7, undated -6
+
+### 🟡 [87.5] IHG Hotels & Resorts signs Hotel Indigo in Lisbon, continuing its Luxury & Lifestyle growth across Portugal
+- **Verdict:** CONSIDER
+- **Source:** IHG news · tier 1 · GLOBAL · hotel-group
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-signs-hotel-indigo-in-lisbon-continuing-its-luxury-and-lifestyle-growth-across-portugal
+- **Score parts:** tier +40, category +9, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟡 [87.5] IHG strengthens Munich footprint with dual-hotel signing
+- **Verdict:** CONSIDER
+- **Source:** IHG news · tier 1 · GLOBAL · hotel-group
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-strengthens-munich-footprint-with-dual-hotel-signing
+- **Score parts:** tier +40, category +9, lead +16.8, relevance +8, freshness +19.7, undated -6
+
+### 🟡 [85.3] CEOs Survey of November 2026
+- **Verdict:** CONSIDER
+- **Source:** CBK weekly bulletin · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/ceos-survey-of-september-2026
+- **Extract:** The November 2026 CEOs Survey showed that respondents remained optimistic about their firms’ growth prospects and Kenya’s economic outlook over the next 12 months. Respondents cited continued macroeconomic stability, ongoing infrastructure development, and imp
+- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +19.7, corroborated +10
+
+### 🟡 [84.2] Sun PhuQuoc Airways Plans Tokyo late-Feb 2027 Launch
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-18T12:44+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://www.aeroroutes.com/eng/261218-9g1q27nrt
+- **Extract:** Published at 0030PCT / 0730GMT 18DEC26 Sun PhuQuoc Airways in the first quarter of 2027 intends to launch scheduled service to Japan, as the carrier filed Ho Chi Minh City – Tokyo Narita schedule on its website. The airline intends to launch this route on 26FE
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +19.8, corroborated +10
+
+### 🟡 [84.1] CEOs Survey of November 2026
+- **Verdict:** CONSIDER
+- **Source:** Central Bank of Kenya press releases · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/ceos-survey-of-september-2026
+- **Extract:** The November 2026 CEOs Survey showed that respondents remained optimistic about their firms’ growth prospects and Kenya’s economic outlook over the next 12 months. Respondents cited continued macroeconomic stability, ongoing infrastructure development, and imp
+- **Score parts:** tier +40, category +12, lead +2.4, relevance +0, freshness +19.7, corroborated +10
+
+### 🟡 [84.1] CEOs Survey of November 2026
+- **Verdict:** CONSIDER
+- **Source:** CBK Market Perception Surveys (96-hotel panel: forward bookings, occupancy, conferencing) · tier 1 · KE · central-bank
+- **First seen:** 2026-12-18T12:43+03:00 EAT · **Source date:** 2026-12-18
+- **URL:** https://centralbank.go.ke/ceos-survey-of-september-2026
+- **Extract:** The November 2026 CEOs Survey showed that respondents remained optimistic about their firms’ growth prospects and Kenya’s economic outlook over the next 12 months. Respondents cited continued macroeconomic stability, ongoing infrastructure development, and imp
+- **Score parts:** tier +40, category +12, lead +2.4, relevance +0, freshness +19.7, corroborated +10
