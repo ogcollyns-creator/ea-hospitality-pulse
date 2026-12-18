@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-18T22:53:07+03:00",
- "slot": "evening",
- "window_start": 1797508800,
- "observations_in_window": 1004,
+ "generated": "2026-12-19T02:28:41+03:00",
+ "slot": "morning",
+ "window_start": 1797606000,
+ "observations_in_window": 301,
  "deduped_against": 8,
  "candidates": [
   {
-   "score": 124.5,
+   "score": 120.5,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 24,
-    "freshness": 15.3,
+    "freshness": 11.3,
     "undated": -6,
     "shock": 18
    },
@@ -45,13 +45,46 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 100.1,
+   "score": 101.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.5,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "60b0840871f9",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 96.1,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 14.5,
     "corroborated": 10,
     "page_change": -4
    },
@@ -78,13 +111,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.9,
+   "score": 92.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.3,
     "corroborated": 10,
     "page_change": -4
    },
@@ -111,289 +144,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 92.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 4.8,
-    "relevance": 12,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "92bf260199dc",
-   "title": "Bundibugyo Virus Disease Outbreak | Situation Report, December 15, 2026 SitRep",
-   "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-15-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "Africa CDC downloads (sit reps & EIW)",
-   "source_id": "africacdc-downloads",
-   "tier": 1,
-   "country": "REG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T18:50+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 90.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 12.0,
-    "relevance": 8,
-    "freshness": 8.6,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "2c347f69f93f",
-   "title": "[page changed] Federal Register \u2014 CDC notices",
-   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
-   "summary": "Federal Register Documents published on or after 11/18/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Fri, 18 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 CDC notices",
-   "source_id": "us-fedreg-cdc",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 90.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "level 3"
-   ],
-   "shock_terms": [
-    "level 3"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "b4f5f43984fa",
-   "title": "Kenya\u2019s medicines regulator reaches WHO Maturity Level 3, a milestone for Kenyan-made medicines",
-   "url": "https://www.afro.who.int/countries/kenya/news/kenyas-medicines-regulator-reaches-who-maturity-level-3-milestone-kenyan-made-medicines",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Kenya country newsroom",
-   "source_id": "who-afro-kenya",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T21:52+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 90.2,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 8.6,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "06c752ccd46c",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":107,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 84.3,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 2.7,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2f5253785549",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":107,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T07:22+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 81.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "45599d47b892",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":107,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T02:24+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 81.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2062829803b5",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":103,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-17T21:52+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 81.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f3a377504ab8",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":102,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-17T18:50+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 54.2,
+   "score": 65.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 8.6,
+    "freshness": 19.7,
     "undated": -6,
     "page_change": -4
    },
@@ -401,10 +158,10 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "df999f76e22a",
+   "id": "6bf1971082dc",
    "title": "[page changed] Airlink news",
    "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 71000350045089063-84622993313433810",
+   "summary": "Request unsuccessful. Incapsula incident ID: 534000180177622747-315898108830942390",
    "kind": "page-change",
    "source": "Airlink news",
    "source_id": "air-airlink",
@@ -416,226 +173,121 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
+   "first_seen": "2026-12-19T02:25+03:00",
    "published": null,
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 45.6,
+   "score": 104.7,
    "components": {
     "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9ea7a42fa64d",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 50000360019052870-3783660032624899",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-17T21:52+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 106.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 0.0,
+    "category": 13,
+    "lead": 6.0,
     "relevance": 16,
-    "freshness": 8.6,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
-    "advisory",
-    "conference"
+    "route",
+    "airline",
+    "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "069caa9970cf",
-   "title": "Meeting of the Advisory Board on Radiation and Worker Health, National Institute for Occupational Safety and Health",
-   "url": "https://www.federalregister.gov/documents/2026/12/18/2026-25818/meeting-of-the-advisory-board-on-radiation-and-worker-health-national-institute-for-occupational",
-   "summary": "In accordance with the Federal Advisory Committee Act, the Centers for Disease Control and Prevention (CDC) announces the following meeting of the Advisory Board on Radiation and Worker Health (ABRWH). This meeting is open to the public, but without an oral public comment period. The public is welcome to submit written comments in advance of the meeting, to the contact person below. The public is ",
+   "dedupe_similarity": 0.17,
+   "id": "484ea4358c09",
+   "title": "Removing Barriers to Growth Kirsten Interview with Rehmann CEO, Hahnair",
+   "url": "https://www.afraa.org/removing-barriers-to-growth-kirsten-interview-with-rehmann-ceo-hahnair",
+   "summary": "For many airlines, expanding internationally is not simply a question of launching new routes. Commercial success depends on whether flights can be distributed efficiently, ticketed globally, settled securely and [\u2026]",
    "kind": "item",
-   "source": "Federal Register \u2014 CDC documents (newest first)",
-   "source_id": "fr-cdc-agency-feed",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
    "tier": 1,
-   "country": "GLOBAL",
-   "category": "advisory",
+   "country": "REG",
+   "category": "aviation",
    "segments": [
-    "Bush",
-    "City",
-    "Beach"
+    "city",
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
+   "first_seen": "2026-12-19T02:25+03:00",
    "published": "2026-12-18",
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 96.4,
+   "score": 88.7,
    "components": {
     "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 20,
-    "freshness": 8.6,
-    "undated": -6
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
    },
-   "keywords": [
-    "fee",
-    "airport",
-    "passenger"
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "725012568e0b",
+   "title": "AFRAA CEO SPOTLIGHT SERIES 2026: Sandrine de Saint Sauveur President & CEO, APG Inc",
+   "url": "https://www.afraa.org/afraa-ceo-spotlight-series-2026-sandrine-de-saint-sauveur-president-ceo-apg-inc",
+   "summary": "FROM GLOBAL REACH TO LOCAL RELEVANCE APG has built a network spanning more than 170 countries, with a particularly extensive footprint across Africa and the Middle East. Your philosophy [\u2026]",
+   "kind": "item",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
+   "tier": 1,
+   "country": "REG",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
    ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.7,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "e91ddbc87ae4",
-   "title": "Airport Safety Fee Airport Safety Fee shall be payable by passengers departing\u2026",
-   "url": "https://zanrevenue.org/tax/airport-safety-fee",
-   "summary": "",
+   "id": "18ebb41d8f94",
+   "title": "What lessons has Amadeus learned from real AI deployments?",
+   "url": "https://www.afraa.org/what-lessons-has-amadeus-learned-from-real-ai-deployments",
+   "summary": "Successful AI deployment in travel starts with a clearly defined customer or business problem. Use cases need measurable value, trusted data and integration with real operational workflows to move from [\u2026]",
    "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
    "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
+   "country": "REG",
+   "category": "aviation",
    "segments": [
+    "city",
+    "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 16,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "tax",
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "37940b99d3aa",
-   "title": "Value Added Tax (VAT) VAT Registration Threshold: Taxable turnover exceeding Tshs.\u2026",
-   "url": "https://zanrevenue.org/tax/value-added-tax-vat",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
-  },
-  {
-   "score": 92.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 16,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "levy",
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "62f66e45104b",
-   "title": "Hotel Levy Hotel Levy imposed on the owner of a Hotel or Guest House or\u2026",
-   "url": "https://zanrevenue.org/tax/hotel-levy",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
-  },
-  {
-   "score": 92.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 16,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "levy",
-    "fuel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "8b450c95d6b0",
-   "title": "Petroleum Levy Fuel or Petroleum Levy shall be paid on the petroleum\u2026",
-   "url": "https://zanrevenue.org/tax/petroleum-levy",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
-  },
-  {
-   "score": 91.7,
+   "score": 87.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -658,16 +310,16 @@
    ],
    "first_seen": "2026-12-18T18:49+03:00",
    "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 91.7,
+   "score": 87.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -690,16 +342,49 @@
    ],
    "first_seen": "2026-12-18T18:49+03:00",
    "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 90.5,
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "65ffe6b3eb4e",
+   "title": "Commission seeks evidence on certain single-use packaging restrictions that apply from 2030 onwards",
+   "url": "https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en",
+   "summary": "",
+   "kind": "item",
+   "source": "European Commission \u2014 green claims / EmpCo",
+   "source_id": "eu-green-claims",
+   "tier": 1,
+   "country": "REG",
+   "category": "regulator",
+   "segments": [
+    "bush",
+    "beach",
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 1.2,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -722,16 +407,16 @@
    ],
    "first_seen": "2026-12-18T18:48+03:00",
    "published": "2026-12-17",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 90.5,
+   "score": 86.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 1.2,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -755,192 +440,124 @@
    ],
    "first_seen": "2026-12-18T18:48+03:00",
    "published": "2026-12-17",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 88.4,
+   "score": 85.1,
    "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 12,
-    "freshness": 8.6,
-    "undated": -6
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.7,
+    "corroborated": 10
    },
    "keywords": [
-    "levy",
-    "operator"
+    "occupancy",
+    "adr",
+    "revpar",
+    "hotel"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "0b4d24f01bc7",
-   "title": "Tour Operation Levy Tour Operation Levy imposed on the owner of a Tour Operator\u2026",
-   "url": "https://zanrevenue.org/tax/tour-operation-levy",
-   "summary": "",
+   "id": "4050e1f6d1a0",
+   "title": "Colorado Mountain Hotel Market Outlook: Weathering 2026, Rebounding to Record RevPAR in 2027",
+   "url": "https://www.hotelnewsresource.com/article144221.html",
+   "summary": "Colorado\u2019s mountain hotel markets held rate in 2026 despite one of the worst ski seasons on record and an active wildfire summer, with occupancy falling 3.0% while ADR rose about 2.5%. Assuming more typical snow and fire conditions, we expect both occupancy and rate to rebound in 2027, pushing RevPAR upward roughly 7.0% to a new record.",
    "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
    "segments": [
-    "beach"
+    "city"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.4,
+   "score": 84.1,
    "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
     "relevance": 12,
-    "freshness": 8.6,
-    "undated": -6
+    "freshness": 19.7,
+    "corroborated": 10
    },
    "keywords": [
-    "airport",
-    "passenger"
+    "route",
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "368c7dca157f",
-   "title": "Airport Service Charge Charge imposed on residents and non-residents passengers\u2026",
-   "url": "https://zanrevenue.org/tax/airport-service-charge",
-   "summary": "",
+   "id": "cbee9482ab5f",
+   "title": "Philippine Airlines Adds Okinawa in NS27",
+   "url": "https://www.aeroroutes.com/eng/261218-prns27oka",
+   "summary": "Published at 1600PCT / 2300GMT 18DEC26 Philippine Airlines at the launch of Northern summer 2027 season plans to launch new route to Japan, where the airline schedules Manila \u2013 Okinawa inaugural on 28MAR27. Airbus A321 aircraft to serve this route 3 times weekly. PR416 MNL0705 \u2013 1030OKA 321 357 PR415 OKA1130 \u2013 1315MNL 321 357",
    "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.2,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 8.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fuel",
-    "inflation"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "d7e626aac835",
-   "title": "Agriculture Sector Survey of November 2026",
-   "url": "https://centralbank.go.ke/agriculture-sector-survey-of-november-2026",
-   "summary": "The November 2026 Agriculture Sector Survey shows expectations of a moderation in inflation in the near term, mainly due to expected decline in food prices, attributed to the ongoing rainfall. Nevertheless, some respondents expect moderate upward pressure on inflation due to high fuel prices and transport costs, arising from the conflict in the Middle East. [\u2026] The post Agriculture Sector Survey o",
-   "kind": "item",
-   "source": "CBK weekly bulletin",
-   "source_id": "ke-cbk-bulletin",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-19",
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.0,
+   "score": 84.1,
    "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 2.4,
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
     "relevance": 12,
-    "freshness": 8.6,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
-    "fuel",
-    "inflation"
+    "route",
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "7c8b52ce720e",
-   "title": "Agriculture Sector Survey of November 2026",
-   "url": "https://centralbank.go.ke/agriculture-sector-survey-of-november-2026",
-   "summary": "The November 2026 Agriculture Sector Survey shows expectations of a moderation in inflation in the near term, mainly due to expected decline in food prices, attributed to the ongoing rainfall. Nevertheless, some respondents expect moderate upward pressure on inflation due to high fuel prices and transport costs, arising from the conflict in the Middle East. [\u2026] The post Agriculture Sector Survey o",
+   "dedupe_similarity": 0.0,
+   "id": "39b10f49c82d",
+   "title": "Copa Airlines Adds Phoenix From May 2027",
+   "url": "https://www.aeroroutes.com/eng/261218-cmns27phx",
+   "summary": "Published at 1500PCT / 2200GMT 18DEC26 Copa Airlines in the second quarter of 2027 plans to launch new service to the US, as the carrier schedules Panama City \u2013 Phoenix inaugural on 12MAY27. Boeing 737-800 aircraft will serve this route 4 times weekly. CM895 PTY1600 \u2013 2031PHX 738 x246 CM896 PHX2201 \u2013 0558+1PTY 738 x246",
    "kind": "item",
-   "source": "Central Bank of Kenya press releases",
-   "source_id": "ke-cbk-press",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-19",
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.0,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 8.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fuel",
-    "inflation"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "5d5ff7ade2ea",
-   "title": "Agriculture Sector Survey of November 2026",
-   "url": "https://centralbank.go.ke/agriculture-sector-survey-of-november-2026",
-   "summary": "The November 2026 Agriculture Sector Survey shows expectations of a moderation in inflation in the near term, mainly due to expected decline in food prices, attributed to the ongoing rainfall. Nevertheless, some respondents expect moderate upward pressure on inflation due to high fuel prices and transport costs, arising from the conflict in the Middle East. [\u2026] The post Agriculture Sector Survey o",
-   "kind": "item",
-   "source": "CBK Market Perception Surveys (96-hotel panel: forward bookings, occupancy, conferencing)",
-   "source_id": "ke-cbk-market-perception-surveys",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
+   "score": 80.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.3,
     "undated": -6
    },
    "keywords": [],
@@ -967,218 +584,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 24,
-    "freshness": 8.6,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "evacuat",
-    "flood",
-    "traffic"
-   ],
-   "shock_terms": [
-    "evacuat"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5c25e8bda809",
-   "title": "Dar reels from heavy rains",
-   "url": "https://dailynews.co.tz/dar-reels-from-heavy-rains",
-   "summary": "Floods submerge homes, disrupt transport and force road closures DAR ES SALAAM: HEAVY rains flooded homes, disrupted public transport and brought traffic to a standstill in several parts of Dar es Salaam yesterday, forcing some residents to evacuate their houses and leaving commuters stranded as they struggled to reach their destinations. The downpour, which began \u2026 The post Dar reels from heavy r",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:44+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "21f305d61e11",
-   "title": "Infrastructure Tax Tax which shall be collected and allocated to be\u2026",
-   "url": "https://zanrevenue.org/tax/infrastructure-tax",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "levy"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3a4d330c77fd",
-   "title": "Restaurant Levy Restaurant Levy imposed on the owner of a Restaurant or by\u2026",
-   "url": "https://zanrevenue.org/tax/restaurant-levy",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "permit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5993e4718b93",
-   "title": "Driving License A driver's license is an official document permitting a\u2026",
-   "url": "https://zanrevenue.org/tax/driving-license",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "17fa1ed61a8c",
-   "title": "Land Lease and Property Tax Land Lease and Property Tax",
-   "url": "https://zanrevenue.org/tax/land-lease-and-property-tax",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.4,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 8.6,
-    "undated": -6
-   },
-   "keywords": [
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "672ef2161526",
-   "title": "VAT on Digital Service Obligation in registration and charging VAT is for all\u2026",
-   "url": "https://zanrevenue.org/tax/vat-on-digital-service",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 83.7,
+   "score": 79.7,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.3,
     "corroborated": 10
    },
    "keywords": [],
@@ -1205,13 +617,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.7,
+   "score": 79.7,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.3,
     "corroborated": 10
    },
    "keywords": [],
@@ -1238,13 +650,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.7,
+   "score": 79.7,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.3,
+    "freshness": 11.3,
     "corroborated": 10
    },
    "keywords": [],
@@ -1271,111 +683,706 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.2,
+   "score": 75.5,
    "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 28,
-    "freshness": 2.8,
-    "corroborated": 10
+    "tier": 40,
+    "category": 5,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
    },
-   "keywords": [
-    "suspend",
-    "route",
-    "airline",
-    "flight"
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "95c40753ddeb",
+   "title": "Press releases WRRC Yangzhou 27 logo and mascot unveiled 18/12/2026",
+   "url": "https://www.worldathletics.org/en/news/press-releases/wrrc-yangzhou-27-logo-and-mascot-unveiled",
+   "summary": "",
+   "kind": "item",
+   "source": "World Athletics \u2014 press releases",
+   "source_id": "global-worldathletics-news",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "mice",
+   "segments": [
+    "city"
    ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.9,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 14.5,
+    "undated": -6
+   },
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "006907799825",
-   "title": "Qantas Suspends India Service in NS27",
-   "url": "https://www.aeroroutes.com/eng/261217-qfns27in",
-   "summary": "Published at 1800PCT 17DEC26 / 0100GMT 18DEC26 Qantas this week filed service changes on Sydney \u2013 Bangalore route in 2027, as the carrier converts this route to Northern winter seasonal service. The airline\u2019s 6 weekly flights will not be offered from 28MAR27 to 30OCT27. QF067 SYD0905 \u2013 1635BLR 332 x3 QF068 BLR1830 \u2013 1015+1SYD 332 x3 With this adjustment, the airline is suspending overall service t",
+   "id": "923787bb1b3b",
+   "title": "Uganda advances tobacco control through sustainable farming livelihoods in Masindi",
+   "url": "https://www.afro.who.int/countries/uganda/news/uganda-advances-tobacco-control-through-sustainable-farming-livelihoods-masindi",
+   "summary": "",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T21:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 72.3,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 3.6,
+    "relevance": 8,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "arrivals"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "ee26d6f45ba7",
+   "title": "Press release International Business Travel Arrivals Set to Grow 11% in 2027 as Global Demand Accelerates, WTTC Forecasts 18 Dec 2026",
+   "url": "https://wttc.org/news/international-business-travel-grow-wttc-forecasts",
+   "summary": "",
+   "kind": "item",
+   "source": "WTTC news",
+   "source_id": "sm-wttc",
+   "tier": 1,
    "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "category": "body",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T07:23+03:00",
-   "published": "2026-12-18",
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.2,
+   "score": 69.8,
    "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 8.6,
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 20,
+    "freshness": 15.8,
     "corroborated": 10
    },
    "keywords": [
-    "inflation",
-    "exchange rate"
+    "election",
+    "hotel",
+    "resort",
+    "beach"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "350803a38fe4",
-   "title": "Market Perceptions Survey of November 2026",
-   "url": "https://centralbank.go.ke/market-perceptions-survey-of-november-2026",
-   "summary": "Most respondents to the November 2026 Market Perceptions Survey expect overall inflation to remain above the 5 percent midpoint of the target range over the next three months, reflecting higher energy and transport costs and seasonal demand pressures. Improved food supply following the short rains, easing demand after the festive season, exchange rate stability, and [\u2026] The post Market Perceptions",
+   "id": "56f3eab8dcbd",
+   "title": "Linda Alinda Ikanza Elected Uganda Law Society President",
+   "url": "https://softpower.ug/linda-alinda-ikanza-elected-uganda-law-society-president",
+   "summary": "Counsel Linda Alinda Ikanza has been elected President of the Uganda Law Society (ULS) for the 2026/27 term, defeating three other candidates in elections held on Friday at Imperial Resort Beach Hotel in Entebbe. Ikanza defeated Ahmed Kalule Mukasa, Kenneth Muhangi and Isaac Atukunda to take over the leadership of the professional body, succeeding Isaac [\u2026] The post Linda Alinda Ikanza Elected Uga",
    "kind": "item",
-   "source": "CBK weekly bulletin",
-   "source_id": "ke-cbk-bulletin",
+   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
+   "source_id": "ug-softpower-tourism",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-18T22:51+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 69.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "16ef5ea724a6",
+   "title": "Hampton Inn Easton in Maryland Sold",
+   "url": "https://www.hotelnewsresource.com/article144225.html",
+   "summary": "Plamondon Hospitality Partners acquired the 74-room Hampton Inn Easton in Maryland on Dec. 8, 2026. The hotel will remain affiliated with Hilton, and Plamondon plans to renovate it in Q1 2028.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 69.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "ad48e6d8fcc1",
+   "title": "International Business Travel Arrivals Set to Grow 11% in 2027 As Global Demand Accelerates, WTTC Forecasts",
+   "url": "https://www.hotelnewsresource.com/article144223.html",
+   "summary": "The World Travel & Tourism Council projects that global overnight international business arrivals will rise 11.2% to 206.6 million in 2027 and visitor spending will climb 11.9% to US$274.1 billion, with Europe remaining the largest market, the Middle East growing fastest, and the report urging destinations to invest in business events and improve transport connections to attract corporate traveler",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 69.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "summit",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "1b3d0dc33f71",
+   "title": "From Silverthorne to Dillon: Prime Investment Properties Sells, Lists and Launches Three Summit County Hotels",
+   "url": "https://www.hotelnewsresource.com/article144220.html",
+   "summary": "Following its January 2026 sale of the Silver Inn to the Town of Silverthorne, Prime Investment Properties has listed the New Summit Inn in Frisco for $5.7 million and plans to list the Dillon Inn for $5.995 million, with buyers of the Frisco property able to continue hotel operations or seek approval for a housing conversion.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.3,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "2b0efd757afc",
+   "title": "Governance WTTC Hails Japan as a Travel & Tourism Model for the World with Global Champion Award 14 Dec 2026",
+   "url": "https://wttc.org/news/wttc-hails-japan-as-a-travel-tourism-model-for-the-world-with-global-champion-award",
+   "summary": "",
+   "kind": "item",
+   "source": "WTTC news",
+   "source_id": "sm-wttc",
    "tier": 1,
-   "country": "KE",
+   "country": "GLOBAL",
+   "category": "body",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 67.6,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 20,
+    "freshness": 11.4,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "gorilla",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2aa4dd656064",
+   "title": "Rwanda\u2019s Next Tourism Test: Turning a Gorilla Trek Into a Weeklong Stay",
+   "url": "https://skift.com/2026/12/18/rwandas-next-tourism-test-turning-a-gorilla-trek-into-a-weeklong-stay",
+   "summary": "Gorilla trekking remains Rwanda\u2019s great draw. A more interesting Kigali, major infrastructure bets, and restored landscapes are giving travelers reasons to build a fuller trip around it. The real test is making those extra nights work for conservation and communities, too.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 11.4,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "adr",
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ac0b2095106b",
+   "title": "Brazil striker Endrick wants to leave Real Madrid",
+   "url": "https://nilepost.co.ug/sports/395718/brazil-striker-endrick-wants-to-leave-real-madrid",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 65.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "signing",
+    "inflation"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a2999fe203ec",
+   "title": "2027 Budgets Rest on 1.8% Rate Growth, OYO\u2019s Parent Goes Public, and Hotel AI Faces Its Full-House Test",
+   "url": "https://www.hospitalitynet.org/editorial/4136165/2027-budgets-rest-on-18-rate-growth-oyos-parent-goes-public-and-hotel-ai-faces-its-full-house-test",
+   "summary": "Friday closed the week with hotels signing 2027 budgets on forecasts that leave rates behind inflation, and a closer look at what a newly listed hotel consolidator does with the hotels it buys.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T22:51+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "resort"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "50014067922c",
+   "title": "Atrium Hospitality Appoints Dylan Mingard to Senior Vice President Role",
+   "url": "https://www.hotelnewsresource.com/article144224.html",
+   "summary": "Atrium Hospitality has appointed Dylan Mingard, Senior Vice President, Capital, Facilities & Energy, putting him in charge of capital planning and project execution, facilities and engineering operations, and energy management across its nationwide hotel portfolio after he oversaw engineering, capital and energy strategy for 15 full-service hotels across eight states at HM Alpha Hotels & Resorts.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d6519c40c25b",
+   "title": "6 Hotel Distribution Trends for Independent Hotels in 2027 (and What to Do About Each) - By Femke Nollet",
+   "url": "https://www.hotelnewsresource.com/article144222.html",
+   "summary": "Independent hotels received just 28% of ChatGPT hotel mentions in Brussels despite far outnumbering chains, according to a Lighthouse study of 4,545 prompts, and the company recommends that independent hoteliers heading into 2027 test whether AI assistants recommend their properties, keep listings consistent across platforms and rank booking channels by net revenue rather than volume.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 14.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "signing",
+    "inflation"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8b723c7b336d",
+   "title": "2027 Budgets Rest on 1.8% Rate Growth, OYO\u2019s Parent Goes Public, and Hotel AI Faces Its Full-House Test",
+   "url": "https://www.hospitalitynet.org/editorial/4136165/2027-budgets-rest-on-18-rate-growth-oyos-parent-goes-public-and-hotel-ai-faces-its-full-house-test",
+   "summary": "Friday closed the week with hotels signing 2027 budgets on forecasts that leave rates behind inflation, and a closer look at what a newly listed hotel consolidator does with the hotels it buys.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T21:40+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 14.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "booking",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5add99ac13ee",
+   "title": "Canary Technologies and Neobookings Announce New Integration for Smoother Direct Bookings",
+   "url": "https://www.hospitalitynet.org/news/4136163/canary-technologies-and-neobookings-announce-new-integration-for-smoother-direct-bookings",
+   "summary": "Canary Technologies integrates its AI guest communication tools with Neobookings, enabling Spanish hotels to handle calls and website inquiries around the clock to convert more conversations into direct bookings.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T21:40+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 14.5,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9953444b4540",
+   "title": "Is 2027 the year of hospitality slop?",
+   "url": "https://www.hospitalitynet.org/opinion/4136026/is-2027-the-year-of-hospitality-slop",
+   "summary": "The author predicts that by 2027, hotels built by outsiders chasing hospitality's growth trends will feel hollow, as most developers underestimate the unquantifiable human element that defines the sector.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T21:40+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.1,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 14.5,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "98a1d12fcabf",
+   "title": "Kalenda ya Minada ya Dhamana za Serikali",
+   "url": "https://www.bot.go.tz/webdocs/SiteDocuments/sw/2026121819311050.pdf",
+   "summary": "fr-FR fr-FRJAMHURI YA MUUNGANO WA TANZANIA fr-FR en-GBBENKI KUU YA TANZANIA en-GB en-GB en-GB 18 Desemba 2026 en-GB en-USTAARIFA KWA UMMA en-USKALENDA YA MINADA YA DHAMANA ZA SERIKALI KWA ROBO YA TATU YA MWAKA WA FEDHA 2026/27 en-USKwa niaba ya Serikali ya Jamhuri ya Muungano wa Tanzania, Benki Kuu ya Tanzania itaendesha minada ya Dhamana za Serikali za muda mfupi za siku 35, 91, 182, na 364, pamo",
+   "kind": "doc",
+   "source": "Bank of Tanzania",
+   "source_id": "tz-bot",
+   "tier": 1,
+   "country": "TZ",
    "category": "central-bank",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-18T21:40+03:00",
+   "published": null,
+   "verdict": "weak"
   },
   {
-   "score": 82.2,
+   "score": 61.8,
    "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 8.6,
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 11.4,
     "corroborated": 10
    },
    "keywords": [
-    "airport"
+    "route",
+    "frequency",
+    "airport",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "423f59ccd655",
+   "title": "easyJet Adds Five New Routes From the UK and Germany to Italy and Greece for Summer 2027",
+   "url": "https://www.travelandtourworld.com/news/article/easyjet-adds-five-new-routes-from-the-uk-and-germany-to-italy-and-greece-for-summer-2027",
+   "summary": "Image Credit - easyJet easyJet has announced five new direct routes connecting the UK and Germany with Mediterranean destinations in Italy and Greece. The services will launch between March and May 2027, with advertised UK one-way fares starting at \u00a344.48. The expansion, announced on 17 December 2026 , includes flights to Salerno, Olbia, Cagliari, Corfu and Rhodes. It brings easyJet\u2019s newly announ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "6320a0a6bf5b",
-   "title": "Star Alliance er\u00f6ffnet Lounge am Incheon International Airport, S\u00fcdkorea",
-   "url": "https://newsroom.lufthansagroup.com/star-alliance-eroeffnet-lounge-am-incheon-international-airport-suedkorea",
-   "summary": "Gute Nachricht f\u00fcr Lufthansa Group Flugg\u00e4ste, die von Europa nach Seoul fliegen: Star Alliance er\u00f6ffnet am Incheon International Airport (ICN) eine Lounge f\u00fcr berechtigte Kunden der Mitgliedsfluglinien \u2013 zum Entspannen, Speisen und Arbeiten vor dem Abflug. Die im Terminal 1 gelegene Lounge st\u00e4rkt die Pr\u00e4senz der Allianz an einem der bedeutendsten internationalen Drehkreuze Asiens und unterstreicht",
+   "id": "0b1934ce0262",
+   "title": "Marriott Hotels Plans Cartagena, Colombia Debut Early 2027",
+   "url": "https://www.hotelnewsresource.com/article144226.html",
+   "summary": "Hoteles Estelar and Marriott International signed an agreement to convert the 338-room Estelar Cartagena de Indias Hotel & Convention Center to the Marriott Hotels brand. Hoteles Estelar will continue to operate the property, which is expected to join the brand in early 2027.",
    "kind": "item",
-   "source": "Lufthansa Group newsroom",
-   "source_id": "air-lh",
-   "tier": 1,
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
    "country": "GLOBAL",
-   "category": "airline",
+   "category": "trade",
    "segments": [
-    "beach"
+    "city"
    ],
-   "first_seen": "2026-12-18T12:43+03:00",
+   "first_seen": "2026-12-19T02:25+03:00",
    "published": "2026-12-18",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
+  },
+  {
+   "score": 61.1,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b6adc204ae8c",
+   "title": "CAMO Hospitality Appoints Gavin Henriquez to Chief Operating Officer As Company Continues Nationwide Expansion",
+   "url": "https://www.hotelnewsresource.com/article144218.html",
+   "summary": "CAMO Hospitality promoted co-founder Gavin Henriquez to chief operating officer, putting kitchen operations, delivery, technology deployment and hotel partnerships under one leader as the company expands its managed, hotel-branded room service into new U.S. markets, enabling properties to offer the service without building or staffing their own kitchens.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-19T02:25+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
   }
  ]
 }
