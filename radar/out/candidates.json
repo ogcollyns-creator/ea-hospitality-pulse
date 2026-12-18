@@ -1,18 +1,90 @@
 {
- "generated": "2026-12-18T15:09:20+03:00",
- "slot": "midday",
- "window_start": 1797566400,
- "observations_in_window": 342,
+ "generated": "2026-12-18T18:49:35+03:00",
+ "slot": "evening",
+ "window_start": 1797508800,
+ "observations_in_window": 883,
  "deduped_against": 8,
  "candidates": [
   {
-   "score": 99.1,
+   "score": 129.0,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 1.2,
+    "relevance": 24,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "advisory",
+    "terror"
+   ],
+   "shock_terms": [
+    "do not travel"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "c1c01f188467",
+   "title": "Trinidad and Tobago - Level 2: Exercise Increased Caution",
+   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
+   "summary": "Exercise increased caution in Trinidad and Tobago due to crime and terrorism . Some areas have increased risk. Read the entire Travel Advisory. Violent crime in Trinidad and Tobago has dropped since 2024 due to the country\u2019s security efforts. Crime remains a challenge throughout the country, especially in the capital, Port of Spain. U.S. Embassy personnel are not allowed to travel to many parts of",
+   "kind": "item",
+   "source": "US State Dept travel advisories (EA feed)",
+   "source_id": "adv-us-ea",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:47+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 101.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "41931a38f375",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":115,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-18T18:47+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 95.1,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6,
     "page_change": -4
    },
@@ -41,13 +113,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 98.7,
+   "score": 94.7,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10,
     "page_change": -4
    },
@@ -77,10 +149,86 @@
    "score": 92.8,
    "components": {
     "tier": 40,
+    "category": 24,
+    "lead": 4.8,
+    "relevance": 12,
+    "freshness": 0.0,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "92bf260199dc",
+   "title": "Bundibugyo Virus Disease Outbreak | Situation Report, December 15, 2026 SitRep",
+   "url": "https://africacdc.org/download/bundibugyo-virus-disease-outbreak-situation-report-december-15-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "Africa CDC downloads (sit reps & EIW)",
+   "source_id": "africacdc-downloads",
+   "tier": 1,
+   "country": "REG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T18:50+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 90.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 0.0,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "level 3"
+   ],
+   "shock_terms": [
+    "level 3"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "b4f5f43984fa",
+   "title": "Kenya\u2019s medicines regulator reaches WHO Maturity Level 3, a milestone for Kenyan-made medicines",
+   "url": "https://www.afro.who.int/countries/kenya/news/kenyas-medicines-regulator-reaches-who-maturity-level-3-milestone-kenyan-made-medicines",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Kenya country newsroom",
+   "source_id": "who-afro-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 88.8,
+   "components": {
+    "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 11.2,
+    "freshness": 7.2,
     "corroborated": 10,
     "page_change": -4
    },
@@ -107,13 +255,112 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 62.7,
+   "score": 83.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 1.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "45599d47b892",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":107,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-18T02:24+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 81.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2062829803b5",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":103,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 81.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f3a377504ab8",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":102,\"results\":[{\"agencies\":[{\"raw_name\":\"Children and Families Administration\",\"name\":\"Children and Families Administration\",\"id\":49,\"url\":\"https://www.federalregister.gov/agencies/children-and-families-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/49\",\"parent_id\":221,\"slug\":\"children-and-families-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Childre",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-17T18:50+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 58.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6,
     "page_change": -4
    },
@@ -141,13 +388,47 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 115.1,
+   "score": 45.6,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9ea7a42fa64d",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 50000360019052870-3783660032624899",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-17T21:52+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 111.1,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 16,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10
    },
    "keywords": [
@@ -177,13 +458,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 104.9,
+   "score": 100.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 20,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -212,13 +493,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 100.9,
+   "score": 96.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 16,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -246,13 +527,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 100.9,
+   "score": 96.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 16,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -281,13 +562,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 100.9,
+   "score": 96.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 16,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -315,13 +596,142 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 96.9,
+   "score": 96.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "eb0174b34fa0",
+   "title": "SitRep N\u00b0217/MVE-BDBV/17/12/2026",
+   "url": "https://insp.cd/sitrep-n217-mve-bdbv-17-12-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-12-18T18:49+03:00",
+   "published": "2026-12-18",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 96.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b3ec391143af",
+   "title": "SitRep N\u00b0216/MVE-BDBV/16/12/2026",
+   "url": "https://insp.cd/sitrep-n216-mve-bdbv-16-12-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-12-18T18:49+03:00",
+   "published": "2026-12-18",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 95.0,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "7ad088be0588",
+   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
+   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Ministry of Health \u2014 news",
+   "source_id": "ug-moh-news",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": "2026-12-17",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 95.0,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "78f3520c5992",
+   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
+   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Ministry of Health",
+   "source_id": "ug-moh",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": "2026-12-17",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 92.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 12,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -349,13 +759,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 96.9,
+   "score": 92.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 12,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -383,13 +793,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 94.7,
+   "score": 90.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 12,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10
    },
    "keywords": [
@@ -419,13 +829,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 93.5,
+   "score": 89.5,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10
    },
    "keywords": [
@@ -452,16 +862,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 93.5,
+   "score": 89.5,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10
    },
    "keywords": [
@@ -488,16 +898,49 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 93.1,
+   "score": 89.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "8c0653536d62",
+   "title": "Routine Message: U.S. Embassy Nairobi \u2013 Holiday Hours",
+   "url": "https://ke.usembassy.gov/routine-message-u-s-embassy-nairobi-holiday-hours",
+   "summary": "",
+   "kind": "item",
+   "source": "US Embassy Nairobi \u2014 travel advisory & alerts",
+   "source_id": "adv-us-embassy-kenya",
+   "tier": 1,
+   "country": "KE",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:47+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 89.1,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 24,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -531,13 +974,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 92.9,
+   "score": 88.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -561,16 +1004,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.9,
+   "score": 88.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -594,16 +1037,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.9,
+   "score": 88.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -627,16 +1070,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.9,
+   "score": 88.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -660,16 +1103,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.9,
+   "score": 88.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "undated": -6
    },
    "keywords": [
@@ -693,16 +1136,115 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 91.7,
+   "score": 88.2,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a35aa5248fee",
+   "title": "Bid Notice \u2013 Supply Of Brand-New Station Wagon Vehicles",
+   "url": "https://www.ubos.org/2026/12/18/bid-notice-supply-of-brand-new-station-wagon-vehicles",
+   "summary": "The Uganda Bureau of Statistics has allocated/received funds GOU for the acquisition of brand-new station wagon vehicles\u2026 [\u2026] The post Bid Notice \u2013 Supply Of Brand-New Station Wagon Vehicles appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:47+03:00",
+   "published": "2026-12-18",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "31af1da9706a",
+   "title": "National Statistical System Newsletter \u2013 Issue 06 October to December 2026",
+   "url": "https://www.ubos.org/2026/12/18/national-statistical-system-newsletter-issue-06-october-to-december-2026",
+   "summary": "Uganda Bureau of Statistics presents the 6th Edition of the National Statistical System (NSS) Newsletter for the [\u2026] The post National Statistical System Newsletter \u2013 Issue 06 October to December 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:47+03:00",
+   "published": "2026-12-18",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 40,
+    "category": 16,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e7d73ae78eed",
+   "title": "External Trade Statistics, October 2026",
+   "url": "https://www.ubos.org/2026/12/18/external-trade-statistics-october-2026",
+   "summary": "External Trade Statistics for October 2026. Composition of Exports from 1996 to October 2026 | Composition of [\u2026] The post External Trade Statistics, October 2026 appeared first on Uganda Bureau of Statistics .",
+   "kind": "item",
+   "source": "UBOS statistical releases",
+   "source_id": "ug-ubos",
+   "tier": 1,
+   "country": "UG",
+   "category": "statistics",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:47+03:00",
+   "published": "2026-12-18",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.6,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 28,
-    "freshness": 11.3,
+    "freshness": 7.2,
     "corroborated": 10
    },
    "keywords": [
@@ -734,13 +1276,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 90.7,
+   "score": 86.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10
    },
    "keywords": [
@@ -767,16 +1309,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 90.7,
+   "score": 86.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10
    },
    "keywords": [
@@ -800,16 +1342,16 @@
    ],
    "first_seen": "2026-12-18T12:43+03:00",
    "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 89.7,
+   "score": 85.7,
    "components": {
     "tier": 20,
     "category": 9,
     "lead": 3.6,
     "relevance": 12,
-    "freshness": 17.1,
+    "freshness": 13.1,
     "corroborated": 10,
     "shock": 18
    },
@@ -836,559 +1378,6 @@
     "bush"
    ],
    "first_seen": "2026-12-18T12:44+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 89.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 17.1,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "suspend",
-    "strike",
-    "airline",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "b17a570ea774",
-   "title": "Ireland Aer Lingus Christmas Strike Suspension Eases Travel Uncertainty",
-   "url": "https://www.travelandtourworld.com/news/article/singapore-to-showcase-tourism-experiences-at-asean-tourism-forum-2027",
-   "summary": "Image Credit: Aer Lingus Ireland's Christmas travellers can plan their festive journeys with greater confidence after Aer Lingus strike action scheduled for 23 and 26 December 2026 was reportedly suspended. The development, reported on 18 December, negotiations between the airline and trade union F\u00f3rsa at the Workplace Relations Commission (WRC). For families returning home, international visitors",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:44+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 89.5,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "inflation",
-    "exchange rate"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7bbd10abb9df",
-   "title": "Market Perceptions Survey of November 2026",
-   "url": "https://centralbank.go.ke/market-perceptions-survey-of-november-2026",
-   "summary": "Most respondents to the November 2026 Market Perceptions Survey expect overall inflation to remain above the 5 percent midpoint of the target range over the next three months, reflecting higher energy and transport costs and seasonal demand pressures. Improved food supply following the short rains, easing demand after the festive season, exchange rate stability, and [\u2026] The post Market Perceptions",
-   "kind": "item",
-   "source": "Central Bank of Kenya press releases",
-   "source_id": "ke-cbk-press",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 89.5,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "inflation",
-    "exchange rate"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d6c16ec07b11",
-   "title": "Market Perceptions Survey of November 2026",
-   "url": "https://centralbank.go.ke/market-perceptions-survey-of-november-2026",
-   "summary": "Most respondents to the November 2026 Market Perceptions Survey expect overall inflation to remain above the 5 percent midpoint of the target range over the next three months, reflecting higher energy and transport costs and seasonal demand pressures. Improved food supply following the short rains, easing demand after the festive season, exchange rate stability, and [\u2026] The post Market Perceptions",
-   "kind": "item",
-   "source": "CBK Market Perception Surveys (96-hotel panel: forward bookings, occupancy, conferencing)",
-   "source_id": "ke-cbk-market-perception-surveys",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 88.9,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "343cddae5e9b",
-   "title": "Seaport Service Charge Charge imposed on residents and non-residents passengers\u2026",
-   "url": "https://zanrevenue.org/tax/seaport-service-charge",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 85.9,
-   "components": {
-    "tier": 40,
-    "category": 10,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "94ffbb9fce1e",
-   "title": "SPEAKER WETANG\u2019ULA COMMENDS MPS FOR EAC-IPG PERFORMANCE, EMPHASIZES IMPORTANCE OF TOURNAMENT IN REGIONAL INTEGRATION",
-   "url": "https://www.parliament.go.ke/index.php/speaker-wetangula-commends-mps-eac-ipg-performance-emphasizes-importance-tournament-regional",
-   "summary": "",
-   "kind": "item",
-   "source": "Parliament of Kenya \u2014 bills & papers",
-   "source_id": "ke-parliament",
-   "tier": 1,
-   "country": "KE",
-   "category": "legislature",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 85.5,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "91a03c564209",
-   "title": "Routine Message: U.S. Embassy Nairobi \u2013 Holiday Hours",
-   "url": "https://ke.usembassy.gov/routine-message-u-s-embassy-nairobi-holiday-hours",
-   "summary": "",
-   "kind": "item",
-   "source": "US Embassy Nairobi \u2014 alerts & messages",
-   "source_id": "ke-usembassy-alerts",
-   "tier": 1,
-   "country": "KE",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "ea316dd5d860",
-   "title": "18 Dec 26 TIRA Yajadili Mikakati ya Kuboresha Utendaji na Kuendeleza S... Mamlaka ya Usimamizi wa Bima Tanzania (TIRA) kupitia Mkutano wa Tano wa Baraza la Nne la Wafanyakazi... Read More",
-   "url": "https://www.tira.go.tz/news/tira-yajadili-mikakati-ya-kuboresha-utendaji-na-kuendeleza-soko-la-bima",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
-   "source_id": "tz-tira",
-   "tier": 1,
-   "country": "TZ",
-   "category": "regulator",
-   "segments": [
-    "beach",
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "511a4ca5a1c1",
-   "title": "Excise Duty Excise Duty is a duty charged on specific goods and services\u2026",
-   "url": "https://zanrevenue.org/tax/excise-duty",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "737a0d1b75ce",
-   "title": "Stamp Duty Imposed on the supply in Zanzibar of goods and services by a\u2026",
-   "url": "https://zanrevenue.org/tax/stamp-duty",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3ffbef14cc83",
-   "title": "Motor Vehicle Registration Motor Vehicle Registration shall be payable to the licensing\u2026",
-   "url": "https://zanrevenue.org/tax/motor-vehicle-registration",
-   "summary": "",
-   "kind": "item",
-   "source": "Zanzibar Revenue Authority (ZRA, formerly ZRB)",
-   "source_id": "zn-zra",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "regulator",
-   "segments": [
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
-   "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [
-    "hotel",
-    "resort"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5bb02c6d3826",
-   "title": "IHG Hotels & Resorts signs Hotel Indigo in Lisbon, continuing its Luxury & Lifestyle growth across Portugal",
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-hotels-and-resorts-signs-hotel-indigo-in-lisbon-continuing-its-luxury-and-lifestyle-growth-across-portugal",
-   "summary": "",
-   "kind": "item",
-   "source": "IHG news",
-   "source_id": "dev-ihg",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.9,
-   "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 8,
-    "freshness": 17.1,
-    "undated": -6
-   },
-   "keywords": [
-    "hotel",
-    "signing"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "201a628eb6e3",
-   "title": "IHG strengthens Munich footprint with dual-hotel signing",
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-strengthens-munich-footprint-with-dual-hotel-signing",
-   "summary": "",
-   "kind": "item",
-   "source": "IHG news",
-   "source_id": "dev-ihg",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.7,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 17.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "69fe3e8e1956",
-   "title": "CEOs Survey of November 2026",
-   "url": "https://centralbank.go.ke/ceos-survey-of-september-2026",
-   "summary": "The November 2026 CEOs Survey showed that respondents remained optimistic about their firms\u2019 growth prospects and Kenya\u2019s economic outlook over the next 12 months. Respondents cited continued macroeconomic stability, ongoing infrastructure development, and improved agricultural production as key factors supporting the outlook for Kenya. However, high operating costs, subdued consumer demand, and g",
-   "kind": "item",
-   "source": "CBK weekly bulletin",
-   "source_id": "ke-cbk-bulletin",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 24,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "election",
-    "hotel",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "7a90c1a64448",
-   "title": "Why Hotel Operator Selection is More Complex Than It Looks",
-   "url": "https://www.hospitalitynet.org/opinion/4135885/why-hotel-operator-selection-is-more-complex-than-it-looks",
-   "summary": "Beyond brand recognition and fee structures, hotel owners must assess strategic fit, governance control, and cultural alignment when selecting operators for 10-to-20-year partnerships.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T15:08+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.5,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 17.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ce3368500b8e",
-   "title": "Sun PhuQuoc Airways Plans Tokyo late-Feb 2027 Launch",
-   "url": "https://www.aeroroutes.com/eng/261218-9g1q27nrt",
-   "summary": "Published at 0030PCT / 0730GMT 18DEC26 Sun PhuQuoc Airways in the first quarter of 2027 intends to launch scheduled service to Japan, as the carrier filed Ho Chi Minh City \u2013 Tokyo Narita schedule on its website. The airline intends to launch this route on 26FEB27 with Airbus A321neo aircraft. Service to be offered on daily basis. 9G470 SGN0045 \u2013 0830NRT 32Q D 9G471 NRT1000 \u2013 1505SGN 32Q D Screensh",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:44+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.5,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "843e8a4d17c1",
-   "title": "CEOs Survey of November 2026",
-   "url": "https://centralbank.go.ke/ceos-survey-of-september-2026",
-   "summary": "The November 2026 CEOs Survey showed that respondents remained optimistic about their firms\u2019 growth prospects and Kenya\u2019s economic outlook over the next 12 months. Respondents cited continued macroeconomic stability, ongoing infrastructure development, and improved agricultural production as key factors supporting the outlook for Kenya. However, high operating costs, subdued consumer demand, and g",
-   "kind": "item",
-   "source": "Central Bank of Kenya press releases",
-   "source_id": "ke-cbk-press",
-   "tier": 1,
-   "country": "KE",
-   "category": "central-bank",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T12:43+03:00",
    "published": "2026-12-18",
    "verdict": "CONSIDER"
   }
