@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-19T02:28:41+03:00",
+ "generated": "2026-12-19T07:18:55+03:00",
  "slot": "morning",
  "window_start": 1797606000,
- "observations_in_window": 301,
+ "observations_in_window": 376,
  "deduped_against": 8,
  "candidates": [
   {
-   "score": 120.5,
+   "score": 115.2,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 24,
-    "freshness": 11.3,
+    "freshness": 6.0,
     "undated": -6,
     "shock": 18
    },
@@ -45,14 +45,45 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 101.3,
+   "score": 91.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10,
+    "freshness": 19.8,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5a7666bef15f",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 86.0,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 14.4,
     "page_change": -4
    },
    "keywords": [],
@@ -78,14 +109,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.1,
+   "score": 80.8,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 14.5,
-    "corroborated": 10,
+    "freshness": 9.2,
     "page_change": -4
    },
    "keywords": [],
@@ -111,14 +141,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 92.9,
+   "score": 77.6,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 11.3,
-    "corroborated": 10,
+    "freshness": 6.0,
     "page_change": -4
    },
    "keywords": [],
@@ -144,13 +173,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 65.3,
+   "score": 60.0,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "undated": -6,
     "page_change": -4
    },
@@ -178,13 +207,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 104.7,
+   "score": 99.4,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 16,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -215,13 +244,88 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 88.7,
+   "score": 86.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "db39f0a7e09e",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 19 2026 NEW WORLD SCREWWORM - USA (31): (TEXAS) HORSE, MULTIPLE COUNTIES Sat Dec 1",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "1b556ec9408e",
+   "title": "Philippine Airlines Adds Seasonal Phu Quoc Service in 2Q27",
+   "url": "https://www.aeroroutes.com/eng/261218-prns27pqc",
+   "summary": "Published at 1701PCT 18DEC26 / 0001GMT 19DEC26 Philippine Airlines in the first half of Northern summer 2027 season plans to add new seasonal route to Vietnam, where the airline plans 3 weekly Manila \u2013 Phu Quoc service. Airbus A321 aircraft to serve this route from 30MAR27 to 29MAY27. PR577 MNL0840 \u2013 1015PQC 321 246 PR578 PQC1135 \u2013 1525MNL 321 246",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.4,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -248,13 +352,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.7,
+   "score": 83.4,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -281,13 +385,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.8,
+   "score": 82.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.4,
+    "freshness": 6.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -313,13 +417,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.8,
+   "score": 82.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.4,
+    "freshness": 6.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -345,13 +449,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.5,
+   "score": 82.2,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "undated": -6
    },
    "keywords": [],
@@ -378,78 +482,145 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.6,
+   "score": 80.2,
    "components": {
     "tier": 40,
     "category": 24,
-    "lead": 1.2,
+    "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.4,
-    "corroborated": 10
+    "freshness": 19.8,
+    "undated": -6
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7ad088be0588",
-   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
-   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
+   "dedupe_similarity": 0.17,
+   "id": "aeff2328b539",
+   "title": "Kenya Explores Collaboration with Japan to Strengthen Specialised Rehabilitation Services",
+   "url": "https://www.health.go.ke/index.php/kenya-explores-collaboration-japan-strengthen-specialised-rehabilitation-services",
    "summary": "",
    "kind": "item",
-   "source": "Uganda Ministry of Health \u2014 news",
-   "source_id": "ug-moh-news",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
    "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": "2026-12-17",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.6,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 1.2,
-    "relevance": 0,
-    "freshness": 11.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "78f3520c5992",
-   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
-   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda Ministry of Health",
-   "source_id": "ug-moh",
-   "tier": 1,
-   "country": "UG",
+   "country": "KE",
    "category": "health",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": "2026-12-17",
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.1,
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "b9b309d42196",
+   "title": "Kenya Explores Medical Technology Collaboration with Japan\u2019s Terumo Corporation",
+   "url": "https://www.health.go.ke/index.php/kenya-explores-medical-technology-collaboration-japans-terumo-corporation",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8370b80876e1",
+   "title": "Head of Public Service Mr Felix Koskei convene meeting to review the implementation of the Access to Government Procurement Opportunities (AGPO) programme.",
+   "url": "https://www.health.go.ke/index.php/head-public-service-mr-felix-koskei-convene-meeting-review-implementation-access-government",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "75ae791827ed",
+   "title": "Kenya Steps Up Global Efforts to Combat Snakebite Deaths and Disabilities",
+   "url": "https://www.health.go.ke/index.php/kenya-steps-global-efforts-combat-snakebite-deaths-and-disabilities",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.8,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -479,13 +650,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.1,
+   "score": 78.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -515,13 +686,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.1,
+   "score": 78.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -551,13 +722,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.9,
+   "score": 75.6,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 11.3,
+    "freshness": 6.0,
     "undated": -6
    },
    "keywords": [],
@@ -584,13 +755,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.7,
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.3,
+    "freshness": 6.0,
     "corroborated": 10
    },
    "keywords": [],
@@ -617,13 +788,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.7,
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.3,
+    "freshness": 6.0,
     "corroborated": 10
    },
    "keywords": [],
@@ -650,13 +821,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.7,
+   "score": 74.4,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.3,
+    "freshness": 6.0,
     "corroborated": 10
    },
    "keywords": [],
@@ -683,13 +854,116 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.5,
+   "score": 71.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 6.0
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "7ad088be0588",
+   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
+   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Ministry of Health \u2014 news",
+   "source_id": "ug-moh-news",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 6.0
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "78f3520c5992",
+   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
+   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Ministry of Health",
+   "source_id": "ug-moh",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-18T18:48+03:00",
+   "published": "2026-12-17",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "tourism",
+    "tourist",
+    "booking",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "bc20a9c34814",
+   "title": "France\u2019s Luxury Hotels in Paris Cut Festive Season Rates as Tourist Bookings Decline",
+   "url": "https://www.travelandtourworld.com/news/article/frances-luxury-hotels-in-paris-cut-festive-season-rates-as-tourist-bookings-decline",
+   "summary": "Image Credit: Washington Opera Paris Luxury hotels in Paris, France, were offering discounted accommodation ahead of Christmas as social unrest contributed to weaker festive travel demand. According to Reuters reporting on 18 December 2026, figures from MKG Consulting showed that Christmas week reservations had fallen by 11 percentage points year-on-year. The decline in bookings reflected growing ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.2,
    "components": {
     "tier": 40,
     "category": 5,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "undated": -6
    },
    "keywords": [],
@@ -714,13 +988,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.9,
+   "score": 69.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 14.5,
+    "freshness": 9.2,
     "undated": -6
    },
    "keywords": [],
@@ -744,16 +1018,51 @@
    ],
    "first_seen": "2026-12-18T21:40+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 72.3,
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "collapse"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e1695dc53b88",
+   "title": "Solar rescues poultry venture from collapse",
+   "url": "https://nation.africa/kenya/business/seeds-of-gold/solar-rescues-poultry-venture-from-collapse--11254330",
+   "summary": "Solar brooding works best with reliable hybrid backup for night-time or cloudy weather.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 67.0,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "undated": -6
    },
    "keywords": [
@@ -779,16 +1088,16 @@
    ],
    "first_seen": "2026-12-19T02:25+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 69.8,
+   "score": 64.5,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 20,
-    "freshness": 15.8,
+    "freshness": 10.5,
     "corroborated": 10
    },
    "keywords": [
@@ -819,13 +1128,118 @@
    "verdict": "weak"
   },
   {
-   "score": 69.1,
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "flood"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "0cd0b1a901a9",
+   "title": "Botched Gor-Ulinzi fixture raises queries on Kenya\u2019s readiness for Afcon ties",
+   "url": "https://nation.africa/kenya/sports/football/botched-gor-ulinzi-fixture-queries-kenya-readiness-afcon-ties-11254622",
+   "summary": "Thursday's league match was called off after Nyayo National Stadium floodlights failed.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "capacity"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "02d11253efed",
+   "title": "Shame of Trans Nzoia County fire engine in Nairobi as Kitale businesses go up in flames",
+   "url": "https://nation.africa/kenya/counties/trans-nzoia/shame-trans-nzoia-county-fire-engine-kitale-businesses-flames-11254600",
+   "summary": "Natembeya's administration under scrutiny over emergency response capacity.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e41138deee7e",
+   "title": "Credible voter register a must for fair elections",
+   "url": "https://nation.africa/kenya/blogs-opinion/editorials/credible-voter-register-a-must-for-fair-elections--11254772",
+   "summary": "IEBC must come clean on the issue of voter registration and correct any anomalies.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 63.8,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -853,13 +1267,13 @@
    "verdict": "weak"
   },
   {
-   "score": 69.1,
+   "score": 63.8,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -887,13 +1301,13 @@
    "verdict": "weak"
   },
   {
-   "score": 69.1,
+   "score": 63.8,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "corroborated": 10
    },
    "keywords": [
@@ -922,13 +1336,13 @@
    "verdict": "weak"
   },
   {
-   "score": 68.3,
+   "score": 63.0,
    "components": {
     "tier": 40,
     "category": 7,
     "lead": 3.6,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 14.4,
     "undated": -6
    },
    "keywords": [
@@ -954,434 +1368,6 @@
    ],
    "first_seen": "2026-12-19T02:25+03:00",
    "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 67.6,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 20,
-    "freshness": 11.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "gorilla",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2aa4dd656064",
-   "title": "Rwanda\u2019s Next Tourism Test: Turning a Gorilla Trek Into a Weeklong Stay",
-   "url": "https://skift.com/2026/12/18/rwandas-next-tourism-test-turning-a-gorilla-trek-into-a-weeklong-stay",
-   "summary": "Gorilla trekking remains Rwanda\u2019s great draw. A more interesting Kigali, major infrastructure bets, and restored landscapes are giving travelers reasons to build a fuller trip around it. The real test is making those extra nights work for conservation and communities, too.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 11.4,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "adr",
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ac0b2095106b",
-   "title": "Brazil striker Endrick wants to leave Real Madrid",
-   "url": "https://nilepost.co.ug/sports/395718/brazil-striker-endrick-wants-to-leave-real-madrid",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 65.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 15.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "signing",
-    "inflation"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a2999fe203ec",
-   "title": "2027 Budgets Rest on 1.8% Rate Growth, OYO\u2019s Parent Goes Public, and Hotel AI Faces Its Full-House Test",
-   "url": "https://www.hospitalitynet.org/editorial/4136165/2027-budgets-rest-on-18-rate-growth-oyos-parent-goes-public-and-hotel-ai-faces-its-full-house-test",
-   "summary": "Friday closed the week with hotels signing 2027 budgets on forecasts that leave rates behind inflation, and a closer look at what a newly listed hotel consolidator does with the hotels it buys.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T22:51+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "resort"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "50014067922c",
-   "title": "Atrium Hospitality Appoints Dylan Mingard to Senior Vice President Role",
-   "url": "https://www.hotelnewsresource.com/article144224.html",
-   "summary": "Atrium Hospitality has appointed Dylan Mingard, Senior Vice President, Capital, Facilities & Energy, putting him in charge of capital planning and project execution, facilities and engineering operations, and energy management across its nationwide hotel portfolio after he oversaw engineering, capital and energy strategy for 15 full-service hotels across eight states at HM Alpha Hotels & Resorts.",
-   "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d6519c40c25b",
-   "title": "6 Hotel Distribution Trends for Independent Hotels in 2027 (and What to Do About Each) - By Femke Nollet",
-   "url": "https://www.hotelnewsresource.com/article144222.html",
-   "summary": "Independent hotels received just 28% of ChatGPT hotel mentions in Brussels despite far outnumbering chains, according to a Lighthouse study of 4,545 prompts, and the company recommends that independent hoteliers heading into 2027 test whether AI assistants recommend their properties, keep listings consistent across platforms and rank booking channels by net revenue rather than volume.",
-   "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 14.5,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "signing",
-    "inflation"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "8b723c7b336d",
-   "title": "2027 Budgets Rest on 1.8% Rate Growth, OYO\u2019s Parent Goes Public, and Hotel AI Faces Its Full-House Test",
-   "url": "https://www.hospitalitynet.org/editorial/4136165/2027-budgets-rest-on-18-rate-growth-oyos-parent-goes-public-and-hotel-ai-faces-its-full-house-test",
-   "summary": "Friday closed the week with hotels signing 2027 budgets on forecasts that leave rates behind inflation, and a closer look at what a newly listed hotel consolidator does with the hotels it buys.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 14.5,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "booking",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5add99ac13ee",
-   "title": "Canary Technologies and Neobookings Announce New Integration for Smoother Direct Bookings",
-   "url": "https://www.hospitalitynet.org/news/4136163/canary-technologies-and-neobookings-announce-new-integration-for-smoother-direct-bookings",
-   "summary": "Canary Technologies integrates its AI guest communication tools with Neobookings, enabling Spanish hotels to handle calls and website inquiries around the clock to convert more conversations into direct bookings.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 65.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 14.5,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9953444b4540",
-   "title": "Is 2027 the year of hospitality slop?",
-   "url": "https://www.hospitalitynet.org/opinion/4136026/is-2027-the-year-of-hospitality-slop",
-   "summary": "The author predicts that by 2027, hotels built by outsiders chasing hospitality's growth trends will feel hollow, as most developers underestimate the unquantifiable human element that defines the sector.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.1,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 14.5,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "98a1d12fcabf",
-   "title": "Kalenda ya Minada ya Dhamana za Serikali",
-   "url": "https://www.bot.go.tz/webdocs/SiteDocuments/sw/2026121819311050.pdf",
-   "summary": "fr-FR fr-FRJAMHURI YA MUUNGANO WA TANZANIA fr-FR en-GBBENKI KUU YA TANZANIA en-GB en-GB en-GB 18 Desemba 2026 en-GB en-USTAARIFA KWA UMMA en-USKALENDA YA MINADA YA DHAMANA ZA SERIKALI KWA ROBO YA TATU YA MWAKA WA FEDHA 2026/27 en-USKwa niaba ya Serikali ya Jamhuri ya Muungano wa Tanzania, Benki Kuu ya Tanzania itaendesha minada ya Dhamana za Serikali za muda mfupi za siku 35, 91, 182, na 364, pamo",
-   "kind": "doc",
-   "source": "Bank of Tanzania",
-   "source_id": "tz-bot",
-   "tier": 1,
-   "country": "TZ",
-   "category": "central-bank",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 11.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "frequency",
-    "airport",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "423f59ccd655",
-   "title": "easyJet Adds Five New Routes From the UK and Germany to Italy and Greece for Summer 2027",
-   "url": "https://www.travelandtourworld.com/news/article/easyjet-adds-five-new-routes-from-the-uk-and-germany-to-italy-and-greece-for-summer-2027",
-   "summary": "Image Credit - easyJet easyJet has announced five new direct routes connecting the UK and Germany with Mediterranean destinations in Italy and Greece. The services will launch between March and May 2027, with advertised UK one-way fares starting at \u00a344.48. The expansion, announced on 17 December 2026 , includes flights to Salerno, Olbia, Cagliari, Corfu and Rhodes. It brings easyJet\u2019s newly announ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "0b1934ce0262",
-   "title": "Marriott Hotels Plans Cartagena, Colombia Debut Early 2027",
-   "url": "https://www.hotelnewsresource.com/article144226.html",
-   "summary": "Hoteles Estelar and Marriott International signed an agreement to convert the 338-room Estelar Cartagena de Indias Hotel & Convention Center to the Marriott Hotels brand. Hoteles Estelar will continue to operate the property, which is expected to join the brand in early 2027.",
-   "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b6adc204ae8c",
-   "title": "CAMO Hospitality Appoints Gavin Henriquez to Chief Operating Officer As Company Continues Nationwide Expansion",
-   "url": "https://www.hotelnewsresource.com/article144218.html",
-   "summary": "CAMO Hospitality promoted co-founder Gavin Henriquez to chief operating officer, putting kitchen operations, delivery, technology deployment and hotel partnerships under one leader as the company expands its managed, hotel-branded room service into new U.S. markets, enabling properties to offer the service without building or staffing their own kitchens.",
-   "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
    "verdict": "weak"
   }
  ]
