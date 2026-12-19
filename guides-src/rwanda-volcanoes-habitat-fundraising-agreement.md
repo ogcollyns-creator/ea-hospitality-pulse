@@ -4,8 +4,9 @@ slug: rwanda-volcanoes-habitat-fundraising-agreement
 description: On 15 December the Rwanda Development Board and the African Wildlife Foundation signed an eight-year agreement to mobilise $300 million for a 23 per cent expansion of Volcanoes National Park. Neither party has named an amount already secured. Gorilla tourism earned Rwanda $248 million last year, and the regional permit discount on RDB's own booking page expires in twelve days.
 category: Big Read
 updated: 2026-12-19
+image: "img/editions/rwanda-volcanoes-habitat-fundraising-agreement.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 The operative verb is mobilise.
 
 On Tuesday 15 December the Rwanda Development Board and the African Wildlife Foundation signed what both describe as a fundraising agreement: eight years in term, aimed at raising $300 million over ten, for the expansion of Volcanoes National Park and the communities around it. The African Wildlife Foundation will lead the raising, working with RDB through the Rwanda Nature Foundation. The agreement builds on a memorandum of understanding signed in February. Neither organisation's announcement names a sum already in hand, and neither names a gap.
