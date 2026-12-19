@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-19-evening",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, 19 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "KAWU and KCAA push the strike date to 8 January",
+  "bodyHtml": "<p><strong>Kenya&#x27;s aviation workers have suspended their 23 December strike at KCAA until 8 January, taking the walkout out of the Christmas peak</strong><br><em>🌆 Evening Wrap · Sat 19 Dec 2026 · catch-up: covers 17 to 19 Dec</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ KAWU and KCAA push the strike date to 8 January</span></p>\n<p><strong>What happened.</strong> KAWU&#x27;s notice of 16 Dec set a KCAA stoppage from 23 Dec <strong>(The Star, 16 Dec)</strong>. A joint KCAA–KAWU communication on 18 Dec suspended it to 8 Jan 2027 so the Salaries and Remuneration Commission can approve three CBAs unsigned since 2015 <strong>(Capital FM; Nairobi News, 19 Dec)</strong>.</p>\n<p><strong>Read.</strong> The only open item is SRC sign-off. If it slips, the strike returns while holiday guests are still flying home <strong>(our reading)</strong>. The last one disrupted JKIA for two days from 30 Aug <strong>(The Star, 1 Sep)</strong>.<br><span class=\"sowhat\">🎯 So what: stand down the 22 to 24 Dec rebooking plan and rerun it for 8 to 10 Jan: every guest on JKIA, Moi or Wilson, with airline and handler.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ Anthrax kills five on the Sabaki, north of Malindi, and part of the river is to be closed</span></p>\n<p><strong>What happened.</strong> Villagers ate a sick hippo found in the Sabaki on 1 Dec. A veterinary report dated 14 Dec counts five deaths, 26 admissions and 1,190 exposed <strong>(Nation)</strong>. The State Department for Livestock plans to restrict access to a stretch of the river <strong>(Kenyans.co.ke)</strong>. AP ran it worldwide on 16 Dec.</p>\n<p><strong>Read.</strong> Anthrax does not pass between people. Hotels are exposed through meat, estuary trips and a coast headline in peak week <strong>(our reading)</strong>.<br><span class=\"sowhat\">🎯 So what: Malindi and Watamu kitchens, get written proof this week that beef and goat come from inspected slaughter. Pause Sabaki estuary trips until the county lifts the restriction.</span><br><span class=\"tagline\">🏷 Beach | Kenya | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ EACC arrests two Tourism Fund officers in a levy shakedown in Mombasa</span></p>\n<p><strong>What happened.</strong> EACC arrested two officers on 16 Dec after a Mombasa restaurateur said they demanded KSh40,000 over alleged levy arrears and threatened closure <strong>(Kenyans.co.ke, citing EACC)</strong>.<br><span class=\"sowhat\">🎯 So what: keep 12 months of levy returns and receipts on site. Anyone alleging arrears gets a request for a written assessment, not cash.</span><br><span class=\"tagline\">🏷 City, Beach | Kenya | Confirmed | impact:margin</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>🇰🇪 Vaal Real Estate hands Divine Residences, 252 serviced units off Riverside Drive, Nairobi, to CityBlue to run; soft pre-launch 15 Dec <strong>(The Standard)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇺🇸 The CDC&#x27;s no-DRC attestation for all US-bound passengers hit its stated end, 23:59 EST 18 Dec; no extension in the Federal Register&#x27;s CDC feed <strong>(checked 19 Dec)</strong>. The DRC, Uganda and South Sudan entry ban runs to about 9 Jan <strong>(CDC, 10 Dec)</strong>.<br>🇮🇹 Neos adds a weekly Milan–Nairobi–Mombasa 787-9, 20 Jul to 28 Sep 2027 <strong>(AeroRoutes, 17 Dec)</strong>.<br>🇰🇪 MPs&#x27; transport committee backs 17 air services pacts <strong>(Nation, 16 Dec)</strong>.<br>🇪🇺 Brussels proposes new VAT rules for travel agents, from 1 Jul 2029 if all 27 states agree <strong>(European Commission, 17 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 23 Dec: Kenya Ebola-free if no case. 31 Dec: Rwanda&#x27;s US$500 gorilla promotion ends unless RDB extends it. 8 Jan: KAWU. 9 Jan: US entry order lapses.</p>\n<p><strong>🔍 BLIND SPOTS</strong> French advice on Kenya; the Kenya, Uganda, Tanzania and Rwanda gazettes; hotelsafrica.org.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-19-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-19-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-16-evening",
   "date": "2026-12-16",
   "dateDisplay": "Wednesday, 16 December 2026",
@@ -1558,6 +1567,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "KAWU and KCAA push the strike date to 8 January",
+  "body": "**What happened.** KAWU's notice of 16 Dec set a KCAA stoppage from 23 Dec *(The Star, 16 Dec)*. A joint KCAA–KAWU communication on 18 Dec suspended it to 8 Jan 2027 so the Salaries and Remuneration Commission can approve three CBAs unsigned since 2015 *(Capital FM; Nairobi News, 19 Dec)*. **Read.** The only open item is SRC sign-off. If it slips, the strike returns while holiday guests are still flying home *(our reading)*. The last one disrupted JKIA for two days from 30 Aug *(The Star, 1 Sep)*.",
+  "sowhat": "🎯 So what: stand down the 22 to 24 Dec rebooking plan and rerun it for 8 to 10 Jan: every guest on JKIA, Moi or Wilson, with airline and handler.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-19-evening",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, 19 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Anthrax kills five on the Sabaki, north of Malindi, and part of the river is to be closed",
+  "body": "**What happened.** Villagers ate a sick hippo found in the Sabaki on 1 Dec. A veterinary report dated 14 Dec counts five deaths, 26 admissions and 1,190 exposed *(Nation)*. The State Department for Livestock plans to restrict access to a stretch of the river *(Kenyans.co.ke)*. AP ran it worldwide on 16 Dec. **Read.** Anthrax does not pass between people. Hotels are exposed through meat, estuary trips and a coast headline in peak week *(our reading)*.",
+  "sowhat": "🎯 So what: Malindi and Watamu kitchens, get written proof this week that beef and goat come from inspected slaughter. Pause Sabaki estuary trips until the county lifts the restriction.",
+  "segments": [
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-19-evening",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, 19 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "EACC arrests two Tourism Fund officers in a levy shakedown in Mombasa",
+  "body": "**What happened.** EACC arrested two officers on 16 Dec after a Mombasa restaurateur said they demanded KSh40,000 over alleged levy arrears and threatened closure *(Kenyans.co.ke, citing EACC)*.",
+  "sowhat": "🎯 So what: keep 12 months of levy returns and receipts on site. Anyone alleging arrears gets a request for a written assessment, not cash.",
+  "segments": [
+   "city",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-19-evening",
+  "date": "2026-12-19",
+  "dateDisplay": "Saturday, 19 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Dutch travellers to East Africa pay €29.18 more in tax from 1 January",
   "body": "**What happened.** The Dutch Senate passed Belastingplan 2027 on 15 Dec. From 1 Jan, departures flying more than 5,500 km pay €59.43 *(KLM newsroom, 15 Dec; business.gov.nl)*, against a flat €30.25 in 2026 *(Belastingdienst, via Welingelichte Kringen)*. KLM will refund anyone already ticketed at the €74.81 first proposed. **Read.** Nairobi, Kilimanjaro, Entebbe and Kigali all sit in that band *(our reading)*. A family of four pays €116.72 more *(our arithmetic)*, on February-to-April quotes being written now.",
@@ -9727,4 +9796,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-19 14:42";
+window.BUILT_AT = "2026-12-19 15:09";

@@ -1,10 +1,10 @@
 window.LEDGER = {
- "updated": "2026-12-19 14:44",
+ "updated": "2026-12-19 15:10",
  "stats": {
-  "total": 292,
-  "open": 138,
-  "resolved": 148,
-  "correct": 107,
+  "total": 294,
+  "open": 139,
+  "resolved": 149,
+  "correct": 108,
   "partial": 1,
   "incorrect": 40,
   "void": 6,
@@ -57,22 +57,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "CHECKED 2026-12-15, STILL OPEN: the AFRAA news page's latest monthly performance update is August 2026 (released 15 Sep 2026: ADD 1,251,909 vs NBO 567,644). No AFRAA September or October 2026 monthly brief found on afraa.org or in Capital FM, Business Daily, The EastAfrican or ch-aviation. OAG (not AFRAA) puts ADD at c.1.19m vs NBO c.520k seats for September 2026, a gap of c.670k. That points to CORRECT but is not the named source. If no qualifying AFRAA brief dated on or before 15 Dec 2026 surfaces, void from 2027-01-14.",
    "source_url": "https://capitalfm.africa/jkia-ranks-sixth-in-africa-by-seat-capacity/",
-   "overdue": true
-  },
-  {
-   "id": "P297",
-   "made_date": "2026-12-13",
-   "edition": "pulse-2026-12-13-evening",
-   "claim": "KAWU will serve a formal seven-day strike notice on KCAA by 16 Dec 2026 - the CBAs it demands have been outstanding since 2015 and its 11 Dec ultimatum expires 15 Dec",
-   "resolution_criteria": "Credible Kenyan press (Kenyans.co.ke, Nation, Standard, The Star, Capital FM) or a KAWU/KCAA statement reporting a formal strike notice served on KCAA dated 15 or 16 Dec 2026 resolves CORRECT. CBAs signed or no notice by 16 Dec resolves INCORRECT",
-   "resolve_by": "2026-12-17",
-   "market": "KE",
-   "segment": "City| Bush| Beach",
-   "confidence": "low",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
    "overdue": true
   },
   {
@@ -873,6 +857,38 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.kenyans.co.ke/news/130148-cbk-retains-central-bank-rate-875-inflation-rises-76",
+   "overdue": false
+  },
+  {
+   "id": "P303",
+   "made_date": "2026-12-19",
+   "edition": "pulse-2026-12-19-evening",
+   "claim": "No KAWU strike or work stoppage will take place at any Kenyan airport between 19 Dec 2026 and 7 Jan 2027 - KAWU and KCAA suspended the 23 Dec notice to 8 Jan on 18 Dec",
+   "resolution_criteria": "Credible Kenyan press (Capital FM, Nation, Standard, The Star, Kenyans.co.ke) or a KAA/KCAA/KAWU statement reporting KAWU industrial action at any Kenyan airport dated 19 Dec 2026 to 7 Jan 2027 resolves INCORRECT; no such report by 8 Jan 2027 resolves CORRECT",
+   "resolve_by": "2027-01-08",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "high",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
+   "overdue": false
+  },
+  {
+   "id": "P304",
+   "made_date": "2026-12-19",
+   "edition": "pulse-2026-12-19-evening",
+   "claim": "KAWU will not start a strike at KCAA on 8 or 9 Jan 2027 - the only open item named is SRC approval of three CBAs, which we expect to land or be extended again",
+   "resolution_criteria": "Credible Kenyan press or a KCAA/KAWU statement reporting that KAWU members at KCAA stopped work on 8 or 9 Jan 2027 resolves INCORRECT; no stoppage reported on those dates (deal, extension or withdrawal) resolves CORRECT",
+   "resolve_by": "2027-01-11",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
    "overdue": false
   },
   {
@@ -2221,6 +2237,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P297",
+   "made_date": "2026-12-13",
+   "edition": "pulse-2026-12-13-evening",
+   "claim": "KAWU will serve a formal seven-day strike notice on KCAA by 16 Dec 2026 - the CBAs it demands have been outstanding since 2015 and its 11 Dec ultimatum expires 15 Dec",
+   "resolution_criteria": "Credible Kenyan press (Kenyans.co.ke, Nation, Standard, The Star, Capital FM) or a KAWU/KCAA statement reporting a formal strike notice served on KCAA dated 15 or 16 Dec 2026 resolves CORRECT. CBAs signed or no notice by 16 Dec resolves INCORRECT",
+   "resolve_by": "2026-12-17",
+   "market": "KE",
+   "segment": "City| Bush| Beach",
+   "confidence": "low",
+   "status": "correct",
+   "resolved_date": "2026-12-19",
+   "evidence": "KAWU issued a seven-day strike notice to KCAA on 16 Dec 2026 for a stoppage from 23 Dec (The Star, 16 Dec; Reuters via CNBC Africa, 17 Dec). The stated criterion (formal notice dated 15 or 16 Dec) is met. The strike was later suspended to 8 Jan 2027 on 18 Dec, which does not affect this call.",
+   "source_url": "https://www.the-star.co.ke/news/2026-12-16-kenya-airport-workers-issue-fresh-strike-notice",
+   "overdue": false
+  },
   {
    "id": "P296",
    "made_date": "2026-12-13",
