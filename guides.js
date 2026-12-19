@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "rwanda-volcanoes-habitat-fundraising-agreement",
+  "title": "Rwanda's new hotel rooms have opening dates. The habitat behind them has a fundraising agreement.",
+  "description": "On 15 December the Rwanda Development Board and the African Wildlife Foundation signed an eight-year agreement to mobilise $300 million for a 23 per cent expansion of Volcanoes National Park. Neither party has named an amount already secured. Gorilla tourism earned Rwanda $248 million last year, and the regional permit discount on RDB's own booking page expires in twelve days.",
+  "category": "Big Read",
+  "updated": "2026-12-19",
+  "readMins": 8,
+  "image": "img/editions/rwanda-volcanoes-habitat-fundraising-agreement.jpg"
+ },
+ {
   "slug": "asilia-nawiri-swiss-control-bed-count-test",
   "title": "Kenya cleared the sale of 21 safari camps on a bed-count test. The beds were not the asset.",
   "description": "The Competition Authority of Kenya has approved Swiss firm A Squared Holding AG taking sole control of Nawiri Group, owner of Asilia Africa, on findings that the buyer competes with nothing in Kenya and that safari lodging is fragmented in any case. Both are true, and both are horizontal. What changed hands is a demand channel, a set of community land leases and a development finance exit, and 15 of the 21 camps sit in a country whose own regulator opened its file in July.",
