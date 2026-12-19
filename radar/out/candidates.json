@@ -1,48 +1,44 @@
 {
- "generated": "2026-12-19T07:18:55+03:00",
- "slot": "morning",
- "window_start": 1797606000,
- "observations_in_window": 376,
+ "generated": "2026-12-19T12:21:01+03:00",
+ "slot": "midday",
+ "window_start": 1797652800,
+ "observations_in_window": 166,
  "deduped_against": 8,
  "candidates": [
   {
-   "score": 115.2,
+   "score": 101.8,
    "components": {
     "tier": 40,
     "category": 32,
-    "lead": 1.2,
-    "relevance": 24,
-    "freshness": 6.0,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 19.8,
     "undated": -6,
-    "shock": 18
+    "page_change": -4
    },
    "keywords": [
-    "advisory",
-    "terror"
+    "fee"
    ],
-   "shock_terms": [
-    "do not travel"
-   ],
+   "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c1c01f188467",
-   "title": "Trinidad and Tobago - Level 2: Exercise Increased Caution",
-   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
-   "summary": "Exercise increased caution in Trinidad and Tobago due to crime and terrorism . Some areas have increased risk. Read the entire Travel Advisory. Violent crime in Trinidad and Tobago has dropped since 2024 due to the country\u2019s security efforts. Crime remains a challenge throughout the country, especially in the capital, Port of Spain. U.S. Embassy personnel are not allowed to travel to many parts of",
-   "kind": "item",
-   "source": "US State Dept travel advisories (EA feed)",
-   "source_id": "adv-us-ea",
+   "dedupe_similarity": 0.14,
+   "id": "8b8428bf7e9c",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/19/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Fri, 18 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
    "tier": 1,
    "country": "REG",
    "category": "advisory",
    "segments": [
     "city",
-    "bush",
-    "beach"
+    "bush"
    ],
-   "first_seen": "2026-12-18T18:47+03:00",
+   "first_seen": "2026-12-19T12:19+03:00",
    "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
    "score": 91.4,
@@ -52,6 +48,38 @@
     "lead": 3.6,
     "relevance": 0,
     "freshness": 19.8,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "1b3342ba8e88",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-17",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 85.8,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 14.2,
     "page_change": -4
    },
    "keywords": [],
@@ -77,180 +105,51 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 86.0,
+   "score": 96.2,
    "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 14.4,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "60b0840871f9",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 80.8,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 9.2,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6e09f9228595",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":117,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 6.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "41931a38f375",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":115,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 60.0,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 14.4,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6bf1971082dc",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 534000180177622747-315898108830942390",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 99.4,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 16,
-    "freshness": 14.4,
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
+    "adr",
     "route",
     "airline",
     "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "484ea4358c09",
-   "title": "Removing Barriers to Growth Kirsten Interview with Rehmann CEO, Hahnair",
-   "url": "https://www.afraa.org/removing-barriers-to-growth-kirsten-interview-with-rehmann-ceo-hahnair",
-   "summary": "For many airlines, expanding internationally is not simply a question of launching new routes. Commercial success depends on whether flights can be distributed efficiently, ticketed globally, settled securely and [\u2026]",
+   "dedupe_similarity": 0.0,
+   "id": "f919ea90d3d0",
+   "title": "Sichuan Airlines Extra Chengdu \u2013 Madrid Flights in Feb 2027",
+   "url": "https://www.aeroroutes.com/eng/261219-3ufeb27mad",
+   "summary": "Published at 0100PCT / 0800GMT 19DEC26 Sichuan Airlines in mid-February 2027 schedules extra flights on Chengdu Tianfu \u2013 Madrid route, from 15FEB27 to 21FEB27, service to increase from 4 to 7 weekly, with A330-300. 3U3803 TFU0150 \u2013 0745MAD 333 D 3U3804 MAD1055 \u2013 0600+1TFU 333 246 3U3804 MAD1105 \u2013 0600+1TFU 333 x246",
    "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
   },
   {
-   "score": 86.2,
+   "score": 80.6,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -283,13 +182,83 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.2,
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "935710269dd1",
+   "title": "Sun PhuQuoc Adds Busan in NS27",
+   "url": "https://www.aeroroutes.com/eng/261219-9gns27pus",
+   "summary": "Published at 0200PCT / 0900GMT 19DEC26 Sun PhuQuoc Airways at the launch of Northern summer 2027 season plans to launch new route to Korea, with the addition of 1 daily Phu Quoc \u2013 Busan route. Airbus A321neo to serve this route on daily basis from 28MAR27. 9G440 PQC2350 \u2013 0705+1PUS 32N D 9G441 PUS0805 \u2013 1130PQC 32N D",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "66e6d6b878d6",
+   "title": "Air India Begins A350-1000 London Service From late-Dec 2026",
+   "url": "https://www.aeroroutes.com/eng/261219-aidec26351",
+   "summary": "Published at 0000PCT / 0700GMT 19DEC26 Air India starting tomorrow is launching Airbus A350-1000 aircraft operations on international route, initially on Delhi \u2013 London Heathrow route, from 20DEC26 to 31DEC26. Configuration of the A350-1000 is J44W32Y282. AI161 DEL0100 \u2013 0635LHR 351 D AI162 LHR0845 \u2013 0010+1DEL 351 D The A350-1000 entered service on 17DEC26, operating AI2977/2986, followed by servi",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.6,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "corroborated": 10
    },
    "keywords": [
@@ -319,176 +288,89 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.4,
+   "score": 78.2,
    "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 0,
-    "freshness": 14.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "725012568e0b",
-   "title": "AFRAA CEO SPOTLIGHT SERIES 2026: Sandrine de Saint Sauveur President & CEO, APG Inc",
-   "url": "https://www.afraa.org/afraa-ceo-spotlight-series-2026-sandrine-de-saint-sauveur-president-ceo-apg-inc",
-   "summary": "FROM GLOBAL REACH TO LOCAL RELEVANCE APG has built a network spanning more than 170 countries, with a particularly extensive footprint across Africa and the Middle East. Your philosophy [\u2026]",
-   "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 83.4,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 0,
-    "freshness": 14.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "18ebb41d8f94",
-   "title": "What lessons has Amadeus learned from real AI deployments?",
-   "url": "https://www.afraa.org/what-lessons-has-amadeus-learned-from-real-ai-deployments",
-   "summary": "Successful AI deployment in travel starts with a clearly defined customer or business problem. Use cases need measurable value, trusted data and integration with real operational workflows to move from [\u2026]",
-   "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.5,
-   "components": {
-    "tier": 40,
-    "category": 24,
+    "tier": 5,
+    "category": 5,
     "lead": 2.4,
-    "relevance": 0,
-    "freshness": 6.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "eb0174b34fa0",
-   "title": "SitRep N\u00b0217/MVE-BDBV/17/12/2026",
-   "url": "https://insp.cd/sitrep-n217-mve-bdbv-17-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-18T18:49+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.5,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 6.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b3ec391143af",
-   "title": "SitRep N\u00b0216/MVE-BDBV/16/12/2026",
-   "url": "https://insp.cd/sitrep-n216-mve-bdbv-16-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-18T18:49+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.2,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 14.4,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "65ffe6b3eb4e",
-   "title": "Commission seeks evidence on certain single-use packaging restrictions that apply from 2030 onwards",
-   "url": "https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en",
-   "summary": "",
-   "kind": "item",
-   "source": "European Commission \u2014 green claims / EmpCo",
-   "source_id": "eu-green-claims",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 80.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
+    "relevance": 36,
     "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "eta",
+    "airport",
+    "operator",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "667672f382f1",
+   "title": "UK Christmas Travel 2026: Birmingham Rail Closures and Revised Transport Timetables",
+   "url": "https://www.travelandtourworld.com/news/article/uk-christmas-travel-2026-birmingham-rail-closures-and-revised-transport-timetables",
+   "summary": "Image: Network Rail Birmingham and the wider Midlands in the United Kingdom will experience changes to rail, road and bus services during Christmas and New Year 2026\u20132027 as transport operators undertake scheduled infrastructure improvements and introduce festive timetables. Network Rail will suspend train services at Birmingham New Street from 24 to 28 December for a \u00a313 million overhead electric",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax",
+    "vat",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "38ef9c465dc6",
+   "title": "600 CEOs Issue 8 Demands to Ruto Amid High Taxes & Expensive Loans",
+   "url": "https://www.kenyans.co.ke/news/130418-600-ceos-issue-8-demands-ruto-including-cheaper-loans-favourable-taxes",
+   "summary": "The CEOs warned that failure to address these challenges could increase business costs, discourage investment and threaten the growth of private companies.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.6,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 14.2,
     "undated": -6
    },
    "keywords": [],
@@ -515,13 +397,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 74.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "undated": -6
    },
    "keywords": [],
@@ -548,13 +430,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 74.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "undated": -6
    },
    "keywords": [],
@@ -581,13 +463,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 74.6,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "undated": -6
    },
    "keywords": [],
@@ -614,316 +496,89 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 74.2,
    "components": {
-    "tier": 20,
+    "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 28,
-    "freshness": 14.4,
+    "relevance": 32,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "occupancy",
-    "adr",
-    "revpar",
-    "hotel"
+    "arrivals",
+    "capacity",
+    "hotel",
+    "tourism",
+    "tourist",
+    "passenger"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "4050e1f6d1a0",
-   "title": "Colorado Mountain Hotel Market Outlook: Weathering 2026, Rebounding to Record RevPAR in 2027",
-   "url": "https://www.hotelnewsresource.com/article144221.html",
-   "summary": "Colorado\u2019s mountain hotel markets held rate in 2026 despite one of the worst ski seasons on record and an active wildfire summer, with occupancy falling 3.0% while ADR rose about 2.5%. Assuming more typical snow and fire conditions, we expect both occupancy and rate to rebound in 2027, pushing RevPAR upward roughly 7.0% to a new record.",
+   "dedupe_similarity": 0.14,
+   "id": "05d1a05f2b23",
+   "title": "Dominican Republic and Cura\u00e7ao Report Tourism Growth as Jamaica Restores Hotel Capacity",
+   "url": "https://www.travelandtourworld.com/news/article/dominican-republic-and-curacao-report-tourism-growth-as-jamaica-restores-hotel-capacity",
+   "summary": "Image: Cura\u00e7ao Tourist Board The Dominican Republic and Cura\u00e7ao recorded higher visitor arrivals between January and November 2026, while Jamaica continued restoring hotel accommodation following Hurricane Melissa. Official tourism figures released in December show that the Dominican Republic welcomed more than 11 million visitors and Cura\u00e7ao registered an 11% increase in overnight arrivals. Jamai",
    "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
    "country": "GLOBAL",
    "category": "trade",
    "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 14.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cbee9482ab5f",
-   "title": "Philippine Airlines Adds Okinawa in NS27",
-   "url": "https://www.aeroroutes.com/eng/261218-prns27oka",
-   "summary": "Published at 1600PCT / 2300GMT 18DEC26 Philippine Airlines at the launch of Northern summer 2027 season plans to launch new route to Japan, where the airline schedules Manila \u2013 Okinawa inaugural on 28MAR27. Airbus A321 aircraft to serve this route 3 times weekly. PR416 MNL0705 \u2013 1030OKA 321 357 PR415 OKA1130 \u2013 1315MNL 321 357",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-19T02:25+03:00",
+   "first_seen": "2026-12-19T12:19+03:00",
    "published": "2026-12-19",
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.8,
+   "score": 68.2,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
+    "category": 4,
+    "lead": 2.4,
     "relevance": 12,
-    "freshness": 14.4,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "route",
-    "airline"
+    "vat",
+    "traffic"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "39b10f49c82d",
-   "title": "Copa Airlines Adds Phoenix From May 2027",
-   "url": "https://www.aeroroutes.com/eng/261218-cmns27phx",
-   "summary": "Published at 1500PCT / 2200GMT 18DEC26 Copa Airlines in the second quarter of 2027 plans to launch new service to the US, as the carrier schedules Panama City \u2013 Phoenix inaugural on 12MAY27. Boeing 737-800 aircraft will serve this route 4 times weekly. CM895 PTY1600 \u2013 2031PHX 738 x246 CM896 PHX2201 \u2013 0558+1PTY 738 x246",
+   "dedupe_similarity": 0.14,
+   "id": "9031cad079f3",
+   "title": "Travellers Stranded Overnight as Massive Traffic Jam Hits Nairobi-Nakuru Highway",
+   "url": "https://www.kenyans.co.ke/news/130416-travellers-stranded-overnight-heavy-congestion-hits-nairobi-nakuru-highway",
+   "summary": "Footage seen by Kenyans.co.ke showed long lines of trucks, buses and private cars lined up along the highway, with motorists struggling to make progress.",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-19",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 75.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 6.0,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "8c0653536d62",
-   "title": "Routine Message: U.S. Embassy Nairobi \u2013 Holiday Hours",
-   "url": "https://ke.usembassy.gov/routine-message-u-s-embassy-nairobi-holiday-hours",
-   "summary": "",
-   "kind": "item",
-   "source": "US Embassy Nairobi \u2014 travel advisory & alerts",
-   "source_id": "adv-us-embassy-kenya",
-   "tier": 1,
    "country": "KE",
-   "category": "advisory",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
   },
   {
-   "score": 74.4,
-   "components": {
-    "tier": 40,
-    "category": 16,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 6.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a35aa5248fee",
-   "title": "Bid Notice \u2013 Supply Of Brand-New Station Wagon Vehicles",
-   "url": "https://www.ubos.org/2026/12/18/bid-notice-supply-of-brand-new-station-wagon-vehicles",
-   "summary": "The Uganda Bureau of Statistics has allocated/received funds GOU for the acquisition of brand-new station wagon vehicles\u2026 [\u2026] The post Bid Notice \u2013 Supply Of Brand-New Station Wagon Vehicles appeared first on Uganda Bureau of Statistics .",
-   "kind": "item",
-   "source": "UBOS statistical releases",
-   "source_id": "ug-ubos",
-   "tier": 1,
-   "country": "UG",
-   "category": "statistics",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.4,
-   "components": {
-    "tier": 40,
-    "category": 16,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 6.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "31af1da9706a",
-   "title": "National Statistical System Newsletter \u2013 Issue 06 October to December 2026",
-   "url": "https://www.ubos.org/2026/12/18/national-statistical-system-newsletter-issue-06-october-to-december-2026",
-   "summary": "Uganda Bureau of Statistics presents the 6th Edition of the National Statistical System (NSS) Newsletter for the [\u2026] The post National Statistical System Newsletter \u2013 Issue 06 October to December 2026 appeared first on Uganda Bureau of Statistics .",
-   "kind": "item",
-   "source": "UBOS statistical releases",
-   "source_id": "ug-ubos",
-   "tier": 1,
-   "country": "UG",
-   "category": "statistics",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.4,
-   "components": {
-    "tier": 40,
-    "category": 16,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 6.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e7d73ae78eed",
-   "title": "External Trade Statistics, October 2026",
-   "url": "https://www.ubos.org/2026/12/18/external-trade-statistics-october-2026",
-   "summary": "External Trade Statistics for October 2026. Composition of Exports from 1996 to October 2026 | Composition of [\u2026] The post External Trade Statistics, October 2026 appeared first on Uganda Bureau of Statistics .",
-   "kind": "item",
-   "source": "UBOS statistical releases",
-   "source_id": "ug-ubos",
-   "tier": 1,
-   "country": "UG",
-   "category": "statistics",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 1.2,
-    "relevance": 0,
-    "freshness": 6.0
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7ad088be0588",
-   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
-   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda Ministry of Health \u2014 news",
-   "source_id": "ug-moh-news",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": "2026-12-17",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.2,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 1.2,
-    "relevance": 0,
-    "freshness": 6.0
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "78f3520c5992",
-   "title": "MINISTRY OF HEALTH MOVES TO REGULATE INDUSTRIALLY PRODUCED TRANS-FATTY ACIDS AS STUDY LINKS THEM TO HEART DISEASES",
-   "url": "http://localhost:8080/MINISTRY-OF-HEALTH-MOVES-TO-REGULATE-INDUSTRIALLY-PRODUCED-TRANS-FATTY-ACIDS-AS-STUDY-LINKS-THEM-TO-HEART-DISEASES",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda Ministry of Health",
-   "source_id": "ug-moh",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:48+03:00",
-   "published": "2026-12-17",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.2,
+   "score": 64.6,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "corroborated": 10
    },
    "keywords": [
@@ -954,80 +609,87 @@
    ],
    "first_seen": "2026-12-19T07:17+03:00",
    "published": "2026-12-19",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.2,
-   "components": {
-    "tier": 40,
-    "category": 5,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 14.4,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "95c40753ddeb",
-   "title": "Press releases WRRC Yangzhou 27 logo and mascot unveiled 18/12/2026",
-   "url": "https://www.worldathletics.org/en/news/press-releases/wrrc-yangzhou-27-logo-and-mascot-unveiled",
-   "summary": "",
-   "kind": "item",
-   "source": "World Athletics \u2014 press releases",
-   "source_id": "global-worldathletics-news",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "mice",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.6,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 9.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "923787bb1b3b",
-   "title": "Uganda advances tobacco control through sustainable farming livelihoods in Masindi",
-   "url": "https://www.afro.who.int/countries/uganda/news/uganda-advances-tobacco-control-through-sustainable-farming-livelihoods-masindi",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Uganda country newsroom",
-   "source_id": "who-afro-uganda",
-   "tier": 1,
-   "country": "UG",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": null,
    "verdict": "weak"
   },
   {
-   "score": 68.2,
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "traffic",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a6b1eb808ab8",
+   "title": "Traffic Disruption on Thika Road After Accident Involving Matatu",
+   "url": "https://www.kenyans.co.ke/news/130421-traffic-disruption-thika-road-after-accident-involving-car-matatu",
+   "summary": "Images seen by Kenyans.co.ke showed vehicles stuck in the heavy traffic snarl-up, with some passengers seen alighting from matatus as congestion slowly built up.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "29e90fc30592",
+   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+   "url": "https://nation.africa/kenya/news/world/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says-11254890",
+   "summary": "The organisation has been sidelined in major peacemaking efforts and is coping with severe...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.6,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "corroborated": 10
    },
    "keywords": [
@@ -1056,85 +718,193 @@
    "verdict": "weak"
   },
   {
-   "score": 67.0,
+   "score": 62.2,
    "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 14.4,
-    "undated": -6
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
    },
    "keywords": [
-    "arrivals"
+    "capacity",
+    "hotel",
+    "tourism",
+    "rooms"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.14,
-   "id": "ee26d6f45ba7",
-   "title": "Press release International Business Travel Arrivals Set to Grow 11% in 2027 as Global Demand Accelerates, WTTC Forecasts 18 Dec 2026",
-   "url": "https://wttc.org/news/international-business-travel-grow-wttc-forecasts",
-   "summary": "",
+   "id": "6eaff195bfcf",
+   "title": "Saudi Arabia\u2019s AlWadi Development in Abha Adds New International Hotel Plans",
+   "url": "https://www.travelandtourworld.com/news/article/saudi-arabias-alwadi-development-in-abha-adds-new-international-hotel-plans",
+   "summary": "Saudi Arabia\u2019s ARDARA Development Company has signed hotel management agreements with Hilton and Minor Hotels and a memorandum of understanding with Accor for three proposed hospitality properties at AlWadi in Abha. Announced by the Saudi Press Agency on December 18, 2026, the arrangements support efforts to expand accommodation capacity, diversify tourism services and develop the Aseer region as ",
    "kind": "item",
-   "source": "WTTC news",
-   "source_id": "sm-wttc",
-   "tier": 1,
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
    "country": "GLOBAL",
-   "category": "body",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": null,
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
    "verdict": "weak"
   },
   {
-   "score": 64.5,
+   "score": 62.2,
    "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
     "relevance": 20,
-    "freshness": 10.5,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "election",
-    "hotel",
-    "resort",
+    "fee",
+    "airport",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "111c28cd43d4",
+   "title": "easyJet flight U25636 From Sharm el-Sheikh Diverts to Amsterdam Squawking 7700",
+   "url": "https://www.travelandtourworld.com/news/article/easyjet-flight-u25636-from-sharm-el-sheikh-diverts-to-amsterdam-squawking-7700",
+   "summary": "Courtesy of FlightAware easyJet flight U25636 from Sharm el-Sheikh International Airport (SSH) to Newcastle International Airport (NCL) diverted to Amsterdam Airport Schiphol (AMS) on December 18, 2026, after broadcasting Squawk 7700, according to verified flight tracking records. Following a stopover at Schiphol, the aircraft departed onward to Newcastle early on December 19. The alert was logged",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
     "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "safari"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "895f1bc9e40c",
+   "title": "Kenya Railways Returns Kisumu Safari Train, Sets Fares and Schedule",
+   "url": "https://www.kenyans.co.ke/news/130420-kenya-railways-returns-kisumu-safari-train-festive-season",
+   "summary": "Kenya Railways set new travel dates, ticket prices and departure times for the train even as Kenyans rush home for the December festivities.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "12e6f200ebe3",
+   "title": "Coast police boss Ali Nuno assures tourists, residents of festive security; warns drunk drivers",
+   "url": "https://nation.africa/kenya/videos/coast-police-boss-ali-nuno-assures-tourists-residents-of-festive-security-warns-drunk-drivers-11254902",
+   "summary": "",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "opening"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "56f3eab8dcbd",
-   "title": "Linda Alinda Ikanza Elected Uganda Law Society President",
-   "url": "https://softpower.ug/linda-alinda-ikanza-elected-uganda-law-society-president",
-   "summary": "Counsel Linda Alinda Ikanza has been elected President of the Uganda Law Society (ULS) for the 2026/27 term, defeating three other candidates in elections held on Friday at Imperial Resort Beach Hotel in Entebbe. Ikanza defeated Ahmed Kalule Mukasa, Kenneth Muhangi and Isaac Atukunda to take over the leadership of the professional body, succeeding Isaac [\u2026] The post Linda Alinda Ikanza Elected Uga",
+   "id": "a26a6dfff87b",
+   "title": "Ethiopian refugees in Moyale schools urged to return home as calm returns before reopening",
+   "url": "https://nation.africa/kenya/videos/ethiopian-refugees-in-moyale-schools-urged-to-return-home-as-calm-returns-before-reopening-11254898",
+   "summary": "",
    "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
    "tier": 2,
-   "country": "UG",
+   "country": "KE",
    "category": "press",
    "segments": [
+    "city",
     "bush",
-    "city"
+    "beach"
    ],
-   "first_seen": "2026-12-18T22:51+03:00",
-   "published": "2026-12-18",
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 58.6,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "corroborated": 10
    },
    "keywords": [
@@ -1163,13 +933,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 58.6,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "corroborated": 10
    },
    "keywords": [
@@ -1198,13 +968,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 58.6,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.2,
     "corroborated": 10
    },
    "keywords": [
@@ -1233,141 +1003,419 @@
    "verdict": "weak"
   },
   {
-   "score": 63.8,
+   "score": 58.2,
    "components": {
-    "tier": 20,
+    "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 12,
-    "freshness": 14.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "16ef5ea724a6",
-   "title": "Hampton Inn Easton in Maryland Sold",
-   "url": "https://www.hotelnewsresource.com/article144225.html",
-   "summary": "Plamondon Hospitality Partners acquired the 74-room Hampton Inn Easton in Maryland on Dec. 8, 2026. The hotel will remain affiliated with Hilton, and Plamondon plans to renovate it in Q1 2028.",
-   "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.8,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 14.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "arrivals",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "ad48e6d8fcc1",
-   "title": "International Business Travel Arrivals Set to Grow 11% in 2027 As Global Demand Accelerates, WTTC Forecasts",
-   "url": "https://www.hotelnewsresource.com/article144223.html",
-   "summary": "The World Travel & Tourism Council projects that global overnight international business arrivals will rise 11.2% to 206.6 million in 2027 and visitor spending will climb 11.9% to US$274.1 billion, with Europe remaining the largest market, the Middle East growing fastest, and the report urging destinations to invest in business events and improve transport connections to attract corporate traveler",
-   "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.8,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 14.4,
+    "relevance": 16,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
     "hotel",
-    "summit",
-    "investment"
+    "resort",
+    "opening",
+    "operator"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.14,
-   "id": "1b3d0dc33f71",
-   "title": "From Silverthorne to Dillon: Prime Investment Properties Sells, Lists and Launches Three Summit County Hotels",
-   "url": "https://www.hotelnewsresource.com/article144220.html",
-   "summary": "Following its January 2026 sale of the Silver Inn to the Town of Silverthorne, Prime Investment Properties has listed the New Summit Inn in Frisco for $5.7 million and plans to list the Dillon Inn for $5.995 million, with buyers of the Frisco property able to continue hotel operations or seek approval for a housing conversion.",
+   "id": "5e7bf763a3d2",
+   "title": "Spain\u2019s 2027 Hotel Openings Include New Resorts in Ibiza, Majorca and \u00c1vila",
+   "url": "https://www.travelandtourworld.com/news/article/spain-to-welcome-new-hotels-and-wellness-resorts-across-five-destinations-in-2027",
+   "summary": "Image: Zest Hotel & Resort Hotel operators including Six Senses, Lanserhof, Fournais and Sercotel have announced plans to open properties across Spain in 2027, expanding accommodation options in Ibiza, Majorca, \u00c1vila, the Costa del Sol and A Coru\u00f1a. The developments will cater to travellers seeking countryside retreats, medical wellness programmes, coastal holidays and business accommodation. Amon",
    "kind": "item",
-   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
-   "source_id": "gl-hvs-market-reports",
-   "tier": 2,
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
    "country": "GLOBAL",
    "category": "trade",
-   "segments": [
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.0,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 14.4,
-    "undated": -6
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "2b0efd757afc",
-   "title": "Governance WTTC Hails Japan as a Travel & Tourism Model for the World with Global Champion Award 14 Dec 2026",
-   "url": "https://wttc.org/news/wttc-hails-japan-as-a-travel-tourism-model-for-the-world-with-global-champion-award",
-   "summary": "",
-   "kind": "item",
-   "source": "WTTC news",
-   "source_id": "sm-wttc",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "body",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-19T02:25+03:00",
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.8,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 14.2,
+    "corroborated": 10
+   },
+   "keywords": [
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "134495a9d00b",
+   "title": "Reduced Staff Turnover, Improved Guest Service: Digital Tipping at Hyatt Place Durham Southpoint",
+   "url": "https://www.hospitalitynet.org/casestudy/4135998/reduced-staff-turnover-improved-guest-service-digital-tipping-at-hyatt-place-durham-southpoint",
+   "summary": "Hyatt Place Durham Southpoint credits Canary's Digital Tipping with reduced housekeeper turnover and a 6-point cleanliness score jump, from 92 to 98.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-18",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.6,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 14.2,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "airport",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "09fcf26ef133",
+   "title": "UK Christmas Getaway Begins with Increased Airport Demand and Motorway Congestion",
+   "url": "https://www.travelandtourworld.com/news/article/uk-christmas-getaway-begins-with-increased-airport-demand-and-motorway-congestion",
+   "summary": "Image Credit: Visit Britain The United Kingdom entered a busy Christmas travel period on Friday, 18 December 2026, with increased passenger demand at major airports and an estimated 24.9 million vehicles expected on the roads. ABTA forecast that approximately 5.5 million people would travel overseas during the festive holidays. UK Airports Prepare for Christmas Departures ABTA, the travel industry",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.6,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 14.2,
+    "corroborated": 10
+   },
+   "keywords": [
+    "visa",
+    "route",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "3a18474b7313",
+   "title": "Kazakhstan Agrees to Extend Visa-Free Stay for HKSAR Passport Holders From 14 to 30 Days",
+   "url": "https://www.travelandtourworld.com/news/article/visa-free-travel-to-kazakhstan-hksar-passport-holders",
+   "summary": "Visa-free travel to Kazakhstan could soon give Hong Kong holidaymakers an extra 16 days to explore the country. On 17 December 2026, Kazakhstan and Hong Kong signed an agreement to extend the maximum stay for HKSAR passport holders from 14 to 30 days. As of 19 December, the 14-day limit still applies. That matters for anyone planning a three-week holiday on Cathay Pacific\u2019s new Almaty route. The f",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.6,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 14.2,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "capacity",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "df81348d60d3",
+   "title": "US-Based Carnival Corporation Sees Strong Cruise Demand for 2027 and 2028",
+   "url": "https://www.travelandtourworld.com/news/article/us-based-carnival-corporation-sees-strong-cruise-demand-for-2027-and-2028",
+   "summary": "Image Credit - Carnival Cruise Carnival Corporation, headquartered in Miami, United States, has reported that nearly two-thirds of its 2027 cruise capacity is already booked. According to the company's fourth-quarter and full-year financial results published on 18 December 2026, advance reservations for 2027 and 2028 have reached their highest levels for this stage of the booking cycle, with highe",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T07:17+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "26936e73a97a",
+   "title": "Standard Group Appoints New Board Chair",
+   "url": "https://www.kenyans.co.ke/news/130427-standard-group-appoints-tom-odongo-board-chairperson",
+   "summary": "Standard Group is undergoing further leadership changes following October\u2019s director appointments and the recent instatement of new CEO Naim Bilal.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "c2431af0f083",
+   "title": "Five Forests That Supply More Than 75% of Kenya's Renewable Water",
+   "url": "https://www.kenyans.co.ke/news/130376-five-forests-supply-more-75-kenyas-renewable-surface-water",
+   "summary": "Kenya lost 308,341 hectares of dense forest between 2021 and 2025, representing a 27 per cent decline, according to a December 2026 KNBS report.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.33,
+   "id": "34f51c993aab",
+   "title": "Kenya Eyes New Training for Diplomats to Tackle Fresh Threats",
+   "url": "https://www.kenyans.co.ke/news/130424-kenya-pushes-specialised-training-diplomats-tackle-cybersecurity-threats",
+   "summary": "During the UN Internet Governance Forum, PS Sing\u2019Oei flagged emerging threats to international relations, signalling a new approach for diplomatic institutions.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "5b782f79ec28",
+   "title": "NEMA Arrests Traders, Seizes Illegal Bags as Nationwide Crackdown Continues",
+   "url": "https://www.kenyans.co.ke/news/130417-nema-arrests-traders-seizes-65000-illegal-polythene-bags-narok",
+   "summary": "Traders across Kenya are facing renewed scrutiny as NEMA steps up enforcement against the sale, possession and distribution of banned plastic bags.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b51657e389ff",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 19 2026 AMOEBIC MENINGOENCEPHALITIS - INDIA (02): (KERALA) FATAL Sat Dec 19 2026 P",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
    "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e7bcbc55c94d",
+   "title": "Sh260 vaccine enough to save sheep and goats from viral illness",
+   "url": "https://nation.africa/kenya/business/seeds-of-gold/sh260-vaccine-save-sheep-and-goats-from-viral-illness-11254334",
+   "summary": "The impact of PPR disease, vaccination cost and eradication efforts.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "eb024bf4206d",
+   "title": "Farmers in Makueni County taste profits in lemon grass",
+   "url": "https://nation.africa/kenya/business/seeds-of-gold/farmers-in-makueni-county-taste-profits-in-lemon-grass--11254332",
+   "summary": "600 small-scale farmers growing lemon grass, a drought-resistant crop that matures in about 100...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T12:19+03:00",
+   "published": "2026-12-19",
    "verdict": "weak"
   }
  ]
