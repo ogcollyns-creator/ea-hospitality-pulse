@@ -1,5 +1,5 @@
 window.REVIEWS = {
- "updated": "2026-12-19 10:26 UTC",
+ "updated": "2026-12-20 10:33 UTC",
  "source": "Google Places API (New) — official licensed API",
  "note": "Public star ratings and review counts for the fixed rate basket. Ratings are lifetime averages and move slowly; the useful signal is review VELOCITY (new reviews per week) and divergence between neighbours.",
  "markets": {
