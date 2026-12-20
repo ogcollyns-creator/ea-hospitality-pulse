@@ -4,8 +4,9 @@ slug: uganda-six-month-casual-clock-moved-to-an-invoice
 description: The Employment (Amendment) Act caps casual employment at six continuous months and counts a lay-off followed by a rehire as unbroken service. It has been law since June. In a Kampala room in November, with representatives of 26 hotels present, a union official said the sector's casuals run for five years, and an ILO facilitator said the new due diligence toolkit would have to reach the labour agencies the hotels buy from.
 category: Big Read
 updated: 2026-12-20
+image: "img/editions/uganda-six-month-casual-clock-moved-to-an-invoice.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 Moses Mauku had the line of the week. In a Kampala conference room in the second week of November, with representatives of twenty six hotels sitting in front of him, the official from the Hotel, Tourism and Allied Workers Union put the sector's labour problem in one sentence: "The casual people come and they work for even 5 years and they are still called casuals."
 
 He was describing something that stopped being lawful in June.
