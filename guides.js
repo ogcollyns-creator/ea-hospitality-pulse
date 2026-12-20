@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "uganda-six-month-casual-clock-moved-to-an-invoice",
+  "title": "Uganda put a six-month clock on casual work. The union says the casuals have been there five years.",
+  "description": "The Employment (Amendment) Act caps casual employment at six continuous months and counts a lay-off followed by a rehire as unbroken service. It has been law since June. In a Kampala room in November, with representatives of 26 hotels present, a union official said the sector's casuals run for five years, and an ILO facilitator said the new due diligence toolkit would have to reach the labour agencies the hotels buy from.",
+  "category": "Big Read",
+  "updated": "2026-12-20",
+  "readMins": 8,
+  "image": "img/editions/uganda-six-month-casual-clock-moved-to-an-invoice.jpg"
+ },
+ {
   "slug": "rwanda-volcanoes-habitat-fundraising-agreement",
   "title": "Rwanda's new hotel rooms have opening dates. The habitat behind them has a fundraising agreement.",
   "description": "On 15 December the Rwanda Development Board and the African Wildlife Foundation signed an eight-year agreement to mobilise $300 million for a 23 per cent expansion of Volcanoes National Park. Neither party has named an amount already secured. Gorilla tourism earned Rwanda $248 million last year, and the regional permit discount on RDB's own booking page expires in twelve days.",

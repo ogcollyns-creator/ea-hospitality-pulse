@@ -1,5 +1,5 @@
 window.LEDGER = {
- "updated": "2026-12-19 15:15",
+ "updated": "2026-12-20 10:52",
  "stats": {
   "total": 294,
   "open": 139,
@@ -89,7 +89,7 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P150",
