@@ -1,316 +1,18 @@
 {
- "generated": "2026-12-19T23:58:27+03:00",
- "slot": "evening",
- "window_start": 1797595200,
- "observations_in_window": 702,
+ "generated": "2026-12-20T03:34:12+03:00",
+ "slot": "morning",
+ "window_start": 1797692400,
+ "observations_in_window": 148,
  "deduped_against": 11,
  "candidates": [
   {
-   "score": 109.2,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 1.2,
-    "relevance": 24,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "advisory",
-    "terror"
-   ],
-   "shock_terms": [
-    "do not travel"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c1c01f188467",
-   "title": "Trinidad and Tobago - Level 2: Exercise Increased Caution",
-   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.tto.html",
-   "summary": "Exercise increased caution in Trinidad and Tobago due to crime and terrorism . Some areas have increased risk. Read the entire Travel Advisory. Violent crime in Trinidad and Tobago has dropped since 2024 due to the country\u2019s security efforts. Crime remains a challenge throughout the country, especially in the capital, Port of Spain. U.S. Embassy personnel are not allowed to travel to many parts of",
-   "kind": "item",
-   "source": "US State Dept travel advisories (EA feed)",
-   "source_id": "adv-us-ea",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 89.4,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 17.8,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "02376a89ee3c",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T22:10+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 89.0,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 12.0,
-    "relevance": 8,
-    "freshness": 7.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "8b8428bf7e9c",
-   "title": "[page changed] Federal Register \u2014 CDC notices",
-   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
-   "summary": "Federal Register Documents published on or after 11/19/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Fri, 18 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 CDC notices",
-   "source_id": "us-fedreg-cdc",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T12:19+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 86.7,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 15.1,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2ff62d1a8db6",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T19:39+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 78.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 7.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1b3342ba8e88",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T12:19+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 73.0,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 1.4,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5a7666bef15f",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T07:17+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 71.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "60b0840871f9",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 71.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6e09f9228595",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":117,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T21:40+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 71.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "41931a38f375",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":115,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-17",
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 55.1,
+   "score": 65.4,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 9.5,
+    "freshness": 19.8,
     "undated": -6,
     "page_change": -4
    },
@@ -318,10 +20,10 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "6922f54d6c0b",
+   "id": "7003739084ee",
    "title": "[page changed] Airlink news",
    "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 50000370001339206-1781810135697742",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1015000190199788858-82825321928656101",
    "kind": "page-change",
    "source": "Airlink news",
    "source_id": "air-airlink",
@@ -333,52 +35,18 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-19T14:38+03:00",
+   "first_seen": "2026-12-20T03:33+03:00",
    "published": null,
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 45.6,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6bf1971082dc",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 534000180177622747-315898108830942390",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 103.5,
+   "score": 99.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 36,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "corroborated": 10
    },
    "keywords": [
@@ -411,13 +79,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 94.2,
+   "score": 90.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 15.8,
     "corroborated": 10,
     "shock": 18
    },
@@ -450,13 +118,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 91.5,
+   "score": 87.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "corroborated": 10
    },
    "keywords": [
@@ -487,13 +155,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 91.5,
+   "score": 87.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "corroborated": 10
    },
    "keywords": [
@@ -525,49 +193,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 89.3,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 12,
-    "freshness": 9.5,
-    "undated": -6
-   },
-   "keywords": [
-    "vat",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "70e333a4fe83",
-   "title": "Commission presents fairer and simpler VAT rules for travel agents and passenger transport",
-   "url": "https://transition-pathways.europa.eu/tourism/news/commission-presents-fairer-and-simpler-vat-rules-travel-agents-and-passenger-transport",
-   "summary": "",
-   "kind": "item",
-   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
-   "source_id": "eu-tourism-pathway",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-19T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 87.5,
+   "score": 83.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "corroborated": 10
    },
    "keywords": [
@@ -598,13 +230,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.2,
+   "score": 82.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 44,
-    "freshness": 19.8,
+    "freshness": 15.8,
     "corroborated": 10
    },
    "keywords": [
@@ -640,13 +272,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.2,
+   "score": 82.2,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.8,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -679,125 +311,46 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.0,
+   "score": 81.4,
    "components": {
     "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 16,
-    "freshness": 0.0,
-    "corroborated": 10
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
    },
-   "keywords": [
-    "route",
-    "airline",
-    "flight"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "484ea4358c09",
-   "title": "Removing Barriers to Growth Kirsten Interview with Rehmann CEO, Hahnair",
-   "url": "https://www.afraa.org/removing-barriers-to-growth-kirsten-interview-with-rehmann-ceo-hahnair",
-   "summary": "For many airlines, expanding internationally is not simply a question of launching new routes. Commercial success depends on whether flights can be distributed efficiently, ticketed globally, settled securely and [\u2026]",
-   "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
+   "dedupe_similarity": 0.0,
+   "id": "d2bedd4f570b",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
    "tier": 1,
    "country": "REG",
-   "category": "aviation",
+   "category": "advisory",
    "segments": [
     "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 83.4,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 7.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f919ea90d3d0",
-   "title": "Sichuan Airlines Extra Chengdu \u2013 Madrid Flights in Feb 2027",
-   "url": "https://www.aeroroutes.com/eng/261219-3ufeb27mad",
-   "summary": "Published at 0100PCT / 0800GMT 19DEC26 Sichuan Airlines in mid-February 2027 schedules extra flights on Chengdu Tianfu \u2013 Madrid route, from 15FEB27 to 21FEB27, service to increase from 4 to 7 weekly, with A330-300. 3U3803 TFU0150 \u2013 0745MAD 333 D 3U3804 MAD1055 \u2013 0600+1TFU 333 246 3U3804 MAD1105 \u2013 0600+1TFU 333 x246",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T12:19+03:00",
-   "published": "2026-12-19",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.1,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 9.5,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "insolven"
-   ],
-   "shock_terms": [
-    "insolven"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "fff5f58dd301",
-   "title": "Insolvenzabsicherung: DRSF warnt vor Dream Tours Sia",
-   "url": "https://www.fvw.de/touristik/veranstalter/insolvenzabsicherung-drsf-warnt-vor-dream-tours-sia-267009",
-   "summary": "Der Deutsche Reisesicherungsfonds hat auf seiner Website eine Warnung vor Reiseangeboten im Zusammenhang mit Dream Tours Sia ver\u00f6ffentlicht.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
     "bush"
    ],
-   "first_seen": "2026-12-19T14:38+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-20T03:33+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 81.5,
+   "score": 77.5,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -830,83 +383,77 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.3,
+   "score": 75.6,
    "components": {
     "tier": 40,
-    "category": 17,
+    "category": 5,
     "lead": 16.8,
-    "relevance": 4,
-    "freshness": 9.5,
+    "relevance": 0,
+    "freshness": 19.8,
     "undated": -6
    },
-   "keywords": [
-    "tourism"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "53e777d2a924",
-   "title": "Malta\u2013Sicily project tests nature tourism for people with intellectual disabilities",
-   "url": "https://transition-pathways.europa.eu/tourism/projects/malta-sicily-project-tests-nature-tourism-people-intellectual-disabilities",
+   "dedupe_similarity": 0.14,
+   "id": "7052a17579ef",
+   "title": "Press releases WRRC Yangzhou 27 logo and mascot unveiled 18/12/2026",
+   "url": "https://www.worldathletics.org/en/organisation/news/wrrc-yangzhou-27-logo-and-mascot-unveiled",
    "summary": "",
    "kind": "item",
-   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
-   "source_id": "eu-tourism-pathway",
+   "source": "World Athletics \u2014 press releases",
+   "source_id": "global-worldathletics-news",
    "tier": 1,
-   "country": "REG",
-   "category": "regulator",
+   "country": "GLOBAL",
+   "category": "mice",
    "segments": [
-    "bush",
-    "beach",
     "city"
    ],
-   "first_seen": "2026-12-19T14:38+03:00",
+   "first_seen": "2026-12-20T03:33+03:00",
    "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.3,
+   "score": 75.5,
    "components": {
     "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 9.5,
-    "undated": -6
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 13.9,
+    "stale_trap": -10,
+    "page_change": -4
    },
-   "keywords": [
-    "tourist"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "47b3d1d16673",
-   "title": "Europe welcomes almost 650 million international tourists in the first nine months of 2026",
-   "url": "https://transition-pathways.europa.eu/tourism/data/europe-welcomes-almost-650-million-international-tourists-first-nine-months-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "EU Tourism Transition Pathway \u2014 legislation & guidance",
-   "source_id": "eu-tourism-pathway",
+   "id": "02376a89ee3c",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
    "tier": 1,
    "country": "REG",
-   "category": "regulator",
+   "category": "advisory",
    "segments": [
-    "bush",
-    "beach",
-    "city"
+    "city",
+    "bush"
    ],
-   "first_seen": "2026-12-19T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-19T22:10+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 79.5,
+   "score": 75.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "corroborated": 10
    },
    "keywords": [
@@ -936,112 +483,121 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.4,
+   "score": 72.7,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 2.4,
+    "category": 32,
+    "lead": 3.6,
     "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
+    "freshness": 11.1,
+    "stale_trap": -10,
+    "page_change": -4
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "eb0174b34fa0",
-   "title": "SitRep N\u00b0217/MVE-BDBV/17/12/2026",
-   "url": "https://insp.cd/sitrep-n217-mve-bdbv-17-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
+   "id": "2ff62d1a8db6",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
    "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
+   "country": "REG",
+   "category": "advisory",
    "segments": [
-    "City",
-    "Bush"
+    "city",
+    "bush"
    ],
-   "first_seen": "2026-12-18T18:49+03:00",
-   "published": "2026-12-18",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-19T19:39+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 76.4,
+   "score": 71.8,
    "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 0.0,
+    "tier": 5,
+    "category": 5,
+    "lead": 0.0,
+    "relevance": 32,
+    "freshness": 19.8,
     "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "route",
+    "airport",
+    "tourism",
+    "airline",
+    "flight",
+    "investment"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b3ec391143af",
-   "title": "SitRep N\u00b0216/MVE-BDBV/16/12/2026",
-   "url": "https://insp.cd/sitrep-n216-mve-bdbv-16-12-2026",
-   "summary": "",
+   "dedupe_similarity": 0.17,
+   "id": "42c1efdc83b7",
+   "title": "Somali Airlines Returns After 35 Years as New Global Routes Take Off and India Confronts an Aviation Competition Crisis",
+   "url": "https://eturbonews.com/global-aviation-news-december-13-19-2026",
+   "summary": "Somali Airlines is flying again after 35 years, Philippine Airlines has returned to India, WestJet has entered South America, and Air Tahiti Nui is connecting Tahiti directly with Sydney. Meanwhile, SpiceJet has extended its flight suspension through December 31, India is considering radical changes to airport slot allocations, and Newark and Bengaluru are advancing major airport investments. Viet",
    "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
+   "source": "eTurboNews Africa",
+   "source_id": "tp-eturbonews",
+   "tier": 3,
    "country": "GLOBAL",
-   "category": "health",
+   "category": "trade",
    "segments": [
-    "City",
-    "Bush"
+    "city",
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-18T18:49+03:00",
-   "published": "2026-12-18",
+   "first_seen": "2026-12-20T03:33+03:00",
+   "published": "2026-12-19",
    "verdict": "CONSIDER"
   },
   {
-   "score": 72.9,
+   "score": 69.2,
    "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 8.4,
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
     "relevance": 12,
-    "freshness": 9.5,
-    "undated": -6
+    "freshness": 19.8,
+    "corroborated": 10
    },
    "keywords": [
     "hotel",
-    "resort",
-    "beach"
+    "booking",
+    "guest"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "6a9656c7727a",
-   "title": "From Bali's beaches to the Himalayas: TUI Hotels & Resorts signs five new hotels across Asia Hotels & Resorts December 18, 2026",
-   "url": "https://www.tuigroup.com/en/newsroom/news/from-balis-beaches-to-the-himalayas-tui-hotels-resorts-signs-five-new-hotels-across-asia",
-   "summary": "",
+   "dedupe_similarity": 0.0,
+   "id": "d3057e333ae5",
+   "title": "The Great Re-Key - By Terence Ronson",
+   "url": "https://www.hotelnewsresource.com/article144227.html",
+   "summary": "Pertlink is urging hotel owners to obtain written timelines from technology suppliers for migrating booking, payment and other guest-facing systems to post-quantum cryptography as Microsoft and Cloudflare accelerate their transition targets to 2027 and Factory CEO Matan Grinberg prepares to raise the challenge of updating legacy software at Davos on January 18\u201322.",
    "kind": "item",
-   "source": "TUI Group press",
-   "source_id": "sm-tui",
-   "tier": 1,
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
    "country": "GLOBAL",
-   "category": "source-market",
+   "category": "trade",
    "segments": [
-    "beach"
+    "city"
    ],
-   "first_seen": "2026-12-19T14:38+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-20T03:33+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
   },
   {
-   "score": 72.8,
+   "score": 68.8,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 15.8,
     "undated": -6
    },
    "keywords": [],
@@ -1065,16 +621,16 @@
    ],
    "first_seen": "2026-12-19T23:57+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.2,
+   "score": 66.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.8,
+    "freshness": 15.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1104,286 +660,16 @@
    ],
    "first_seen": "2026-12-19T23:58+03:00",
    "published": "2026-12-19",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "8c0653536d62",
-   "title": "Routine Message: U.S. Embassy Nairobi \u2013 Holiday Hours",
-   "url": "https://ke.usembassy.gov/routine-message-u-s-embassy-nairobi-holiday-hours",
-   "summary": "",
-   "kind": "item",
-   "source": "US Embassy Nairobi \u2014 travel advisory & alerts",
-   "source_id": "adv-us-embassy-kenya",
-   "tier": 1,
-   "country": "KE",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": null,
    "verdict": "weak"
   },
   {
-   "score": 69.0,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "725012568e0b",
-   "title": "AFRAA CEO SPOTLIGHT SERIES 2026: Sandrine de Saint Sauveur President & CEO, APG Inc",
-   "url": "https://www.afraa.org/afraa-ceo-spotlight-series-2026-sandrine-de-saint-sauveur-president-ceo-apg-inc",
-   "summary": "FROM GLOBAL REACH TO LOCAL RELEVANCE APG has built a network spanning more than 170 countries, with a particularly extensive footprint across Africa and the Middle East. Your philosophy [\u2026]",
-   "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 69.0,
-   "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "18ebb41d8f94",
-   "title": "What lessons has Amadeus learned from real AI deployments?",
-   "url": "https://www.afraa.org/what-lessons-has-amadeus-learned-from-real-ai-deployments",
-   "summary": "Successful AI deployment in travel starts with a clearly defined customer or business problem. Use cases need measurable value, trusted data and integration with real operational workflows to move from [\u2026]",
-   "kind": "item",
-   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
-   "source_id": "afraa-capacity",
-   "tier": 1,
-   "country": "REG",
-   "category": "aviation",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.4,
-   "components": {
-    "tier": 40,
-    "category": 16,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a35aa5248fee",
-   "title": "Bid Notice \u2013 Supply Of Brand-New Station Wagon Vehicles",
-   "url": "https://www.ubos.org/2026/12/18/bid-notice-supply-of-brand-new-station-wagon-vehicles",
-   "summary": "The Uganda Bureau of Statistics has allocated/received funds GOU for the acquisition of brand-new station wagon vehicles\u2026 [\u2026] The post Bid Notice \u2013 Supply Of Brand-New Station Wagon Vehicles appeared first on Uganda Bureau of Statistics .",
-   "kind": "item",
-   "source": "UBOS statistical releases",
-   "source_id": "ug-ubos",
-   "tier": 1,
-   "country": "UG",
-   "category": "statistics",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.4,
-   "components": {
-    "tier": 40,
-    "category": 16,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "31af1da9706a",
-   "title": "National Statistical System Newsletter \u2013 Issue 06 October to December 2026",
-   "url": "https://www.ubos.org/2026/12/18/national-statistical-system-newsletter-issue-06-october-to-december-2026",
-   "summary": "Uganda Bureau of Statistics presents the 6th Edition of the National Statistical System (NSS) Newsletter for the [\u2026] The post National Statistical System Newsletter \u2013 Issue 06 October to December 2026 appeared first on Uganda Bureau of Statistics .",
-   "kind": "item",
-   "source": "UBOS statistical releases",
-   "source_id": "ug-ubos",
-   "tier": 1,
-   "country": "UG",
-   "category": "statistics",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.4,
-   "components": {
-    "tier": 40,
-    "category": 16,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e7d73ae78eed",
-   "title": "External Trade Statistics, October 2026",
-   "url": "https://www.ubos.org/2026/12/18/external-trade-statistics-october-2026",
-   "summary": "External Trade Statistics for October 2026. Composition of Exports from 1996 to October 2026 | Composition of [\u2026] The post External Trade Statistics, October 2026 appeared first on Uganda Bureau of Statistics .",
-   "kind": "item",
-   "source": "UBOS statistical releases",
-   "source_id": "ug-ubos",
-   "tier": 1,
-   "country": "UG",
-   "category": "statistics",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-18T18:47+03:00",
-   "published": "2026-12-18",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.9,
-   "components": {
-    "tier": 20,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 1.5,
-    "undated": -6,
-    "shock": 18,
-    "page_change": -4
-   },
-   "keywords": [
-    "outbreak"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "db39f0a7e09e",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 19 2026 NEW WORLD SCREWWORM - USA (31): (TEXAS) HORSE, MULTIPLE COUNTIES Sat Dec 1",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-19T07:17+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 67.8,
-   "components": {
-    "tier": 40,
-    "category": 17,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "65ffe6b3eb4e",
-   "title": "Commission seeks evidence on certain single-use packaging restrictions that apply from 2030 onwards",
-   "url": "https://environment.ec.europa.eu/news/eu-seeks-evidence-2030-single-use-packaging-restrictions-2026-12-18_en",
-   "summary": "",
-   "kind": "item",
-   "source": "European Commission \u2014 green claims / EmpCo",
-   "source_id": "eu-green-claims",
-   "tier": 1,
-   "country": "REG",
-   "category": "regulator",
-   "segments": [
-    "bush",
-    "beach",
-    "city"
-   ],
-   "first_seen": "2026-12-19T02:25+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 67.5,
+   "score": 63.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 0,
-    "freshness": 15.1,
+    "freshness": 11.1,
     "corroborated": 10
    },
    "keywords": [],
@@ -1407,6 +693,746 @@
    ],
    "first_seen": "2026-12-19T19:40+03:00",
    "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "airport",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "9fb1635a933a",
+   "title": "New $4.2 Billion Terminal 6 Opens at JFK Airport in New York",
+   "url": "https://www.travelandtourworld.com/news/article/new-4-2-billion-terminal-6-opens-at-jfk-airport-in-new-york",
+   "summary": "John F. Kennedy International Airport in New York opened Phase 1 of its new $4.2 billion Terminal 6 on December 3, 2026, marking the first new terminal built at the Queens gateway since 2008. New York Governor Kathy Hochul, the Port Authority of New York and New Jersey, and private developer JFK Millennium Partners hosted a ribbon-cutting ceremony on December 1 before passenger flights commenced t",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:58+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.5,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "airline",
+    "flight",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "932c28552060",
+   "title": "This Doha Based Middle East Airlines New Flight Route Brings More Australian Visitors",
+   "url": "https://www.travelandtourworld.com/news/article/this-doha-based-middle-east-airlines-new-flight-route-brings-more-australian-visitors",
+   "summary": "Qatar Airways aircraft showcases its distinctive maroon livery at an airport Image: Qatar Airways The Doha-based airline will introduce three weekly services to Western Sydney International Airport from 15 December 2027, strengthening Australia's international connectivity and expanding its network to seven destinations across the country. Qatar Airways Brings Western Sydney (WSI) closer to the wo",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "tourism",
+    "beach",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "67a1cc4e2341",
+   "title": "Florida Shark-Diving Operators Monitor Federal SAFE Seas Act in US Senate",
+   "url": "https://www.travelandtourworld.com/news/article/florida-shark-diving-operators-monitor-federal-safe-seas-act-in-us-senate",
+   "summary": "Roughly 25 shark-diving tour operators across Florida are closely monitoring the federal SAFE Seas Act (H.R. 3831), legislation currently sitting before the U.S. Senate Committee on Commerce, Science, and Transportation that would prohibit shark-feeding encounters in federal waters off the state's coast. The congressional review coincides with South Florida\u2019s peak December-to-March dive season, a ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:58+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "tourism",
+    "traffic",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "04820630b34f",
+   "title": "Mackinac Island Preserves Indigenous Heritage and Car-Free Tourism in Michigan",
+   "url": "https://www.travelandtourworld.com/news/article/mackinac-island-preserves-indigenous-heritage-and-car-free-tourism-in-michigan",
+   "summary": "Mackinac Island in the US state of Michigan offers visitors a combination of Indigenous heritage, lakeside landscapes and travel without conventional car traffic. Located near the meeting point of Lake Michigan and Lake Huron, the island preserves centuries of cultural connections between Indigenous communities, European traders and American settlers. With passenger ferries, horse-drawn carriages,",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:58+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 57.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "4231ff73c267",
+   "title": "How Hotel Groups Roll Out AI Agents Across a Portfolio: Lessons From Dextr AI's Work With a 50+ Property Chain",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136167/how-hotel-groups-roll-out-ai-agents-across-a-portfolio-lessons-from-dextr-ais-work-with-a-50-property-chain",
+   "summary": "Dextr AI outlines a seven-step portfolio rollout framework based on a 50+ property chain deployment that generated $80K incremental revenue per property in two months, with 70%+ call containment.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:57+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "35696459fbe1",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 19 2026 \u0417\u0430\u0440\u0443\u0431\u0435\u0436\u043d\u043e\u0435 \u044d\u043f\u0438\u0434\u043e\u0431\u043e\u0437\u0440\u0435\u043d\u0438\u0435 \u2013 \u043e\u0441\u043f\u0430 \u043e\u0431\u0435\u0437\u044c\u044f\u043d - \u0411\u0440\u0430\u0437\u0438\u043b\u0438\u044f Sat Dec 19 2026 \u0417\u0430\u0440\u0443\u0431\u0435\u0436",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-20T03:33+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "traffic"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "f9d7a923cfae",
+   "title": "Christmas anti-bribery highway crackdown: EACC puts police, motorists on notice",
+   "url": "https://nation.africa/kenya/news/christmas-anti-bribery-highway-crackdown-eacc-puts-on-notice-11255536",
+   "summary": "The crackdown comes amid fears that traffic bribery could compromise road safety.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:57+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 55.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "976b75a959f2",
+   "title": "Details of Mysterious Object Spotted in Kenya\u2019s Sky on Friday Night",
+   "url": "https://www.kenyans.co.ke/news/130435-mysterious-bright-object-spotted-across-kenya-linked-starlink-satellite",
+   "summary": "Kenyans shared night-time sightings of an unusually bright object travelling across the sky, with some questioning whether it was a UFO.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 55.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e7c23bf2e8b1",
+   "title": "Oburu Issues Fresh Demands to Ruto as He Takes Up New Leadership Role",
+   "url": "https://www.kenyans.co.ke/news/130434-oburu-makes-power-sharing-demands-ruto-after-being-crowned-luo-leader",
+   "summary": "Oburu insisted that the Luo community would not enter into any agreement with President William Ruto without securing its interests ahead of the next elections.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 55.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "protest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "831a273d5602",
+   "title": "Gachagua sets three demands for IEBC, warns of January protests",
+   "url": "https://nation.africa/kenya/news/politics/gachagua-sets-three-demands-for-iebc-warns-of-january-protests-11255344",
+   "summary": "He urged Ruto to stop issuing handouts during political rallies and instead help Kenyans...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 55.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "d34e7532bb5c",
+   "title": "Fake taxi, hidden gang and a Sh400,000 robbery",
+   "url": "https://nation.africa/kenya/counties/nakuru/fake-taxi-hidden-gang-and-a-sh400-000-robbery-11255188",
+   "summary": "What began as an ordinary trip ended with the victim being held captive, driven around and...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 55.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a8849d6f91ed",
+   "title": "10 blunders that fixed MP Muchai\u2019s killers",
+   "url": "https://nation.africa/kenya/news/politics/10-blunders-that-fixed-mp-muchai-s-killers-11254976",
+   "summary": "A hit squad can plan a murder, but it cannot plan for fluorescent lights, a curious taxi driver...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport",
+    "airline",
+    "opening"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ecf0bd2d9e50",
+   "title": "Southwest Airlines Unveils Plans for Its First U.S. Airport Lounges",
+   "url": "https://www.travelandtourworld.com/news/article/southwest-airlines-unveils-plans-for-its-first-u-s-airport-lounges",
+   "summary": "Dallas-based Southwest Airlines is building its first-ever airport lounge network in partnership with Chase, marking a notable shift for a carrier long known for single-class, point-to-point flying. Branded as the Southwest Icon Lounge Network, the initiative targets at least 11 airport locations nationwide over the next several years, beginning with Austin and Nashville in late 2027. On December ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:58+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a39e6dab5bd3",
+   "title": "Oburu demands power for ODM as he takes over Raila\u2019s Luo spokesman role",
+   "url": "https://nation.africa/kenya/news/politics/oburu-demands-power-for-odm-11255502",
+   "summary": "He dismissed opinion polls suggesting that ODM was losing political ground, maintaining that...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:57+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b1e54b78a041",
+   "title": "Somalia vows to protect female journalists from online harassment",
+   "url": "https://nation.africa/kenya/news/africa/somalia-vows-to-protect-female-journalists-from-online-harassment-11255444",
+   "summary": "Commitments emerge from events during 16 Days of Activism against Gender-Based Violence.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:57+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "dc1e9d84f733",
+   "title": "Inside new digital tags plan to keep cartels out of Kimalel goat auction",
+   "url": "https://nation.africa/kenya/counties/baringo/inside-new-digital-tags-kimalel-goat-auction-11255428",
+   "summary": "Baringo County says the new system will help trace every goat to its owner and ensure the...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:57+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 15.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "c16af9ab400f",
+   "title": "Kalonzo suffers fresh Coast setback as Voi MP Chome defects to ODM",
+   "url": "https://nation.africa/kenya/news/politics/kalonzo-suffers-setback-as-voi-mp-chome-defects-to-odm-11255410",
+   "summary": "Hamisi Chome\u2019s departure further changes the political calculations for Wiper.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T23:57+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 51.8,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "investment",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "3e051c6c50d8",
+   "title": "Skiing in Shenzhen, Luxury All-Inclusive in Mexico, and Africa\u2019s Changing Hotel Investment Landscape",
+   "url": "https://eturbonews.com/global-hotel-hospitality-news-december-13-19-2026",
+   "summary": "A new JW Marriott brings ski-in, ski-out luxury to southern China, Hyatt expands its all-inclusive business in Mexico, and Marriott checks into Guatemala City. Hotel investors are buying convention properties in North Carolina and extended-stay accommodation in Florida. Hilton is expanding into three additional Brazilian states, while new research reveals a changing hotel franchise landscape in Af",
+   "kind": "item",
+   "source": "eTurboNews Africa",
+   "source_id": "tp-eturbonews",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-20T03:33+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 51.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "9c789d24e81a",
+   "title": "NTSA Issues Warning to Boda Operators, Sets 2027 Licensing Deadline",
+   "url": "https://www.kenyans.co.ke/news/130432-ntsa-begins-boda-registration-licensing-programme-ahead-2027-deadline",
+   "summary": "According to Kondiwa, the latest programme seeks to register, train and licence one million motorcycle riders by the end of 2027.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 51.5,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 11.1,
+    "corroborated": 10
+   },
+   "keywords": [
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9643e700dd93",
+   "title": "Relief for driving schools as court orders immediate reinstatement of NTSA portals",
+   "url": "https://nation.africa/kenya/news/court-orders-immediate-reinstatement-of-ntsa-portals-11255232",
+   "summary": "The operators complained about difficulties accessing NTSA\u2019s online systems, which have...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": "2026-12-19",
+   "verdict": "weak"
+  },
+  {
+   "score": 51.3,
+   "components": {
+    "tier": 40,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 11.1,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "07ed18cb1c4c",
+   "title": "An outdoor briefing at the Uganda Media Centre.",
+   "url": "https://mediacentre.go.ug/gallery",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Media Centre \u2014 press room",
+   "source_id": "ug-mediacentre",
+   "tier": 1,
+   "country": "UG",
+   "category": "gov-comms",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-19T19:40+03:00",
+   "published": null,
    "verdict": "weak"
   }
  ]
