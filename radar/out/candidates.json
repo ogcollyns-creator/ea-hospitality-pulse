@@ -1,10 +1,120 @@
 {
- "generated": "2026-12-21T02:11:04+03:00",
+ "generated": "2026-12-21T07:32:03+03:00",
  "slot": "morning",
  "window_start": 1797778800,
- "observations_in_window": 83,
- "deduped_against": 11,
+ "observations_in_window": 157,
+ "deduped_against": 8,
  "candidates": [
+  {
+   "score": 65.3,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "3761d21ceae2",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 2211000130379634035-77850933834482529",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 110.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 36,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak",
+    "ebola",
+    "cholera"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e3f17504a59e",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Mon Dec 21 2026 ZIKA VIRUS - AUSTRALIA: (WESTERN AUSTRALIA) ex INDONESIA Mon Dec 21 2026 H",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 93.5,
+   "components": {
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 8,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "tax"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "53cd88c2d8c7",
+   "title": "REQUEST FOR COMMENTS ON THE PROPOSED CONVENTION FOR THE ELIMINATION OF DOUBLE TAXATION BETWEEN THE REPUBLIC OF KENYA AND THE KIN",
+   "url": "https://www.treasury.go.ke/index.php/sites/default/files/Latest%20updates/doc00746020261218135752.pdf",
+   "summary": "",
+   "kind": "doc",
+   "source": "National Treasury Kenya",
+   "source_id": "ke-treasury",
+   "tier": 1,
+   "country": "KE",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
   {
    "score": 81.4,
    "components": {
@@ -13,6 +123,171 @@
     "lead": 3.6,
     "relevance": 0,
     "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "efb02a9a07f8",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":119,\"results\":[{\"agencies\":[{\"raw_name\":\"NUCLEAR REGULATORY COMMISSION\",\"name\":\"Nuclear Regulatory Commission\",\"id\":383,\"url\":\"https://www.federalregister.gov/agencies/nuclear-regulatory-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/383\",\"parent_id\":null,\"slug\":\"nuclear-regulatory-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Nuclear Regulatory Commission\"],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "44a6104b31be",
+   "title": "House pushes govt to settle international subscription arrears Friday, 18 December 2026",
+   "url": "https://www.parliament.go.ug/index.php/news/4799/house-pushes-govt-settle-international-subscription-arrears",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Uganda",
+   "source_id": "ug-parliament",
+   "tier": 1,
+   "country": "UG",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "73d281aa4666",
+   "title": "Govt moves to extend support to community primary schools Thursday, 17 December 2026",
+   "url": "https://www.parliament.go.ug/index.php/news/4798/govt-moves-extend-support-community-primary-schools",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Uganda",
+   "source_id": "ug-parliament",
+   "tier": 1,
+   "country": "UG",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9a57f175bbd7",
+   "title": "Govt Unveils Shs79.22 Trillion Budget, Focusing on Domestic Financing Thursday, 17 December 2026",
+   "url": "https://www.parliament.go.ug/index.php/news/4797/govt-unveils-shs7922-trillion-budget-focusing-domestic-financing",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Uganda",
+   "source_id": "ug-parliament",
+   "tier": 1,
+   "country": "UG",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.5,
+   "components": {
+    "tier": 40,
+    "category": 10,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "bb5474dc2ab5",
+   "title": "Speaker calls for honest discussion on 'extra charges' in govt schools Monday, 14 December 2026",
+   "url": "https://www.parliament.go.ug/index.php/news/4796/speaker-calls-honest-discussion-extra-charges-govt-schools",
+   "summary": "",
+   "kind": "item",
+   "source": "Parliament of Uganda",
+   "source_id": "ug-parliament",
+   "tier": 1,
+   "country": "UG",
+   "category": "legislature",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:29+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.5,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 13.9,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -39,13 +314,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 77.3,
+   "score": 71.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -72,13 +347,92 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 76.1,
+   "score": 70.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport",
+    "airline",
+    "investment",
+    "opening",
+    "guest",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "3d4c4ec80779",
+   "title": "Emirates Enhances Casablanca Airport Services with AED 20 Million Passenger Lounge",
+   "url": "https://www.travelandtourworld.com/news/article/emirates-enhances-casablanca-airport-services-with-aed-20-million-passenger-lounge",
+   "summary": "Image Credit: Emirates Emirates has opened a premium passenger lounge at Mohammed V International Airport in Casablanca, Morocco, following an investment of AED 20 million, equivalent to approximately MAD 55 million. The airline announced the opening of the dedicated airport facility on 18 December 2026. In its official announcement, Emirates confirmed that the Terminal 2 lounge covers 832 square ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "flight",
+    "booking",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "420201f17e91",
+   "title": "Edinburgh Airport Travellers Gain Ryanair Flights to Italy and Spain in 2027",
+   "url": "https://www.travelandtourworld.com/news/article/edinburgh-airport-travellers-gain-ryanair-flights-to-italy-and-spain-in-2027",
+   "summary": "Image Source: Ryanair Edinburgh Airport is expanding its European connectivity with two new Ryanair services to Trieste in Italy and Reus in Spain from March 2027. Announced on 17 December 2026, both routes will operate twice weekly, providing passengers travelling from Scotland with additional options for European city breaks and coastal holidays. Tickets are already available through Ryanair's b",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "undated": -6
    },
    "keywords": [],
@@ -105,13 +459,90 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 65.1,
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport",
+    "airline",
+    "flight",
+    "booking",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "208e0017059c",
+   "title": "SkyAlps Offers Direct Hamburg to Klagenfurt Flights for Travellers Throughout the Year",
+   "url": "https://www.travelandtourworld.com/news/article/skyalps-offers-direct-hamburg-to-klagenfurt-flights-for-travellers-throughout-the-year",
+   "summary": "Italian regional airline SkyAlps began operating direct flights between Hamburg, Germany, and Klagenfurt, Austria, on 17 December 2026, expanding an existing seasonal air connection. The airline operates twice-weekly services on Thursdays and Sundays, with bookings available until the end of October 2027. According to Klagenfurt Airport, the published schedule covers both winter and summer travel ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "c19b192526d7",
+   "title": "Sports By Agencies | Dec 21, 2026 5. Arsenal eye winger Nusa as Arteta bids to boost attack",
+   "url": "https://nilepost.co.ug/sports/396034/arsenal-eye-winger-nusa-as-arteta-bids-to-boost-attack",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 59.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -141,13 +572,13 @@
    "verdict": "weak"
   },
   {
-   "score": 63.7,
+   "score": 57.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "undated": -6,
     "shock": 18
    },
@@ -158,7 +589,7 @@
     "attack"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
+   "dedupe_similarity": 0.0,
    "id": "346ba97ee024",
    "title": "WHO WHO chief visits DR Congo town stricken by Ebola and attacks \u00b7 1 min read",
    "url": "https://www.newvision.co.ug/category/health/who-chief-visits-dr-congo-town-stricken-by-eb-NV_246096_122026",
@@ -179,13 +610,49 @@
    "verdict": "weak"
   },
   {
-   "score": 61.9,
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "eta",
+    "fuel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "82735bf2ee8e",
+   "title": "Fuel prices, low incomes top key challenges facing retail sector",
+   "url": "https://www.standardmedia.co.ke/business/business/article/2001564636/fuel-prices-low-incomes-top-key-challenges-facing-retail-sector",
+   "summary": "",
+   "kind": "item",
+   "source": "The Standard (Kenya): business",
+   "source_id": "ke-standard-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.0,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 8,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "undated": -6,
     "shock": 18
    },
@@ -217,13 +684,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.7,
+   "score": 55.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -252,13 +719,264 @@
    "verdict": "weak"
   },
   {
-   "score": 57.7,
+   "score": 54.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "b6138a5ef92d",
+   "title": "Nine Cruise Ships Debuting in 2027 Will Expand Caribbean and European Travel Options",
+   "url": "https://www.travelandtourworld.com/news/article/nine-cruise-ships-debuting-in-2027-will-expand-caribbean-and-european-travel-options",
+   "summary": "Image Credit: Carnival Cruises Nine cruise ships are scheduled to enter service with their respective operators in 2027, expanding holiday choices in the Caribbean and Europe. Plans include ocean-going ships from Disney, Carnival and Royal Caribbean, plus Celebrity Cruises\u2019 first two river vessels. A 20 October forecast from the American Automobile Association (AAA) projects that 22.4 million US r",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourism",
+    "booking",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "eef5d73b6923",
+   "title": "Cruise Tourism Requires Careful Planning as Travellers Assess the Realities of Life at Sea",
+   "url": "https://www.travelandtourworld.com/news/article/cruise-tourism-requires-careful-planning-as-travellers-assess-the-realities-of-life-at-sea",
+   "summary": "Cruise Tourism continues to attract international travellers seeking convenient holidays, multiple destinations and onboard entertainment. However, cruise holidays also involve practical considerations that passengers should examine before booking. From the Caribbean and the Bahamas to Mexico and European river destinations, travellers may encounter restricted shore visits, additional expenses, cr",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "weak"
+  },
+  {
+   "score": 54.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "opening",
+    "rooms"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "69ff96adb69f",
+   "title": "Hilton Opens First Tapestry Collection Hotel in Hong Kong with 41 Rooms",
+   "url": "https://www.travelandtourworld.com/news/article/hilton-opens-first-tapestry-collection-hotel-in-hong-kong-with-41-rooms",
+   "summary": "Image Source: Hilton Hilton has expanded its hospitality portfolio in Hong Kong with the opening of The Lan Kwai Fong, Tapestry Collection by Hilton, marking the brand\u2019s first entry into the city. Hilton officially announced the opening on 24 November 2026. Located at 2 Arbuthnot Road in Central, the 41-room boutique hotel provides accommodation for business and leisure travellers seeking access t",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "weak"
+  },
+  {
+   "score": 53.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b1202e1223ff",
+   "title": "RWANDA 2026: WHO WOULD HAVE IMAGINED?",
+   "url": "https://www.ktpress.rw/2026/12/rwanda-2026-who-would-have-imagined",
+   "summary": "Some years pass quietly. Others leave behind stories that make us pause, look again and wonder how the improbable became reality. For Rwanda, 2026 was a year of unexpected turns,\u2026 The post RWANDA 2026: WHO WOULD HAVE IMAGINED? appeared first on KT PRESS .",
+   "kind": "item",
+   "source": "KT Press (Rwanda)",
+   "source_id": "np-ktpress-rw",
+   "tier": 2,
+   "country": "RW",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "arrivals",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "4e3e69180a73",
+   "title": "Africa tourism commentary urges measuring value, not only visitor arrivals",
+   "url": "https://travelnews.africa/news-single.html?id=18968&title=Africa+tourism+commentary+urges+measuring+value%2C+not+only+visitor+arrivals",
+   "summary": "",
+   "kind": "item",
+   "source": "travelnews.africa",
+   "source_id": "tp-travelnews-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 52.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "arrivals",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "5c6b62ab8a4b",
+   "title": "Africa tourism commentary urges measuring value, not only visitor arrivals",
+   "url": "https://travelnews.africa/news-single.html?id=18968",
+   "summary": "",
+   "kind": "item",
+   "source": "travelnews.africa",
+   "source_id": "tp-travelnews-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 51.8,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "c89d4a3e201f",
+   "title": "Qatar National Day, an Unexpected Reunion, and Why I Thought I Was in La La Land",
+   "url": "https://eturbonews.com/qatar-national-day-doha-qatar-airways",
+   "summary": "From flying economy class from Berlin with lightning-fast Starlink internet to celebrating Qatar National Day in the heart of Doha, my short visit to Qatar turned into something unexpectedly special. An encounter with an old friend at my favorite coffee shop, a stay at Park Hyatt Doha, and a surprisingly impressive 45-minute economy-class flight to Dubai reminded me why traveling can still be such",
+   "kind": "item",
+   "source": "eTurboNews Africa",
+   "source_id": "tp-eturbonews",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-20",
+   "verdict": "weak"
+  },
+  {
+   "score": 51.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -287,13 +1005,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.7,
+   "score": 51.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -321,13 +1039,13 @@
    "verdict": "weak"
   },
   {
-   "score": 57.7,
+   "score": 51.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -355,13 +1073,13 @@
    "verdict": "weak"
   },
   {
-   "score": 56.2,
+   "score": 50.3,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.9,
     "undated": -6,
     "page_change": -4
    },
@@ -389,13 +1107,49 @@
    "verdict": "weak"
   },
   {
-   "score": 56.1,
+   "score": 50.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourism",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "4c560c07d4c2",
+   "title": "Bavaria Christmas Markets Tourism Highlights Seven Distinctive Festive Destinations",
+   "url": "https://www.travelandtourworld.com/news/article/bavaria-christmas-markets-tourism-highlights-seven-distinctive-festive-destinations",
+   "summary": "Bavaria is preparing to welcome domestic and international visitors as its traditional Christmas markets bring festive attractions to historic towns, lakeside destinations and cultural landmarks. The seasonal programme offers opportunities for travellers from the United Kingdom, France, Italy, the Netherlands and the United States to experience German Christmas traditions through regional food, ha",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": "2026-12-21",
+   "verdict": "weak"
+  },
+  {
+   "score": 50.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 4,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -424,13 +1178,13 @@
    "verdict": "weak"
   },
   {
-   "score": 55.9,
+   "score": 50.0,
    "components": {
     "tier": 40,
     "category": 5,
     "lead": 1.2,
     "relevance": 0,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "undated": -6
    },
    "keywords": [],
@@ -456,13 +1210,13 @@
    "verdict": "weak"
   },
   {
-   "score": 55.9,
+   "score": 50.0,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 4,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -491,13 +1245,154 @@
    "verdict": "weak"
   },
   {
-   "score": 54.1,
+   "score": 49.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "arrivals",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2a03056a20fe",
+   "title": "Uganda aims to nearly double European tourist arrivals, Amb. Mubiru says",
+   "url": "https://www.ugstandard.com/uganda-aims-to-nearly-double-european-tourist-arrivals-amb-mubiru-says",
+   "summary": "",
+   "kind": "item",
+   "source": "UG Standard \u2014 Tours & Travel",
+   "source_id": "ug-ugstandard-tours",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 49.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "vat",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d98263be67dc",
+   "title": "Gov\u2019t to access multitrillion halal economy The state minister for privatisation and investment, Hajjat Aminah Mukalazi said the government welcomed the public-private partnership to promote Uganda\u2019s trade with the Islamic World, including local certification of goods targeting markets in the Gulf States and other Muslim-majority markets.",
+   "url": "https://www.newvision.co.ug/category/news/govt-to-access-multitrillion-halal-economy-NV_246047_122026",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 48.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "protest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "734305228c04",
+   "title": "News By Agencies | Dec 21, 2026 2. Israeli PM Eisenkot says government 'will not surrender' after protests turn violent",
+   "url": "https://nilepost.co.ug/news/396044/israeli-pm-eisenkot-says-government-will-not-surrender-after-protests-turn-violent",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 48.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "adr"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "25dd6576935f",
+   "title": "Sports By Agencies | Dec 21, 2026 4. Mbappe hits brace as Real Madrid beat Deportivo",
+   "url": "https://nilepost.co.ug/sports/396037/mbappe-hits-brace-as-real-madrid-beat-deportivo",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-21T07:30+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 48.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 15.7,
+    "freshness": 9.8,
     "corroborated": 10
    },
    "keywords": [
@@ -507,7 +1402,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
+   "dedupe_similarity": 0.0,
    "id": "f65727d43d69",
    "title": "Cruise Ship Technology Being Installed in 2027",
    "url": "https://www.travelandtourworld.com/news/article/cruise-ship-technology-being-installed-in-2027",
@@ -525,873 +1420,6 @@
    ],
    "first_seen": "2026-12-20T22:26+03:00",
    "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 54.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "flight",
-    "booking",
-    "traffic",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "5a07186ede90",
-   "title": "Flights to Book in January 2027 to and from India",
-   "url": "https://www.travelandtourworld.com/news/article/flights-to-book-in-january-2027-to-and-from-india",
-   "summary": "Travellers booking flights from India in January 2027 enter the peak mid-point of the Directorate General of Civil Aviation (DGCA) Winter Schedule 2026\u201327, which runs from 25 October 2026 to 27 March 2027 under global IATA scheduling dates. According to official DGCA figures for FY 2025\u201326, India\u2019s international air passenger traffic grew 6.1% to 78.7 million, while domestic traffic edged up 1.1% ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "b57e0617947a",
-   "title": "New laboratory investment puts Tanzania\u2019s agricultural future under protection",
-   "url": "https://dailynews.co.tz/new-laboratory-investment-puts-tanzanias-agricultural-future-under-protection",
-   "summary": "ARUSHA: TANZANIA\u2019S ability to protect crops, safeguard food supplies and compete in international agricultural markets depends partly on the strength of its plant health services. When pests and diseases go undetected, the consequences can extend beyond individual farms, damaging harvests, threatening incomes and disrupting trade. The rehabilitation of three specialist laboratories therefore repre",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 52.1,
-   "components": {
-    "tier": 20,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 15.7,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f8b53481d087",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sun Dec 20 2026 DENGUE \u2013 EEUU: (FLORIDA), AUMENTO DE CASOS AUT\u00d3CTONOS, MAYOR BROTE EN D\u00c9CA",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 52.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "099deda8f364",
-   "title": "Sifuna storms Ruto\u2019s Eldoret stronghold amid chaos",
-   "url": "https://nation.africa/kenya/counties/uasin-gishu/sifuna-storms-ruto-s-eldoret-stronghold-amid-chaos-11256232",
-   "summary": "The Nairobi senator accused the government of deploying police officers and hired goons to...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 52.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "9732e2e4224b",
-   "title": "'Wamunyoro annex': Gachagua plans to deny Ruto votes in Meru",
-   "url": "https://nation.africa/kenya/counties/kisumu/-wamunyoro-annex-gachagua-plans-to-deny-ruto-votes-in-meru-11256206",
-   "summary": "He dismissed President\u2019s recent forays into the vote-rich region, urging him to 'forget Mt Kenya'.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 52.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "7a38d03caca5",
-   "title": "Peace: Kenya pays, Somalia blames, Somaliland praises",
-   "url": "https://nation.africa/kenya/blogs-opinion/blogs/peace-kenya-pays-somalia-blames-somaliland-praises--11256038",
-   "summary": "Somalia\u2019s insecurity is driven first and foremost by its own unresolved political crises.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 52.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "76b525038598",
-   "title": "LSK place judges in the dock over delayed justice",
-   "url": "https://nation.africa/kenya/counties/nakuru/lsk-place-judges-in-the-dock-over-delayed-justice-11255992",
-   "summary": "Litigants suffer delays as their advocates turn up in court to abrupt postponement of cases.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 52.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "2154a06e755f",
-   "title": "Ministry extends Grade 10 placement review window by eight days",
-   "url": "https://nation.africa/kenya/news/education/ministry-extends-grade-10-placement-review-window-by-eight-days-11256078",
-   "summary": "CS Ogamba also announced that the placement of KJSEA candidates is complete.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 50.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "363c2e5d4cbb",
-   "title": "New York City Leads US Luxury Hotel Demand as Short-Term Rental Supply Contracts in 2026",
-   "url": "https://www.travelandtourworld.com/news/article/new-york-city-leads-us-luxury-hotel-demand-as-short-term-rental-supply-contracts-in-2026",
-   "summary": "Across the United States, the balance between short-term rentals and traditional hotels has shifted sharply toward regulation-driven divergence. While overall short-term rental demand rose 4.9% year-over-year against a sluggish national hotel market, one major metropolitan center stands apart. Verified government records and hospitality benchmarks through late 2026 confirm that New York City exhib",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 50.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "16e5be09fb26",
-   "title": "Los Angeles Peak Travel Reached in July 2026",
-   "url": "https://www.travelandtourworld.com/news/article/los-angeles-peak-travel-reached-in-july-2026",
-   "summary": "Based on official government filings, airport arrival data, and lodging reports released through late 2026, July 2026 stands as the peak recorded month for overseas travel to Los Angeles. While the Los Angeles Tourism & Convention Board will not publish its verified full-year 2026 visitor count until 2027, mid-year and third-quarter benchmarks from Los Angeles International Airport (LAX), STR, and",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 50.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "arrivals",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "d989dca85d9e",
-   "title": "Medical Tourism Developments in Egypt for Travellers in 2027",
-   "url": "https://www.travelandtourworld.com/news/article/medical-tourism-developments-in-egypt-for-travellers-in-2027",
-   "summary": "Egypt enters 2027 with its strongest tourism baseline on record and a newly formalized institutional framework for cross-border healthcare. According to the Ministry of Tourism and Antiquities, international arrivals reached nearly 19 million in 2025\u2014up 21 percent from 2024\u2014while tourism revenues hit $16.7 billion in the 2024/25 fiscal year. Between January and October 2026, roughly 16.2 million v",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 50.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "f88b63b569b7",
-   "title": "Adrar Hosts 8th International Sahara Tourism Festival with 28 Countries Participating",
-   "url": "https://www.travelandtourworld.com/news/article/adrar-hosts-8th-international-sahara-tourism-festival-with-28-countries-participating",
-   "summary": "[Image Credit International Saharan Tourism Festival] The eighth edition of the International Sahara Tourism Festival was officially opened in Adrar, Algeria , on December 19, 2026, and is scheduled to run through December 21, 2026. Inaugurated by Minister of Tourism and Handicrafts Houria Meddahi along with provincial authorities, this three-day gathering brings together more than 1,000 participa",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 50.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "flight",
-    "traffic",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "e3e787c3def1",
-   "title": "In-Flight Aviation Technologies Entering Commercial Service in 2027",
-   "url": "https://www.travelandtourworld.com/news/article/in-flight-aviation-technologies-entering-commercial-service-in-2027",
-   "summary": "Commercial aviation enters 2027 with global passenger traffic projected to grow by 3.1%, according to the International Air Transport Association (IATA) economic outlook released in December 2026. Alongside this expansion, a combination of international regulatory mandates and fleet-wide hardware rollouts is establishing a new baseline for in-flight technology. Verified reports from the Internatio",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 49.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "9d7633c2fa80",
-   "title": "EACLGA elects Mwanza Mayor as its Vice Chairperson",
-   "url": "https://dailynews.co.tz/eaclga-elects-mwanza-mayor-as-its-vice-chairperson",
-   "summary": "KAMPALA: THE Mayor of Mwanza City and Chairman of the Association of Local Authorities of Tanzania (ALAT), Sima Constantine, has been elected the Vice Chairperson of the East African County and Local Governments Association (EACLGA). The regional appointment positions Mr Sima to champion the interests and policy priorities of East African local government authorities across \u2026 The post EACLGA elect",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-19",
-   "verdict": "weak"
-  },
-  {
-   "score": 49.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "d0bc05cfeab9",
-   "title": "Uganda\u2019s Julius Ochieng Wins 2026 Pune Marathon in Personal Best",
-   "url": "https://softpower.ug/ugandas-julius-ochieng-wins-2026-pune-marathon-in-personal-best",
-   "summary": "Ugandan long-distance runner Julius Ochieng has won the 2026 Bajaj Pune Marathon in India, setting a new personal best of 2:13:37. The 36-year-old finished more than three minutes ahead of his closest competitor, Kenya\u2019s Mark Kangogo, who came second in 2:17:02. Another Kenyan, Elijah Kibor Kirwa, completed the podium in third place with a time [\u2026] The post Uganda\u2019s Julius Ochieng Wins 2026 Pune M",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 46.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "788e938da4c1",
-   "title": "Mumbai Metro Line 8 Gold Line Approved to Link CSMIA and NMIA Across 20 Stations",
-   "url": "https://www.travelandtourworld.com/news/article/mumbai-metro-line-8-gold-line-approved-to-link-csmia-and-nmia-across-20-stations",
-   "summary": "Image Credit- Maha Mumbai Metro A transformative era in urban aviation transit is set to be ushered in across the Mumbai Metropolitan Region following the formal approval of Mumbai Metro Line 8, designated as the Gold Line. On December 17, 2026, the revised infrastructure proposal was cleared by the Government of Maharashtra during a Cabinet Infrastructure Committee meeting chaired by Chief Minist",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 45.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [
-    "flood"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "659145339fab",
-   "title": "Economy China goods flood Kenya as imports jump 53pc to Sh845bn 15 hours ago - 3 min read",
-   "url": "https://www.businessdailyafrica.com/bd/economy/china-goods-flood-kenya-as-imports-jump-53pc-to-sh845bn-11255632",
-   "summary": "",
-   "kind": "item",
-   "source": "Business Daily Africa",
-   "source_id": "np-businessdaily",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-21T02:09+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 45.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 12,
-    "freshness": 15.7,
-    "undated": -6
-   },
-   "keywords": [
-    "ebola"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "327551a91f09",
-   "title": "Health Ebola cases top 13,400 at 7-month mark: Africa CDC",
-   "url": "https://www.newvision.co.ug/category/health/ebola-cases-top-13400-at-7-month-mark-africa",
-   "summary": "",
-   "kind": "item",
-   "source": "New Vision (Uganda)",
-   "source_id": "np-newvision-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 45.4,
-   "components": {
-    "tier": 20,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c8984bf38711",
-   "title": "[page changed] Jambojet media",
-   "url": "https://www.jambojet.com/en/press-release",
-   "summary": "Request unsuccessful. Incapsula incident ID: 915000160145087976-154947258865091633",
-   "kind": "page-change",
-   "source": "Jambojet media",
-   "source_id": "air-jambojet",
-   "tier": 2,
-   "country": "KE",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-21T02:09+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 44.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 15.7,
-    "undated": -6
-   },
-   "keywords": [
-    "protest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cfac64c22263",
-   "title": "News By Agencies | Dec 20, 2026 1. Dozens injured as Israel anti-government protests turn violent",
-   "url": "https://nilepost.co.ug/news/395970/dozens-injured-as-israel-anti-government-protests-turn-violent",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 44.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 15.7,
-    "undated": -6
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f5fcdf9b2da4",
-   "title": "Museveni Announces Free Coffee, Fruit Seedlings for Farmers",
-   "url": "https://nilepost.co.ug/news/395957/museveni-announces-free-coffee-fruit-seedlings-for-farmers",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 43.8,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "1510565eb54a",
-   "title": "Africa: Lagos Festivals Celebrate Cultural Diversity, Tourism and Creative Talent at the Cultural Village",
-   "url": "https://atqnews.com/africa-lagos-festivals-celebrate-cultural-diversity-tourism-and-creative-talent-at-the-cultural-village",
-   "summary": "Lagos State has showcased its rich cultural heritage and growing creative economy through a colourful two-day celebration of music, food, fashion, arts\u2026 The post Africa: Lagos Festivals Celebrate Cultural Diversity, Tourism and Creative Talent at the Cultural Village appeared first on ATQ News .",
-   "kind": "item",
-   "source": "ATQ News",
-   "source_id": "tp-atqnews",
-   "tier": 3,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-21T02:09+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 43.8,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "opening"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9f122dfa2854",
-   "title": "News: Lagos Reopens Popular Oshodi Pedestrian Bridge in Nigeria After Rehabilitation Works",
-   "url": "https://atqnews.com/news-lagos-reopens-popular-oshodi-pedestrian-bridge-in-nigeria-after-rehabilitation-works",
-   "summary": "The Lagos State Government has announced the reopening of the Oshodi Pedestrian Bridge following the successful completion of rehabilitation works on the\u2026 The post News: Lagos Reopens Popular Oshodi Pedestrian Bridge in Nigeria After Rehabilitation Works appeared first on ATQ News .",
-   "kind": "item",
-   "source": "ATQ News",
-   "source_id": "tp-atqnews",
-   "tier": 3,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-21T02:09+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 42.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 15.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "bc2e1f94e240",
-   "title": "Bali Seeks to Balance Tourism Growth With Environmental and Cultural Protection",
-   "url": "https://www.travelandtourworld.com/news/article/bali-seeks-to-balance-tourism-growth-with-environmental-and-cultural-protection",
-   "summary": "Bali's tourism development is raising important questions about how Indonesia's popular island can accommodate visitors while protecting its natural resources and cultural identity. Increasing demand for accommodation, transport and recreational facilities places additional pressure on local infrastructure. The Bali Provincial Government is prioritising environmental management, responsible visito",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-20T22:26+03:00",
-   "published": "2026-12-20",
-   "verdict": "weak"
-  },
-  {
-   "score": 41.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.8,
-    "undated": -6
-   },
-   "keywords": [
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "244f6febe3af",
-   "title": "Companies Uchumi bets on franchising to grow from three to 150 stores Dec 18 - 4 min read",
-   "url": "https://www.businessdailyafrica.com/bd/corporate/companies/uchumi-bets-on-franchising-to-grow-from-three-to-150-stores-11254482",
-   "summary": "",
-   "kind": "item",
-   "source": "Business Daily Africa",
-   "source_id": "np-businessdaily",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-21T02:09+03:00",
-   "published": null,
    "verdict": "weak"
   }
  ]
