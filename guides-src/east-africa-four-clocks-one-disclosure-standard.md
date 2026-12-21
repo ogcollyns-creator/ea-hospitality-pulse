@@ -4,8 +4,9 @@ slug: east-africa-four-clocks-one-disclosure-standard
 description: Kenya's public interest entities start reporting under IFRS S1 and S2 on 1 January, ten days from now. Tanzania's have been inside the regime since 2025, Uganda's listed companies wait until 2028 and Rwanda's smallest preparers until 2029. A lodge group that trades across the region does not get four dates. It gets the earliest one, and the earliest one has already gone.
 category: Big Read
 updated: 2026-12-21
+image: "img/editions/east-africa-four-clocks-one-disclosure-standard.jpg"
+image_credit: "Graphic: EA Hospitality Pulse"
 ---
-
 In March 2006 Mahmud Janmohamed, then managing director of Serena Hotels, set out the thinking behind a share exchange that folded the group's Kenyan, Tanzanian and Zanzibari interests into a single company quoted in Nairobi. The ambition, he said, was "to create a truly regional East African tourism business". Twenty years on, that sentence has acquired a meaning he cannot have intended. A regional business answers to regional regulators, and on the question of what a company must disclose about its own carbon, East Africa's four accountancy bodies have spent the past two years setting four different dates for one identical standard.
 
 Kenya's is ten days away.
