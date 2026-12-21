@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-21-evening",
+  "date": "2026-12-21",
+  "dateDisplay": "Monday, 21 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Hainan Airlines puts Dar es Salaam on a nonstop from Beijing from 21 March",
+  "bodyHtml": "<p><strong>Hainan Airlines schedules twice-weekly Beijing–Dar es Salaam flights on the 787-9 from 21 March 2027</strong><br><em>🌆 Evening Wrap · Mon 21 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Hainan Airlines puts Dar es Salaam on a nonstop from Beijing from 21 March</span></p>\n<p>Hainan Airlines will fly Beijing Capital–Dar es Salaam twice weekly on a 787-9 from 21 Mar 2027. HU7979 leaves Beijing 01:00 and lands Dar 09:00; HU7980 leaves Dar 12:30. Seats are on sale <strong>(AeroRoutes, 21 Dec)</strong>.</p>\n<p><strong>Read.</strong> Chinese visitors now connect via Addis, Doha or Dubai. A nonstop lands guests at Dar at breakfast, which makes Dar a gateway night or a same-day hop to Zanzibar or the southern parks <strong>(our inference)</strong>. Two a week is a test route, not a market.</p>\n<p><span class=\"sowhat\">🎯 So what: Dar city hotels, add an 09:00 early check-in and a day-room rate to March–May contracts now. The 12:30 departure means checkout by 09:30. Zanzibar and southern-circuit lodges, send Chinese outbound agents a two-night add-on before they build spring packages.</span><br><span class=\"tagline\">🏷 City, Beach, Bush | Tanzania, Zanzibar | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ Air Cairo builds a Hurghada bridge to Nairobi and Mombasa</span></p>\n<p>Air Cairo&#x27;s schedule has Hurghada–Nairobi three times weekly on the E190 from 20 Dec, filed to 27 Mar <strong>(CAPA, 19 Oct)</strong>, and Hurghada–Mombasa twice weekly from 25 Dec, landing 04:30 <strong>(AeroRoutes, 8 Jul)</strong>. Zanzibar has had six a week since October. The carrier pitches Hurghada as a transfer point for German, Austrian and Swiss travellers <strong>(aeroTELEGRAPH)</strong>. We could not confirm the first Nairobi flight operated.</p>\n<p><strong>Read.</strong> A low-fare one-stop from DACH, adding coast seats in peak week.</p>\n<p><span class=\"sowhat\">🎯 So what: Mombasa and Diani hotels, the 04:30 arrival puts guests at your gate before 06:30. Price an arrival-night room or a day-room into Christmas packages this week, before the first rotation lands on the 25th.</span><br><span class=\"tagline\">🏷 Beach, City | Kenya, Zanzibar | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">3️⃣ Marriott Executive Apartments Nairobi is now bookable in Westlands</span></p>\n<p>Marriott.com lists the 129-unit property on Church Road as &quot;New&quot; with live availability <strong>(read 21 Dec)</strong>. No opening date is announced. Owner: KNP Investments <strong>(Soko Directory, 25 Nov)</strong>. Divine Residences began a soft pre-launch of 252 serviced apartments on Riverside Drive on 15 Dec <strong>(Capital FM, 17 Dec)</strong>.</p>\n<p><strong>Read.</strong> That&#x27;s roughly 380 new serviced units in one corridor within a month, chasing the same NGO, embassy and project long-stays <strong>(our arithmetic)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: Westlands serviced-apartment owners, re-sign your five biggest long-stay accounts on 2027 rates before 31 Jan, ahead of Marriott&#x27;s first corporate RFP round.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:margin</span></p>\n<p><strong>🏗 DEAL FLOW:</strong> Marriott Executive Apartments Nairobi (item 3). No other verified EA deal flow dated 20 to 21 Dec.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 The Ministry of Health still targets Wed 23 Dec for Kenya&#x27;s Ebola-free declaration if no case appears <strong>(The Star, 21 Dec)</strong>.<br>🇰🇪 A Linda Mwananchi convoy was stoned near Eldoret&#x27;s Sosiani bridge on 20 Dec. Leaders allege police gunfire; ICJ Kenya wants an inquiry <strong>(Kenyans.co.ke, 21 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇰🇪 JKIA landed passengers fell to 284,539 in October, from 295,381 in September and 338,157 in August. KNBS gives no year-ago figure <strong>(KNBS Leading Economic Indicators, 17 Dec)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 23 Dec: Kenya&#x27;s 42 days end. 25 Dec: Air Cairo&#x27;s first Mombasa flight. 31 Dec: Kenya and Uganda CPI; Rwanda&#x27;s US$500 gorilla promotion ends; Tanzania&#x27;s GN 158C e-payment transition ends. 8 Jan: KAWU. 9 Jan: CDC entry order up for renewal.</p>\n<p><strong>🔍 BLIND SPOTS</strong> France&#x27;s Kenya advice (unreadable); OCGS November arrivals (not yet out); confirmation of Air Cairo&#x27;s first Nairobi rotation.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-21-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-21-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-20-evening",
   "date": "2026-12-20",
   "dateDisplay": "Sunday, 20 December 2026",
@@ -1585,6 +1594,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Hainan Airlines puts Dar es Salaam on a nonstop from Beijing from 21 March",
+  "body": "Hainan Airlines will fly Beijing Capital–Dar es Salaam twice weekly on a 787-9 from 21 Mar 2027. HU7979 leaves Beijing 01:00 and lands Dar 09:00; HU7980 leaves Dar 12:30. Seats are on sale *(AeroRoutes, 21 Dec)*. **Read.** Chinese visitors now connect via Addis, Doha or Dubai. A nonstop lands guests at Dar at breakfast, which makes Dar a gateway night or a same-day hop to Zanzibar or the southern parks *(our inference)*. Two a week is a test route, not a market.",
+  "sowhat": "🎯 So what: Dar city hotels, add an 09:00 early check-in and a day-room rate to March–May contracts now. The 12:30 departure means checkout by 09:30. Zanzibar and southern-circuit lodges, send Chinese outbound agents a two-night add-on before they build spring packages.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Tanzania, Zanzibar",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-21-evening",
+  "date": "2026-12-21",
+  "dateDisplay": "Monday, 21 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Air Cairo builds a Hurghada bridge to Nairobi and Mombasa",
+  "body": "Air Cairo's schedule has Hurghada–Nairobi three times weekly on the E190 from 20 Dec, filed to 27 Mar *(CAPA, 19 Oct)*, and Hurghada–Mombasa twice weekly from 25 Dec, landing 04:30 *(AeroRoutes, 8 Jul)*. Zanzibar has had six a week since October. The carrier pitches Hurghada as a transfer point for German, Austrian and Swiss travellers *(aeroTELEGRAPH)*. We could not confirm the first Nairobi flight operated. **Read.** A low-fare one-stop from DACH, adding coast seats in peak week.",
+  "sowhat": "🎯 So what: Mombasa and Diani hotels, the 04:30 arrival puts guests at your gate before 06:30. Price an arrival-night room or a day-room into Christmas packages this week, before the first rotation lands on the 25th.",
+  "segments": [
+   "city",
+   "beach"
+  ],
+  "countries": "Kenya, Zanzibar",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-21-evening",
+  "date": "2026-12-21",
+  "dateDisplay": "Monday, 21 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Marriott Executive Apartments Nairobi is now bookable in Westlands",
+  "body": "Marriott.com lists the 129-unit property on Church Road as \"New\" with live availability *(read 21 Dec)*. No opening date is announced. Owner: KNP Investments *(Soko Directory, 25 Nov)*. Divine Residences began a soft pre-launch of 252 serviced apartments on Riverside Drive on 15 Dec *(Capital FM, 17 Dec)*. **Read.** That's roughly 380 new serviced units in one corridor within a month, chasing the same NGO, embassy and project long-stays *(our arithmetic)*.",
+  "sowhat": "🎯 So what: Westlands serviced-apartment owners, re-sign your five biggest long-stay accounts on 2027 rates before 31 Jan, ahead of Marriott's first corporate RFP round.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-21-evening",
+  "date": "2026-12-21",
+  "dateDisplay": "Monday, 21 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "An Ebola-free Kenya on Wednesday does not mean Level 2 in January",
   "body": "**What we know.** Kenya's 42-day count ends on 23 Dec if no case appears; none has since 19 Oct *(Ministry of Health; WHO AFRO, 29 Nov)*. Washington moved Kenya to Level 3 on 19 Oct \"due to health risks\" *(US Embassy Nairobi, 20 Oct)*. **The precedent.** WHO declared Uganda's outbreak over on 27 Aug *(WHO AFRO)*. Uganda still sits at Level 4, issued 4 Jun *(travel.state.gov, read 17 Dec)*, and inside CDC's entry ban, renewed on 10 Dec to 9 Jan *(Federal Register, 14 Dec)*. On 9 Dec UCAA blamed those advisories for lost international traffic *(Nile Post)*. Next door, Congo had 13,423 confirmed cases by 15 Dec *(CDC data via Contagion Live, 20 Dec)*. **Read.** A declaration closes Kenya's outbreak, not the region's. Expect Level 3 to outlast it by weeks, and US corporate and group travel policies keyed to Level 3 to hold with it *(our inference)*. Seats already lean: OAG schedules show Kenya with 6.6% fewer departing seats this December than last, Tanzania 6.6% more *(OAG December 2026 data, read 20 Dec)*. Cause unproven.",
@@ -9935,4 +10004,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-21 10:54";
+window.BUILT_AT = "2026-12-21 13:23";

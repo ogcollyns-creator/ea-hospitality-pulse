@@ -1,13 +1,13 @@
 window.LEDGER = {
- "updated": "2026-12-21 10:55",
+ "updated": "2026-12-21 13:24",
  "stats": {
-  "total": 297,
-  "open": 141,
+  "total": 300,
+  "open": 143,
   "resolved": 150,
   "correct": 109,
   "partial": 1,
   "incorrect": 40,
-  "void": 6,
+  "void": 7,
   "accuracy": 73
  },
  "open": [
@@ -23,7 +23,7 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027.",
+   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found.",
    "source_url": "",
    "overdue": true
   },
@@ -39,24 +39,8 @@ window.LEDGER = {
    "confidence": "Reported",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-12-15, STILL OPEN: the named STR/CoStar Q3 2026 chain-scale luxury figure was not found in public CoStar material (CoStar's public notes give weekly and monthly luxury figures only, e.g. luxury RevPAR +19.9% for the week of 20-26 Sep). Cushman & Wakefield Q3 2026 US Hospitality MarketBeat (12 Nov 2026) reports luxury RevPAR +11.9% for Q3 (13.0% in September), which would resolve CORRECT, but C&W's public pages do not name CoStar as the data source. Resolve CORRECT once the CoStar origin of the C&W figure, or a CoStar Q3 luxury figure, is confirmed.",
+   "evidence": "CHECKED 2026-12-15, STILL OPEN: the named STR/CoStar Q3 2026 chain-scale luxury figure was not found in public CoStar material (CoStar's public notes give weekly and monthly luxury figures only, e.g. luxury RevPAR +19.9% for the week of 20-26 Sep). Cushman & Wakefield Q3 2026 US Hospitality MarketBeat (12 Nov 2026) reports luxury RevPAR +11.9% for Q3 (13.0% in September), which would resolve CORRECT, but C&W's public pages do not name CoStar as the data source. Resolve CORRECT once the CoStar origin of the C&W figure, or a CoStar Q3 luxury figure, is confirmed. , CHECKED 2026-12-21, STILL OPEN: STR/CoStar Q3 2026 luxury chain-scale figure still not found publicly.",
    "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P188",
-   "made_date": "2026-09-17",
-   "edition": "Morning Brief",
-   "claim": "AFRAA's next published monthly seat-capacity table will again place Addis Ababa Bole above Nairobi JKIA by more than 500,000 seats - Bole carried 1.25m against JKIA's 567,644 in August 2026, a gap of roughly 682,000 that no announced Kenyan capacity addition closes inside a quarter",
-   "resolution_criteria": "The AFRAA monthly air transport brief covering September or October 2026 (afraa.org, or its reporting in Capital FM, Business Daily, The EastAfrican or ch-aviation) published on or before 15 December 2026 showing Addis Ababa Bole total seat capacity exceeding Nairobi JKIA by more than 500,000 seats resolves the call CORRECT. A gap of 500,000 seats or less resolves it INCORRECT",
-   "resolve_by": "2026-12-15",
-   "market": "KE",
-   "segment": "City",
-   "confidence": "Confirmed",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "Still open 20 Dec: no AFRAA monthly table for September or October found by 15 Dec. OAG data (Nairametrics, Daily Trust, Sep 2026) show Bole 1.19m vs JKIA 0.52m outbound seats, but the stated test names AFRAA. If none was published by 15 Dec, set void next run.",
-   "source_url": "https://capitalfm.africa/jkia-ranks-sixth-in-africa-by-seat-capacity/",
    "overdue": true
   },
   {
@@ -71,7 +55,7 @@ window.LEDGER = {
    "confidence": "medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "Still open 20 Dec: resolve_by passed but the stated test needs the CBK mean for 18 Dec, not yet read. Closest reading: KSh130.41 on 17 Dec (The Kenya Times, 17 Dec, citing CBK daily rates). Read the 18 Dec figure from the CBK weekly bulletin dated 24 Dec.",
+   "evidence": "Still open 20 Dec: resolve_by passed but the stated test needs the CBK mean for 18 Dec, not yet read. Closest reading: KSh130.41 on 17 Dec (The Kenya Times, 17 Dec, citing CBK daily rates). Read the 18 Dec figure from the CBK weekly bulletin dated 24 Dec. , CHECKED 2026-12-21, STILL OPEN: CBK mean for 18 Dec not yet read; 17 Dec was KSh130.41 (CBK via The Kenya Times). Resolve from the CBK weekly bulletin of 24 Dec.",
    "source_url": "",
    "overdue": true
   },
@@ -87,7 +71,7 @@ window.LEDGER = {
    "confidence": "Medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec.",
+   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec. , CHECKED 2026-12-21, STILL OPEN: no dated flight-history check for 10-20 Dec found; AeroRoutes 4 Sep filing (7 weekly from 30 Nov) is the only schedule source.",
    "source_url": "https://www.aeroroutes.com/eng/260904-etnw26jroznz",
    "overdue": true
   },
@@ -876,6 +860,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P309",
+   "made_date": "2026-12-21",
+   "edition": "pulse-2026-12-21-evening",
+   "claim": "Air Cairo will operate at least one Hurghada-Mombasa flight between 25 Dec 2026 and 3 Jan 2027 as filed (2 weekly E190 from 25 Dec)",
+   "resolution_criteria": "Flight-history data (Flightradar24, airportia, avionio), Air Cairo, KAA or Kenyan/Egyptian press showing SM733/SM734 HRG-MBA operated at least once between 25 Dec 2026 and 3 Jan 2027 = correct. No operated flight in that window = incorrect",
+   "resolve_by": "2027-01-10",
+   "market": "Kenya",
+   "segment": "Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.aeroroutes.com/eng/260707-smdec26mba",
+   "overdue": false
+  },
+  {
    "id": "P304",
    "made_date": "2026-12-19",
    "edition": "pulse-2026-12-19-evening",
@@ -1580,6 +1580,38 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P310",
+   "made_date": "2026-12-21",
+   "edition": "pulse-2026-12-21-evening",
+   "claim": "Marriott Executive Apartments Nairobi (129 units, Westlands) will be publicly declared open by Marriott or its owner before 31 Mar 2027 - it is bookable on marriott.com from 21 Dec 2026",
+   "resolution_criteria": "A Marriott news release (news.marriott.com), KNP Investments statement or Kenyan press report dated on or before 31 Mar 2027 stating the property has opened or welcomed first guests = correct. No such statement by 31 Mar 2027 = incorrect",
+   "resolve_by": "2027-03-31",
+   "market": "Kenya",
+   "segment": "City",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.marriott.com/en-us/hotels/nboer-marriott-executive-apartments-nairobi/overview/",
+   "overdue": false
+  },
+  {
+   "id": "P308",
+   "made_date": "2026-12-21",
+   "edition": "pulse-2026-12-21-evening",
+   "claim": "Hainan Airlines will operate its first Beijing Capital-Dar es Salaam nonstop on or within seven days of the scheduled 21 Mar 2027 start, at two weekly with the 787-9 - the route is on sale and we expect it to hold",
+   "resolution_criteria": "AeroRoutes, ch-aviation, Hainan Airlines, Tanzanian press or flight-history data confirm an operated PEK-DAR flight between 21 and 28 Mar 2027 = correct. Postponed beyond 28 Mar 2027 or cancelled = incorrect. Operated in window but below two weekly = partial",
+   "resolve_by": "2027-04-15",
+   "market": "Tanzania",
+   "segment": "City|Beach|Bush",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.aeroroutes.com/eng/261221-huns27dar",
+   "overdue": false
+  },
+  {
    "id": "P019",
    "made_date": "2026-07-26",
    "edition": "Sunday Foresight",
@@ -2269,6 +2301,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P188",
+   "made_date": "2026-09-17",
+   "edition": "Morning Brief",
+   "claim": "AFRAA's next published monthly seat-capacity table will again place Addis Ababa Bole above Nairobi JKIA by more than 500,000 seats - Bole carried 1.25m against JKIA's 567,644 in August 2026, a gap of roughly 682,000 that no announced Kenyan capacity addition closes inside a quarter",
+   "resolution_criteria": "The AFRAA monthly air transport brief covering September or October 2026 (afraa.org, or its reporting in Capital FM, Business Daily, The EastAfrican or ch-aviation) published on or before 15 December 2026 showing Addis Ababa Bole total seat capacity exceeding Nairobi JKIA by more than 500,000 seats resolves the call CORRECT. A gap of 500,000 seats or less resolves it INCORRECT",
+   "resolve_by": "2026-12-15",
+   "market": "KE",
+   "segment": "City",
+   "confidence": "Confirmed",
+   "status": "void",
+   "resolved_date": "2026-12-21",
+   "evidence": "VOID 21 Dec: the stated test names an AFRAA monthly seat-capacity table for September or October 2026 published by 15 Dec 2026. None was found (AFRAA published the August table, reported 16 Sep; searches of afraa.org, Capital FM, CAPA on 20-21 Dec found no Sep/Oct table). OAG data for September (Bole 1.19m seats, Capital Ethiopia 16 Sep) is a different source and cannot resolve the call.",
+   "source_url": "https://allafrica.com/stories/202609170017.html",
+   "overdue": false
+  },
   {
    "id": "P250",
    "made_date": "2026-10-31",
