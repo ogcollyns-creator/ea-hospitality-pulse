@@ -1,10 +1,10 @@
 window.LEDGER = {
- "updated": "2026-12-20 10:52",
+ "updated": "2026-12-21 05:45",
  "stats": {
-  "total": 294,
-  "open": 139,
-  "resolved": 149,
-  "correct": 108,
+  "total": 297,
+  "open": 141,
+  "resolved": 150,
+  "correct": 109,
   "partial": 1,
   "incorrect": 40,
   "void": 6,
@@ -55,7 +55,7 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-12-15, STILL OPEN: the AFRAA news page's latest monthly performance update is August 2026 (released 15 Sep 2026: ADD 1,251,909 vs NBO 567,644). No AFRAA September or October 2026 monthly brief found on afraa.org or in Capital FM, Business Daily, The EastAfrican or ch-aviation. OAG (not AFRAA) puts ADD at c.1.19m vs NBO c.520k seats for September 2026, a gap of c.670k. That points to CORRECT but is not the named source. If no qualifying AFRAA brief dated on or before 15 Dec 2026 surfaces, void from 2027-01-14.",
+   "evidence": "Still open 20 Dec: no AFRAA monthly table for September or October found by 15 Dec. OAG data (Nairametrics, Daily Trust, Sep 2026) show Bole 1.19m vs JKIA 0.52m outbound seats, but the stated test names AFRAA. If none was published by 15 Dec, set void next run.",
    "source_url": "https://capitalfm.africa/jkia-ranks-sixth-in-africa-by-seat-capacity/",
    "overdue": true
   },
@@ -71,23 +71,7 @@ window.LEDGER = {
    "confidence": "medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "",
-   "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P250",
-   "made_date": "2026-10-31",
-   "edition": "Evening Wrap",
-   "claim": "The US no-DRC boarding declaration is extended beyond its 18 December 2026 end date",
-   "resolution_criteria": "CDC or Federal Register notice published by 19 Dec 2026 extending the declaration requirement past 18 Dec 2026, or the requirement lapses on 18 Dec with no extension",
-   "resolve_by": "2026-12-19",
-   "market": "GLOBAL",
-   "segment": "All",
-   "confidence": "Early signal",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
+   "evidence": "Still open 20 Dec: resolve_by passed but the stated test needs the CBK mean for 18 Dec, not yet read. Closest reading: KSh130.41 on 17 Dec (The Kenya Times, 17 Dec, citing CBK daily rates). Read the 18 Dec figure from the CBK weekly bulletin dated 24 Dec.",
    "source_url": "",
    "overdue": true
   },
@@ -103,9 +87,9 @@ window.LEDGER = {
    "confidence": "Medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "",
+   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec.",
    "source_url": "https://www.aeroroutes.com/eng/260904-etnw26jroznz",
-   "overdue": false
+   "overdue": true
   },
   {
    "id": "P169",
@@ -121,6 +105,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.aeroroutes.com/eng/260909-6enw26dar",
+   "overdue": false
+  },
+  {
+   "id": "P305",
+   "made_date": "2026-12-20",
+   "edition": "pulse-2026-12-20-evening",
+   "claim": "Kenya is declared Ebola-free on 23 or 24 December 2026 with no new case before then",
+   "resolution_criteria": "Ministry of Health Kenya or WHO statement dated 23 or 24 Dec 2026 declaring the Bundibugyo outbreak in Kenya over = correct; a new confirmed case or no declaration by 24 Dec = incorrect",
+   "resolve_by": "2026-12-27",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "high",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
    "overdue": false
   },
   {
@@ -892,6 +892,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P307",
+   "made_date": "2026-12-20",
+   "edition": "pulse-2026-12-20-evening",
+   "claim": "CDC will renew its Ebola entry-suspension order beyond 9 January 2027 with Uganda still covered, 4+ months after Uganda ended its outbreak",
+   "resolution_criteria": "A CDC order or Federal Register notice published by 10 Jan 2027 continuing the suspension past 9 Jan 2027 and still listing Uganda = correct; Uganda removed or order lapses = incorrect",
+   "resolve_by": "2027-01-11",
+   "market": "UG",
+   "segment": "City|Bush",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
+   "overdue": false
+  },
+  {
    "id": "P270",
    "made_date": "2026-11-19",
    "edition": "Evening Wrap",
@@ -905,6 +921,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.the-star.co.ke/news/2026-11-19-pain-for-travellers-as-kaa-raises-airport-charges",
+   "overdue": false
+  },
+  {
+   "id": "P306",
+   "made_date": "2026-12-20",
+   "edition": "pulse-2026-12-20-evening",
+   "claim": "The US State Department will still rate Kenya Level 3 on 15 January 2027, three weeks after an Ebola-free declaration (Uganda precedent: declared over 27 Aug 2026, still Level 4 in December)",
+   "resolution_criteria": "travel.state.gov Kenya advisory read on or about 15 Jan 2027 shows Level 3 = correct; Level 2 or lower = incorrect",
+   "resolve_by": "2027-01-15",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "",
    "overdue": false
   },
   {
@@ -2237,6 +2269,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P250",
+   "made_date": "2026-10-31",
+   "edition": "Evening Wrap",
+   "claim": "The US no-DRC boarding declaration is extended beyond its 18 December 2026 end date",
+   "resolution_criteria": "CDC or Federal Register notice published by 19 Dec 2026 extending the declaration requirement past 18 Dec 2026, or the requirement lapses on 18 Dec with no extension",
+   "resolve_by": "2026-12-19",
+   "market": "GLOBAL",
+   "segment": "All",
+   "confidence": "Early signal",
+   "status": "correct",
+   "resolved_date": "2026-12-20",
+   "evidence": "CDC renewed the attestation order before the 18 Dec end: cdc.gov attestation-order page reads 'On December 17, 2026, CDC renewed the Order'; new order dated 16 Dec, effective 11:59pm EST 18 Dec (VisasNews 18 Dec citing CDC-Ebola-Attestation-Order_16December2026.pdf). Meets the stated test (CDC notice by 19 Dec extending past 18 Dec). Note: the 19 Dec Evening Wrap wrongly reported a lapse; corrected 20 Dec.",
+   "source_url": "https://www.cdc.gov/port-health/legal-authorities/attestation-order.html",
+   "overdue": false
+  },
   {
    "id": "P297",
    "made_date": "2026-12-13",

@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "east-africa-four-clocks-one-disclosure-standard",
+  "title": "East Africa's hotels have four deadlines for the same disclosure. Only the earliest one counts.",
+  "description": "Kenya's public interest entities start reporting under IFRS S1 and S2 on 1 January, ten days from now. Tanzania's have been inside the regime since 2025, Uganda's listed companies wait until 2028 and Rwanda's smallest preparers until 2029. A lodge group that trades across the region does not get four dates. It gets the earliest one, and the earliest one has already gone.",
+  "category": "Big Read",
+  "updated": "2026-12-21",
+  "readMins": 9,
+  "image": "img/editions/east-africa-four-clocks-one-disclosure-standard.jpg"
+ },
+ {
   "slug": "uganda-six-month-casual-clock-moved-to-an-invoice",
   "title": "Uganda put a six-month clock on casual work. The union says the casuals have been there five years.",
   "description": "The Employment (Amendment) Act caps casual employment at six continuous months and counts a lay-off followed by a rehire as unbroken service. It has been law since June. In a Kampala room in November, with representatives of 26 hotels present, a union official said the sector's casuals run for five years, and an ILO facilitator said the new due diligence toolkit would have to reach the labour agencies the hotels buy from.",

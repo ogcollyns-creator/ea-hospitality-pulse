@@ -1,5 +1,23 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-20-evening",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "An Ebola-free Kenya on Wednesday does not mean Level 2 in January",
+  "bodyHtml": "<p><strong>Kenya can be declared Ebola-free on 23 December, but Uganda is still at US Level 4 almost four months after its own all-clear</strong><br><em>🌆 Evening Wrap · Sun 20 Dec 2026 · Expert Brief</em></p>\n<p><strong>Correction.</strong> Last night we said the US no-DRC boarding attestation lapsed on 18 Dec. It did not. CDC renewed the order on 17 Dec, effective 23:59 EST on 18 Dec <strong>(cdc.gov, read 20 Dec)</strong>. Every US-bound passenger still signs it. The new order prints its expiry as &quot;March 18, 2026&quot;, which looks like a typo for 2027.</p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ An Ebola-free Kenya on Wednesday does not mean Level 2 in January</span></p>\n<p><strong>What we know.</strong> Kenya&#x27;s 42-day count ends on 23 Dec if no case appears; none has since 19 Oct <strong>(Ministry of Health; WHO AFRO, 29 Nov)</strong>. Washington moved Kenya to Level 3 on 19 Oct &quot;due to health risks&quot; <strong>(US Embassy Nairobi, 20 Oct)</strong>.</p>\n<p><strong>The precedent.</strong> WHO declared Uganda&#x27;s outbreak over on 27 Aug <strong>(WHO AFRO)</strong>. Uganda still sits at Level 4, issued 4 Jun <strong>(travel.state.gov, read 17 Dec)</strong>, and inside CDC&#x27;s entry ban, renewed on 10 Dec to 9 Jan <strong>(Federal Register, 14 Dec)</strong>. On 9 Dec UCAA blamed those advisories for lost international traffic <strong>(Nile Post)</strong>. Next door, Congo had 13,423 confirmed cases by 15 Dec <strong>(CDC data via Contagion Live, 20 Dec)</strong>.</p>\n<p><strong>Read.</strong> A declaration closes Kenya&#x27;s outbreak, not the region&#x27;s. Expect Level 3 to outlast it by weeks, and US corporate and group travel policies keyed to Level 3 to hold with it <strong>(our inference)</strong>. Seats already lean: OAG schedules show Kenya with 6.6% fewer departing seats this December than last, Tanzania 6.6% more <strong>(OAG December 2026 data, read 20 Dec)</strong>. Cause unproven.</p>\n<p><span class=\"sowhat\">🎯 So what: on the 23rd, send every US agent the Ministry&#x27;s declaration itself, not a &quot;Kenya is safe&quot; banner, and ask which clause of their client&#x27;s policy still blocks Level 3. Price January on today&#x27;s advisory, not the one you hope for.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ Nairobi&#x27;s commuter trains stop for the peak fortnight</span><br>Kenya Railways suspends services from Nairobi Central to Limuru, Ruiru, Syokimau, Lukenya and Embakasi Village from 21 Dec to 4 Jan <strong>(Kenyans.co.ke, 20 Dec, citing the KR notice)</strong>.<br><span class=\"sowhat\">🎯 So what: Nairobi and airport-corridor hotels, list tonight which kitchen and night-shift staff ride those lines and fund a shuttle or fare top-up before Monday&#x27;s first shift.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:margin</span></p>\n<p><strong>🏗 DEAL FLOW:</strong> No verified EA deal flow dated 19 to 20 Dec.</p>\n<p><strong>📊 STILL TRUE</strong><br>🇰🇪 KAWU&#x27;s KCAA strike stays suspended to 8 Jan, pending SRC sign-off <strong>(Nation, 19 Dec)</strong>.<br>🇰🇪 Cost pulse: Nairobi petrol KSh223.96, diesel KSh224.76 until 14 Jan <strong>(The Star, 14 Dec, on EPRA&#x27;s review)</strong>. The shilling was KSh130.41 to the dollar on 17 Dec <strong>(CBK data via The Kenya Times)</strong>.</p>\n<p><strong>📅 WEEK AHEAD</strong> 21 Dec: commuter trains stop. 23 Dec: Kenya&#x27;s 42 days end. 31 Dec: Kenya and Uganda December CPI; Rwanda&#x27;s US$500 gorilla promotion ends unless RDB extends it. 8 Jan: KAWU. 9 Jan: CDC entry ban lapses unless renewed.</p>\n<p><strong>🎪 MICE WATCH</strong> FC Bayern v Ajax, Nairobi, 5 Jan. AFCA coffee conference, Speke Resort Munyonyo, 17 to 19 Feb.</p>\n<p><strong>🔍 BLIND SPOTS</strong> France&#x27;s Kenya advice (live page unreadable); the CBK bulletin of 18 Dec; OCGS November arrivals. Gazettes web-scanned only.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-20-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-20-evenin…</a></p>"
+ },
+ {
+  "id": "foresight-2026-12-20",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight",
+  "summary": "KENYA PUT ITS STRIKE AND ITS FUEL-TAX CLIFF IN ONE WEEK",
+  "bodyHtml": "<p><strong>Eight prices, taxes and deadlines reset across East Africa in the 15 days from 31 December, from Rwanda&#x27;s gorilla permits to Kenya&#x27;s 8% fuel VAT</strong><br><em>🏨 EA Hospitality Pulse · Sunday Foresight · Sun 20 Dec 2026</em></p>\n<p>In 15 days Kenya&#x27;s tourism licences expire, Rwanda&#x27;s promotional gorilla rates end, Uganda&#x27;s new park tariff starts, the Dutch flight tax nearly doubles, Kenya&#x27;s strike date returns, the US Ebola entry order lapses, Kenya&#x27;s 8% fuel VAT ends and EPRA reprices. Each ran as a one-day story.</p>\n<p><strong>What everyone is missing:</strong> they land together, in the January to February high season, on guests travelling at rates agreed months ago, so the swing falls on the property. Two of Kenya&#x27;s four, the strike and the fuel tax, were postponed, not settled: Kenya bought a quiet Christmas by moving its risk into mid-January. <strong>(Our inference.)</strong><br>━━━━━━━━━<br>THE WEEK&#x27;S SIGNALS</p>\n<p><span class=\"item-head\">1️⃣ KENYA PUT ITS STRIKE AND ITS FUEL-TAX CLIFF IN ONE WEEK</span><br>KAWU and KCAA moved the strike to 8 Jan pending SRC sign-off on three CBAs <strong>(Capital FM, 19 Dec)</strong>. The 8% fuel VAT ends 12 Jan <strong>(Tax Laws (Amendment) Act 2026, via Orbitax)</strong>; EPRA reprices 14 Jan. At 16%, Nairobi&#x27;s KSh 224.76 diesel is about KSh 241 <strong>(our arithmetic)</strong>.<br><span class=\"sowhat\">🎯 So what: rerun the guest-movement list for 8 to 10 Jan; cost Q1 transfers at KSh 241 a litre.</span><br><span class=\"tagline\">🏷 Bush, City, Beach | 🇰🇪 | Confirmed (dates) / Inference (diesel) | impact:margin</span></p>\n<p><span class=\"item-head\">2️⃣ EVERY KENYAN TOURISM LICENCE EXPIRES ON 31 DECEMBER</span><br>TRA&#x27;s FAQ says all licences lapse on 31 Dec <strong>(via BusinessRadar, 13 Dec)</strong>; renewal needs association membership <strong>(Tourism Update)</strong>. Last year the portal opened 18 Dec and the deadline slid to 28 Feb <strong>(TRA, 30 Jan 2026)</strong>. No 2027 notice yet.<br><span class=\"sowhat\">🎯 So what: pay association dues now; keep KRA PIN and ownership papers ready.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | 🇰🇪 | Confirmed (expiry) / Reported (renewal) | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ GORILLA PERMITS REPRICE IN TWO COUNTRIES IN 24 HOURS</span><br>Rwanda&#x27;s $500 African and $200 East African rates are promotional, end 31 Dec, and no 2027 tariff is out <strong>(RDB portal, read 19 Dec)</strong>. Uganda&#x27;s 2027 to 2028 tariff holds $800, adds $600 for April, May and November, and lifts habituation to $1,800 <strong>(UWA tariff)</strong>.<br><span class=\"sowhat\">🎯 So what: add a permit clause to Q1 Rwanda regional quotes; Bwindi lodges, package the $600 months.</span><br><span class=\"tagline\">🏷 Bush | 🇷🇼 🇺🇬 | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">4️⃣ EUROPE&#x27;S MID-2027 SEATS FIRM UP AS THE DUTCH TAX RISES</span><br>Dutch long-haul departures pay €59.43 from 1 Jan, up from €30.25 <strong>(KLM, 15 Dec)</strong>. Neos files Milan–Nairobi–Mombasa for 20 Jul to 28 Sep 2027 <strong>(AeroRoutes, 17 Dec)</strong>; KLM&#x27;s A350 flies the Kilimanjaro loop daily from 24 May <strong>(AeroRoutes, 16 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: open June to September allocations to Dutch and Italian operators, net of tax.</span><br><span class=\"tagline\">🏷 Bush, Beach | 🇹🇿 🇰🇪 | Confirmed (filings) / Inference (demand) | impact:demand</span><br>━━━━━━━━━<br>✅ Ledger: TUI&#x27;s FY26 EBIT, €1.28bn, sat inside its August guidance of €1.1bn to €1.4bn (P073, correct).<br>📝 Note: the 8% VAT ends 12 Jan, a day earlier than our 14 Dec estimate.</p>\n<p><span class=\"meta-line\">📡 30/90-DAY DEMAND CALENDAR</span><br>🇰🇪 23 Dec: Ebola count ends; agent note 24 Dec<br>🇰🇪🇷🇼 31 Dec: licences expire; gorilla promo ends unless extended<br>🇺🇬🇳🇱 1 Jan: UWA tariff; Dutch tax<br>🇰🇪 5 Jan: Bayern v Ajax, Nairobi; hold city rates<br>🇹🇿 6 to 7 Jan: EWURA, BoT rate (unconfirmed)<br>🇰🇪 8 Jan: KAWU date; movement list ready<br>🇺🇸 ~9 Jan: US entry order lapses unless renewed<br>🇰🇪 12, 14 Jan: fuel VAT ends; EPRA<br>🇰🇪 Feb: NSSF year five, no figure gazetted<br>🇺🇬 17 to 19 Feb: AFCA, Munyonyo<br>🇷🇼 28 Feb to 3 Mar: AHAIC, Kigali; sell blocks now</p>\n<p>Which of the eight is in your January budget?</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/foresight-2026-12-20.html\" rel=\"noopener\">eahospitalitypulse.com/editions/foresight-2026-12-20.html</a><br>💼 This week&#x27;s Big Read on LinkedIn: <a href=\"https://www.linkedin.com/company/ea-hospitality-pulse/\" rel=\"noopener\">linkedin.com/company/ea-hospitality-pulse/</a><br>— EA Hospitality Pulse | Daily intelligence for city, bush &amp; beach properties</p>"
+ },
+ {
   "id": "pulse-2026-12-19-evening",
   "date": "2026-12-19",
   "dateDisplay": "Saturday, 19 December 2026",
@@ -1567,6 +1585,127 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "An Ebola-free Kenya on Wednesday does not mean Level 2 in January",
+  "body": "**What we know.** Kenya's 42-day count ends on 23 Dec if no case appears; none has since 19 Oct *(Ministry of Health; WHO AFRO, 29 Nov)*. Washington moved Kenya to Level 3 on 19 Oct \"due to health risks\" *(US Embassy Nairobi, 20 Oct)*. **The precedent.** WHO declared Uganda's outbreak over on 27 Aug *(WHO AFRO)*. Uganda still sits at Level 4, issued 4 Jun *(travel.state.gov, read 17 Dec)*, and inside CDC's entry ban, renewed on 10 Dec to 9 Jan *(Federal Register, 14 Dec)*. On 9 Dec UCAA blamed those advisories for lost international traffic *(Nile Post)*. Next door, Congo had 13,423 confirmed cases by 15 Dec *(CDC data via Contagion Live, 20 Dec)*. **Read.** A declaration closes Kenya's outbreak, not the region's. Expect Level 3 to outlast it by weeks, and US corporate and group travel policies keyed to Level 3 to hold with it *(our inference)*. Seats already lean: OAG schedules show Kenya with 6.6% fewer departing seats this December than last, Tanzania 6.6% more *(OAG December 2026 data, read 20 Dec)*. Cause unproven.",
+  "sowhat": "🎯 So what: on the 23rd, send every US agent the Ministry's declaration itself, not a \"Kenya is safe\" banner, and ask which clause of their client's policy still blocks Level 3. Price January on today's advisory, not the one you hope for.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-20-evening",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Nairobi's commuter trains stop for the peak fortnight",
+  "body": "Kenya Railways suspends services from Nairobi Central to Limuru, Ruiru, Syokimau, Lukenya and Embakasi Village from 21 Dec to 4 Jan *(Kenyans.co.ke, 20 Dec, citing the KR notice)*.",
+  "sowhat": "🎯 So what: Nairobi and airport-corridor hotels, list tonight which kitchen and night-shift staff ride those lines and fund a shuttle or fare top-up before Monday's first shift.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-20-evening",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "KENYA PUT ITS STRIKE AND ITS FUEL-TAX CLIFF IN ONE WEEK",
+  "body": "KAWU and KCAA moved the strike to 8 Jan pending SRC sign-off on three CBAs *(Capital FM, 19 Dec)*. The 8% fuel VAT ends 12 Jan *(Tax Laws (Amendment) Act 2026, via Orbitax)*; EPRA reprices 14 Jan. At 16%, Nairobi's KSh 224.76 diesel is about KSh 241 *(our arithmetic)*.",
+  "sowhat": "🎯 So what: rerun the guest-movement list for 8 to 10 Jan; cost Q1 transfers at KSh 241 a litre.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Confirmed (dates) / Inference (diesel)",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-20",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "EVERY KENYAN TOURISM LICENCE EXPIRES ON 31 DECEMBER",
+  "body": "TRA's FAQ says all licences lapse on 31 Dec *(via BusinessRadar, 13 Dec)*; renewal needs association membership *(Tourism Update)*. Last year the portal opened 18 Dec and the deadline slid to 28 Feb *(TRA, 30 Jan 2026)*. No 2027 notice yet.",
+  "sowhat": "🎯 So what: pay association dues now; keep KRA PIN and ownership papers ready.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Confirmed (expiry) / Reported (renewal)",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-20",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "GORILLA PERMITS REPRICE IN TWO COUNTRIES IN 24 HOURS",
+  "body": "Rwanda's $500 African and $200 East African rates are promotional, end 31 Dec, and no 2027 tariff is out *(RDB portal, read 19 Dec)*. Uganda's 2027 to 2028 tariff holds $800, adds $600 for April, May and November, and lifts habituation to $1,800 *(UWA tariff)*.",
+  "sowhat": "🎯 So what: add a permit clause to Q1 Rwanda regional quotes; Bwindi lodges, package the $600 months.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "🇷🇼 🇺🇬",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-20",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "EUROPE'S MID-2027 SEATS FIRM UP AS THE DUTCH TAX RISES",
+  "body": "Dutch long-haul departures pay €59.43 from 1 Jan, up from €30.25 *(KLM, 15 Dec)*. Neos files Milan–Nairobi–Mombasa for 20 Jul to 28 Sep 2027 *(AeroRoutes, 17 Dec)*; KLM's A350 flies the Kilimanjaro loop daily from 24 May *(AeroRoutes, 16 Dec)*.",
+  "sowhat": "🎯 So what: open June to September allocations to Dutch and Italian operators, net of tax.",
+  "segments": [
+   "bush",
+   "beach"
+  ],
+  "countries": "🇹🇿 🇰🇪",
+  "confidence": "Confirmed (filings) / Inference (demand)",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-20",
+  "date": "2026-12-20",
+  "dateDisplay": "Sunday, 20 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
  {
   "headline": "KAWU and KCAA push the strike date to 8 January",
   "body": "**What happened.** KAWU's notice of 16 Dec set a KCAA stoppage from 23 Dec *(The Star, 16 Dec)*. A joint KCAA–KAWU communication on 18 Dec suspended it to 8 Jan 2027 so the Salaries and Remuneration Commission can approve three CBAs unsigned since 2015 *(Capital FM; Nairobi News, 19 Dec)*. **Read.** The only open item is SRC sign-off. If it slips, the strike returns while holiday guests are still flying home *(our reading)*. The last one disrupted JKIA for two days from 30 Aug *(The Star, 1 Sep)*.",
@@ -9796,4 +9935,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-20 10:50";
+window.BUILT_AT = "2026-12-21 05:44";
