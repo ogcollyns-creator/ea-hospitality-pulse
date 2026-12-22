@@ -1,10 +1,10 @@
 window.LEDGER = {
- "updated": "2026-12-22 16:39",
+ "updated": "2026-12-22 18:00",
  "stats": {
-  "total": 300,
-  "open": 143,
-  "resolved": 150,
-  "correct": 109,
+  "total": 303,
+  "open": 144,
+  "resolved": 152,
+  "correct": 111,
   "partial": 1,
   "incorrect": 40,
   "void": 7,
@@ -23,39 +23,7 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found.",
-   "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P127",
-   "made_date": "2026-08-25",
-   "edition": "pulse-2026-08-25-evening",
-   "claim": "US luxury chain-scale RevPAR growth for Q3 2026 will print in double digits (10% or more) — confirming that top-end price tolerance is structural rather than a post-pandemic echo, and that the pricing-power divide widens rather than closes",
-   "resolution_criteria": "STR/CoStar US chain-scale reporting for Q3 2026 shows Luxury RevPAR growth of 10% or more year-on-year",
-   "resolve_by": "2026-12-15",
-   "market": "GLOBAL",
-   "segment": "All",
-   "confidence": "Reported",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "CHECKED 2026-12-15, STILL OPEN: the named STR/CoStar Q3 2026 chain-scale luxury figure was not found in public CoStar material (CoStar's public notes give weekly and monthly luxury figures only, e.g. luxury RevPAR +19.9% for the week of 20-26 Sep). Cushman & Wakefield Q3 2026 US Hospitality MarketBeat (12 Nov 2026) reports luxury RevPAR +11.9% for Q3 (13.0% in September), which would resolve CORRECT, but C&W's public pages do not name CoStar as the data source. Resolve CORRECT once the CoStar origin of the C&W figure, or a CoStar Q3 luxury figure, is confirmed. , CHECKED 2026-12-21, STILL OPEN: STR/CoStar Q3 2026 luxury chain-scale figure still not found publicly.",
-   "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P273",
-   "made_date": "2026-11-20",
-   "edition": "pulse-2026-11-20-evening",
-   "claim": "The Kenyan shilling will still be weaker than KSh129.50 to the US dollar on 18 Dec 2026 (it crossed KSh130 on 20 Nov)",
-   "resolution_criteria": "CBK indicative USD/KES mean rate for 18 Dec 2026 (or the last business day before) above 129.50 = correct; 129.50 or below = incorrect. Source: centralbank.go.ke indicative rates or CBK weekly bulletin",
-   "resolve_by": "2026-12-18",
-   "market": "Kenya",
-   "segment": "City|Bush|Beach",
-   "confidence": "medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "Still open 20 Dec: resolve_by passed but the stated test needs the CBK mean for 18 Dec, not yet read. Closest reading: KSh130.41 on 17 Dec (The Kenya Times, 17 Dec, citing CBK daily rates). Read the 18 Dec figure from the CBK weekly bulletin dated 24 Dec. , CHECKED 2026-12-21, STILL OPEN: CBK mean for 18 Dec not yet read; 17 Dec was KSh130.41 (CBK via The Kenya Times). Resolve from the CBK weekly bulletin of 24 Dec.",
+   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027.",
    "source_url": "",
    "overdue": true
   },
@@ -71,7 +39,7 @@ window.LEDGER = {
    "confidence": "Medium",
    "status": "open",
    "resolved_date": "",
-   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec. , CHECKED 2026-12-21, STILL OPEN: no dated flight-history check for 10-20 Dec found; AeroRoutes 4 Sep filing (7 weekly from 30 Nov) is the only schedule source.",
+   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec. , CHECKED 2026-12-21, STILL OPEN: no dated flight-history check for 10-20 Dec found; AeroRoutes 4 Sep filing (7 weekly from 30 Nov) is the only schedule source. , CHECKED 2026-12-22, STILL OPEN: no Ethiopian timetable or AeroRoutes/ch-aviation check dated on or about 15 Dec found. Tracker signals are mixed: FlightAware lists JRO departures daily 18-22 Dec and FlightsFrom shows 1 daily for 28 Dec-3 Jan; but a FlightStats capture (16 Dec) shows no ADD-JRO on 15 Dec / JRO-ZNZ on 16 Dec and a FlightsFrom search snippet for 14-20 Dec shows only six 01:55 departures - possible 6 weekly. Needs a flight-history check of 14-20 Dec (e.g. Flightradar24 paid history) before resolving.",
    "source_url": "https://www.aeroroutes.com/eng/260904-etnw26jroznz",
    "overdue": true
   },
@@ -1180,6 +1148,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P313",
+   "made_date": "2026-12-22",
+   "edition": "pulse-2026-12-22-evening",
+   "claim": "Canada will not lift its Ebola visa and quarantine measures for Uganda before their 25 Feb 2027 expiry despite WHO's 21 Dec 2026 call",
+   "resolution_criteria": "A Government of Canada or IRCC/PHAC notice removing Uganda or ending the measures with effect before 25 Feb 2027 = incorrect; no such notice by 25 Feb 2027 = correct",
+   "resolve_by": "2027-02-27",
+   "market": "UG",
+   "segment": "City|Bush",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.who.int/news/item/21-12-2026-statement-by-who-director-general--dr-tedros-adhanom-ghebreyesus--after-meeting-ugandan-vice-president-jessica-alupo",
+   "overdue": false
+  },
+  {
    "id": "P151",
    "made_date": "2026-09-05",
    "edition": "pulse-2026-09-05-morning",
@@ -1292,6 +1276,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P312",
+   "made_date": "2026-12-22",
+   "edition": "pulse-2026-12-22-evening",
+   "claim": "Zanzibar's 2026 international arrivals will reach 1,000,000 - January to November stand at 895,712 so December must bring 104,288 against 100,729 in December 2025",
+   "resolution_criteria": "OCGS December 2026 tourism release or full-year 2026 total: 1,000,000 or more = correct; below 1,000,000 = incorrect",
+   "resolve_by": "2027-02-28",
+   "market": "ZNZ",
+   "segment": "Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "http://www.ocgs.go.tz/",
+   "overdue": false
+  },
+  {
    "id": "P285",
    "made_date": "2026-12-08",
    "edition": "pulse-2026-12-08-evening",
@@ -1305,6 +1305,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://www.newtimes.co.rw/article/41047/news/aviation/rwandair-announces-direct-flights-to-frankfurt",
+   "overdue": false
+  },
+  {
+   "id": "P311",
+   "made_date": "2026-12-22",
+   "edition": "pulse-2026-12-22-evening",
+   "claim": "CDC will leave its no-DRC boarding attestation for US-bound travellers in force through its printed expiry of 18 Mar 2027 - the new order runs 90 days and DRC had 12,346 confirmed cases on 15 Dec",
+   "resolution_criteria": "A CDC notice or Federal Register document rescinding or suspending the order (FR Doc 2026-26019) with effect before 18 Mar 2027 = incorrect. No such notice by 18 Mar 2027 = correct",
+   "resolve_by": "2027-03-22",
+   "market": "Regional",
+   "segment": "City|Bush|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.federalregister.gov/documents/2026/12/22/2026-26019/notice-of-order-continuing-requirement-for-attestation-by-all-persons-arriving-in-the-united-states",
    "overdue": false
   },
   {
@@ -2301,6 +2317,38 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P127",
+   "made_date": "2026-08-25",
+   "edition": "pulse-2026-08-25-evening",
+   "claim": "US luxury chain-scale RevPAR growth for Q3 2026 will print in double digits (10% or more) — confirming that top-end price tolerance is structural rather than a post-pandemic echo, and that the pricing-power divide widens rather than closes",
+   "resolution_criteria": "STR/CoStar US chain-scale reporting for Q3 2026 shows Luxury RevPAR growth of 10% or more year-on-year",
+   "resolve_by": "2026-12-15",
+   "market": "GLOBAL",
+   "segment": "All",
+   "confidence": "Reported",
+   "status": "correct",
+   "resolved_date": "2026-12-22",
+   "evidence": "Cushman & Wakefield MarketBeat Hospitality Q3 2026 US National: Luxury RevPAR +11.9% in Q3 (13.0% in September); data source line reads Source: STR/CoStar, Cushman & Wakefield Valuation & Advisory (source line sits under the Key Indicators table - not attached to the luxury figure itself). Consistent with CoStar US Hotel Forecast Assumptions Q4 2026 (20 Nov 2026): Luxury chains generated double-digit RevPAR growth through the third quarter; and Bisnow citing CoStar: luxury RevPAR +13% in September. 11.9% >= 10% threshold.",
+   "source_url": "https://content.cushmanwakefield.com/api/public/content/5671dca76e72465aae18e8831c38fc5d?v=ef351935",
+   "overdue": false
+  },
+  {
+   "id": "P273",
+   "made_date": "2026-11-20",
+   "edition": "pulse-2026-11-20-evening",
+   "claim": "The Kenyan shilling will still be weaker than KSh129.50 to the US dollar on 18 Dec 2026 (it crossed KSh130 on 20 Nov)",
+   "resolution_criteria": "CBK indicative USD/KES mean rate for 18 Dec 2026 (or the last business day before) above 129.50 = correct; 129.50 or below = incorrect. Source: centralbank.go.ke indicative rates or CBK weekly bulletin",
+   "resolve_by": "2026-12-18",
+   "market": "Kenya",
+   "segment": "City|Bush|Beach",
+   "confidence": "medium",
+   "status": "correct",
+   "resolved_date": "2026-12-22",
+   "evidence": "CBK daily indicative rates (centralbank.go.ke/exchange-rates) list 18/12/2026 US DOLLAR 130.49 - above the 129.50 threshold. Corroborated: CBK Weekly Bulletin 18 Dec 2026 gives 130.41 on 17 Dec; Streamlinefeed (Dec 2026) and Kenya Calculators (checked 20 Dec 2026) both quote CBK 130.49 for 18 Dec. Note: live CBK page now shows 22 Dec (130.35); 18 Dec read from CBK dated table via search index - re-confirm against CBK Weekly Bulletin of 24 Dec.",
+   "source_url": "https://centralbank.go.ke/exchange-rates/",
+   "overdue": false
+  },
   {
    "id": "P188",
    "made_date": "2026-09-17",

@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-22-evening",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, 22 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "WHO tells governments to drop Uganda's Ebola curbs, and Washington's comment window shuts on 29 December",
+  "bodyHtml": "<p><strong>WHO chief Tedros told all countries on 21 December to lift Ebola travel curbs on Uganda, nearly four months after its outbreak ended</strong><br><em>🌆 Evening Wrap · Tue 22 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ WHO tells governments to drop Uganda&#x27;s Ebola curbs, and Washington&#x27;s comment window shuts on 29 December</span></p>\n<p>Tedros made the call in Kampala: &quot;lift them immediately&quot; <strong>(WHO, 21 Dec)</strong>. Uganda has been clear since 27 Aug. The US still bars most non-citizens who were in Uganda in the past 21 days, to 9 Jan <strong>(Federal Register, 14 Dec)</strong>. Canada&#x27;s visa freeze runs to 25 Feb <strong>(Pulse Uganda, 28 Nov)</strong>.</p>\n<p><strong>The cost.</strong> Investor Amos Wekesa says occupancy at some hotels fell from about 70% to 30%, and to 18% at a few <strong>(Nile Post, 22 Dec)</strong>.</p>\n<p><strong>Read.</strong> WHO can&#x27;t compel anyone. CDC knows Uganda is clear but cites overland traffic from Congo. Its order sets no test for removal, so we expect another renewal <strong>(our inference)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: file a comment on docket CDC-2026-0892 at regulations.gov by 29 Dec. Give cancelled room-nights and dates, and ask CDC to publish a removal test. Filings are public, so no guest names. Until then, sell Uganda to UK and EU agents first.</span><br><span class=\"tagline\">🏷 City, Bush | Uganda | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ US-bound guests must sign the no-Congo form until 18 March 2027</span></p>\n<p>The Federal Register printed the renewed order today, settling the date we queried on 20 Dec <strong>(91 FR 84662, 22 Dec)</strong>. It runs 90 days, double the last one. Everyone boarding for the US attests to no presence in DR Congo for 21 days. A Congo airport transit counts.</p>\n<p><span class=\"sowhat\">🎯 So what: put the form in every US guest&#x27;s pre-departure email through March. Gorilla lodges, warn guests that a day across the Congo border blocks the flight home until day 22.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda, Tanzania, Rwanda | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ Mombasa hosts Africa&#x27;s airline industry from 16 to 19 May 2027</span></p>\n<p>AFRAA opened registration for its Aviation Stakeholders Convention (16–18 May) and safety summit (19 May), with Kenya Airways as principal host <strong>(AFRAA, 22 Dec)</strong>. No venue is named. This year&#x27;s Johannesburg edition registered over 500 delegates from nearly 50 countries <strong>(AFRAA)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: May is low season on the coast. Hold a delegate block for 15–20 May and get your rate to AFRAA before it names official hotels.</span><br><span class=\"tagline\">🏷 Beach, City | Kenya | Confirmed | impact:demand</span></p>\n<p><strong>🏗 DEAL FLOW:</strong> No verified EA deal flow in the window. One late catch below.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 Kenya is due to declare itself Ebola-free tomorrow. &quot;We remain at risk&quot;, says Maureen Kamene of the Public Health Institute <strong>(The Standard, 22 Dec)</strong>.<br>🇰🇪 Australia updated its Kenya advice on 21 Dec, level unchanged <strong>(Smartraveller)</strong>. It reportedly still cites the 23 Dec aviation strike, suspended on 18 Dec <strong>(Financial Register, 22 Dec)</strong>. Tell Australian guests.<br>🇷🇼 Nyungwe park now earns 52% of its budget, from 4% in 2020 <strong>(New Times, 21 Dec)</strong>.<br>🇰🇪 Christmas week: afternoon storms in Narok, showers in Mombasa and Kilifi <strong>(Kenya Met via The Kenya Times, 22 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇹🇿 Zanzibar had 80,167 visitors in November and 895,712 since January. A million needs 104,288 in December; last December brought 100,729 <strong>(OCGS, 8 Dec, via Azure Zanzibar)</strong>.<br>🇰🇪 Turkish Airlines lifts Istanbul–Nairobi from 7 to 11 flights a week on 28 Mar, then 14 by 15 Jun <strong>(AeroRoutes, 10 Dec)</strong>.<br>🇹🇿 Precision Air starts Arusha night flights on 1 Jan; no times yet <strong>(African Pilot, 17 Dec)</strong>.<br>🇹🇿 Swiss-Belhotel signed MĀUA, about 90 units at Michamvi, Zanzibar <strong>(Journal des Palaces, 14 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> France&#x27;s Kenya advice; Smartraveller&#x27;s Kenya page.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-22-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-22-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-21-evening",
   "date": "2026-12-21",
   "dateDisplay": "Monday, 21 December 2026",
@@ -1594,6 +1603,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "WHO tells governments to drop Uganda's Ebola curbs, and Washington's comment window shuts on 29 December",
+  "body": "Tedros made the call in Kampala: \"lift them immediately\" *(WHO, 21 Dec)*. Uganda has been clear since 27 Aug. The US still bars most non-citizens who were in Uganda in the past 21 days, to 9 Jan *(Federal Register, 14 Dec)*. Canada's visa freeze runs to 25 Feb *(Pulse Uganda, 28 Nov)*. **The cost.** Investor Amos Wekesa says occupancy at some hotels fell from about 70% to 30%, and to 18% at a few *(Nile Post, 22 Dec)*. **Read.** WHO can't compel anyone. CDC knows Uganda is clear but cites overland traffic from Congo. Its order sets no test for removal, so we expect another renewal *(our inference)*.",
+  "sowhat": "🎯 So what: file a comment on docket CDC-2026-0892 at regulations.gov by 29 Dec. Give cancelled room-nights and dates, and ask CDC to publish a removal test. Filings are public, so no guest names. Until then, sell Uganda to UK and EU agents first.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-22-evening",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, 22 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "US-bound guests must sign the no-Congo form until 18 March 2027",
+  "body": "The Federal Register printed the renewed order today, settling the date we queried on 20 Dec *(91 FR 84662, 22 Dec)*. It runs 90 days, double the last one. Everyone boarding for the US attests to no presence in DR Congo for 21 days. A Congo airport transit counts.",
+  "sowhat": "🎯 So what: put the form in every US guest's pre-departure email through March. Gorilla lodges, warn guests that a day across the Congo border blocks the flight home until day 22.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda, Tanzania, Rwanda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-22-evening",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, 22 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Mombasa hosts Africa's airline industry from 16 to 19 May 2027",
+  "body": "AFRAA opened registration for its Aviation Stakeholders Convention (16–18 May) and safety summit (19 May), with Kenya Airways as principal host *(AFRAA, 22 Dec)*. No venue is named. This year's Johannesburg edition registered over 500 delegates from nearly 50 countries *(AFRAA)*.",
+  "sowhat": "🎯 So what: May is low season on the coast. Hold a delegate block for 15–20 May and get your rate to AFRAA before it names official hotels.",
+  "segments": [
+   "city",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-22-evening",
+  "date": "2026-12-22",
+  "dateDisplay": "Tuesday, 22 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Hainan Airlines puts Dar es Salaam on a nonstop from Beijing from 21 March",
   "body": "Hainan Airlines will fly Beijing Capital–Dar es Salaam twice weekly on a 787-9 from 21 Mar 2027. HU7979 leaves Beijing 01:00 and lands Dar 09:00; HU7980 leaves Dar 12:30. Seats are on sale *(AeroRoutes, 21 Dec)*. **Read.** Chinese visitors now connect via Addis, Doha or Dubai. A nonstop lands guests at Dar at breakfast, which makes Dar a gateway night or a same-day hop to Zanzibar or the southern parks *(our inference)*. Two a week is a test route, not a market.",
@@ -10004,4 +10074,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-22 16:38";
+window.BUILT_AT = "2026-12-22 17:58";
