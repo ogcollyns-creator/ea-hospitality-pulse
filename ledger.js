@@ -1,5 +1,5 @@
 window.LEDGER = {
- "updated": "2026-12-21 13:24",
+ "updated": "2026-12-22 16:39",
  "stats": {
   "total": 300,
   "open": 143,

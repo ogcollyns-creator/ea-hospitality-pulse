@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-bomas-eleven-thousand-seats-thirty-eight-delegates",
+  "title": "Kenya is finishing an 11,000-delegate arena. Its average international conference brought 38 delegates.",
+  "description": "The Bomas International Convention Complex has a 31 December completion date and a bill that has climbed from KSh31.7 billion to KSh45.1 billion. Resting on it is a target of 60 per cent growth in conference tourism in 2027. The Tourism Research Institute's own returns record 37,405 international delegates across 987 international conferences in 2024, and put 95 per cent of the delegates in Kenyan meeting rooms inside Kenya already. The segment the state wants to grow by 60 per cent did not grow at all last year.",
+  "category": "Big Read",
+  "updated": "2026-12-22",
+  "readMins": 8,
+  "image": "img/editions/kenya-bomas-eleven-thousand-seats-thirty-eight-delegates.jpg"
+ },
+ {
   "slug": "east-africa-four-clocks-one-disclosure-standard",
   "title": "East Africa's hotels have four deadlines for the same disclosure. Only the earliest one counts.",
   "description": "Kenya's public interest entities start reporting under IFRS S1 and S2 on 1 January, ten days from now. Tanzania's have been inside the regime since 2025, Uganda's listed companies wait until 2028 and Rwanda's smallest preparers until 2029. A lodge group that trades across the region does not get four dates. It gets the earliest one, and the earliest one has already gone.",
