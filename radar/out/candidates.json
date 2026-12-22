@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-22T16:39:21+03:00",
+ "generated": "2026-12-22T19:51:53+03:00",
  "slot": "evening",
  "window_start": 1797854400,
- "observations_in_window": 593,
+ "observations_in_window": 732,
  "deduped_against": 15,
  "candidates": [
   {
-   "score": 131.8,
+   "score": 128.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 16.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -44,13 +44,52 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 109.0,
+   "score": 107.3,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "82f4ae47e5e2",
+   "title": "[page changed] WHO Disease Outbreak News",
+   "url": "https://www.who.int/rss-feeds/news-english.xml",
+   "summary": "500 Skip to main content Maintenance break",
+   "kind": "page-change",
+   "source": "WHO Disease Outbreak News",
+   "source_id": "who-don",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 health page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 105.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 12,
-    "freshness": 16.2,
+    "freshness": 12.7,
     "undated": -6,
     "shock": 18
    },
@@ -82,13 +121,13 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 109.0,
+   "score": 105.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 12,
-    "freshness": 16.2,
+    "freshness": 12.7,
     "undated": -6,
     "shock": 18
    },
@@ -120,13 +159,46 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 104.0,
+   "score": 101.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d29de937cf7e",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NATIONAL COUNCIL ON DISABILITY\",\"name\":\"National Council on Disability\",\"id\":331,\"url\":\"https://www.federalregister.gov/agencies/national-council-on-disability\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/331\",\"parent_id\":null,\"slug\":\"national-council-on-disability\"}],\"agency_letters\":[],\"agency_names\":[\"National Council on Disabili",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": "2026-12-21",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 100.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 4.8,
     "relevance": 12,
-    "freshness": 11.2,
+    "freshness": 7.7,
     "undated": -6,
     "shock": 18
    },
@@ -156,41 +228,6 @@
    "first_seen": "2026-12-22T08:52+03:00",
    "published": null,
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 93.2,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 12.0,
-    "relevance": 8,
-    "freshness": 11.2,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "5a34cfc2cf8c",
-   "title": "[page changed] Federal Register \u2014 CDC notices",
-   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
-   "summary": "Federal Register Documents published on or after 11/22/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Fri, 18 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 CDC notices",
-   "source_id": "us-fedreg-cdc",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-22T08:52+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
    "score": 90.4,
@@ -231,13 +268,48 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 81.4,
+   "score": 89.7,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 7.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "5a34cfc2cf8c",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/22/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Fri, 18 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-22T08:52+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 77.9,
    "components": {
     "tier": 40,
     "category": 5,
     "lead": 1.2,
     "relevance": 12,
-    "freshness": 11.2,
+    "freshness": 7.7,
     "undated": -6,
     "shock": 18
    },
@@ -268,13 +340,13 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 61.8,
+   "score": 58.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 16.2,
+    "freshness": 12.7,
     "undated": -6,
     "page_change": -4
    },
@@ -336,13 +408,58 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 109.8,
+   "score": 120.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 60,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "advisory",
+    "terror",
+    "travel ban",
+    "level 3",
+    "airport",
+    "airline",
+    "passenger"
+   ],
+   "shock_terms": [
+    "level 3",
+    "reconsider travel"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "c8b9a2d25910",
+   "title": "US Renews Level 3 UAE Travel Advisory as Dubai Expects 7 Million December Passengers",
+   "url": "https://www.travelandtourworld.com/news/article/us-renews-level-3-uae-travel-advisory-as-dubai-expects-7-million-december-passengers",
+   "summary": "The US Department of State renewed its Level 3 travel advisory for the United Arab Emirates on 21 December 2026, urging Americans to reconsider travel because of terrorism and armed conflict. The announcement comes during the Christmas and New Year travel period, with Dubai International Airport expecting seven million passengers throughout December. While the advisory introduces no general travel",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:49+03:00",
+   "published": "2026-12-22",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 106.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 16.3,
     "corroborated": 10
    },
    "keywords": [
@@ -372,13 +489,51 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 101.8,
+   "score": 100.4,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "insolven",
+    "airport"
+   ],
+   "shock_terms": [
+    "insolven"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "732448a59376",
+   "title": "Vorerst geschlossen: Flughafen Rostock-Laage ist insolvent",
+   "url": "https://www.fvw.de/touristik/verkehr/vorerst-geschlossen-flughafen-rostock-laage-ist-insolvent-267041",
+   "summary": "Nach ausstehenden Geh\u00e4ltern und der Einstellung des zivilen Flugbetriebs folgt der n\u00e4chste R\u00fcckschlag: Der Flughafen Rostock-Laage hat Insolvenz angemeldet. Wie es mit dem Airport weitergeht, ist offen.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-22T19:49+03:00",
+   "published": "2026-12-21",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 98.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 16.3,
     "corroborated": 10
    },
    "keywords": [],
@@ -405,13 +560,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 100.0,
+   "score": 96.5,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 8,
-    "freshness": 16.2,
+    "freshness": 12.7,
     "corroborated": 10
    },
    "keywords": [
@@ -440,13 +595,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 97.8,
+   "score": 94.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 16.3,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -475,13 +630,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 97.2,
+   "score": 93.7,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 12,
-    "freshness": 16.2,
+    "freshness": 12.7,
     "corroborated": 10
    },
    "keywords": [
@@ -512,13 +667,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 96.2,
+   "score": 92.7,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 16.3,
     "corroborated": 10
    },
    "keywords": [
@@ -550,13 +705,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 95.6,
+   "score": 92.1,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 32,
-    "freshness": 11.2,
+    "freshness": 7.7,
     "corroborated": 10
    },
    "keywords": [
@@ -625,150 +780,44 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.6,
+   "score": 86.2,
    "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 11.2,
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 44,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "cancel",
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b62b8bf75032",
-   "title": "Nok Air Network Changes From late-Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261221-ddnw26",
-   "summary": "Published at 2130PCT 21DEC26 / 0430GMT 22DEC26 Thai carrier Nok Air starting this week is adjusting operations on domestic markets for Northern winter 2026/27 season. Planned service changes as follows. Cancelled since 27OCT26 (Previously not reported): Bangkok Don Mueang \u2013 Hat Yai Bangkok Don Mueang \u2013 Nakhon Si Thammarat Bangkok Don Mueang \u2013 Trang Cancelled from 21DEC26: Bangkok Don Mueang \u2013 Nan ",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T08:52+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 87.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 11.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "route",
+    "capacity",
+    "airport",
+    "hotel",
+    "tourism",
+    "tourist",
     "airline",
-    "flight"
+    "rooms",
+    "traffic"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.14,
-   "id": "171b7a533f37",
-   "title": "China Southern late-Dec 2026 One-Time Shenzhen \u2013 Port Moresby Flight",
-   "url": "https://www.aeroroutes.com/eng/261221-czdec26szxpom",
-   "summary": "Published at 1730PCT 21DEC26 / 0030GMT 22DEC26 China Southern in late-December 2026 schedules one-time Shenzhen \u2013 Port Moresby flight, onboard Boeing 737 MAX 8 aircraft. The airline plans to operate this route on 28DEC26, although reservations are not available. CZ5307 SZX0120 \u2013 1020POM 7M8 CZ5308 POM1220 \u2013 1800SZX 7M8",
+   "id": "93279695bd4d",
+   "title": "Jamaica Eyes Winter Tourism Growth as Hotels and Air Travel Recover in Late 2026",
+   "url": "https://www.travelandtourworld.com/news/article/jamaica-eyes-winter-tourism-growth-as-hotels-and-air-travel-recover-in-late-2026",
+   "summary": "Jamaica is eyeing stronger winter tourism growth as hotels and air travel recover in late 2026, supported by expanding accommodation capacity, improving airport passenger traffic and renewed airline commitments after Hurricane Melissa. According to the Jamaica Tourist Board, the island expects to welcome more than 1.4 million visitors during the 2027 winter season, generating approximately US$1.80",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
    "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-22T08:52+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 16.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "e2e71d9067e2",
-   "title": "Air Canada Adds Singapore Airlines Osaka Codeshare in 1Q27",
-   "url": "https://www.aeroroutes.com/eng/261222-acsqcodeshare",
-   "summary": "Published at 0100PCT / 0800GMT 22DEC26 Air Canada in late-January 2027 plans to expand codeshare partnership with Singapore Airlines (SIA), covering the latter\u2019s Singapore \u2013 Osaka Kansai route. Although schedule listing shows this codeshare route to commence on 27JAN27, Air Canada\u2019s first Vancouver \u2013 Osaka flight in 2027 is scheduled on 04FEB27 (date based on Osaka arrival and departure). SQ620/AC",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T13:25+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 84.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 16.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "a3dffb52ed54",
-   "title": "LATAM Chile Adds Iberia Tokyo Codeshare From Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261221-laibcodeshare",
-   "summary": "Published at 2330PCT 21DEC26 / 0630GMT 22DEC26 LATAM Chile earlier this month expanded codeshare partnership with IBERIA, covering the latter\u2019s Madrid \u2013 Tokyo Narita route. Following codeshare schedule went into effect since mid-December 2026. IB281/LA1811 MAD2020 \u2013 0630+1NRT 359 157 IB282/LA1812 NRT2210 \u2013 0545+1MAD 359 126",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T13:25+03:00",
+   "first_seen": "2026-12-22T19:49+03:00",
    "published": "2026-12-22",
    "verdict": "CONSIDER"
   },
@@ -812,63 +861,27 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.2,
+   "score": 84.1,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 12,
-    "freshness": 19.8,
+    "relevance": 24,
+    "freshness": 7.7,
     "corroborated": 10
    },
    "keywords": [
+    "cancel",
     "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "a3048d12b796",
-   "title": "TAP Air Portugal Increases Porto \u2013 Sao Paulo Flights in NS27",
-   "url": "https://www.aeroroutes.com/eng/261222-tpns27opogru",
-   "summary": "Published at 0500PCT / 1200GMT 22DEC26 TAP Air Portugal at the launch of Northern summer 2027 season plans to expand Porto \u2013 Sao Paulo Guarulhos flight, with the launch of 4th weekly flight from 29MAR27. Airbus A330-900neo aircraft operates this route. TP093 OPO1235 \u2013 1910GRU 339 x357 TP094 GRU2040 \u2013 1050+1OPO 339 x357",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T16:38+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 83.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 20,
-    "freshness": 11.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "frequency",
     "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "4c13da114124",
-   "title": "MIAT Resumes Ulaanbaatar \u2013 Busan in NS27",
-   "url": "https://www.aeroroutes.com/eng/261221-omns27pus",
-   "summary": "Published at 1900PCT 21DEC26 / 0200GMT 22DEC26 MIAT Mongolian Airlines during Northern summer 2027 season plans to resume Ulaanbaatar \u2013 Busan route, after hiatus in 2026. The summer service operated by 737-700 is scheduled from 03JUN27 to 19SEP27. Operational frequency initially will be 2 weekly, switching to 4 weekly 29JUN27 \u2013 02SEP27, 3 weekly from 05SEP27. OM311 UBN0730 \u2013 1205PUS 73G x136 OM312",
+   "dedupe_similarity": 0.0,
+   "id": "b62b8bf75032",
+   "title": "Nok Air Network Changes From late-Dec 2026",
+   "url": "https://www.aeroroutes.com/eng/261221-ddnw26",
+   "summary": "Published at 2130PCT 21DEC26 / 0430GMT 22DEC26 Thai carrier Nok Air starting this week is adjusting operations on domestic markets for Northern winter 2026/27 season. Planned service changes as follows. Cancelled since 27OCT26 (Previously not reported): Bangkok Don Mueang \u2013 Hat Yai Bangkok Don Mueang \u2013 Nakhon Si Thammarat Bangkok Don Mueang \u2013 Trang Cancelled from 21DEC26: Bangkok Don Mueang \u2013 Nan ",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
@@ -885,75 +898,41 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.6,
+   "score": 84.1,
    "components": {
     "tier": 20,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 16.2,
-    "undated": -6,
-    "shock": 18,
-    "page_change": -4
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 7.7,
+    "corroborated": 10
    },
    "keywords": [
-    "outbreak"
+    "vat",
+    "route",
+    "airline",
+    "flight"
    ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "371766134e73",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Tue Dec 22 2026 KYASANUR FOREST DISEASE - INDIA (06): (KARNATAKA) Tue Dec 22 2026 MULTIPLE",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T13:25+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.0,
-   "components": {
-    "tier": 40,
-    "category": 15,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 16.2,
-    "undated": -6
-   },
-   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "b3c444ae9c73",
-   "title": "",
-   "url": "https://www.tra.go.tz/images/uploads/public_notice/english/TRA_JOB_OPPORTUNITY.pdf",
-   "summary": "\u0000\u00ae\u00a8\u009f\u00a6\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u008czx!\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
-   "kind": "doc",
-   "source": "Tanzania Revenue Authority",
-   "source_id": "tz-tra",
-   "tier": 1,
-   "country": "TZ",
-   "category": "fiscal",
+   "dedupe_similarity": 0.14,
+   "id": "171b7a533f37",
+   "title": "China Southern late-Dec 2026 One-Time Shenzhen \u2013 Port Moresby Flight",
+   "url": "https://www.aeroroutes.com/eng/261221-czdec26szxpom",
+   "summary": "Published at 1730PCT 21DEC26 / 0030GMT 22DEC26 China Southern in late-December 2026 schedules one-time Shenzhen \u2013 Port Moresby flight, onboard Boeing 737 MAX 8 aircraft. The airline plans to operate this route on 28DEC26, although reservations are not available. CZ5307 SZX0120 \u2013 1020POM 7M8 CZ5308 POM1220 \u2013 1800SZX 7M8",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-22T13:24+03:00",
-   "published": null,
+   "first_seen": "2026-12-22T08:52+03:00",
+   "published": "2026-12-22",
    "verdict": "CONSIDER"
   },
   {
@@ -992,99 +971,65 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.6,
+   "score": 81.2,
    "components": {
     "tier": 20,
-    "category": 24,
+    "category": 5,
     "lead": 2.4,
-    "relevance": 16,
-    "freshness": 11.2,
-    "undated": -6,
-    "shock": 18,
-    "page_change": -4
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
    },
    "keywords": [
-    "outbreak",
-    "franc"
+    "occupancy",
+    "revpar",
+    "hotel",
+    "booking"
    ],
-   "shock_terms": [
-    "outbreak"
-   ],
+   "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "268e5589fcb7",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Tue Dec 22 2026 MERS-COV - CHINA (03): (XINJIANG) WHO ASSESSMENT, SITUATION UPDATE Tue Dec",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
+   "dedupe_similarity": 0.0,
+   "id": "7b0dd7fa143b",
+   "title": "Where 99% of Direct Bookings Would Come From, Chicago Leads US RevPAR in November, and the Hidden Cost of a Successful Year",
+   "url": "https://www.hospitalitynet.org/editorial/4136213/where-99-of-direct-bookings-would-come-from-chicago-leads-us-revpar-in-november-and-the-hidden-cost-of-a-successful-year",
+   "summary": "Tuesday brought a World Panel question on where hotel website bookings will come from while AI referrals stay tiny, and November results that show US hotels growing on both rate and occupancy.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
+   "country": "AFRICA",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-22T08:52+03:00",
-   "published": null,
+   "first_seen": "2026-12-22T19:49+03:00",
+   "published": "2026-12-22",
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.8,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "899d30ffc1d7",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":116,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-22T16:38+03:00",
-   "published": "2026-12-18",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 80.6,
+   "score": 81.1,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 12,
-    "freshness": 16.2,
+    "relevance": 16,
+    "freshness": 12.7,
     "corroborated": 10
    },
    "keywords": [
     "route",
+    "airline",
     "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.17,
-   "id": "cde727024f2a",
-   "title": "IndiGo Extra Mumbai \u2013 Dubai Service in Jan 2027",
-   "url": "https://www.aeroroutes.com/eng/261222-6ejan27bomdxb",
-   "summary": "Published at 0200PCT / 0900GMT 22DEC26 Indian low-cost carrier IndiGo in January 2027 plans to increase service on Mumbai \u2013 Dubai route, with the addition of 4th daily flight. The additional schedule is currently scheduled from 02JAN27 to 31JAN27, on board Airbus A320 aircraft. 6E1527 BOM2300 \u2013 0110+1DXB 320 D 6E1528 DXB0210 \u2013 0640BOM 320 D",
+   "id": "e2e71d9067e2",
+   "title": "Air Canada Adds Singapore Airlines Osaka Codeshare in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261222-acsqcodeshare",
+   "summary": "Published at 0100PCT / 0800GMT 22DEC26 Air Canada in late-January 2027 plans to expand codeshare partnership with Singapore Airlines (SIA), covering the latter\u2019s Singapore \u2013 Osaka Kansai route. Although schedule listing shows this codeshare route to commence on 27JAN27, Air Canada\u2019s first Vancouver \u2013 Osaka flight in 2027 is scheduled on 04FEB27 (date based on Osaka arrival and departure). SQ620/AC",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
@@ -1101,26 +1046,26 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.6,
+   "score": 81.1,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 12,
-    "freshness": 16.2,
+    "relevance": 16,
+    "freshness": 12.7,
     "corroborated": 10
    },
    "keywords": [
-    "route",
-    "airline"
+    "adr",
+    "route"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "5115d4b9c1f0",
-   "title": "IndiGo Resumes Mumbai \u2013 Tbilisi From Feb 2027",
-   "url": "https://www.aeroroutes.com/eng/261222-6efeb27tbs",
-   "summary": "Published at 0000PCT / 0700GMT 22DEC26 Indian low-cost carrier IndiGo from February 2027 plans to resume service to The Caucasus, as the carrier resumes Mumbai \u2013 Tbilisi route on 01FEB27, the airline announced last week. Airbus A320neo to serve this route on daily basis. 6E1823 BOM0435 \u2013 0950TBS 32N D 6E1824 TBS1050 \u2013 1820BOM 32N D",
+   "dedupe_similarity": 0.14,
+   "id": "a3dffb52ed54",
+   "title": "LATAM Chile Adds Iberia Tokyo Codeshare From Dec 2026",
+   "url": "https://www.aeroroutes.com/eng/261221-laibcodeshare",
+   "summary": "Published at 2330PCT 21DEC26 / 0630GMT 22DEC26 LATAM Chile earlier this month expanded codeshare partnership with IBERIA, covering the latter\u2019s Madrid \u2013 Tokyo Narita route. Following codeshare schedule went into effect since mid-December 2026. IB281/LA1811 MAD2020 \u2013 0630+1NRT 359 157 IB282/LA1812 NRT2210 \u2013 0545+1MAD 359 126",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
@@ -1133,6 +1078,42 @@
     "beach"
    ],
    "first_seen": "2026-12-22T13:25+03:00",
+   "published": "2026-12-22",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.7,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 16.3,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "a3048d12b796",
+   "title": "TAP Air Portugal Increases Porto \u2013 Sao Paulo Flights in NS27",
+   "url": "https://www.aeroroutes.com/eng/261222-tpns27opogru",
+   "summary": "Published at 0500PCT / 1200GMT 22DEC26 TAP Air Portugal at the launch of Northern summer 2027 season plans to expand Porto \u2013 Sao Paulo Guarulhos flight, with the launch of 4th weekly flight from 29MAR27. Airbus A330-900neo aircraft operates this route. TP093 OPO1235 \u2013 1910GRU 339 x357 TP094 GRU2040 \u2013 1050+1OPO 339 x357",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T16:38+03:00",
    "published": "2026-12-22",
    "verdict": "CONSIDER"
   },
@@ -1175,98 +1156,27 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 80.1,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "426ea5c042c1",
-   "title": "TAP Air Portugal Expands JetBlue Codeshare From Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261222-tpb6codeshare",
-   "summary": "Published at 0600PCT / 1300GMT 22DEC26 TAP Air Portugal earlier this month expanded codeshare partnership with JetBlue, covering the latter\u2019s various service to/from Orlando. Following codeshare routes went into effect since mid-Dec 2026. TAP Air Portugal operated by JetBlue Orlando \u2013 Aguadilla Orlando \u2013 Buffalo NY Orlando \u2013 Fort Lauderdale/Hollywood Orlando \u2013 Hartford Orlando \u2013 Islip Orlando \u2013 La",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T16:38+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 11.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "2ec04c6f1622",
-   "title": "Jetstar Extends Brisbane \u2013 Cebu to Year-Round From June 2027",
-   "url": "https://www.aeroroutes.com/eng/261221-jqns27ceb",
-   "summary": "Published at 2230PCT 21DEC26 / 0530GMT 22DEC26 Jetstar Airways in recent schedule update has extended Brisbane \u2013 Cebu to year-round operation, as the carrier opened reservations for the period of 01JUN27 \u2013 28OCT27. During this period, Airbus A321LR to serve this route 3 times weekly. Schedule below focuses on the period of 05JUL27 \u2013 28OCT27. JQ101 BNE1245 \u2013 1750CEB 32Q 6 JQ101 BNE1300 \u2013 1805CEB 32",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T08:52+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 11.2,
+    "relevance": 20,
+    "freshness": 7.7,
     "corroborated": 10
    },
    "keywords": [
     "route",
-    "airline",
-    "flight"
+    "frequency",
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.17,
-   "id": "e98ddf238a2e",
-   "title": "Shanghai Airlines 1Q27 A330-200 Operations \u2013 20DEC26",
-   "url": "https://www.aeroroutes.com/eng/261221-fm1q27332",
-   "summary": "Published at 1701PCT 21DEC26 / 0001GMT 22DEC26 Shanghai Airlines in the first quarter of 2027 schedules Airbus A330-200 aircraft flights on selected domestic routes. The China Eastern A330-200 aircraft will operate following Shanghai Airlines service. Shanghai Hongqiao \u2013 Haikou 30JAN27 \u2013 28FEB27 11 weekly (7 weekly 05FEB27 \u2013 15FEB27) Shanghai Hongqiao \u2013 Sanya 30JAN27 \u2013 28FEB27 1 daily Shanghai Hon",
+   "id": "4c13da114124",
+   "title": "MIAT Resumes Ulaanbaatar \u2013 Busan in NS27",
+   "url": "https://www.aeroroutes.com/eng/261221-omns27pus",
+   "summary": "Published at 1900PCT 21DEC26 / 0200GMT 22DEC26 MIAT Mongolian Airlines during Northern summer 2027 season plans to resume Ulaanbaatar \u2013 Busan route, after hiatus in 2026. The summer service operated by 737-700 is scheduled from 03JUN27 to 19SEP27. Operational frequency initially will be 2 weekly, switching to 4 weekly 29JUN27 \u2013 02SEP27, 3 weekly from 05SEP27. OM311 UBN0730 \u2013 1205PUS 73G x136 OM312",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
@@ -1283,50 +1193,125 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.4,
+   "score": 79.1,
    "components": {
     "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 12.7,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
    },
    "keywords": [
-    "adr",
-    "revpar",
-    "hotel"
+    "outbreak"
    ],
-   "shock_terms": [],
+   "shock_terms": [
+    "outbreak"
+   ],
    "dedupe_match": null,
    "dedupe_similarity": 0.17,
-   "id": "b6f3df5fcf3f",
-   "title": "Denver Hotel Market Outlook: From Stabilization to Record RevPAR in 2027",
-   "url": "https://www.hospitalitynet.org/report/4136195/denver-hotel-market-outlook-from-stabilization-to-record-revpar-in-2027",
-   "summary": "HVS forecasts Denver hotel RevPAR will hit a new nominal peak in 2027, driven by group demand, convention center expansion, and limited new supply, with ADR growth near 3%.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
+   "id": "371766134e73",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Tue Dec 22 2026 KYASANUR FOREST DISEASE - INDIA (06): (KARNATAKA) Tue Dec 22 2026 MULTIPLE",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
    "tier": 2,
-   "country": "REG",
-   "category": "trade",
+   "country": "GLOBAL",
+   "category": "health",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-22T16:38+03:00",
-   "published": "2026-12-22",
+   "first_seen": "2026-12-22T13:25+03:00",
+   "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 77.8,
+   "score": 78.5,
+   "components": {
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 12.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "b3c444ae9c73",
+   "title": "",
+   "url": "https://www.tra.go.tz/images/uploads/public_notice/english/TRA_JOB_OPPORTUNITY.pdf",
+   "summary": "\u0000\u00ae\u00a8\u009f\u00a6\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u00b1\u00ab\u00a2\u00b7\u008czx!\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000",
+   "kind": "doc",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T13:24+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.1,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 7.7,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak",
+    "franc"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "268e5589fcb7",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Tue Dec 22 2026 MERS-COV - CHINA (03): (XINJIANG) WHO ASSESSMENT, SITUATION UPDATE Tue Dec",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T08:52+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 16.2,
+    "freshness": 16.3,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -1334,7 +1319,7 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "e26f5a06be2a",
+   "id": "899d30ffc1d7",
    "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
    "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
    "summary": "{\"count\":116,\"results\":[{\"agencies\":[{\"raw_name\":\"Industry and Security Bureau\",\"name\":\"Industry and Security Bureau\",\"id\":241,\"url\":\"https://www.federalregister.gov/agencies/industry-and-security-bureau\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/241\",\"parent_id\":54,\"slug\":\"industry-and-security-bureau\"}],\"agency_letters\":[],\"agency_names\":[\"Industry and Security Bureau\"],\"docket",
@@ -1348,113 +1333,140 @@
     "city",
     "bush"
    ],
-   "first_seen": "2026-12-22T13:24+03:00",
+   "first_seen": "2026-12-22T16:38+03:00",
    "published": "2026-12-18",
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 76.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 16.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3bf13590137e",
-   "title": "China Eastern Expands KLM Codeshare From mid-Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261221-muklcodeshare",
-   "summary": "Published at 2300PCT 21DEC26 / 0600GMT 22DEC26 China Eastern has expanded codeshare partnership with KLM, covering additional 5 European destinations from 16DEC26. Planned new codeshare routes include the following. China Eastern operated by KLM Amsterdam \u2013 Athens Amsterdam \u2013 Bucharest Amsterdam \u2013 Helsinki Amsterdam \u2013 Prague Amsterdam \u2013 Vienna",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-22T13:25+03:00",
-   "published": "2026-12-22",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.4,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 0.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "seat",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "757c9ab469c2",
-   "title": "MEA Dec 2026/Jan 2027 A330neo Operations",
-   "url": "https://www.aeroroutes.com/eng/261221-medec26339",
-   "summary": "Published at 0400PCT / 1100GMT 21DEC26 Middle East Airlines (MEA) last week launched Airbus A330-900neo scheduled operation, which saw the 281-seater (J43Y238) inaugurated Beirut \u2013 Dubai on 13DEC26. Based on Flightradar24 data, the A330-900neo also made one-time appearance on Beirut \u2013 London Heathrow route on 16DEC26. As of 20DEC26, short term A330-900neo operation includes the following. Beirut \u2013",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-21T17:31+03:00",
-   "published": "2026-12-21",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.4,
+   "score": 77.5,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 2.4,
+    "category": 7,
+    "lead": 16.8,
     "relevance": 0,
-    "freshness": 0.0,
-    "corroborated": 10
+    "freshness": 19.7,
+    "undated": -6
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "f486a5b0c65c",
-   "title": "SitRep N\u00b0219/MVE-BDBV/19/12/2026",
-   "url": "https://insp.cd/sitrep-n219-mve-bdbv-19-12-2026",
+   "id": "bd2bfa1f6d79",
+   "title": "Consultancy services to conduct a travel time...",
+   "url": "https://egpuganda.go.ug/index/439749378_egp",
    "summary": "",
    "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
    "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
+   "country": "UG",
+   "category": "tender",
    "segments": [
-    "City",
-    "Bush"
+    "city",
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-21T17:31+03:00",
-   "published": "2026-12-21",
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8850c50e60e3",
+   "title": "ICT Consultancy Services - upgrade of power s...",
+   "url": "https://egpuganda.go.ug/index/433487012_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "de28ea661a6f",
+   "title": "MOTOR VEHICLES - Supply and and Delivery of ...",
+   "url": "https://egpuganda.go.ug/index/436568558_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.5,
+   "components": {
+    "tier": 40,
+    "category": 7,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "21433ef0a3ef",
+   "title": "Laboratory supplies and fixtures - CATIONS FO...",
+   "url": "https://egpuganda.go.ug/index/436353802_egp",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda EGP portal",
+   "source_id": "ug-tenders",
+   "tier": 1,
+   "country": "UG",
+   "category": "tender",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": null,
    "verdict": "CONSIDER"
   }
  ]
