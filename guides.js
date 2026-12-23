@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-lodge-not-a-reporting-institution",
+  "title": "A Kenyan lodge is not a reporting institution. It is about to be treated like one.",
+  "description": "On 7 December the European Commission adopted a revision of its high-risk money-laundering list that takes Namibia off and leaves Kenya on, five weeks after the FATF plenary did the same. Under the published guidance on Kenya's own Act, a camp, a hotel or a tour operator is not a reporting institution and files nothing. The Tourism Regulatory Authority has nonetheless asked properties to vet their trade partners before paying them, and the one action item Kenya has left to clear is prosecutions.",
+  "category": "Big Read",
+  "updated": "2026-12-23",
+  "readMins": 9,
+  "image": "img/editions/kenya-lodge-not-a-reporting-institution.jpg"
+ },
+ {
   "slug": "kenya-bomas-eleven-thousand-seats-thirty-eight-delegates",
   "title": "Kenya is finishing an 11,000-delegate arena. Its average international conference brought 38 delegates.",
   "description": "The Bomas International Convention Complex has a 31 December completion date and a bill that has climbed from KSh31.7 billion to KSh45.1 billion. Resting on it is a target of 60 per cent growth in conference tourism in 2027. The Tourism Research Institute's own returns record 37,405 international delegates across 987 international conferences in 2024, and put 95 per cent of the delegates in Kenyan meeting rooms inside Kenya already. The segment the state wants to grow by 60 per cent did not grow at all last year.",
