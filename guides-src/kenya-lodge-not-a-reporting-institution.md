@@ -4,8 +4,9 @@ slug: kenya-lodge-not-a-reporting-institution
 description: On 7 December the European Commission adopted a revision of its high-risk money-laundering list that takes Namibia off and leaves Kenya on, five weeks after the FATF plenary did the same. Under the published guidance on Kenya's own Act, a camp, a hotel or a tour operator is not a reporting institution and files nothing. The Tourism Regulatory Authority has nonetheless asked properties to vet their trade partners before paying them, and the one action item Kenya has left to clear is prosecutions.
 category: Big Read
 updated: 2026-12-23
+image: "img/editions/kenya-lodge-not-a-reporting-institution.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 On 7 December the European Commission adopted a delegated regulation taking five countries off its list of high-risk jurisdictions for money laundering and terrorist financing. Algeria came off. So did Côte d'Ivoire, the Democratic Republic of Congo and Monaco. So did Namibia, whose finance minister, Ericah Shafudah, had announced the country's exit from the Financial Action Task Force grey list in June, saying the outcome reflected "political commitment, national coordination, institutional discipline and sustained implementation". Iraq, Kuwait and Papua New Guinea went on. Kenya stayed where it has been since its listing took effect on 5 August 2025.
 
 Five weeks earlier, at its plenary of 30 October, the FATF had reached the same conclusion. Four jurisdictions left the grey list that day and none joined it. Kenya was not among the four. The public statement records two action items still outstanding, and the second of them is the one worth reading twice: "increasing ML investigations and prosecutions in line with risks".
