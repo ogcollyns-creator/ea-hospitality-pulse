@@ -1,5 +1,5 @@
 window.RATE_INDEX = {
- "updated": "2026-12-22 12:23",
+ "updated": "2026-12-23 11:58",
  "convention": {
   "los": 2,
   "lead_days": 30,
@@ -12,7 +12,7 @@ window.RATE_INDEX = {
  "methodNote": "Each property is compared only with itself, so the index measures rate MOVEMENT validly even though the basket mixes meal bases and rate types. Raw medians are context only and are not comparable across markets — check levelComparable before quoting a level.",
  "wowNote": "wow is the matched-sample link for the latest week. wowClean is the same link computed only on pairs whose meal basis was KNOWN and UNCHANGED between the two weeks; basisChangedPairs counts the pairs excluded from it. Where basisChangedPairs is large relative to matched, the headline wow is partly a re-basing artefact — quote wowClean, or quote no move at all.",
  "spreadNote": "Commission-leakage spread = median of (OTA rate / direct rate - 1) for the same property in the same week. Computed only where the direct rate is room-only or B&B, since an OTA lowest rate is not comparable with a fully-inclusive safari rate. Markets where no property qualifies report null.",
- "totalObservations": 929,
+ "totalObservations": 931,
  "distinctProperties": 128,
  "basketSize": 134,
  "markets": {
@@ -690,22 +690,22 @@ window.RATE_INDEX = {
      {
       "week": "2026-W52",
       "weekStart": "2026-12-21",
-      "median": 196.0,
-      "n": 5,
-      "observations": 5,
-      "coverage": 31,
+      "median": 165.0,
+      "n": 7,
+      "observations": 7,
+      "coverage": 44,
       "confident": true,
       "basisMix": {
-       "UNK": 5
+       "UNK": 7
       },
       "rateTypeMix": {
-       "international": 5
+       "international": 7
       },
       "levelComparable": true,
-      "matched": 5,
-      "link": 1.11448,
-      "index": 83.8,
-      "basisChangedPairs": 5,
+      "matched": 6,
+      "link": 1.10724,
+      "index": 83.3,
+      "basisChangedPairs": 6,
       "cleanMatched": 0,
       "linkClean": null
      }
@@ -713,26 +713,26 @@ window.RATE_INDEX = {
     "latest": {
      "week": "2026-W52",
      "weekStart": "2026-12-21",
-     "median": 196.0,
-     "n": 5,
-     "observations": 5,
-     "coverage": 31,
+     "median": 165.0,
+     "n": 7,
+     "observations": 7,
+     "coverage": 44,
      "confident": true,
      "basisMix": {
-      "UNK": 5
+      "UNK": 7
      },
      "rateTypeMix": {
-      "international": 5
+      "international": 7
      },
      "levelComparable": true,
-     "matched": 5,
-     "link": 1.11448,
-     "index": 83.8,
-     "basisChangedPairs": 5,
+     "matched": 6,
+     "link": 1.10724,
+     "index": 83.3,
+     "basisChangedPairs": 6,
      "cleanMatched": 0,
      "linkClean": null
     },
-    "wow": 11.4
+    "wow": 10.7
    },
    "spread": [
     {
