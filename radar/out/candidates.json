@@ -1,18 +1,167 @@
 {
- "generated": "2026-12-23T13:15:22+03:00",
- "slot": "midday",
- "window_start": 1797998400,
- "observations_in_window": 218,
+ "generated": "2026-12-23T19:42:28+03:00",
+ "slot": "evening",
+ "window_start": 1797940800,
+ "observations_in_window": 762,
  "deduped_against": 18,
  "candidates": [
   {
-   "score": 89.7,
+   "score": 122.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.33,
+   "id": "21db0348d0dd",
+   "title": "Kenya Officially Declares End of Ebola Bundibugyo Outbreak",
+   "url": "https://www.health.go.ke/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 112.0,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "df5a0d5f8167",
+   "title": "Proposed Data Collection Submitted for Public Comment and Recommendations",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-25984/proposed-data-collection-submitted-for-public-comment-and-recommendations",
+   "summary": "The Centers for Disease Control and Prevention (CDC), as part of its continuing effort to reduce public burden and maximize the utility of government information, invites the general public and other federal agencies the opportunity to comment on a proposed information collection, as required by the Paperwork Reduction Act of 1995. This notice invites comment on a proposed information collection p",
+   "kind": "item",
+   "source": "Federal Register \u2014 CDC documents (newest first)",
+   "source_id": "fr-cdc-agency-feed",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "advisory",
+   "segments": [
+    "Bush",
+    "City",
+    "Beach"
+   ],
+   "first_seen": "2026-12-22T16:38+03:00",
+   "published": "2026-12-22",
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 101.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.1,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "3cb6b46d72aa",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-22",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 87.6,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 0.0,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "82f4ae47e5e2",
+   "title": "[page changed] WHO Disease Outbreak News",
+   "url": "https://www.who.int/rss-feeds/news-english.xml",
+   "summary": "500 Skip to main content Maintenance break",
+   "kind": "page-change",
+   "source": "WHO Disease Outbreak News",
+   "source_id": "who-don",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 health page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 82.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 11.0,
     "page_change": -4
    },
    "keywords": [],
@@ -38,13 +187,699 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.5,
+   "score": 75.2,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 3.6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "4bd2d6cfc3ae",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NATIONAL COUNCIL ON DISABILITY\",\"name\":\"National Council on Disability\",\"id\":331,\"url\":\"https://www.federalregister.gov/agencies/national-council-on-disability\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/331\",\"parent_id\":null,\"slug\":\"national-council-on-disability\"}],\"agency_letters\":[],\"agency_names\":[\"National Council on Disabili",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-23T04:59+03:00",
+   "published": "2026-12-21",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 71.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e0f453a32e88",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NATIONAL COUNCIL ON DISABILITY\",\"name\":\"National Council on Disability\",\"id\":331,\"url\":\"https://www.federalregister.gov/agencies/national-council-on-disability\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/331\",\"parent_id\":null,\"slug\":\"national-council-on-disability\"}],\"agency_letters\":[],\"agency_names\":[\"National Council on Disabili",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-22T23:15+03:00",
+   "published": "2026-12-21",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 71.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d29de937cf7e",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":144,\"results\":[{\"agencies\":[{\"raw_name\":\"NATIONAL COUNCIL ON DISABILITY\",\"name\":\"National Council on Disability\",\"id\":331,\"url\":\"https://www.federalregister.gov/agencies/national-council-on-disability\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/331\",\"parent_id\":null,\"slug\":\"national-council-on-disability\"}],\"agency_letters\":[],\"agency_names\":[\"National Council on Disabili",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-22T19:48+03:00",
+   "published": "2026-12-21",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 65.3,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "4e07e858af6e",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 915000170139088700-65592749194413162",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 49.2,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 3.6,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "2747c53941cc",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 957000160330986463-355026579480183859",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T04:59+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 121.8,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 0.0,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "advisory",
+    "charter"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "14d81a6fa2cf",
+   "title": "Mine Safety and Health Research Advisory Committee; Notice of Charter Renewal",
+   "url": "https://www.federalregister.gov/documents/2026/12/23/2026-26152/mine-safety-and-health-research-advisory-committee-notice-of-charter-renewal",
+   "summary": "The Centers for Disease Control and Prevention (CDC), within the Department of Health and Human Services (HHS), announces the renewal of the charter of the Mine Safety and Health Research Advisory Committee (MSHRAC).",
+   "kind": "item",
+   "source": "Federal Register \u2014 CDC documents (newest first)",
+   "source_id": "fr-cdc-agency-feed",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "advisory",
+   "segments": [
+    "Bush",
+    "City",
+    "Beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 100.7,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "10edf8880fa6",
+   "title": "Opportunity to Expand Africa\u2019s Regional Air Connectivity \u2013 AFRAA Connectivity Report",
+   "url": "https://www.afraa.org/opportunity-to-expand-africas-regional-air-connectivity-afraa-connectivity-report",
+   "summary": "AFRAA\u2019s Routes and Connectivity Report identifies concentrated aviation corridors and significant opportunities to strengthen air links across African markets. Nairobi, Kenya, December 21, 2026 \u2013 An estimated 4.1 million passengers [\u2026]",
+   "kind": "item",
+   "source": "AFRAA \u2014 monthly African air transport / capacity brief",
+   "source_id": "afraa-capacity",
+   "tier": 1,
+   "country": "REG",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 100.4,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 60,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "advisory",
+    "terror",
+    "travel ban",
+    "level 3",
+    "airport",
+    "airline",
+    "passenger"
+   ],
+   "shock_terms": [
+    "level 3",
+    "reconsider travel"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "c8b9a2d25910",
+   "title": "US Renews Level 3 UAE Travel Advisory as Dubai Expects 7 Million December Passengers",
+   "url": "https://www.travelandtourworld.com/news/article/us-renews-level-3-uae-travel-advisory-as-dubai-expects-7-million-december-passengers",
+   "summary": "The US Department of State renewed its Level 3 travel advisory for the United Arab Emirates on 21 December 2026, urging Americans to reconsider travel because of terrorism and armed conflict. The announcement comes during the Christmas and New Year travel period, with Dubai International Airport expecting seven million passengers throughout December. While the advisory introduces no general travel",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-22T19:49+03:00",
+   "published": "2026-12-22",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 100.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "cancel",
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "84e5150d88ed",
+   "title": "Discover Airlines Cancels Munich \u2013 Calgary in NS27",
+   "url": "https://www.aeroroutes.com/eng/261223-4yns27yyc",
+   "summary": "Published at 0830PCT / 1530GMT 23DEC26 Discover Airlines in recent schedule update filed service changes to Calgary for Northern summer 2027 season, where the airline cancelled Munich \u2013 Calgary route. The airline previously planned to operate 3 weekly flights from 26APR27 to 30OCT27. 4Y090 MUC1535 \u2013 1730YYC 333 146 4Y091 YYC1915 \u2013 1250+1MUC 333 146 The airline continues to serve up to 1 daily flig",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 99.5,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 16.8,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "a66139258ed4",
+   "title": "Baldi at Waldorf Astoria Beverly Hills Named Esquire\u2019s 2026 \u2018Hotel Restaurant of the Year\u2019",
+   "url": "https://stories.hilton.com/releases/baldi-at-waldorf-astoria-beverly-hills-named-esquires-2026-hotel-restaurant-of-the-year",
+   "summary": "Esquire named Baldi its 2026 Hotel Restaurant of the Year in its annual feature recognizing 43 new restaurants across America. Opened Feb. 18, 2026, Baldi brings Chef Edoardo Baldi\u2019s family recipes and Tuscan approach to the American steakhouse at Waldorf Astoria Beverly Hills. The menu features olive wood\u2013grilled prime and Wagyu steaks, house-made pastas and a [\u2026] The post Baldi at Waldorf Astori",
+   "kind": "item",
+   "source": "Hilton stories/newsroom",
+   "source_id": "dev-hilton",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "hotel-group",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 97.7,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 19.7,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d95a00fb7f84",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/23/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Wed, 23 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 92.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "6a70d2153b53",
+   "title": "When the Breach Is at Your Provider: What Hotels Should Ask About Hospitality Cybersecurity",
+   "url": "https://www.hospitalitynet.org/opinion/4136222/when-the-breach-is-at-your-provider-what-hotels-should-ask-about-hospitality-cybersecurity",
+   "summary": "A wave of breaches at reservation systems, channel managers, and PMS providers since late 2026 shows hotels remain responsible for guest data even when the attack hits a third-party vendor.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 92.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "seat",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "4a7a91751ff0",
+   "title": "Air France NS27 Quebec City Service Changes",
+   "url": "https://www.aeroroutes.com/eng/261223-afns27yqb",
+   "summary": "Published at 0900PCT / 1600GMT 23DEC26 Air France during Northern summer 2027 season is adjusting seasonal service on Paris Charles de Gaulle \u2013 Quebec City route, scheduled from 18JUN27 to 03OCT27. The carrier will now be serving this route 3 times weekly with 324-seater A350-900, instead of 4 weekly 472-seater 777-300ER. AF352 CDG2125 \u2013 2240YQB 359 357 AF353 YQB0055 \u2013 1320CDG 359 146 The recent a",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 92.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "adr",
+    "frequency",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "5bbd1229b12b",
+   "title": "Air Europa NS27 Cuba Frequency Changes",
+   "url": "https://www.aeroroutes.com/eng/261223-uxns27cu",
+   "summary": "Published at 0800PCT / 1500GMT 23DEC26 Skyteam member Air Europa during Northern summer 2027 season is adjusting operational frequencies to Cuba, where it\u2019ll operate 6 weekly Madrid \u2013 Havana flights for the entire summer season. It previously planned to operate 7 weekly flights from 28MAR27 to 14OCT27, 6 weekly from 15OCT27. UX051 MAD1610 \u2013 1645HAV 789 x5 UX052 HAV2145 \u2013 1240+1MAD 789 x5",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 92.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "seat",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "9483fe0ab659",
+   "title": "Virgin Atlantic Expands 232-seater A330-900neo NS27 Network",
+   "url": "https://www.aeroroutes.com/eng/261223-vsns27339",
+   "summary": "Published at 0600PCT / 1300GMT 23DEC26 Virgin Atlantic in recent schedule update filed additional routes to be operated by the new 232-seater Airbus A330-900neo aircraft, during Northern summer 2027 season. As of 20DEC26, planned 232-seater operations include the following. London Heathrow \u2013 Boston VS157/158 02APR27 \u2013 07APR27 Day 35 30APR27 \u2013 23JUL27 Day 5 (except 04JUN27, 18JUN27, 02JUL27, 16JUL2",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 92.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "ebola"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "64a2dee46a0f",
+   "title": "23 December 2026 | News Release Kenya completes 42 days with no new Ebola cases",
+   "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Rwanda country newsroom",
+   "source_id": "who-afro-rwanda",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 92.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [
+    "ebola"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "419363eae839",
+   "title": "23 December 2026 | News Release Kenya completes 42 days with no new Ebola cases",
+   "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
+   "summary": "",
+   "kind": "item",
+   "source": "WHO AFRO \u2014 Uganda country newsroom",
+   "source_id": "who-afro-uganda",
+   "tier": 1,
+   "country": "UG",
+   "category": "health",
+   "segments": [
+    "bush",
+    "city",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": null,
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 91.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "fca4c66fc18b",
+   "title": "When the Breach Is at Your Provider: What Hotels Should Ask About Hospitality Cybersecurity",
+   "url": "https://www.hospitalitynet.org/opinion/4136222/when-the-breach-is-at-your-provider-what-hotels-should-ask-about-hospitality-cybersecurity",
+   "summary": "A wave of breaches at reservation systems, channel managers, and PMS providers since late 2026 shows hotels remain responsible for guest data even when the attack hits a third-party vendor.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:40+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 90.0,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airline",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "e0e5f1b10e00",
+   "title": "Notice of Order Continuing Requirement for Attestation by All Persons Arriving in the United States From Any Foreign Country Via Transportation by Aircraft and Controlled Free Pratique for Airlines and Other Aircraft Operators Confirming That Such Persons Have Not Been in the Democratic Republic of the Congo in the Past 21 Days",
+   "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26019/notice-of-order-continuing-requirement-for-attestation-by-all-persons-arriving-in-the-united-states",
+   "summary": "The Centers for Disease Control and Prevention (CDC), a component of the Department of Health and Human Services (HHS), announces the issuance of an Order under Sections 361, 365, 368, and 369 of the Public Health Service Act, and associated implementing regulations, continuing the prohibition on the boarding of any person who is not otherwise subject to an exemption on any aircraft destined to th",
+   "kind": "item",
+   "source": "Federal Register \u2014 CDC documents (newest first)",
+   "source_id": "fr-cdc-agency-feed",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "advisory",
+   "segments": [
+    "Bush",
+    "City",
+    "Beach"
+   ],
+   "first_seen": "2026-12-22T16:38+03:00",
+   "published": "2026-12-22",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 89.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 18.1,
+    "freshness": 11.0,
     "corroborated": 10,
     "shock": 18
    },
@@ -77,13 +912,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 96.1,
+   "score": 89.0,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 18.1,
+    "freshness": 11.0,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -112,13 +947,231 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 94.5,
+   "score": 88.8,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8362edfbc648",
+   "title": "Seasons Greetings!!",
+   "url": "https://caa.go.ug/christmas-magic-is-cleared-for-take-off",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Civil Aviation Authority",
+   "source_id": "ug-ucaa",
+   "tier": 1,
+   "country": "UG",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "153a2112d2b2",
+   "title": "Alaska Adds Portland OR \u2013 Victoria in NS27",
+   "url": "https://www.aeroroutes.com/eng/261223-asns27pdxyvr",
+   "summary": "Published at 0500PCT / 1200GMT 23DEC26 Alaska Airlines during Northern summer 2027 season plans to launch Portland OR \u2013 Victoria route, scheduled on seasonal basis from 13MAY27 to 29SEP27. Horizon Air Embraer E175 aircraft will serve this route on daily basis. AS2325 PDX1045 \u2013 1155YYJ E75 D AS2167 YYJ1323 \u2013 1435PDX E75 D Operational flight number varies during certain periods.",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "adr",
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "ac8cac9e6537",
+   "title": "Cathay Pacific Begins Iberia Colombia Codeshare From Dec 2026",
+   "url": "https://www.aeroroutes.com/eng/261223-cxibcodeshare",
+   "summary": "Published at 0400PCT / 1100GMT 23DEC26 Cathay Pacific earlier this month expanded codeshare partnership with Iberia, covering the latter\u2019s service to Colombia. The following codeshare schedule went into effect since mid-December 2026, on Madrid \u2013 Bogota route. IB155/CX1935 MAD0010 \u2013 0440BOG 350 257 IB151/CX1931 MAD1210 \u2013 1635BOG 350 x16 IB153/CX1937 MAD1630 \u2013 2055BOG 350 x146 IB156/CX1936 BOG1400 ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "c1cac48bedeb",
+   "title": "Air France Extends Pointe-a-Pitre \u2013 Panama City Service into NS27",
+   "url": "https://www.aeroroutes.com/eng/261223-afns27pty",
+   "summary": "Published at 0330PCT / 1030GMT 23DEC26 Air France in last week\u2019s schedule update extended Pointe-a-Pitre \u2013 Panama City route, as the carrier extends service into Northern summer 2027 season. From 02APR27, service will operate 1 weekly flight during summer season, on board Airbus A320 aircraft. AF618 PTP1630 \u2013 1855PTY 320 5 AF619 PTY0850 \u2013 1305PTP 320 6 Service will operate on Mondays-Tuesdays from",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "4080f1932c18",
+   "title": "AirAsia Extends Kota Kinabalu \u2013 Shanghai Service into April 2027",
+   "url": "https://www.aeroroutes.com/eng/261223-akapr27bkipvg",
+   "summary": "Published at 0230PCT / 0930GMT 23DEC26 AirAsia in last week\u2019s schedule update extended Kota Kinabalu \u2013 Shanghai Pu Dong route into April 2027. The airline previously lists 1 daily flight until 27MAR27, however this is now being extended to 15APR27 (Kota Kinabalu departure). AK1516 BKI2230 \u2013 0300+1PVG 32N D AK1517 PVG005 \u2013 0845BKI 32N D In the airline\u2019s statement issued on 15DEC26, it stated flight",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.0,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 32,
+    "freshness": 3.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "adr",
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "2363cd743c75",
+   "title": "Iberojet Adjusts 1H27 Bangkok Service Suspensions",
+   "url": "https://www.aeroroutes.com/eng/261222-e91h27bkk",
+   "summary": "Published at 1800PCT 22DEC26 / 0100GMT 23DEC26 Iberojet in the last few weeks filed service changes to its Madrid \u2013 Bangkok Suvarnabhumi route in 2027, scheduled once a week. The airline now plans to suspend this route for most of the first half of 2027, from 21JAN27 to 17JUN27. During Northern summer 2027 season, the airline schedules Airbus A350-900 aircraft on this route. E9845 MAD2345 \u2013 1705+1",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-23T04:59+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.4,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 18.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -150,1303 +1203,252 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 90.5,
+   "score": 85.5,
    "components": {
     "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 18.1,
+    "category": 15,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
     "undated": -6
    },
-   "keywords": [
-    "ebola"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.4,
-   "id": "c04fcc40f885",
-   "title": "Kenya completes 42 days with no new Ebola cases",
-   "url": "https://www.afro.who.int/countries/kenya/news/kenya-completes-42-days-no-new-ebola-cases",
-   "summary": "",
-   "kind": "item",
-   "source": "WHO AFRO \u2014 Kenya country newsroom",
-   "source_id": "who-afro-kenya",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "bush",
-    "city",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
-  },
-  {
-   "score": 86.5,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "cancel",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "c6d600ad1797",
-   "title": "Air China Further Reduces Beijing \u2013 Pyongyang Flights in Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261223-cadec26kp",
-   "summary": "Published at 0130PCT / 0830GMT 23DEC26 Air China this week filed service changes to North Korea, as the carrier cancelled Beijing Capital \u2013 Pyongyang flight on 28DEC26. With this latest cancellation, the Star Alliance member this month only operates 1 flight on regular scheduled basis on 21DEC26, with 737-700 aircraft. CA121 PEK0805 \u2013 1100FNJ 73G 1 CA122 FNJ1200 \u2013 1255PEK 73G 1",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.5,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "027d06c9feda",
-   "title": "Uzbekistan Airways Increases Tokyo Service in NS27",
-   "url": "https://www.aeroroutes.com/eng/261213-hyns27nrt",
-   "summary": "Published at 0000PCT / 0700GMT 23DEC26 Uzbekistan Airways during Northern summer 2027 season schedules service increase on Tashkent \u2013 Tokyo Narita route, operated by Boeing 787-8. The airline plans to add 3rd weekly flight during following periods: 03APR27 \u2013 29MAY27, 04SEP27 \u2013 23OCT27 (based on Tashkent departure). HY527 TAS2215 \u2013 0940+1NRT 787 146 HY528 NRT1105 \u2013 1615TAS 787 257",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.5,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "seat"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.17,
-   "id": "dd0d64b920aa",
-   "title": "Volaris NS27 Mexico City \u2013 US Network Additions",
-   "url": "https://www.aeroroutes.com/eng/261222-y4ns27us",
-   "summary": "Published at 2000PCT 22DEC26 / 0300GMT 23DEC26 Volaris at the launch of Northern summer 2027 season plans to launch 6 routes to the US. Planned new routes include the following. Mexico City \u2013 Atlanta eff 28MAR27 1 daily A320neo Mexico City \u2013 Newark eff 28MAR27 1 daily A320neo Mexico City \u2013 Phoenix eff 28MAR27 4 weekly A320neo (Last served until September 2014) Mexico City \u2013 Portland OR eff 30MAR27",
+   "id": "ba61d0879bf0",
+   "title": "TRA COMMITS TO STRONGER BUSINESS PARTNERSHIPS, ANNOUNCES TRA MARATHON 2027 20 December, 2026 The Commissioner General of the Tanzania Revenue Authority (TRA), Mr. Yusuph Juma Mwenda, has reaffirmed the\u2026 -->",
+   "url": "https://www.tra.go.tz/news/tra-commits-to-stronger-business-partnerships-announces-tra-marathon-2027",
+   "summary": "",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
+   "first_seen": "2026-12-23T19:39+03:00",
+   "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.5,
+   "score": 85.5,
    "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "4af634373f46",
-   "title": "American Adds Boeing 777 Dallas \u2013 San Juan Flights in March 2027",
-   "url": "https://www.aeroroutes.com/eng/261222-aamar27sju",
-   "summary": "Published at 1900PCT 22DEC26 / 0200GMT 23DEC26 American Airlines in Spring 2027 schedules aircraft upgauge on Dallas/Ft. Worth \u2013 San Juan route, as 1 of 3 daily flights to be operated by Boeing 777-200ER, instead of Airbus A321. The 777-200ER is scheduled from 04MAR27 to 05APR27 (except selected dates). Schedule below focuses on the period of 04MAR27 \u2013 10MAR27. AA3082 DFW0930 \u2013 1607SJU 772 D AA702",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 82.5,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "9cbd1e7b0043",
-   "title": "FlyKhiva Plans Tashkent \u2013 Vienna April 2027 Launch",
-   "url": "https://www.aeroroutes.com/eng/261223-2uns27vie",
-   "summary": "Published at 0030PCT / 0730GMT 23DEC26 Uzbekistan\u2019s FlyKhiva in 2027 plans to add service to Austria, as the carrier schedules Tashkent \u2013 Vienna with Boeing 757-300 aircraft. The airline will operate this route twice weekly from 02APR27. 2U5771 TAS0610 \u2013 0820VIE 757 25 2U5772 VIE0945 \u2013 1920TAS 757 25",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 20,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "revpar",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "bf354a498e29",
-   "title": "Colorado Springs Hotel Market Outlook: Per Diem Increase Sets the Stage for Rate Recovery in 2027",
-   "url": "https://www.hospitalitynet.org/report/4136201/colorado-springs-hotel-market-outlook-per-diem-increase-sets-the-stage-for-rate-recovery-in-2027",
-   "summary": "HVS projects ADR growth to resume in Colorado Springs in 2027 as the federal per diem rises 4\u20135%, with RevPAR approaching its prior peak near $90 after two years of rate pressure.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 20,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "booking",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "790721c027f0",
-   "title": "A Christmas game for reservations teams: 4 minutes, 10 bookings, 9 rooms",
-   "url": "https://www.hospitalitynet.org/news/4136216/a-christmas-game-for-reservations-teams-4-minutes-10-bookings-9-rooms",
-   "summary": "Lobby built a free browser game simulating a nearly full Alpine hotel reservation plan, letting reservations staff experience the puzzle of fitting ten bookings into nine rooms under time pressure.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 75.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "adr",
-    "revpar",
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "5ec8d482cd36",
-   "title": "Colorado Springs Hotel Market Outlook: Per Diem Increase Sets the Stage for Rate Recovery in 2027",
-   "url": "https://www.hospitalitynet.org/report/4136201/colorado-springs-hotel-market-outlook-per-diem-increase-sets-the-stage-for-rate-recovery-in-2027",
-   "summary": "HVS projects ADR growth to resume in Colorado Springs in 2027 as the federal per diem rises 4\u20135%, with RevPAR approaching its prior peak near $90 after two years of rate pressure.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cc88c6822e4c",
-   "title": "\"I Hate To Lose.\" - Starwood Hotels CEO Raul Leal Returns To Not Done",
-   "url": "https://www.hospitalitynet.org/podcast/4136207/i-hate-to-lose-starwood-hotels-ceo-raul-leal-returns-to-not-done",
-   "summary": "Starwood Hotels CEO Raul Leal discusses AI's role in booking transparency, the company's in-house AI tool Stella, branded residence market shifts, and a 90-idea internal innovation contest that funded six winners.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
+    "tier": 40,
+    "category": 15,
+    "lead": 16.8,
     "relevance": 0,
-    "freshness": 18.1,
-    "corroborated": 10,
-    "shock": 18
+    "freshness": 19.7,
+    "undated": -6
    },
    "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "cc07a1e4fb65",
-   "title": "Gunmen kill 24, abduct at least 40 in northern Nigeria attacks",
-   "url": "https://nation.africa/kenya/news/africa/gunmen-kill-24-abduct-at-least-40-in-northern-nigeria-attacks-11258514",
-   "summary": "Local leader Musa Kadago said the attackers had made no contact or ransom demands.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "booking"
-   ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "3164a973aab6",
-   "title": "\"I Hate To Lose.\" - Starwood Hotels CEO Raul Leal Returns To Not Done",
-   "url": "https://www.hospitalitynet.org/podcast/4136207/i-hate-to-lose-starwood-hotels-ceo-raul-leal-returns-to-not-done",
-   "summary": "Starwood Hotels CEO Raul Leal discusses AI's role in booking transparency, the company's in-house AI tool Stella, branded residence market shifts, and a 90-idea internal innovation contest that funded six winners.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax",
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "ac50c920a295",
-   "title": "KRA Announces New System to Reveal Kenyans' Income Details Starting January",
-   "url": "https://www.kenyans.co.ke/news/130493-kra-give-kenyans-access-their-income-records-portal-starting-january",
-   "summary": "KRA also plans to introduce additional communication channels to reach taxpayers, including sending reminders through WhatsApp messages and SMS.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 18.1,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "evacuat",
-    "passenger"
-   ],
-   "shock_terms": [
-    "evacuat"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "fb94a4c3d47f",
-   "title": "World Train derails in Tokyo, injuring five The government has received a report that \"five were injured, while evacuation of passengers to a safe place has been completed,\" top government spokesman Minoru Kihara told reporters.",
-   "url": "https://www.newvision.co.ug/category/world/train-derails-in-tokyo-injuring-five-NV_246200_122026",
+   "id": "e713d7bb9088",
+   "title": "TRA, TBL STRENGTHEN PARTNERSHIP TO COMBAT COUNTERFEIT PRODUCTS AND PROTECT LEGITIMATE BUSINESSES",
+   "url": "https://www.tra.go.tz/news/tra-tbl-strengthen-partnership-to-combat-counterfeit-products-and-protect-legitimate-businesses",
    "summary": "",
    "kind": "item",
-   "source": "New Vision (Uganda)",
-   "source_id": "np-newvision-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
+   "source": "Tanzania Revenue Authority",
+   "source_id": "tz-tra",
+   "tier": 1,
+   "country": "TZ",
+   "category": "fiscal",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:41+03:00",
+   "first_seen": "2026-12-23T19:39+03:00",
    "published": null,
    "verdict": "CONSIDER"
   },
   {
-   "score": 68.7,
+   "score": 84.2,
    "components": {
     "tier": 20,
-    "category": 5,
-    "lead": 3.6,
+    "category": 14,
+    "lead": 8.4,
     "relevance": 12,
-    "freshness": 18.1,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "hotel",
-    "rooms",
-    "guest"
+    "route",
+    "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "293c5cd9de7e",
-   "title": "Influencers can fill your rooms. They can also break the promise your guests paid for.",
-   "url": "https://www.hospitalitynet.org/opinion/4136215/influencers-can-fill-your-rooms-they-can-also-break-the-promise-your-guests-paid-for",
-   "summary": "A practical framework for hotels weighing influencer partnerships, arguing the key question is not followers but whether a creator's presence breaks the promise made to paying guests.",
+   "dedupe_similarity": 0.17,
+   "id": "f9b291be6d98",
+   "title": "Delta July 2027 Extra New York JFK \u2013 Edinburgh Flights",
+   "url": "https://www.aeroroutes.com/eng/261223-dljul27jfkedi",
+   "summary": "Published at 0930PCT / 1630GMT 23DEC26 Delta during the month of July 2027 schedules additional service eon New York JFK \u2013 Edinburgh route. From New York JFK, overall service increases from 7 to 10 weekly, from 09JUL27 to 18JUL27. Additional flights to be operated by 767-400ER. DL252 JFK2000 \u2013 0755+1EDI 764 567 DL208 JFK2230 \u2013 1025+1EDI 76W D DL253 EDI1000 \u2013 1230JFK 764 167 DL209 EDI1420 \u2013 1700JFK",
    "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "REG",
-   "category": "trade",
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:40+03:00",
+   "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 68.5,
+   "score": 84.2,
    "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 18.1,
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "airport",
     "airline",
     "flight",
-    "operator",
-    "traffic",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "cfe7ba8b0e14",
-   "title": "What the US ROTOR Act Means for Air Travel and Passenger Safety Nationwide",
-   "url": "https://www.travelandtourworld.com/news/article/what-the-us-rotor-act-means-for-air-travel-and-passenger-safety-nationwide",
-   "summary": "The US ROTOR Act could change how aircraft navigate busy skies, how airports manage incoming flights and how pilots respond to potential collisions. The US Congress approved the legislation on 16 December 2026, bringing extensive aviation safety reforms closer to implementation. The House of Representatives passed the bill by 413 votes to nine after unanimous Senate approval. The legislation went ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 67.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "rooms",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "0704ecee0b5d",
-   "title": "Influencers can fill your rooms. They can also break the promise your guests paid for.",
-   "url": "https://www.hospitalitynet.org/opinion/4136215/influencers-can-fill-your-rooms-they-can-also-break-the-promise-your-guests-paid-for",
-   "summary": "A practical framework for hotels weighing influencer partnerships, arguing the key question is not followers but whether a creator's presence breaks the promise made to paying guests.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "shilling"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5ad8587c0814",
-   "title": "Transporters petition Ruto over VAT refunds backlog",
-   "url": "https://nation.africa/kenya/business/transporters-petition-ruto-over-vat-refunds-backlog--11258316",
-   "summary": "Transporters warn of impending financial crisis over billions of shillings in unpaid VAT refund.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 12,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "fe3dd3f89dd6",
-   "title": "Singida Sets Aside 2,650 Acres for Industrial Parks in Manyoni and Iramba",
-   "url": "https://www.tanzaniainvest.com/industry/singida-industrial-parks-manyoni-iramba",
-   "summary": "The Singida Region in central Tanzania has set aside 2,500 acres in Manyoni District and 150 acres in Iramba District for planned industrial parks. The Ministry of Finance disclosed the district-by-district allocation after the Singida regional investment forum but did not announce funding or a construction timetable.",
-   "kind": "item",
-   "source": "TanzaniaInvest \u2014 tourism",
-   "source_id": "tp-tanzaniainvest",
-   "tier": 2,
-   "country": "TZ",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "resort",
     "franc"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "bdaf7eba2bed",
-   "title": "From Bali to the Dolomites: The Pavilions Expands Rev\u012bv\u014d Wellness Brand Internationally",
-   "url": "https://www.hospitalitynet.org/news/4136219/from-bali-to-the-dolomites-the-pavilions-expands-revivo-wellness-brand-internationally",
-   "summary": "The Pavilions is expanding its REV\u012aV\u014c luxury wellness brand to new properties in Italy's Dolomites and Phuket, building on its flagship Bali resort and existing presence in southern France.",
+   "dedupe_similarity": 0.17,
+   "id": "18a9e5baa7d8",
+   "title": "LOT Polish Airlines NS27 North America Service Increases",
+   "url": "https://www.aeroroutes.com/eng/261223-lons27na",
+   "summary": "Published at 0700PCT / 1400GMT 23DEC26 LOT Polish Airlines during Northern summer 2027 season plans to expand service to North America, with additional frequencies scheduled during peak season. All flights are operated by Boeing 787-8 or -9. Warsaw \u2013 Chicago O'Hare 04JUN27 \u2013 22JUL27 Increase from 11 to 12 weekly Warsaw \u2013 Miami 01JUN27 \u2013 20JUL27 Increase from 4 to 5 weekly 07OCT27 \u2013 30OCT27 Increas",
    "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "REG",
-   "category": "trade",
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:40+03:00",
+   "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 64.5,
+   "score": 84.2,
    "components": {
     "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 18.1,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "dea923a9f1d4",
-   "title": "Man Utd consider move for England striker Toney",
-   "url": "https://nilepost.co.ug/sports/396452/man-utd-consider-move-for-england-striker-toney",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 64.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
+    "category": 14,
+    "lead": 8.4,
     "relevance": 12,
-    "freshness": 18.1,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "ebola"
+    "route",
+    "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "9497b8c0e01f",
-   "title": "Ebola Edges Towards Kinshasa, WHO Warns of a Losing Battle",
-   "url": "https://www.ktpress.rw/2026/12/ebola-edges-towards-kinshasa-who-warns-of-a-losing-battle",
-   "summary": "The prospect of Ebola reaching Kinshasa, a sprawling metropolis of more than 17 million people, has heightened concerns at the World Health Organization (WHO), as the rapid spread of the\u2026 The post Ebola Edges Towards Kinshasa, WHO Warns of a Losing Battle appeared first on KT PRESS .",
+   "dedupe_similarity": 0.17,
+   "id": "edb49ae4abd7",
+   "title": "Air Serbia Boosts Toronto Flights in NS27",
+   "url": "https://www.aeroroutes.com/eng/261223-juns27yyz",
+   "summary": "Published at 0630PCT / 1330GMT 23DEC26 Air Serbia this week filed service increase on Belgrade \u2013 Toronto Pearson route for Northern summer 2027 season. The summer seasonal service in 2027 begins on 22MAY27 with 2 weekly flights, with 3rd weekly flights now being added from 21JUN27 to 13SEP27. Airbus A330-200 operates this route. JU508 BEG1230 \u2013 1635YYZ 332 16 JU508 BEG1730 \u2013 2135YYZ 332 3 JU509 YY",
    "kind": "item",
-   "source": "KT Press (Rwanda)",
-   "source_id": "np-ktpress-rw",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "RW",
-   "category": "press",
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:41+03:00",
+   "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 64.1,
+   "score": 84.2,
    "components": {
     "tier": 20,
-    "category": 4,
-    "lead": 0.0,
+    "category": 14,
+    "lead": 8.4,
     "relevance": 12,
-    "freshness": 18.1,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "collapse"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "a3954ca14576",
-   "title": "The French General Who Knew in 1992 About the 1994 Genocide Against the Tutsi",
-   "url": "https://www.ktpress.rw/2026/12/the-french-general-who-knew-in-1992-about-the-1994-genocide-against-the-tutsi",
-   "summary": "A senior French military officer reveals he received a high-level warning in 1992 that Rwanda risked descending into large-scale massacres if the country\u2019s political leadership collapsed, nearly two years before\u2026 The post The French General Who Knew in 1992 About the 1994 Genocide Against the Tutsi appeared first on KT PRESS .",
-   "kind": "item",
-   "source": "KT Press (Rwanda)",
-   "source_id": "np-ktpress-rw",
-   "tier": 2,
-   "country": "RW",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "resort",
+    "airline",
+    "flight",
     "franc"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "02eb9693e5b5",
-   "title": "From Bali to the Dolomites: The Pavilions Expands Rev\u012bv\u014d Wellness Brand Internationally",
-   "url": "https://www.hospitalitynet.org/news/4136219/from-bali-to-the-dolomites-the-pavilions-expands-revivo-wellness-brand-internationally",
-   "summary": "The Pavilions is expanding its REV\u012aV\u014c luxury wellness brand to new properties in Italy's Dolomites and Phuket, building on its flagship Bali resort and existing presence in southern France.",
+   "dedupe_similarity": 0.17,
+   "id": "ae414e5407b4",
+   "title": "Alaska Resumes San Francisco \u2013 Newark From July 2027",
+   "url": "https://www.aeroroutes.com/eng/261223-asjul27ewr",
+   "summary": "Published at 0530PCT / 1230GMT 23DEC26 Alaska Airlines from July 2027 plans to resume San Francisco \u2013 Newark service, after 13-month hiatus. The Oneworld member currently lists 2 daily flights when it resumes service on 15JUL27, with 737-900ER. AS764 SFO0830 \u2013 1707EWR 73J D AS1451 SFO2110 \u2013 0547+1EWR 73J D AS580 EWR0800 \u2013 1127SFO 73J D AS725 EWR1625 \u2013 1952SFO 73J D",
    "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "bb1898dc98a0",
-   "title": "List of Major Projects Promised in 2026 and Their Current Status",
-   "url": "https://www.kenyans.co.ke/news/130467-list-major-projects-promised-2026-and-their-current-status",
-   "summary": "Kenyans.co.ke has tracked most of the government's major project promises this year, revealing their current status as we usher in the election year.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "76910bf6fc47",
-   "title": "Uhuru: The president who never left",
-   "url": "https://nation.africa/kenya/news/politics/uhuru-the-president-who-never-left-11258100",
-   "summary": "Retired President returns with a vengeance in a bid to unseat President William Ruto.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "protest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "19d7fa37d83b",
-   "title": "Court clips police powers to ban protests",
-   "url": "https://nation.africa/kenya/news/court-clips-police-powers-to-ban-protests--11258442",
-   "summary": "High Court ruled that police cannot impose bans on demonstrations through public announcements.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "03369cad9762",
-   "title": "IHG acquires Plum Guide, expanding guest choice into premium and luxury homestays",
-   "url": "https://www.hospitalitynet.org/news/4136218/ihg-acquires-plum-guide-expanding-guest-choice-into-premium-and-luxury-homestays",
-   "summary": "IHG acquires Plum Guide, a curated platform with 35,000 premium homes across 250+ destinations, to enter the $220bn short-term rental market and add homestay benefits for its 160M+ loyalty members.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "eb926ca08477",
-   "title": "The Human Touch in a Hotel Key Card",
-   "url": "https://www.hospitalitynet.org/news/4136217/the-human-touch-in-a-hotel-key-card",
-   "summary": "A supplier essay arguing that the physical key card handover remains a vital human touchpoint at check-in, with wooden cards cited as a way to extend the warmth of that first moment.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "hotel",
-    "resort",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "08b5bbac5e50",
-   "title": "New York Adapts Winter Tourism in the Adirondacks",
-   "url": "https://www.travelandtourworld.com/news/article/new-york-adapts-winter-tourism-in-the-adirondacks",
-   "summary": "Whiteface Mountain opened for skiing on 28 November 2026, 13 days later than the previous year. By 21 December, the resort had received four inches of snow in 24 hours, but only 23% of its terrain was open to skiers. For families heading to the Adirondacks over Christmas, the most useful detail in the mountain\u2019s morning report was which trails and lifts they could use. Whiteface listed 22 of its 9",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
    "country": "GLOBAL",
-   "category": "trade",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:41+03:00",
+   "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 60.1,
+   "score": 84.2,
    "components": {
     "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 18.1,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "election"
+    "route",
+    "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.17,
-   "id": "a4e56fc57c60",
-   "title": "Dr Mukiibi Pledges Independent Service After Election to Judicial Service Commission",
-   "url": "https://softpower.ug/dr-mukiibi-pledges-independent-service-after-election-to-judicial-service-commission",
-   "summary": "Dr Paul Mukiibi has pledged to serve the Uganda Law Society (ULS) with integrity and independence after being elected as one of the legal profession\u2019s representatives on the Judicial Service Commission (JSC). Mukiibi, who topped the December 18 election with 1,107 votes, thanked advocates for the confidence they placed in him and said he would [\u2026] The post Dr Mukiibi Pledges Independent Service Af",
+   "id": "eb9d07b0c94b",
+   "title": "Korean Air Adds Seoul \u2013 Kitakyushu in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261223-ke1q27kkj",
+   "summary": "Published at 0300PCT / 1000GMT 23DEC26 Korean Air in the first quarter of 2027 plans to launch new route to Japan, as the carrier schedules Seoul Incheon \u2013 Kitakyushu daily flight on regular scheduled basis. 737 MAX 8 to serve this route from 01FEB27. KE2157 ICN1900 \u2013 2030KKJ 7M8 D KE2158 KKJ2130 \u2013 2320ICN 7M8 D This service is currently scheduled until 27MAR27.",
    "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "7294e9e5da3c",
-   "title": "NRM CEC Endorses Gen Muhoozi Kainerugaba for 2031 Presidential Race",
-   "url": "https://softpower.ug/nrm-cec-endorses-gen-muhoozi-kainerugaba-for-2031-presidential-race",
-   "summary": "The ruling National Resistance Movement (NRM) Central Executive Committee (CEC) has reportedly endorsed Chief of Defence Forces Gen Muhoozi Kainerugaba to pursue the party\u2019s presidential ticket for the 2031 general election. The reported decision was reached during a closed-door meeting at State House Entebbe on Tuesday, December 22, as the party\u2019s top leadership continued discussions [\u2026] The post",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.5,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "3626fadba8e8",
-   "title": "IHG acquires Plum Guide, expanding guest choice into premium and luxury homestays",
-   "url": "https://www.hospitalitynet.org/news/4136218/ihg-acquires-plum-guide-expanding-guest-choice-into-premium-and-luxury-homestays",
-   "summary": "IHG acquires Plum Guide, a curated platform with 35,000 premium homes across 250+ destinations, to enter the $220bn short-term rental market and add homestay benefits for its 160M+ loyalty members.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:41+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7b4334ca20d6",
-   "title": "The AI Conundrum",
-   "url": "https://www.hospitalitynet.org/opinion/4136214/the-ai-conundrum",
-   "summary": "A writer reflects on how generative AI is disrupting authorship, editing, and publishing, drawing on literary history and philosophy to weigh the promise and peril of AI creativity.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.7,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "74e03293a028",
-   "title": "Leaving Well (And Why We're Terrible At It)",
-   "url": "https://www.hospitalitynet.org/opinion/4136203/leaving-well-and-why-were-terrible-at-it",
-   "summary": "A reflection on how organisations mishandle employee departures, arguing that poor offboarding signals to remaining staff exactly how much they are valued.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T11:40+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.5,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 18.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "arrivals",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "cfdaca612cce",
-   "title": "South Africa Moves Closer to a New Tourism Record With 10.4 Million Arrivals",
-   "url": "https://www.travelandtourworld.com/news/article/south-africa-moves-closer-to-a-new-tourism-record-with-10-4-million-arrivals",
-   "summary": "South Africa came within 77,439 international tourist arrivals of matching its previous annual tourism record, with an entire month remaining in 2026. The country welcomed 10,421,067 international tourists between January and November, strengthening its position as a leading African travel destination. According to the South African Department of Tourism, international arrivals increased by 9.7% c",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
    "country": "GLOBAL",
-   "category": "trade",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T11:41+03:00",
+   "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   }
  ]
 }
