@@ -9,6 +9,24 @@ window.GUIDES = [
   "image": "img/editions/tanzania-district-gate-levies-year-notice-nobody-signed.jpg"
  },
  {
+  "slug": "where-to-stay-kenya-six-lodges-mara-to-diani",
+  "title": "Where to stay in Kenya: six luxury lodges and hotels, from the Mara to Diani Beach",
+  "description": "A first trip to Kenya works as Nairobi, Laikipia, the Maasai Mara and Diani Beach over ten or eleven nights. Six places along that route: two Mara camps, a Laikipia lodge, two Nairobi hotels and a beach resort, with the Mara entrance fee, the migration months and the new eTA insurance requirement set out at the end.",
+  "category": "Special",
+  "updated": "2026-12-24",
+  "readMins": 5,
+  "image": "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
+ },
+ {
+  "slug": "where-to-stay-tanzania-six-lodges-serengeti-to-mahale",
+  "title": "Where to stay in Tanzania: six safari lodges and camps, from the Serengeti to Mahale",
+  "description": "A first Tanzanian safari runs Arusha, Tarangire, Ngorongoro and the Serengeti over seven to nine nights; a second goes south to Ruaha and west to Mahale. Six places covering both, with the Ngorongoro Crater Lodge reopening date and the mandatory insurance rates set out at the end.",
+  "category": "Special",
+  "updated": "2026-12-24",
+  "readMins": 4,
+  "image": "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg"
+ },
+ {
   "slug": "kenya-lodge-not-a-reporting-institution",
   "title": "A Kenyan lodge is not a reporting institution. It is about to be treated like one.",
   "description": "On 7 December the European Commission adopted a revision of its high-risk money-laundering list that takes Namibia off and leaves Kenya on, five weeks after the FATF plenary did the same. Under the published guidance on Kenya's own Act, a camp, a hotel or a tour operator is not a reporting institution and files nothing. The Tourism Regulatory Authority has nonetheless asked properties to vet their trade partners before paying them, and the one action item Kenya has left to clear is prosecutions.",
