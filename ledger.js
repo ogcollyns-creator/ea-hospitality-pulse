@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-24 16:36",
+ "updated": "2026-12-24 16:56",
  "stats": {
-  "total": 305,
-  "open": 145,
+  "total": 307,
+  "open": 147,
   "resolved": 153,
   "correct": 111,
   "partial": 2,
@@ -23,7 +23,7 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24, STILL OPEN: one more search; no TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027.",
+   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24, STILL OPEN: one more search; no TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24 (evening), STILL OPEN: no August 2026 monthly figure found; CBK-sourced Jan-Aug 2026 total of 1,702,683 (Eastleigh Voice) gives no August split. Void if none by 31 May 2027.",
    "source_url": "",
    "overdue": true
   },
@@ -1068,6 +1068,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P317",
+   "made_date": "2026-12-24",
+   "edition": "pulse-2026-12-24-evening",
+   "claim": "Neos will operate no more than four Italy-Mombasa arrivals in the week of 18 to 24 January 2027, below the six a week a Kenya Tourism Board director cited on 24 December",
+   "resolution_criteria": "Flightradar24 or Mombasa airport arrivals history for 18-24 Jan 2027. Four or fewer Neos arrivals at MBA from Italy = correct; five or more = incorrect",
+   "resolve_by": "2027-01-31",
+   "market": "KE",
+   "segment": "Beach",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.kbc.co.ke/1050-italian-tourists-arrive-in-mombasa-for-christmas-festivities/",
+   "overdue": false
+  },
+  {
    "id": "P010",
    "made_date": "2026-07-25",
    "edition": "Evening Wrap",
@@ -1097,6 +1113,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://thekenyatimes.com/latest-kenya-times-news/kenya-ebola-free/",
+   "overdue": false
+  },
+  {
+   "id": "P316",
+   "made_date": "2026-12-24",
+   "edition": "pulse-2026-12-24-evening",
+   "claim": "Air Tanzania will still have at least one of its three grounded Airbus A220s out of service on 31 January 2027, despite the airline's statement that the last three of its four grounded aircraft return in January",
+   "resolution_criteria": "ch-aviation, Planespotters, Flightradar24 or Tanzanian press checked for 31 Jan 2027. One or more of the three A220s grounded on 23 Dec 2026 not yet back in commercial service = correct; all three flying by that date = incorrect",
+   "resolve_by": "2027-02-05",
+   "market": "TZ",
+   "segment": "Bush/City/Beach",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://allafrica.com/stories/202612240047.html",
    "overdue": false
   },
   {

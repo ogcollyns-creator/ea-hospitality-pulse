@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-24-evening",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, 24 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Three Neos charters brought 1,050 Italian holidaymakers to Mombasa on Christmas Eve",
+  "bodyHtml": "<p><strong>Three Neos charters brought 1,050 Italian holidaymakers to Mombasa on Christmas Eve</strong><br><em>🌆 Evening Wrap · Thu 24 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Three Neos charters brought 1,050 Italian holidaymakers to Mombasa on Christmas Eve</span></p>\n<p>They came with Alpitour&#x27;s Francorosso brand. Neos runs up to four flights and about 1,400 guests a week <strong>(KBC, 24 Dec)</strong>. A Kenya Tourism Board director says six a week to the end of January. Plan on four.</p>\n<p><strong>The accounts clash.</strong> The same director puts coast beds at 95–98% full. The Standard reports low Christmas bookings and blames the cost of living <strong>(24 Dec; we could read only its opening)</strong>.</p>\n<p><strong>Read.</strong> Charter hotels look safe; those living on Kenyan families may not be <strong>(our inference)</strong>. Nairobi–Mombasa trains show full to 5 January, and one Kenya Airways one-way seat was listed at KSh 18,835 <strong>(Capital FM, 24 Dec)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: a cheaper room won&#x27;t sell to a family with no seat. Offer empty nights to 3 January to residents already at the coast, or bundle a coach. Leave European rates alone.</span><br><span class=\"tagline\">🏷 Beach | Kenya | Reported | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ Air Tanzania has four aircraft grounded, and three are not due back until January</span></p>\n<p>One returns next week <strong>(The Citizen, 23 Dec)</strong>. The four are a Q400 and three Airbus jets. Dreamliners now fly Dar–Mwanza and Dar–Kilimanjaro <strong>(Daily News, 23 Dec)</strong>. The holiday timetable runs to 3 January, and the airline admits some passengers heard of changes late <strong>(The Citizen, 16 Dec)</strong>. One late widebody now holds up far more guests than a Q400 did.</p>\n<p><span class=\"sowhat\">🎯 So what: check every Air Tanzania booking to 3 January against the current departure time tonight. Send drivers by flight number. Put the last night in Dar for anyone with a long-haul flight home.</span><br><span class=\"tagline\">🏷 Bush, City, Beach | Tanzania | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ A Kenyan court has suspended the aviation workers&#x27; strike until 8 January</span></p>\n<p>Justice Monica Mbaru&#x27;s order puts a court behind the truce agreed on 18 December. The dispute returns to court on 8 January <strong>(Citizen Digital, 24 Dec; we have not seen the order)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: move guests flying out on 8 or 9 January to Nairobi the night before, and settle who pays if flights stop.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya | Reported | impact:watch</span></p>\n<p><strong>🏗 DEAL FLOW:</strong> No verified EA deal flow in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 The US still has Kenya at Level 3, a day after the Ebola all-clear <strong>(State Department, read 24 Dec)</strong>.<br>🇰🇪 Long-distance drivers threaten a strike over a KSh 2,500 licence medical; no date set <strong>(Kenyans.co.ke, 24 Dec)</strong>.<br>🇰🇪 Night drink-drive patrols cover Nairobi, Mombasa and Kilifi. Run a staff and guest shuttle <strong>(Capital FM, 24 Dec)</strong>.<br>🇺🇬 Officials seized 150 cartons of banned shisha and told bars and restaurants to comply <strong>(New Vision, 24 Dec)</strong>.<br>🇷🇼 Police named 20 New Year fireworks sites, including Kigali Serena, Mille Collines and Radisson Blu <strong>(New Times, 23 Dec)</strong>.<br>🇷🇼 Rilima hospital will move; Bugesera&#x27;s F1 circuit is planned nearby <strong>(KT Press, 23 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇰🇪 Kenya&#x27;s Tourism (Amendment) Act was signed on 22 December. The Tourism Board takes over research; the Tourism Fund gets a share of the air passenger charge <strong>(The Star, 22 Dec)</strong>. No levy change reported, no start date found. <strong>Correction:</strong> our rules page still called it a Bill.</p>\n<p><strong>🔍 BLIND SPOTS</strong> France&#x27;s Kenya advice.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-24-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-24-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-23-evening",
   "date": "2026-12-23",
   "dateDisplay": "Wednesday, 23 December 2026",
@@ -1612,6 +1621,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Three Neos charters brought 1,050 Italian holidaymakers to Mombasa on Christmas Eve",
+  "body": "They came with Alpitour's Francorosso brand. Neos runs up to four flights and about 1,400 guests a week *(KBC, 24 Dec)*. A Kenya Tourism Board director says six a week to the end of January. Plan on four. **The accounts clash.** The same director puts coast beds at 95–98% full. The Standard reports low Christmas bookings and blames the cost of living *(24 Dec; we could read only its opening)*. **Read.** Charter hotels look safe; those living on Kenyan families may not be *(our inference)*. Nairobi–Mombasa trains show full to 5 January, and one Kenya Airways one-way seat was listed at KSh 18,835 *(Capital FM, 24 Dec)*.",
+  "sowhat": "🎯 So what: a cheaper room won't sell to a family with no seat. Offer empty nights to 3 January to residents already at the coast, or bundle a coach. Leave European rates alone.",
+  "segments": [
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-24-evening",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, 24 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Air Tanzania has four aircraft grounded, and three are not due back until January",
+  "body": "One returns next week *(The Citizen, 23 Dec)*. The four are a Q400 and three Airbus jets. Dreamliners now fly Dar–Mwanza and Dar–Kilimanjaro *(Daily News, 23 Dec)*. The holiday timetable runs to 3 January, and the airline admits some passengers heard of changes late *(The Citizen, 16 Dec)*. One late widebody now holds up far more guests than a Q400 did.",
+  "sowhat": "🎯 So what: check every Air Tanzania booking to 3 January against the current departure time tonight. Send drivers by flight number. Put the last night in Dar for anyone with a long-haul flight home.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Tanzania",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-24-evening",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, 24 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "A Kenyan court has suspended the aviation workers' strike until 8 January",
+  "body": "Justice Monica Mbaru's order puts a court behind the truce agreed on 18 December. The dispute returns to court on 8 January *(Citizen Digital, 24 Dec; we have not seen the order)*.",
+  "sowhat": "🎯 So what: move guests flying out on 8 or 9 January to Nairobi the night before, and settle who pays if flights stop.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-24-evening",
+  "date": "2026-12-24",
+  "dateDisplay": "Thursday, 24 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Kenya is Ebola-free and Canada has already changed its advice; Washington and Riyadh have not",
   "body": "Kenya closed the outbreak after 42 days without a case: nine infected, two dead, all 135 contacts traced *(Ministry of Health, 23 Dec)*. Canada pulled its Ebola alert at 12:51 in Ottawa *(travel.gc.ca, 23 Dec)*. Its \"high degree of caution\" rating stays, for terrorism and crime. **Still shut.** The US keeps Kenya at Level 3, raised on 19 Oct over health *(State Department)*. Saudi Arabia's visa halt stands *(The Kenya Times, 23 Dec)*. **Read.** Don't budget on a quick US move. Uganda has been clear since 27 Aug and is still Level 4. Congo's 13,759 cases *(ECDC, 23 Dec)* keep the region on the list *(our inference)*.",
@@ -10143,4 +10213,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-24 16:35";
+window.BUILT_AT = "2026-12-24 16:55";
