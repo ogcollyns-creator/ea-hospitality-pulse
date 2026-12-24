@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "tanzania-district-gate-levies-year-notice-nobody-signed",
+  "title": "The year's notice on park fees came from TANAPA. The new charges are coming from the councils at the gate",
+  "description": "Ngorongoro District Council is reported to be moving to enforce a gate levy at Loduare under a by-law its citation dates to June 2024, and Karatu District Council replaced its Lake Eyasi charges on 12 November. The twelve months' notice TANAPA told the trade it intended to give in March 2025 was an undertaking about national park fees, which is not what either council is charging. The charge-setting authority on a Tanzanian safari is moving down a tier of government, and the 2027 season was priced on the tier above.",
+  "category": "Big Read",
+  "updated": "2026-12-24",
+  "readMins": 8,
+  "image": "img/editions/tanzania-district-gate-levies-year-notice-nobody-signed.jpg"
+ },
+ {
   "slug": "kenya-lodge-not-a-reporting-institution",
   "title": "A Kenyan lodge is not a reporting institution. It is about to be treated like one.",
   "description": "On 7 December the European Commission adopted a revision of its high-risk money-laundering list that takes Namibia off and leaves Kenya on, five weeks after the FATF plenary did the same. Under the published guidance on Kenya's own Act, a camp, a hotel or a tour operator is not a reporting institution and files nothing. The Tourism Regulatory Authority has nonetheless asked properties to vet their trade partners before paying them, and the one action item Kenya has left to clear is prosecutions.",
