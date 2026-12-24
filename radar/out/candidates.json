@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-24T01:40:14+03:00",
+ "generated": "2026-12-24T08:18:39+03:00",
  "slot": "morning",
  "window_start": 1798038000,
- "observations_in_window": 305,
- "deduped_against": 18,
+ "observations_in_window": 439,
+ "deduped_against": 15,
  "candidates": [
   {
-   "score": 115.6,
+   "score": 108.3,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "undated": -6,
     "shock": 18
    },
@@ -45,14 +45,45 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 99.3,
+   "score": 91.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.7,
-    "corroborated": 10,
+    "freshness": 19.8,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "aa2b675fda45",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-24T08:16+03:00",
+   "published": "2026-12-22",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 82.0,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 10.4,
     "page_change": -4
    },
    "keywords": [],
@@ -78,14 +109,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 94.8,
+   "score": 77.5,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 13.2,
-    "corroborated": 10,
+    "freshness": 5.9,
     "page_change": -4
    },
    "keywords": [],
@@ -111,13 +141,47 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 58.8,
+   "score": 65.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 13.2,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a1d6dd588575",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1327000880048765912-185248674072172046",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:15+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 51.5,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 5.9,
     "undated": -6,
     "page_change": -4
    },
@@ -145,13 +209,56 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 115.2,
+   "score": 111.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 40,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "grounded",
+    "route",
+    "capacity",
+    "airline",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [
+    "grounded"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "1ac440cf7f94",
+   "title": "Air Tanzania adjusts flight schedules to accommodate rising passenger demand",
+   "url": "https://dailynews.co.tz/air-tanzania-adjusts-flight-schedules-to-accommodate-rising-passenger-demand",
+   "summary": "DAR ES SALAAM: AIR Tanzania Company Limited (ATCL) has clarified that changes to its flight schedules, which took effect on December 2, are aimed at increasing passenger capacity during the festive season by deploying larger aircraft on selected domestic routes. The airline, however, has acknowledged challenges in its fleet availability, with four aircraft currently grounded \u2026 The post Air Tanzani",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 107.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 0.0,
     "relevance": 20,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -181,13 +288,46 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 94.2,
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "72d0e0d5243e",
+   "title": "23 Dec 26 Maktaba ya Bima Yazinduliwa Rasmi TIRA Bima House Njedengwa Kamishna wa Bima, Dkt. Baghayo A. Saqware, amezindua rasmi Maktaba ya TIRA inayojulikana kama Dr. Sa... Read More",
+   "url": "https://www.tira.go.tz/news/maktaba-ya-bima-yazinduliwa-rasmi-tira-bima-house-njedengwa",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
+   "source_id": "tz-tira",
+   "tier": 1,
+   "country": "TZ",
+   "category": "regulator",
+   "segments": [
+    "beach",
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-24T08:15+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 86.9,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 12,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -214,16 +354,16 @@
    ],
    "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 86.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.4,
     "corroborated": 10
    },
    "keywords": [
@@ -255,13 +395,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 93.6,
+   "score": 86.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 28,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -293,13 +433,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 93.0,
+   "score": 85.7,
    "components": {
     "tier": 40,
     "category": 9,
     "lead": 16.8,
     "relevance": 4,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -307,7 +447,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
+   "dedupe_similarity": 0.11,
    "id": "a66139258ed4",
    "title": "Baldi at Waldorf Astoria Beverly Hills Named Esquire\u2019s 2026 \u2018Hotel Restaurant of the Year\u2019",
    "url": "https://stories.hilton.com/releases/baldi-at-waldorf-astoria-beverly-hills-named-esquires-2026-hotel-restaurant-of-the-year",
@@ -325,17 +465,17 @@
    ],
    "first_seen": "2026-12-23T19:39+03:00",
    "published": "2026-12-23",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 91.2,
+   "score": 82.8,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 13.2,
-    "stale_trap": -10,
+    "freshness": 19.8,
+    "stale_trap": -25,
     "page_change": -4
    },
    "keywords": [
@@ -343,11 +483,11 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d95a00fb7f84",
+   "dedupe_similarity": 0.17,
+   "id": "d7aeff36837f",
    "title": "[page changed] Federal Register \u2014 CDC notices",
    "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
-   "summary": "Federal Register Documents published on or after 11/23/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Wed, 23 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "summary": "Federal Register Documents published on or after 11/24/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Wed, 23 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
    "kind": "page-change",
    "source": "Federal Register \u2014 CDC notices",
    "source_id": "us-fedreg-cdc",
@@ -358,18 +498,230 @@
     "city",
     "bush"
    ],
-   "first_seen": "2026-12-23T19:39+03:00",
+   "first_seen": "2026-12-24T08:16+03:00",
    "published": "2026-12-17",
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 85.8,
+   "score": 81.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "cancel",
+    "occupancy",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "1e89fead74dd",
+   "title": "Seville Vacation Rental Study Finds One-Night Stays Generate Higher Nightly Returns Despite Cleaning Costs",
+   "url": "https://www.hotelnewsresource.com/article144263.html",
+   "summary": "A study of 14 vacation rental properties in Seville found that platform commissions and cleaning costs accounted for 27.5% of guest payments. One-night stays generated the highest returns per occupied night, while occupancy and cancellation patterns varied considerably.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "resort",
+    "rooms",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "708112e6942f",
+   "title": "IHG Signs Franchise Agreement for Two Madinah Hotels",
+   "url": "https://www.hotelnewsresource.com/article144256.html",
+   "summary": "IHG Hotels & Resorts has signed a franchise agreement with Manazil Al Mukhtara Trading Company to rebrand two operating hotels in Madinah. The properties, totaling 520 rooms, are scheduled to complete renovations and rebranding by 2028. One will be Saudi Arabia\u2019s first Garner hotel.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.8,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "vat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "f4725dc9cba4",
+   "title": "News &nbsp; The Director General of the Tanzania Civil Aviation Authority (TCAA), Dr. Jabiri K. Bakari, has urged staff to embrace a culture of innovati... - 24 December, 2026",
+   "url": "https://www.tcaa.go.tz/news/tcaa-strengthens-staff-performance-accountability-and-teamwork",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Civil Aviation Authority",
+   "source_id": "tz-tcaa",
+   "tier": 1,
+   "country": "TZ",
+   "category": "aviation",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:16+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9dd7e7d8e6dd",
+   "title": "Rilima Orthopedic Specialized Hospital \u2013 Sainte Marie (ROSH, Ste Marie) is relocating to continue its mission",
+   "url": "https://www.moh.gov.rw/news-detail/rilima-orthopedic-specialized-hospital-sainte-marie-rosh-ste-marie-is-relocating-to-continue-its-mission",
+   "summary": "",
+   "kind": "item",
+   "source": "Rwanda Ministry of Health",
+   "source_id": "rw-moh",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:16+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "faf6330c2f4c",
+   "title": "Rilima Orthopedic Specialized Hospital \u2013 Sainte Marie (ROSH, Ste Marie) is relocating to continue its mission",
+   "url": "https://www.moh.gov.rw/news-detail/rilima-orthopedic-specialized-hospital-sainte-marie-rosh-ste-marie-is-relocating-to-continue-its-mission",
+   "summary": "",
+   "kind": "item",
+   "source": "Rwanda MoH \u2014 news / EVD updates listing",
+   "source_id": "rw-moh-news",
+   "tier": 1,
+   "country": "RW",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:16+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 24,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "3b02c1ddde52",
+   "title": "Health Kenya declares end of Ebola outbreak after 42-day countdown \u00b7 1 min read",
+   "url": "https://www.newvision.co.ug/category/health/kenya-declares-end-of-ebola-outbreak-after-42-NV_246244_122026",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.5,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 16,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10,
     "shock": 18
    },
@@ -403,13 +755,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.6,
+   "score": 78.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -440,13 +792,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.6,
+   "score": 78.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -477,13 +829,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.6,
+   "score": 78.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -514,13 +866,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.6,
+   "score": 78.3,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "undated": -6
    },
    "keywords": [
@@ -549,13 +901,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 85.6,
+   "score": 78.3,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "undated": -6
    },
    "keywords": [
@@ -584,13 +936,51 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.6,
+   "score": 77.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "wildlife",
+    "tourism",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "8cbb8e7c2f36",
+   "title": "TAWA tables strategies to bolster wildlife conservation, investment, promote tourism",
+   "url": "https://dailynews.co.tz/tawa-tables-strategies-to-bolster-wildlife-conservation-investment-promote-tourism",
+   "summary": "ARUSHA: THE Board of Directors of the Tanzania Wildlife Management Authority (TAWA), chaired by retired Chief of Defence Forces General George Marwa Waitara, has concluded its 36th meeting, which focused on strengthening wildlife conservation, promoting tourism and investment, and increasing revenue. The meeting, held at PAPU Tower in Arusha from December 16 to 22, 2026, \u2026 The post TAWA tables str",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-24",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.3,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10,
     "shock": 18
    },
@@ -624,13 +1014,49 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.2,
+   "score": 77.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "hotel",
+    "tourism",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "7554b339d0da",
+   "title": "How Hotel Teams Can Build a Winning Direct Booking Strategy - By Paige Lopez",
+   "url": "https://www.hotelnewsresource.com/article144260.html",
+   "summary": "The Welsh Government\u2019s 2026 Tourism Barometer found that 80% of accommodation businesses use online travel agencies and that 81% of those businesses also offer instant bookings on their own websites, a mix that hospitality technology provider Lighthouse recommends evaluating by tracking direct booking share and net revenue by channel after commissions and fees.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.9,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [],
@@ -657,13 +1083,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.6,
+   "score": 74.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -694,13 +1120,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.6,
+   "score": 74.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -730,13 +1156,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.6,
+   "score": 74.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -767,13 +1193,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.6,
+   "score": 74.3,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 13.2,
+    "freshness": 5.9,
     "corroborated": 10
    },
    "keywords": [
@@ -804,420 +1230,30 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.0,
-   "components": {
-    "tier": 40,
-    "category": 15,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 13.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "ba61d0879bf0",
-   "title": "TRA COMMITS TO STRONGER BUSINESS PARTNERSHIPS, ANNOUNCES TRA MARATHON 2027 20 December, 2026 The Commissioner General of the Tanzania Revenue Authority (TRA), Mr. Yusuph Juma Mwenda, has reaffirmed the\u2026 -->",
-   "url": "https://www.tra.go.tz/news/tra-commits-to-stronger-business-partnerships-announces-tra-marathon-2027",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Revenue Authority",
-   "source_id": "tz-tra",
-   "tier": 1,
-   "country": "TZ",
-   "category": "fiscal",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.0,
-   "components": {
-    "tier": 40,
-    "category": 15,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 13.2,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e713d7bb9088",
-   "title": "TRA, TBL STRENGTHEN PARTNERSHIP TO COMBAT COUNTERFEIT PRODUCTS AND PROTECT LEGITIMATE BUSINESSES",
-   "url": "https://www.tra.go.tz/news/tra-tbl-strengthen-partnership-to-combat-counterfeit-products-and-protect-legitimate-businesses",
-   "summary": "",
-   "kind": "item",
-   "source": "Tanzania Revenue Authority",
-   "source_id": "tz-tra",
-   "tier": 1,
-   "country": "TZ",
-   "category": "fiscal",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "f9b291be6d98",
-   "title": "Delta July 2027 Extra New York JFK \u2013 Edinburgh Flights",
-   "url": "https://www.aeroroutes.com/eng/261223-dljul27jfkedi",
-   "summary": "Published at 0930PCT / 1630GMT 23DEC26 Delta during the month of July 2027 schedules additional service eon New York JFK \u2013 Edinburgh route. From New York JFK, overall service increases from 7 to 10 weekly, from 09JUL27 to 18JUL27. Additional flights to be operated by 767-400ER. DL252 JFK2000 \u2013 0755+1EDI 764 567 DL208 JFK2230 \u2013 1025+1EDI 76W D DL253 EDI1000 \u2013 1230JFK 764 167 DL209 EDI1420 \u2013 1700JFK",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline",
-    "flight",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "18a9e5baa7d8",
-   "title": "LOT Polish Airlines NS27 North America Service Increases",
-   "url": "https://www.aeroroutes.com/eng/261223-lons27na",
-   "summary": "Published at 0700PCT / 1400GMT 23DEC26 LOT Polish Airlines during Northern summer 2027 season plans to expand service to North America, with additional frequencies scheduled during peak season. All flights are operated by Boeing 787-8 or -9. Warsaw \u2013 Chicago O'Hare 04JUN27 \u2013 22JUL27 Increase from 11 to 12 weekly Warsaw \u2013 Miami 01JUN27 \u2013 20JUL27 Increase from 4 to 5 weekly 07OCT27 \u2013 30OCT27 Increas",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "edb49ae4abd7",
-   "title": "Air Serbia Boosts Toronto Flights in NS27",
-   "url": "https://www.aeroroutes.com/eng/261223-juns27yyz",
-   "summary": "Published at 0630PCT / 1330GMT 23DEC26 Air Serbia this week filed service increase on Belgrade \u2013 Toronto Pearson route for Northern summer 2027 season. The summer seasonal service in 2027 begins on 22MAY27 with 2 weekly flights, with 3rd weekly flights now being added from 21JUN27 to 13SEP27. Airbus A330-200 operates this route. JU508 BEG1230 \u2013 1635YYZ 332 16 JU508 BEG1730 \u2013 2135YYZ 332 3 JU509 YY",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline",
-    "flight",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "ae414e5407b4",
-   "title": "Alaska Resumes San Francisco \u2013 Newark From July 2027",
-   "url": "https://www.aeroroutes.com/eng/261223-asjul27ewr",
-   "summary": "Published at 0530PCT / 1230GMT 23DEC26 Alaska Airlines from July 2027 plans to resume San Francisco \u2013 Newark service, after 13-month hiatus. The Oneworld member currently lists 2 daily flights when it resumes service on 15JUL27, with 737-900ER. AS764 SFO0830 \u2013 1707EWR 73J D AS1451 SFO2110 \u2013 0547+1EWR 73J D AS580 EWR0800 \u2013 1127SFO 73J D AS725 EWR1625 \u2013 1952SFO 73J D",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "eb9d07b0c94b",
-   "title": "Korean Air Adds Seoul \u2013 Kitakyushu in 1Q27",
-   "url": "https://www.aeroroutes.com/eng/261223-ke1q27kkj",
-   "summary": "Published at 0300PCT / 1000GMT 23DEC26 Korean Air in the first quarter of 2027 plans to launch new route to Japan, as the carrier schedules Seoul Incheon \u2013 Kitakyushu daily flight on regular scheduled basis. 737 MAX 8 to serve this route from 01FEB27. KE2157 ICN1900 \u2013 2030KKJ 7M8 D KE2158 KKJ2130 \u2013 2320ICN 7M8 D This service is currently scheduled until 27MAR27.",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "e32b7274bc12",
-   "title": "Air Astana / Cathay Pacific Expands Codeshare From Jan 2027",
-   "url": "https://www.aeroroutes.com/eng/261223-kccxcodeshare",
-   "summary": "Published at 0200PCT / 0900GMT 23DEC26 Air Astana in January 2027 plans to expand codeshare partnership with Cathay Pacific. Coinciding with the latter\u2019s Hong Kong \u2013 Almaty launch on 09JAN27, Air Astana will begin displaying KC-coded flight numbers on Cathay service. Cathay Pacific is scheduled to serve this route 3 times weekly with A330-300. CX681/KC1716 HKG1630 \u2013 2035ALA 333 246 CX680/KC1715 AL",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.4,
-   "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 13.6,
-    "undated": -6
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "82ff7a5fddcd",
-   "title": "IHG signs voco Madinah North and Garner Hotel Madinah North, bringing the first Garner hotel to the Kingdom of Saudi Arabia",
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-signs-voco-madinah-north-and-garner-hotel-madinah-north-bringing-the-first-garner-hotel-to-the-kingdom-of-saudi-arabia",
-   "summary": "",
-   "kind": "item",
-   "source": "IHG news",
-   "source_id": "dev-ihg",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T20:04+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.4,
-   "components": {
-    "tier": 40,
-    "category": 9,
-    "lead": 16.8,
-    "relevance": 4,
-    "freshness": 13.6,
-    "undated": -6
-   },
-   "keywords": [
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e32777070805",
-   "title": "IHG acquires Plum Guide, expanding guest choice into premium and luxury homestays",
-   "url": "https://www.ihgplc.com/en/news-and-media/news-releases/2026/ihg-acquires-plum-guide-expanding-guest-choice-intro-premium-and-luxury-homestays",
-   "summary": "",
-   "kind": "item",
-   "source": "IHG news",
-   "source_id": "dev-ihg",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "hotel-group",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T20:04+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.6,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 13.2,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "a4813667044b",
-   "title": "TAP Expands Lisbon \u2013 Rio de Janeiro Flights in NS27",
-   "url": "https://www.aeroroutes.com/eng/261223-tpns27gig",
-   "summary": "Published at 0730PCT / 1430GMT 23DEC26 TAP Air Portugal in the third quarter of 2027 schedules additional nonstop Lisbon \u2013 Rio de Janeiro Galeao service, as nonstop flights to be increased from 11 to 12 weekly from 28MAR27. Additional service to be operated by Airbus A330-900neo. Schedule below focuses on the month of August 2027. TP071 LIS1145 \u2013 1740GIG 339 x246 TP073 LIS1715 \u2013 2310GIG 339 2 TP07",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.6,
+   "score": 74.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 36,
-    "freshness": 13.2,
+    "relevance": 32,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "cancel",
+    "route",
     "airport",
+    "tourism",
     "airline",
     "flight",
-    "booking",
     "passenger"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "3a3c4c19774d",
-   "title": "Canada Christmas Travel Faces Winter Storms and Airline Rebooking Advisories",
-   "url": "https://www.travelandtourworld.com/news/article/canada-christmas-travel-faces-winter-storms-and-airline-rebooking-advisories",
-   "summary": "Canada's Christmas 2026 travel period faces weather-related disruptions as winter storms, heavy rain, freezing temperatures and strong winds affect several provinces. Toronto Pearson International Airport expects nearly 2.6 million passengers between December 16 and January 3, while Air Canada and WestJet are offering eligible travelers flexible rebooking options. Environment Canada has issued wea",
+   "dedupe_similarity": 0.33,
+   "id": "b0b3b7597025",
+   "title": "Vietnam Expands International Air Connectivity to Da Nang Ahead of 2027",
+   "url": "https://www.travelandtourworld.com/news/article/vietnam-expands-international-air-connectivity-to-da-nang-ahead-of-2027",
+   "summary": "Since 1 December 2026, Thai Airways has been providing two round trip flights daily from Bangkok to Da Nang . Passengers will have more flexibility when traveling from Thailand to Central Vietnam while people from Europe and Australia can connect through Bangkok. The first flight, TG558, landed at Da Nang International Airport at 09:45 with more than 160 passengers on board. The airline operates A",
    "kind": "item",
    "source": "Travel And Tour World",
    "source_id": "gl-travelandtourworld",
@@ -1229,213 +1265,188 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T19:40+03:00",
-   "published": "2026-12-23",
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-24",
    "verdict": "CONSIDER"
   },
   {
-   "score": 71.4,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 13.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "376d65cf14dd",
-   "title": "Procurement of Services for the Upgrade, Mode...",
-   "url": "https://egpuganda.go.ug/index/432407154_egp",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
-   "tier": 1,
-   "country": "UG",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T20:04+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.4,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 13.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a909a0119d35",
-   "title": "Other - Professional Services - Digital Train...",
-   "url": "https://egpuganda.go.ug/index/438584428_egp",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
-   "tier": 1,
-   "country": "UG",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T20:04+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.4,
-   "components": {
-    "tier": 40,
-    "category": 7,
-    "lead": 16.8,
-    "relevance": 0,
-    "freshness": 13.6,
-    "undated": -6
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c75eb55fb56c",
-   "title": "Computer programming and software development...",
-   "url": "https://egpuganda.go.ug/index/438703962_egp",
-   "summary": "",
-   "kind": "item",
-   "source": "Uganda EGP portal",
-   "source_id": "ug-tenders",
-   "tier": 1,
-   "country": "UG",
-   "category": "tender",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-23T20:04+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.6,
+   "score": 74.2,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 4,
-    "freshness": 13.2,
-    "corroborated": 10
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
    },
-   "keywords": [
-    "airline"
+   "keywords": [],
+   "shock_terms": [
+    "attack"
    ],
-   "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "a5307630547b",
-   "title": "Starlux Sep/Oct 2027 Taipei \u2013 Los Angeles Aircraft Changes",
-   "url": "https://www.aeroroutes.com/eng/261223-jxsep27lax",
-   "summary": "Published at 0430PCT / 1130GMT 23DEC26 Starlux Airlines this week filed aircraft changes on Taipei Taoyuan \u2013 Los Angeles for the period of 01SEP27 \u2013 30OCT27, which sees the airline continues to operate Airbus A350-1000 aircraft on daily basis, instead of initially filed -900. JX002 TPE0010 \u2013 2110-1LAX 351 D JX001 LAX0035 \u2013 0540+1TPE 351 D",
+   "dedupe_similarity": 0.0,
+   "id": "86c6dd282f70",
+   "title": "Businesses on high alert as festivities spark rising cyberattacks",
+   "url": "https://nation.africa/kenya/business/businesses-high-alert-festivities-spark-rising-cyberattacks-11259182",
+   "summary": "Festive period gives criminals more opportunities to exploit businesses.",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-23T19:39+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-24",
+   "verdict": "CONSIDER"
   },
   {
-   "score": 68.2,
+   "score": 73.8,
    "components": {
     "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 13.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "f15fd354c2fc",
-   "title": "BDL-Verkehrsvorschau bis Mai 2027: Deutscher Luftverkehr w\u00e4chst trotz hoher Kosten weiter",
-   "url": "https://www.fvw.de/touristik/verkehr/bdl-verkehrsvorschau-bis-mai-2027-deutscher-luftverkehr-waechst-trotz-hoher-kosten-weiter-267098",
-   "summary": "Lobbyisten sind f\u00fcr gew\u00f6hnlich Pessimisten. Das gilt auch f\u00fcr den Bundesverband der Deutschen Luftverkehrswirtschaft. Dabei prognostiziert der BDL, dass sich das Angebot an deutschen Airports bis Mai 2027 um ein Prozent auf 114,3 Mio. Sitzpl\u00e4tze erh\u00f6hen wird. Und: Einige deutsche Airlines profitieren besonders stark.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-23T20:04+03:00",
-   "published": "2026-12-23",
-   "verdict": "weak"
-  },
-  {
-   "score": 68.2,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 13.6,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 20,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
     "vat",
+    "camp",
+    "tourism",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "1222711b1b9e",
+   "title": "TTB promotes Kyamunene Waterfalls for tourism",
+   "url": "https://dailynews.co.tz/ttb-promotes-kyamunene-waterfalls-for-tourism",
+   "summary": "BUKOBA: THE Tanzania Tourist Board (TTB), through its Code +255 Twenzetu Kutalii campaign, has called upon Tanzanians to cultivate a culture of visiting domestic tourist attractions, particularly the Kyamunene Waterfalls and historic caves located within the Rubare Forest Plantation in Bukoba District, Kagera Region. The call was made today by TTB Acting Director of Marketing, \u2026 The post TTB promo",
+   "kind": "item",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
+   "tier": 2,
+   "country": "TZ",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
     "beach"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "arrivals",
+    "hotel",
+    "rooms"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "54971dd3f2a3",
-   "title": "Sri Lanka: Versto\u00df gegen Artenschutz kann teuer werden",
-   "url": "https://www.fvw.de/touristik/destination/sri-lanka-verstoss-gegen-artenschutz-kann-teuer-werden-267095",
-   "summary": "Schlangen, Reptilien und Insekten: In einem Waldreservat beschlagnahmten Wildh\u00fcter Tiere und Fangger\u00e4te. Die Strafe f\u00fcr zwei Deutsche war immens. Das Ausw\u00e4rtige Amt mahnt, die Regeln zu beachten.",
+   "id": "bbf23d1f8ca5",
+   "title": "Hotel Housekeeping Technology: How Software, Apps and AI Are Changing Room Turnover - By Lana Cook",
+   "url": "https://www.hotelnewsresource.com/article144259.html",
+   "summary": "With housekeeping accounting for 38% of unfilled hotel jobs in an American Hotel & Lodging Association and Hireology survey, a Cloudbeds guide argues that linking housekeeping software to a hotel\u2019s property management system can help teams adjust cleaning priorities as arrivals and departures change and let front desk staff see when inspected rooms are ready without calling housekeeping.",
    "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
    "tier": 2,
    "country": "GLOBAL",
-   "category": "source-market",
+   "category": "trade",
    "segments": [
-    "beach",
-    "bush"
+    "city"
    ],
-   "first_seen": "2026-12-23T20:04+03:00",
+   "first_seen": "2026-12-24T08:17+03:00",
    "published": "2026-12-23",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "2c21b6892b7c",
+   "title": "Canary Technologies and Clock Announce Two-Way PMS Integration for Independent Hotels Across Europe",
+   "url": "https://www.hotelnewsresource.com/article144257.html",
+   "summary": "Canary Technologies announced a two-way integration that gives more than 1,500 independent hotels using Clock\u2019s property management system in over 50 countries access to digital check-in and checkout, AI guest messaging and room upsells, with real-time guest and reservation data syncing to reduce front-desk data entry and let hotels offer upgrades based on current rates and availability.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "hotel",
+    "resort"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "053163211d19",
+   "title": "IHG Acquires Plum Guide, Expanding Into Luxury Homestays With 35,000 Listings",
+   "url": "https://www.hotelnewsresource.com/article144255.html",
+   "summary": "InterContinental Hotels Group (IHG) announced the acquisition of Plum Guide, a premium and luxury homestay platform with 35,000 listings, expanding IHG\u2019s reach into leisure and resort destinations where it has no hotels, with listings set to become discoverable through IHG\u2019s channels in 2027 and details on loyalty benefits still to come.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-24T08:17+03:00",
+   "published": "2026-12-23",
+   "verdict": "CONSIDER"
   }
  ]
 }
