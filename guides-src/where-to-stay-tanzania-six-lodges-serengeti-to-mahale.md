@@ -4,6 +4,8 @@ slug: where-to-stay-tanzania-six-lodges-serengeti-to-mahale
 description: A first Tanzanian safari runs Arusha, Tarangire, Ngorongoro and the Serengeti over seven to nine nights; a second goes south to Ruaha and west to Mahale. Six places covering both, with the Ngorongoro Crater Lodge reopening date and the mandatory insurance rates set out at the end.
 category: Special
 updated: 2026-12-24
+image: "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg"
+image_credit: "Handout: Asilia Africa - editorial use"
 ---
 On a first safari in Tanzania, stay in Arusha, Tarangire, Ngorongoro and the Serengeti, in that order, over seven to nine nights. If you have already done that route, go to Ruaha in the south and Mahale in the far west, where there are far fewer visitors. The six places below cover both trips.
 

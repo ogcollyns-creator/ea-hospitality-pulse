@@ -4,6 +4,8 @@ slug: where-to-stay-kenya-six-lodges-mara-to-diani
 description: A first trip to Kenya works as Nairobi, Laikipia, the Maasai Mara and Diani Beach over ten or eleven nights. Six places along that route: two Mara camps, a Laikipia lodge, two Nairobi hotels and a beach resort, with the Mara entrance fee, the migration months and the new eTA insurance requirement set out at the end.
 category: Special
 updated: 2026-12-24
+image: "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
+image_credit: "Handout: Angama Mara - editorial use"
 ---
 For a first trip to Kenya, start with a night in Nairobi, then go to Laikipia, the Maasai Mara (often spelled Masai Mara) and Diani Beach. Ten or eleven nights covers it. We picked six places along that route: two camps in the Mara, one lodge in Laikipia, two Nairobi hotels and a beach resort.
 
