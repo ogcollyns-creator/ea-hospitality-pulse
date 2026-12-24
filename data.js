@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-23-evening",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, 23 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Kenya is Ebola-free and Canada has already changed its advice; Washington and Riyadh have not",
+  "bodyHtml": "<p><strong>Kenya declared its Ebola outbreak over on 23 December, and Canada removed its Ebola alert for Kenya the same day</strong><br><em>🌆 Evening Wrap · Wed 23 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Kenya is Ebola-free and Canada has already changed its advice; Washington and Riyadh have not</span></p>\n<p>Kenya closed the outbreak after 42 days without a case: nine infected, two dead, all 135 contacts traced <strong>(Ministry of Health, 23 Dec)</strong>. Canada pulled its Ebola alert at 12:51 in Ottawa <strong>(travel.gc.ca, 23 Dec)</strong>. Its &quot;high degree of caution&quot; rating stays, for terrorism and crime.</p>\n<p><strong>Still shut.</strong> The US keeps Kenya at Level 3, raised on 19 Oct over health <strong>(State Department)</strong>. Saudi Arabia&#x27;s visa halt stands <strong>(The Kenya Times, 23 Dec)</strong>.</p>\n<p><strong>Read.</strong> Don&#x27;t budget on a quick US move. Uganda has been clear since 27 Aug and is still Level 4. Congo&#x27;s 13,759 cases <strong>(ECDC, 23 Dec)</strong> keep the region on the list <strong>(our inference)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: send Canadian agents the ministry&#x27;s declaration and the new Canadian page, and rewrite the Ebola paragraph in your confirmations. Leave Saudi guests out of January&#x27;s forecast. Keep free date changes on US bookings.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ Private cars are barred within 2km of Nairobi&#x27;s Talanta Stadium for Bayern v Ajax on 5 January</span></p>\n<p>Only ticket holders get inside the ring. A train from Nyayo Stadium and buses are planned <strong>(The Star, 22 Dec)</strong>. The stadium seats 60,000; kick-off is 8:15pm <strong>(Ghetto Radio, 23 Dec)</strong>. The opposition says it may announce mass action the same day <strong>(The Star, 21 Dec)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: sell the room with a coach to Nyayo and a kitchen open past midnight. If you sit inside the ring, get written access for guests, staff and deliveries before 1 January. We found no published rule for hotels.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">3️⃣ Kenya opened 40km more of the Rironi–Naivasha road for the holidays, and it has no final tarmac</span></p>\n<p>About 50km of the 60km now carries traffic. Surfacing waits until after the holidays. The highways authority says add two to three hours <strong>(Kenyans.co.ke, 23 Dec)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: message every guest driving to Naivasha, Nakuru or the Mara now. Send Mara cars by Ngong–Suswa, the ministry&#x27;s suggested Narok route. Hold dinner for late arrivals, and offer packed breakfasts to those with flights to catch.</span><br><span class=\"tagline\">🏷 Bush, City | Kenya | Confirmed | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW:</strong> No verified EA deal flow in the window. Global: IHG bought Plum Guide, 35,000 rental homes, price undisclosed <strong>(IHG; Skift, 23 Dec)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 Public fireworks need a state permit and an approved venue <strong>(Mining Ministry via Kenyans.co.ke, 23 Dec)</strong>. The festive window is 7pm to 11pm <strong>(KNA, 3 Dec)</strong>; we found no midnight exemption.<br>🇰🇪 Nairobi Water output is down 35%; supply is being rerouted to Umoja III and Komarock <strong>(Kenyans.co.ke, 23 Dec)</strong>.<br>🇰🇪 Air Cargo Africa: Sarit Centre, Westlands, 2–4 Feb <strong>(The Star, 23 Dec)</strong>.<br>🇺🇬 Entebbe: no lake swimming after 6pm, lifeguards required <strong>(New Vision, 22 Dec)</strong>.<br>🇷🇼 Parliament gives the ministry two months for a new Kigali sewage plan <strong>(KT Press, 23 Dec)</strong>.<br>🇹🇿 AFCON cultural villages planned for Dar es Salaam and Arusha <strong>(Daily News, 22 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇺🇬 Uganda hosts Essence of Africa, 10–12 Nov 2027; Zanzibar drew 172 buyers <strong>(VoyagesAfriq, 20 Dec; organiser)</strong>.<br>🇰🇪 Power imports from Ethiopia doubled to 400MW <strong>(Business Daily, 21 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> Germany&#x27;s and France&#x27;s Kenya advice.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-23-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-23-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-22-evening",
   "date": "2026-12-22",
   "dateDisplay": "Tuesday, 22 December 2026",
@@ -1603,6 +1612,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Kenya is Ebola-free and Canada has already changed its advice; Washington and Riyadh have not",
+  "body": "Kenya closed the outbreak after 42 days without a case: nine infected, two dead, all 135 contacts traced *(Ministry of Health, 23 Dec)*. Canada pulled its Ebola alert at 12:51 in Ottawa *(travel.gc.ca, 23 Dec)*. Its \"high degree of caution\" rating stays, for terrorism and crime. **Still shut.** The US keeps Kenya at Level 3, raised on 19 Oct over health *(State Department)*. Saudi Arabia's visa halt stands *(The Kenya Times, 23 Dec)*. **Read.** Don't budget on a quick US move. Uganda has been clear since 27 Aug and is still Level 4. Congo's 13,759 cases *(ECDC, 23 Dec)* keep the region on the list *(our inference)*.",
+  "sowhat": "🎯 So what: send Canadian agents the ministry's declaration and the new Canadian page, and rewrite the Ebola paragraph in your confirmations. Leave Saudi guests out of January's forecast. Keep free date changes on US bookings.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-23-evening",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, 23 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Private cars are barred within 2km of Nairobi's Talanta Stadium for Bayern v Ajax on 5 January",
+  "body": "Only ticket holders get inside the ring. A train from Nyayo Stadium and buses are planned *(The Star, 22 Dec)*. The stadium seats 60,000; kick-off is 8:15pm *(Ghetto Radio, 23 Dec)*. The opposition says it may announce mass action the same day *(The Star, 21 Dec)*.",
+  "sowhat": "🎯 So what: sell the room with a coach to Nyayo and a kitchen open past midnight. If you sit inside the ring, get written access for guests, staff and deliveries before 1 January. We found no published rule for hotels.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-23-evening",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, 23 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya opened 40km more of the Rironi–Naivasha road for the holidays, and it has no final tarmac",
+  "body": "About 50km of the 60km now carries traffic. Surfacing waits until after the holidays. The highways authority says add two to three hours *(Kenyans.co.ke, 23 Dec)*.",
+  "sowhat": "🎯 So what: message every guest driving to Naivasha, Nakuru or the Mara now. Send Mara cars by Ngong–Suswa, the ministry's suggested Narok route. Hold dinner for late arrivals, and offer packed breakfasts to those with flights to catch.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-23-evening",
+  "date": "2026-12-23",
+  "dateDisplay": "Wednesday, 23 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "WHO tells governments to drop Uganda's Ebola curbs, and Washington's comment window shuts on 29 December",
   "body": "Tedros made the call in Kampala: \"lift them immediately\" *(WHO, 21 Dec)*. Uganda has been clear since 27 Aug. The US still bars most non-citizens who were in Uganda in the past 21 days, to 9 Jan *(Federal Register, 14 Dec)*. Canada's visa freeze runs to 25 Feb *(Pulse Uganda, 28 Nov)*. **The cost.** Investor Amos Wekesa says occupancy at some hotels fell from about 70% to 30%, and to 18% at a few *(Nile Post, 22 Dec)*. **Read.** WHO can't compel anyone. CDC knows Uganda is clear but cites overland traffic from Congo. Its order sets no test for removal, so we expect another renewal *(our inference)*.",
@@ -10074,4 +10143,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-24 05:33";
+window.BUILT_AT = "2026-12-24 05:40";

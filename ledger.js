@@ -1,11 +1,11 @@
 window.LEDGER = {
- "updated": "2026-12-24 05:35",
+ "updated": "2026-12-24 05:41",
  "stats": {
-  "total": 303,
-  "open": 144,
-  "resolved": 152,
+  "total": 305,
+  "open": 145,
+  "resolved": 153,
   "correct": 111,
-  "partial": 1,
+  "partial": 2,
   "incorrect": 40,
   "void": 7,
   "accuracy": 73
@@ -23,24 +23,8 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027.",
+   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24, STILL OPEN: one more search; no TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027.",
    "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P150",
-   "made_date": "2026-09-05",
-   "edition": "pulse-2026-09-05-morning",
-   "claim": "Ethiopian Airlines will be operating the Addis Ababa – Kilimanjaro – Zanzibar – Addis rotation (ET855) at 7 weekly on 15 December 2026 — the 4 Sep 2026 filing will be flown, not cut back",
-   "resolution_criteria": "Published Ethiopian Airlines timetable or an AeroRoutes/ch-aviation schedule check on or about 15 Dec 2026 shows ET855 ADD-JRO-ZNZ-ADD operating 7 weekly. Fewer than 7 weekly = incorrect; 7 weekly but re-timed = partial",
-   "resolve_by": "2026-12-20",
-   "market": "TZ",
-   "segment": "Beach/Bush",
-   "confidence": "Medium",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec. , CHECKED 2026-12-21, STILL OPEN: no dated flight-history check for 10-20 Dec found; AeroRoutes 4 Sep filing (7 weekly from 30 Nov) is the only schedule source. , CHECKED 2026-12-22, STILL OPEN: no Ethiopian timetable or AeroRoutes/ch-aviation check dated on or about 15 Dec found. Tracker signals are mixed: FlightAware lists JRO departures daily 18-22 Dec and FlightsFrom shows 1 daily for 28 Dec-3 Jan; but a FlightStats capture (16 Dec) shows no ADD-JRO on 15 Dec / JRO-ZNZ on 16 Dec and a FlightsFrom search snippet for 14-20 Dec shows only six 01:55 departures - possible 6 weekly. Needs a flight-history check of 14-20 Dec (e.g. Flightradar24 paid history) before resolving.",
-   "source_url": "https://www.aeroroutes.com/eng/260904-etnw26jroznz",
    "overdue": true
   },
   {
@@ -828,6 +812,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P315",
+   "made_date": "2026-12-23",
+   "edition": "pulse-2026-12-23-evening",
+   "claim": "FC Bayern v Ajax will be played at the Raila Odinga International Stadium (Talanta) in Nairobi on 5 Jan 2027 as scheduled",
+   "resolution_criteria": "FC Bayern, Ajax or Kenyan press match report confirms the match was played at that stadium on 5 Jan 2027 = correct; postponed, cancelled or moved to another venue = incorrect",
+   "resolve_by": "2027-01-08",
+   "market": "KE",
+   "segment": "City",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.the-star.co.ke/news/2026-12-22-state-bars-private-cars-from-talanta-stadium-for-bayern-ajax-match",
+   "overdue": false
+  },
+  {
    "id": "P309",
    "made_date": "2026-12-21",
    "edition": "pulse-2026-12-21-evening",
@@ -1081,6 +1081,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "",
+   "overdue": false
+  },
+  {
+   "id": "P314",
+   "made_date": "2026-12-23",
+   "edition": "pulse-2026-12-23-evening",
+   "claim": "Saudi Arabia will still refuse visas or entry to travellers from Kenya on 31 Jan 2027 despite Kenya ending its Ebola outbreak on 23 Dec 2026",
+   "resolution_criteria": "Saudi Press Agency, Kenya Foreign Ministry or Kenyan press report of Saudi Arabia lifting the 30 Oct 2026 measures with effect on or before 31 Jan 2027 = incorrect; no such report by 31 Jan 2027 = correct",
+   "resolve_by": "2027-02-03",
+   "market": "KE",
+   "segment": "City|Beach",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://thekenyatimes.com/latest-kenya-times-news/kenya-ebola-free/",
    "overdue": false
   },
   {
@@ -2317,6 +2333,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P150",
+   "made_date": "2026-09-05",
+   "edition": "pulse-2026-09-05-morning",
+   "claim": "Ethiopian Airlines will be operating the Addis Ababa – Kilimanjaro – Zanzibar – Addis rotation (ET855) at 7 weekly on 15 December 2026 — the 4 Sep 2026 filing will be flown, not cut back",
+   "resolution_criteria": "Published Ethiopian Airlines timetable or an AeroRoutes/ch-aviation schedule check on or about 15 Dec 2026 shows ET855 ADD-JRO-ZNZ-ADD operating 7 weekly. Fewer than 7 weekly = incorrect; 7 weekly but re-timed = partial",
+   "resolve_by": "2026-12-20",
+   "market": "TZ",
+   "segment": "Beach/Bush",
+   "confidence": "Medium",
+   "status": "partial",
+   "resolved_date": "2026-12-24",
+   "evidence": "Still open 20 Dec: no on-or-about-15-Dec schedule check found. AeroRoutes (4 Sep) filed 7 weekly from 30 Nov; ethiopianairlines.com route page lists 3x per day-column format that does not settle weekly frequency. Needs a flight-history check for 10-20 Dec. , CHECKED 2026-12-21, STILL OPEN: no dated flight-history check for 10-20 Dec found; AeroRoutes 4 Sep filing (7 weekly from 30 Nov) is the only schedule source. , CHECKED 2026-12-22, STILL OPEN: no Ethiopian timetable or AeroRoutes/ch-aviation check dated on or about 15 Dec found. Tracker signals are mixed: FlightAware lists JRO departures daily 18-22 Dec and FlightsFrom shows 1 daily for 28 Dec-3 Jan; but a FlightStats capture (16 Dec) shows no ADD-JRO on 15 Dec / JRO-ZNZ on 16 Dec and a FlightsFrom search snippet for 14-20 Dec shows only six 01:55 departures - possible 6 weekly. Needs a flight-history check of 14-20 Dec (e.g. Flightradar24 paid history) before resolving. , RESOLVED 2026-12-24 PARTIAL: Flightradar24 ET855 history shows ADD-JRO flown every night 17 to 23 Dec 2026 (seven in a row) with onward JRO-ZNZ and ZNZ-ADD legs, so the 7 weekly pattern was flown. Scheduled times differ from the 4 Sep filing (ADD 22:45 against 23:00; JRO 01:55 against 02:10; ZNZ 04:05 against 04:20). The stated criteria make 7 weekly but re-timed = partial. No history for 7 to 16 Dec was available on that page.",
+   "source_url": "https://www.flightradar24.com/data/flights/et855",
+   "overdue": false
+  },
   {
    "id": "P127",
    "made_date": "2026-08-25",
