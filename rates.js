@@ -1,5 +1,5 @@
 window.RATE_INDEX = {
- "updated": "2026-12-23 11:58",
+ "updated": "2026-12-24 12:05",
  "convention": {
   "los": 2,
   "lead_days": 30,
@@ -12,7 +12,7 @@ window.RATE_INDEX = {
  "methodNote": "Each property is compared only with itself, so the index measures rate MOVEMENT validly even though the basket mixes meal bases and rate types. Raw medians are context only and are not comparable across markets — check levelComparable before quoting a level.",
  "wowNote": "wow is the matched-sample link for the latest week. wowClean is the same link computed only on pairs whose meal basis was KNOWN and UNCHANGED between the two weeks; basisChangedPairs counts the pairs excluded from it. Where basisChangedPairs is large relative to matched, the headline wow is partly a re-basing artefact — quote wowClean, or quote no move at all.",
  "spreadNote": "Commission-leakage spread = median of (OTA rate / direct rate - 1) for the same property in the same week. Computed only where the direct rate is room-only or B&B, since an OTA lowest rate is not comparable with a fully-inclusive safari rate. Markets where no property qualifies report null.",
- "totalObservations": 931,
+ "totalObservations": 933,
  "distinctProperties": 128,
  "basketSize": 134,
  "markets": {
@@ -690,22 +690,22 @@ window.RATE_INDEX = {
      {
       "week": "2026-W52",
       "weekStart": "2026-12-21",
-      "median": 165.0,
-      "n": 7,
-      "observations": 7,
-      "coverage": 44,
+      "median": 180.5,
+      "n": 8,
+      "observations": 8,
+      "coverage": 50,
       "confident": true,
       "basisMix": {
-       "UNK": 7
+       "UNK": 8
       },
       "rateTypeMix": {
-       "international": 7
+       "international": 8
       },
       "levelComparable": true,
-      "matched": 6,
-      "link": 1.10724,
-      "index": 83.3,
-      "basisChangedPairs": 6,
+      "matched": 7,
+      "link": 1.1,
+      "index": 82.7,
+      "basisChangedPairs": 7,
       "cleanMatched": 0,
       "linkClean": null
      }
@@ -713,26 +713,26 @@ window.RATE_INDEX = {
     "latest": {
      "week": "2026-W52",
      "weekStart": "2026-12-21",
-     "median": 165.0,
-     "n": 7,
-     "observations": 7,
-     "coverage": 44,
+     "median": 180.5,
+     "n": 8,
+     "observations": 8,
+     "coverage": 50,
      "confident": true,
      "basisMix": {
-      "UNK": 7
+      "UNK": 8
      },
      "rateTypeMix": {
-      "international": 7
+      "international": 8
      },
      "levelComparable": true,
-     "matched": 6,
-     "link": 1.10724,
-     "index": 83.3,
-     "basisChangedPairs": 6,
+     "matched": 7,
+     "link": 1.1,
+     "index": 82.7,
+     "basisChangedPairs": 7,
      "cleanMatched": 0,
      "linkClean": null
     },
-    "wow": 10.7
+    "wow": 10.0
    },
    "spread": [
     {
@@ -1235,12 +1235,34 @@ window.RATE_INDEX = {
       "basisChangedPairs": 1,
       "cleanMatched": 0,
       "linkClean": null
+     },
+     {
+      "week": "2026-W52",
+      "weekStart": "2026-12-21",
+      "median": 245.0,
+      "n": 1,
+      "observations": 1,
+      "coverage": 8,
+      "confident": false,
+      "basisMix": {
+       "UNK": 1
+      },
+      "rateTypeMix": {
+       "international": 1
+      },
+      "levelComparable": true,
+      "matched": 1,
+      "link": 0.91418,
+      "index": 61.5,
+      "basisChangedPairs": 1,
+      "cleanMatched": 0,
+      "linkClean": null
      }
     ],
     "latest": {
-     "week": "2026-W51",
-     "weekStart": "2026-12-14",
-     "median": 268.0,
+     "week": "2026-W52",
+     "weekStart": "2026-12-21",
+     "median": 245.0,
      "n": 1,
      "observations": 1,
      "coverage": 8,
@@ -1253,13 +1275,13 @@ window.RATE_INDEX = {
      },
      "levelComparable": true,
      "matched": 1,
-     "link": 1.03475,
-     "index": 67.2,
+     "link": 0.91418,
+     "index": 61.5,
      "basisChangedPairs": 1,
      "cleanMatched": 0,
      "linkClean": null
     },
-    "wow": 3.5
+    "wow": -8.6
    },
    "spread": [
     {
