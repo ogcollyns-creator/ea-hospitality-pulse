@@ -101,6 +101,24 @@ def render_md(md):
             out.append(f"<{tag}>" + "".join(f"<li>{x}</li>" for x in items) + f"</{tag}>")
             continue
 
+        # figure: a standalone image line, optionally followed by an italic caption
+        m = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)$", s)
+        if m:
+            alt, src = html.escape(m.group(1)), html.escape(m.group(2))
+            if not src.startswith(("http://", "https://", "../")):
+                src = "../" + src.lstrip("/")
+            i += 1
+            cap = ""
+            while i < len(lines) and not lines[i].strip():
+                i += 1
+            if i < len(lines):
+                c = re.fullmatch(r"\*([^*].*[^*])\*", lines[i].strip())
+                if c:
+                    cap = f"<figcaption>{_inline(c.group(1))}</figcaption>"
+                    i += 1
+            out.append(f'<figure class="fig"><img src="{src}" alt="{alt}" loading="lazy">{cap}</figure>')
+            continue
+
         # paragraph (consume until blank line)
         buf = []
         while i < len(lines) and lines[i].strip() and not re.match(
