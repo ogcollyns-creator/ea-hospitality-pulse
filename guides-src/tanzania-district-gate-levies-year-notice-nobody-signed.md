@@ -4,6 +4,8 @@ slug: tanzania-district-gate-levies-year-notice-nobody-signed
 description: Ngorongoro District Council is reported to be moving to enforce a gate levy at Loduare under a by-law its citation dates to June 2024, and Karatu District Council replaced its Lake Eyasi charges on 12 November. The twelve months' notice TANAPA told the trade it intended to give in March 2025 was an undertaking about national park fees, which is not what either council is charging. The charge-setting authority on a Tanzanian safari is moving down a tier of government, and the 2027 season was priced on the tier above.
 category: Big Read
 updated: 2026-12-24
+image: "img/editions/tanzania-district-gate-levies-year-notice-nobody-signed.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
 Loduare is a gate on the Karatu approach to the Ngorongoro Conservation Area, and until this month everything a safari vehicle had to deal with there was the Ngorongoro Conservation Area Authority's business. This month it is reported to be becoming somebody else's business as well.
 
