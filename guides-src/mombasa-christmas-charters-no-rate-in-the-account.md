@@ -4,8 +4,9 @@ slug: mombasa-christmas-charters-no-rate-in-the-account
 description: Three charter flights put 1,050 Italian visitors on Kenya's coast on Christmas Eve, and coastal occupancy sat at 95 to 98 per cent on 23 December. None of the week's accounts of the arrivals says what the beds were sold for, every link above the bedroom door belongs to somebody else, and the same Italian group cancelled possible Kenya charter departures once before.
 category: Big Read
 updated: 2026-12-25
+image: "img/editions/mombasa-christmas-charters-no-rate-in-the-account.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 At half past five on Thursday morning a NEOS Boeing 787-9 came down at Moi International Airport with seven hours of Rome behind it. At five past seven a second aircraft landed from Milan. A third was expected later the same day, and by the end of Christmas Eve Kenya's coast had taken 1,050 Italian visitors across three charter flights, most of them booked to stay about a week.
 
 The occupancy figure travelled faster than the aircraft. Victor Shitakha, a director at the Kenya Tourism Board, put bed occupancy in coastal hotels and short-stay accommodation at between 95 and 98 per cent as of 23 December. "These are very good numbers that they are bringing to us," he said of the Italians. Monica Solanki, who chairs the Kenya Association of Tour Operators, called the arrivals a big boost for the sector. Michael Njogu, East Africa managing director of GoVacation Africa, which has taken the ground-handling account for Francorosso, a brand of Italy's ALPITOUR Group, said everybody was determined to give arriving clients a very good holiday, and said the arrivals would mean work for drivers, guides, chefs and farmers. The Kenya Tourism Board's own statement, as reported by The Star, thanked NEOS, Sense of Africa and the Alpitour Group.
