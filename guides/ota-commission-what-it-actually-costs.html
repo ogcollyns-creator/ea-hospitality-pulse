@@ -57,6 +57,15 @@ header.s a{color:#fff;text-decoration:none}
 .share-menu a:hover,.share-menu button:hover{background:var(--sand-2)}
 .share-toast{margin-left:10px;font-family:var(--sans);font-size:12.5px;color:var(--teal-d);font-weight:600}
 .hcredit{margin:-8px 0 18px;font:12px/1.5 var(--sans);color:var(--muted)}
+/* In-body figures. The markup comes from render_md(); without these rules the
+   browser default applies, which on a 1400px photograph in a 780px column
+   means horizontal overflow, a 40px figure indent and a caption that reads as
+   body copy. Landscape fills the column, portrait is capped by height and
+   centred, so a page mixing the two does not lurch. */
+.art .fig{margin:22px 0}
+.art .fig img{display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:620px;border:1px solid var(--line);border-radius:8px;background:var(--sand-2)}
+.art .fig figcaption{margin:9px 0 0;font:12px/1.5 var(--sans);color:var(--muted);text-align:center}
+@media(max-width:640px){.art .fig{margin:18px 0}.art .fig img{max-height:460px}}
 .art h1{font-size:29px;line-height:1.22;margin:16px 0 14px;border-bottom:2px solid var(--gold);padding-bottom:14px}
 .lede{font-size:18px;color:#3a423c;margin:0 0 20px}
 .byline{font-family:var(--sans);font-size:13.5px;color:var(--muted);margin:8px 0 0}
