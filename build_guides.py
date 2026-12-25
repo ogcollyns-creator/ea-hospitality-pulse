@@ -101,6 +101,27 @@ def render_md(md):
             out.append(f"<{tag}>" + "".join(f"<li>{x}</li>" for x in items) + f"</{tag}>")
             continue
 
+        # ---- figures -------------------------------------------------------
+        # Added 24 Dec 2026, and now load-bearing: DO NOT remove this block or
+        # restore this file from a copy that predates it.
+        #
+        # _inline() escapes the source before it touches anything, and handles
+        # only links, bold, italic and code. It has no image case. For the
+        # first 98 guides that did not matter, because every one was a Big Read
+        # carrying a single hero and no pictures in the body. The two "Special"
+        # travel guides published on 24 December carry six photographs each. On
+        # the unpatched renderer those twelve lines printed to the page as raw
+        # markdown, brackets, path and all.
+        #
+        # So: a line that is nothing but an image becomes a <figure>, and an
+        # italic line directly beneath it becomes its <figcaption>. A relative
+        # src gets the same "../" the hero gets, because guides are served from
+        # guides/. alt and src are escaped, so the renderer keeps the
+        # no-injection property the rest of it relies on.
+        #
+        # Twelve published figures depend on this. Reverting it does not fail
+        # the build, fail the hero gate or raise anything in CI. It silently
+        # turns both pages back into visible markdown.
         # figure: a standalone image line, optionally followed by an italic caption
         m = re.match(r"^!\[([^\]]*)\]\(([^)\s]+)\)$", s)
         if m:
@@ -238,6 +259,15 @@ header.s a{color:#fff;text-decoration:none}
 .share-menu a:hover,.share-menu button:hover{background:var(--sand-2)}
 .share-toast{margin-left:10px;font-family:var(--sans);font-size:12.5px;color:var(--teal-d);font-weight:600}
 .hcredit{margin:-8px 0 18px;font:12px/1.5 var(--sans);color:var(--muted)}
+/* In-body figures. The markup comes from render_md(); without these rules the
+   browser default applies, which on a 1400px photograph in a 780px column
+   means horizontal overflow, a 40px figure indent and a caption that reads as
+   body copy. Landscape fills the column, portrait is capped by height and
+   centred, so a page mixing the two does not lurch. */
+.art .fig{margin:22px 0}
+.art .fig img{display:block;margin:0 auto;width:auto;height:auto;max-width:100%;max-height:620px;border:1px solid var(--line);border-radius:8px;background:var(--sand-2)}
+.art .fig figcaption{margin:9px 0 0;font:12px/1.5 var(--sans);color:var(--muted);text-align:center}
+@media(max-width:640px){.art .fig{margin:18px 0}.art .fig img{max-height:460px}}
 .art h1{font-size:29px;line-height:1.22;margin:16px 0 14px;border-bottom:2px solid var(--gold);padding-bottom:14px}
 .lede{font-size:18px;color:#3a423c;margin:0 0 20px}
 .byline{font-family:var(--sans);font-size:13.5px;color:var(--muted);margin:8px 0 0}
