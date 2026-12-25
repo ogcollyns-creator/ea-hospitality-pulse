@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-25-evening",
+  "date": "2026-12-25",
+  "dateDisplay": "Friday, 25 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Tanzania's hotels, restaurants and tour firms must take electronic payment only from 1 January 2027",
+  "bodyHtml": "<p><strong>Tanzania&#x27;s hotels, restaurants and tour firms must take electronic payment only from 1 January 2027</strong><br><em>🌆 Evening Wrap · Fri 25 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Tanzania&#x27;s hotels, restaurants and tour firms must take electronic payment only from 1 January 2027</span></p>\n<p>The revenue authority confirmed the enforcement date to operators in Arusha on Tuesday <strong>(Daily News, 24 Dec)</strong>. Government Notice 158C covers rooms, food, drinks and &quot;tourism-related services&quot;. It binds the guest as well as the property. Cards, transfers and mobile money count.</p>\n<p><strong>The gap.</strong> The Order sets no penalty and never defines tourism services <strong>(Bowmans, 2 Aug)</strong>. Nor does it say whether Zanzibar is covered. Tour operators back the switch but want a ruling on tips <strong>(Daily News)</strong>.</p>\n<p><strong>Read.</strong> Trouble starts with the bar bill at a camp whose network is down <strong>(our inference)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: test your card machine on a second network this week. Take extras by card or transfer before guests leave Arusha or Dar. Delete &quot;cash accepted&quot; from confirmations and write to everyone arriving in January.</span><br><span class=\"tagline\">🏷 Bush, City, Beach | Tanzania | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ Britain now warns travellers that Kenya will keep Ebola checks in place for another 90 days</span></p>\n<p>The Foreign Office updated its Kenya page on 24 December. It records the end of the outbreak, then says arrivals, &quot;particularly&quot; from Uganda, Ethiopia and DR Congo, may face extra screening <strong>(gov.uk, 24 Dec)</strong>. Ninety days from the 23 December declaration is 23 March <strong>(our arithmetic)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: until then, don&#x27;t sell a tight domestic connection to guests landing from Addis Ababa or Entebbe. Send UK agents the new wording.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda | Confirmed | impact:watch</span></p>\n<p><span class=\"item-head\">3️⃣ Nairobi&#x27;s Uhuru Highway will be partly closed at Bunyala Roundabout on dates between 31 December and 6 January</span></p>\n<p>Both directions are affected, in two phases. The reports give no hours or phase dates <strong>(K24; Capital FM, 25 Dec)</strong>. The window takes in New Year&#x27;s Eve and Bayern v Ajax on 5 January.</p>\n<p><strong>Update.</strong> On 23 December we said match trains would leave from Nyayo Stadium. They leave from Nairobi Central Station, KSh 50 each way, on sale Monday <strong>(People Daily, 25 Dec)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: ring KeNHA on 0800 211 244 for the phase dates. Until then, move airport pick-ups earlier all seven days. Rebook match coaches to Central Station.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>🇷🇼 Lakeside Recreation Resort opened on Lake Mugesera, Ngoma, on 23 December <strong>(RDB, 24 Dec)</strong>. It has 63 keys <strong>(its job adverts)</strong>.<br>🇪🇹 The 302-unit Pullman Addis Ababa now targets December 2027 <strong>(IntelliNews, 25 Dec)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 Some Malindi and Watamu hotels are sending overflow guests to homestays <strong>(Eastleigh Voice, 25 Dec)</strong>. Last night we suspected hotels living on Kenyan families were exposed. That looks wrong here.<br>🇰🇪 Mombasa tourist boats must carry modern emergency gear. Check your supplier <strong>(Eastleigh Voice, 24 Dec)</strong>.<br>🇺🇬 Concerts and festivals in 34 border districts still need written Health Ministry clearance <strong>(Nile Post, 24 Dec)</strong>. Get it before selling New Year tickets.<br>🇺🇬 A traveller back from the Uganda–Congo border tested negative for Ebola in Israel <strong>(Times of Israel, 25 Dec)</strong>.<br>🇹🇿 Zanzibar dropped its 12 January stadium rallies; a military parade remains <strong>(Daily News, 25 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇷🇼 Radisson named Ian Rydin East Africa district director and Kigali GM <strong>(Hospitality Tribune, 17 Dec)</strong>.<br>🇺🇬 Ruparelia&#x27;s Paradise Island Resort opened off Munyonyo with about 20 cottages; 38 units are planned <strong>(Business Times, 6 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> France&#x27;s and Germany&#x27;s current Kenya advice.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-25-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-25-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-24-evening",
   "date": "2026-12-24",
   "dateDisplay": "Thursday, 24 December 2026",
@@ -1621,6 +1630,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Tanzania's hotels, restaurants and tour firms must take electronic payment only from 1 January 2027",
+  "body": "The revenue authority confirmed the enforcement date to operators in Arusha on Tuesday *(Daily News, 24 Dec)*. Government Notice 158C covers rooms, food, drinks and \"tourism-related services\". It binds the guest as well as the property. Cards, transfers and mobile money count. **The gap.** The Order sets no penalty and never defines tourism services *(Bowmans, 2 Aug)*. Nor does it say whether Zanzibar is covered. Tour operators back the switch but want a ruling on tips *(Daily News)*. **Read.** Trouble starts with the bar bill at a camp whose network is down *(our inference)*.",
+  "sowhat": "🎯 So what: test your card machine on a second network this week. Take extras by card or transfer before guests leave Arusha or Dar. Delete \"cash accepted\" from confirmations and write to everyone arriving in January.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Tanzania",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-25-evening",
+  "date": "2026-12-25",
+  "dateDisplay": "Friday, 25 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Britain now warns travellers that Kenya will keep Ebola checks in place for another 90 days",
+  "body": "The Foreign Office updated its Kenya page on 24 December. It records the end of the outbreak, then says arrivals, \"particularly\" from Uganda, Ethiopia and DR Congo, may face extra screening *(gov.uk, 24 Dec)*. Ninety days from the 23 December declaration is 23 March *(our arithmetic)*.",
+  "sowhat": "🎯 So what: until then, don't sell a tight domestic connection to guests landing from Addis Ababa or Entebbe. Send UK agents the new wording.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda",
+  "confidence": "Confirmed",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-25-evening",
+  "date": "2026-12-25",
+  "dateDisplay": "Friday, 25 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Nairobi's Uhuru Highway will be partly closed at Bunyala Roundabout on dates between 31 December and 6 January",
+  "body": "Both directions are affected, in two phases. The reports give no hours or phase dates *(K24; Capital FM, 25 Dec)*. The window takes in New Year's Eve and Bayern v Ajax on 5 January. **Update.** On 23 December we said match trains would leave from Nyayo Stadium. They leave from Nairobi Central Station, KSh 50 each way, on sale Monday *(People Daily, 25 Dec)*.",
+  "sowhat": "🎯 So what: ring KeNHA on 0800 211 244 for the phase dates. Until then, move airport pick-ups earlier all seven days. Rebook match coaches to Central Station.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-25-evening",
+  "date": "2026-12-25",
+  "dateDisplay": "Friday, 25 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Three Neos charters brought 1,050 Italian holidaymakers to Mombasa on Christmas Eve",
   "body": "They came with Alpitour's Francorosso brand. Neos runs up to four flights and about 1,400 guests a week *(KBC, 24 Dec)*. A Kenya Tourism Board director says six a week to the end of January. Plan on four. **The accounts clash.** The same director puts coast beds at 95–98% full. The Standard reports low Christmas bookings and blames the cost of living *(24 Dec; we could read only its opening)*. **Read.** Charter hotels look safe; those living on Kenyan families may not be *(our inference)*. Nairobi–Mombasa trains show full to 5 January, and one Kenya Airways one-way seat was listed at KSh 18,835 *(Capital FM, 24 Dec)*.",
@@ -10213,4 +10283,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-25 06:42";
+window.BUILT_AT = "2026-12-25 17:10";

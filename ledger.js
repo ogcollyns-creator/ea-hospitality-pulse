@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-25 06:44",
+ "updated": "2026-12-25 17:12",
  "stats": {
-  "total": 307,
-  "open": 147,
+  "total": 309,
+  "open": 149,
   "resolved": 153,
   "correct": 111,
   "partial": 2,
@@ -1084,6 +1084,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P318",
+   "made_date": "2026-12-25",
+   "edition": "pulse-2026-12-25-evening",
+   "claim": "Tanzania will publish no official ruling on how tips are treated under Government Notice 158C by 31 January 2027, although tour operators asked for one before enforcement began on 1 January",
+   "resolution_criteria": "Search tra.go.tz, the Ministry of Finance, Bank of Tanzania, Daily News and The Citizen to 31 Jan 2027. An official notice, FAQ or statement saying whether cash tips are allowed = incorrect; none found = correct",
+   "resolve_by": "2027-01-31",
+   "market": "TZ",
+   "segment": "City|Bush|Beach",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://allafrica.com/stories/202612240508.html",
+   "overdue": false
+  },
+  {
    "id": "P010",
    "made_date": "2026-07-25",
    "edition": "Evening Wrap",
@@ -1337,6 +1353,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "http://www.ocgs.go.tz/",
+   "overdue": false
+  },
+  {
+   "id": "P319",
+   "made_date": "2026-12-25",
+   "edition": "pulse-2026-12-25-evening",
+   "claim": "The UK Foreign Office Kenya page will still carry the enhanced Ebola screening warning on 28 February 2027, within the 90 days that began on 23 December 2026",
+   "resolution_criteria": "Read gov.uk/foreign-travel-advice/kenya/entry-requirements and /health on 28 Feb 2027. Text saying arrivals may face enhanced Ebola screening still present = correct; removed = incorrect",
+   "resolve_by": "2027-02-28",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements",
    "overdue": false
   },
   {
