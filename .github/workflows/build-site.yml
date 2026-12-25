@@ -23,6 +23,13 @@ on:
       # until something else on this list happened to move.
       - 'hero_gate.py'
       - 'og/hero_map.json'
+      # build_guides.py renders every guide page and inlines their CSS, yet it
+      # was missing from this list, so a change to it could not deploy itself.
+      # 25 Dec 2026: the figure rules for in-body photographs were uploaded and
+      # sat unapplied, because nothing else on this list had moved. Same shape
+      # as the og/hero_map.json omission noted above.
+      - 'build_guides.py'
+      - 'prerender_big_reads.py'
       # Data readers invoked by build_site.py. ledger.js was empty on the live
       # site from 6 to 28 Oct 2026 because predictions.csv changed delimiter;
       # the fix lives in these files, so they must be able to trigger a rebuild.
