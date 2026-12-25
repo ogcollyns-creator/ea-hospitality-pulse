@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "mombasa-christmas-charters-no-rate-in-the-account",
+  "title": "Three charters, 1,050 Italians, 95 to 98 per cent full. Not one account of Mombasa's Christmas carries a rate.",
+  "description": "Three charter flights put 1,050 Italian visitors on Kenya's coast on Christmas Eve, and coastal occupancy sat at 95 to 98 per cent on 23 December. None of the week's accounts of the arrivals says what the beds were sold for, every link above the bedroom door belongs to somebody else, and the same Italian group cancelled possible Kenya charter departures once before.",
+  "category": "Big Read",
+  "updated": "2026-12-25",
+  "readMins": 8,
+  "image": "img/editions/mombasa-christmas-charters-no-rate-in-the-account.jpg"
+ },
+ {
   "slug": "tanzania-district-gate-levies-year-notice-nobody-signed",
   "title": "The year's notice on park fees came from TANAPA. The new charges are coming from the councils at the gate",
   "description": "Ngorongoro District Council is reported to be moving to enforce a gate levy at Loduare under a by-law its citation dates to June 2024, and Karatu District Council replaced its Lake Eyasi charges on 12 November. The twelve months' notice TANAPA told the trade it intended to give in March 2025 was an undertaking about national park fees, which is not what either council is charging. The charge-setting authority on a Tanzanian safari is moving down a tier of government, and the 2027 season was priced on the tier above.",
