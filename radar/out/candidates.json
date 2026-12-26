@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-26T15:40:00+03:00",
- "slot": "midday",
- "window_start": 1798257600,
- "observations_in_window": 106,
- "deduped_against": 24,
+ "generated": "2026-12-26T18:45:46+03:00",
+ "slot": "evening",
+ "window_start": 1798200000,
+ "observations_in_window": 337,
+ "deduped_against": 27,
  "candidates": [
   {
-   "score": 65.3,
+   "score": 61.9,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 16.3,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +40,47 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 103.4,
+   "score": 47.8,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 2.2,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "bc90722ff0b4",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 92000130191969341-356665195346264948",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T02:44+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 100.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 32,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -80,13 +114,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 93.4,
+   "score": 90.0,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [],
@@ -112,13 +146,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 87.7,
+   "score": 84.3,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 11.3,
+    "freshness": 7.9,
     "corroborated": 10,
     "shock": 18
    },
@@ -153,13 +187,86 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.0,
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "a0bef209cef1",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-26T18:43+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 78.4,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 0.0,
+    "undated": -6,
+    "shock": 18,
+    "page_change": -4
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "6f32e762ca44",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Fri Dec 25 2026 CHIKUNGUNYA \u2013 BRASIL: (MATO GROSSO) REPUNTE DE INCIDENCIA, MUERTES, LLUVIA",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T23:40+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.6,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "stale_trap": -25,
     "page_change": -4
    },
@@ -188,13 +295,51 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 79.4,
+   "score": 76.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "1b4632f94285",
+   "title": "Turkish Airlines Boosts Yerevan Flights in NS27",
+   "url": "https://www.aeroroutes.com/eng/261225-tkns27evn",
+   "summary": "Published at 0900PCT / 1600GMT 25DEC26 Turkish Airlines during Northern summer 2027 season plans to expand service on Istanbul \u2013 Yerevan route, recently opened for reservations. From 28MAR27, overall service to increase from 17 to 24 weekly, further increases to 28 weekly by 01MAY27. This route is operated by various Boeing 737 variants and A321neo. TK360 IST0145 \u2013 0500EVN EQV D TK1158 IST0710 \u2013 1",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T19:37+03:00",
+   "published": "2026-12-25",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -226,13 +371,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.6,
+   "score": 75.2,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -259,13 +404,126 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 72.9,
+   "score": 74.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "permit",
+    "route",
+    "summit"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "e2a54f4f5fb9",
+   "title": "Taiwan Sets Winter Rules for Adventure Travel on Seven Yushan National Park Trails in 2027",
+   "url": "https://www.travelandtourworld.com/news/article/taiwan-sets-winter-rules-for-adventure-travel-on-seven-yushan-national-park-trails-in-2027",
+   "summary": "Image Source: Yushan National Park Headquarters Taiwan will apply its annual winter hiking restrictions on seven designated routes in Yushan National Park from 1 January to 31 March 2027. The Yushan National Park Headquarters announced the measures on 22 December to protect hikers from freezing conditions in ecological protection areas above 3,000 metres. Applications for single-day ascents of Mou",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "5d7e5e0b9537",
+   "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
+   "summary": "A buyer's guide comparing AI reservation platforms on PMS write-access, cost per confirmed booking, and setup time, with Dextr AI presented as the primary solution.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 72.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 20,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "ec5a28ee774a",
+   "title": "Air Peace Plans Kano \u2013 Jeddah Feb 2027 Launch",
+   "url": "https://www.aeroroutes.com/eng/261225-p4feb27jed",
+   "summary": "Published at 1200PCT / 1900GMT 25DEC26 Nigerian carrier Air Peace today (25DEC26) announced the launch of regular scheduled service on Kano \u2013 Jeddah route, with 3 weekly flights scheduled from 02FEB27. Note operational aircraft listed on the airline\u2019s booking engine shows 737-8 (737 MAX 8), despite the airline currently does not have MAX variant in service. P4752 KAN2330 \u2013 0640+1JED 7M8 247 P4753 ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T23:40+03:00",
+   "published": "2026-12-25",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 69.5,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 11.3,
+    "freshness": 7.9,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -292,13 +550,160 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 71.4,
+   "score": 69.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "booking",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.22,
+   "id": "c18c2853331f",
+   "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
+   "summary": "A supplier-authored guide positioning Dextr AI as the top pick among five AI marketing platform types for converting past guests and inquiries into direct hotel bookings.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "2953ce9dbf8b",
+   "title": "Flair Resumes Toronto \u2013 Saskatoon in NS27",
+   "url": "https://www.aeroroutes.com/eng/261225-f8ns27yyzyxe",
+   "summary": "Published at 0600PCT / 1300GMT 25DEC26 Canadian carrier Flair Airlines in April 2027 plans to resume Toronto Pearson \u2013 Saskatoon service, last served until November 2024. The airline initially schedules 3 weekly flights from 08APR27, increasing to 5 weekly from 16MAY27. Boeing 737 MAX 8 aircraft operate this route. Schedule below focuses on the period of 16MAY27 \u2013 28OCT27. F8673 YYZ2145 \u2013 2325YXE ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T19:37+03:00",
+   "published": "2026-12-25",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "ba2b6d34e6de",
+   "title": "HK Express NS27 Phu Quoc Service Reductions",
+   "url": "https://www.aeroroutes.com/eng/261225-uons27pqc",
+   "summary": "Published at 0400PCT / 1100GMT 25DEC26 HK Express during Northern summer 2027 season schedules service reductions on Hong Kong \u2013 Phu Quoc route. From 12APR27, the airline reduces overall service from 14 to 11 weekly flights. Airbus A320neo/321neo operates this route. UO598 HKG0745 \u2013 0940PQC 32N D UO596 HKG1610 \u2013 1805PQC 32Q x136 UO599 PQC1035 \u2013 1445HKG 32N D UO597 PQC1905 \u2013 2310HKG 32Q x136",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T19:37+03:00",
+   "published": "2026-12-25",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "protest",
+    "traffic"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "6bbfb2957274",
+   "title": "How Nairobi Plans to Cut Traffic Jams Using Smart Traffic Lights and AI",
+   "url": "https://www.kenyans.co.ke/news/130425-how-nairobi-plans-cut-traffic-jams-using-smart-traffic-lights-and-ai",
+   "summary": "Motorists in Nairobi have been forced to endure longer hours stuck in traffic jams, partly exacerbated by the 2024 and 2025 Gen Z protests that led to the destruction of traffic lights in the city.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -325,16 +730,16 @@
    ],
    "first_seen": "2026-12-26T13:09+03:00",
    "published": "2026-12-26",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 69.7,
+   "score": 66.3,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 11.3,
+    "freshness": 7.9,
     "corroborated": 10
    },
    "keywords": [
@@ -367,13 +772,50 @@
    "verdict": "weak"
   },
   {
-   "score": 69.4,
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "advisory",
+    "eta",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "93ef71b4863e",
+   "title": "Can Tourists Bring Vapes to Thailand? UK Updates Travel Advice With Fine Details",
+   "url": "https://www.travelandtourworld.com/news/article/can-tourists-bring-vapes-to-thailand-uk-updates-travel-advice-with-fine-details",
+   "summary": "The United Kingdom has updated its travel advice for Thailand, clarifying the penalties international visitors could face for carrying electronic cigarettes and associated vaping products into the country. The Foreign, Commonwealth and Development Office (FCDO) revised its guidance on 22 December 2026, highlighting typical fines ranging from 5,000 to 30,000 Thai baht, confiscation of equipment and",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -382,7 +824,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.33,
+   "dedupe_similarity": 0.44,
    "id": "65f84886e9fb",
    "title": "State Unveils Details of 451KM Nairobi-Mombasa Toll Highway as Plans Take Shape",
    "url": "https://www.kenyans.co.ke/news/130529-nairobi-mombasa-highway-project-awaits-final-approval-government-seeks-investors",
@@ -403,13 +845,222 @@
    "verdict": "weak"
   },
   {
-   "score": 65.7,
+   "score": 64.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.09,
+   "id": "94c580a7f01a",
+   "title": "AJet 1H27 Ankara \u2013 Middle East Selected Service Suspensions",
+   "url": "https://www.aeroroutes.com/eng/261225-vf1h27me",
+   "summary": "Published at 1100PCT / 1800GMT 25DEC26 Turkish carrier AJet in recent schedule update filed service suspensions on selected Middle East market, to/from Ankara. This also includes revised service resumption dates to Iraq. Ankara \u2013 Baghdad Service resumes on 02JUN27 instead of 29MAR27 Ankara \u2013 Beirut Service suspended during following period: 05JAN27 \u2013 01JUN27 Ankara \u2013 Erbil Service resumes on 04JUN",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T23:40+03:00",
+   "published": "2026-12-25",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "f628d9a5c58e",
+   "title": "FlyErbil Begins Istanbul Service in NW26",
+   "url": "https://www.aeroroutes.com/eng/261225-bbnw26ist",
+   "summary": "Published at 0800PCT / 1500GMT 25DEC26 FlyErbil in late-November 2026 added new service to T\u00fcrkiye, which saw the airline inaugurated Erbil \u2013 Istanbul route on 30NOV26. Airbus A320 aircraft to serve this route twice weekly. BB761 EBL0900 \u2013 1145IST 320 1 BB761 EBL1300 \u2013 1545IST 320 4 BB762 IST1245 \u2013 1500EBL 320 1 BB762 IST1645 \u2013 1900EBL 320 4",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T19:37+03:00",
+   "published": "2026-12-25",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "36cab19ae7e9",
+   "title": "Murkomen Issues Fresh Warning to Clergy Ahead of 2027 General Election",
+   "url": "https://www.kenyans.co.ke/news/130539-murkomen-calls-out-religious-leaders-over-alleged-silence-opposition-politicians",
+   "summary": "Murkomen's remarks follow heated exchanges over alleged plots to interfere with the credibility of the August 2027 general elections.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "b6c4c00068da",
+   "title": "Mudavadi Reveals Key Decisions Reached at Bukhungu III",
+   "url": "https://www.kenyans.co.ke/news/130533-mudavadi-proposes-new-economic-body-drive-western-kenyas-development",
+   "summary": "The Bukhungu 3 declaration brought together leaders from Western Kenya and members of the public as the much-anticipated 2027 general election draws closer.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "71bfa7310199",
+   "title": "Mudavadi unveils Luhya nation economic plan as Bukhungu III backs Ruto re-election",
+   "url": "https://nation.africa/kenya/news/politics/mudavadi-unveils-luhya-nation-economic-plan-as-bukhungu-iii-backs-ruto-re-election-11261404",
+   "summary": "Bukhungu III comes at a time when Sifuna's rise has jolted veteran politicians into stepping up...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 63.8,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 2.2,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "af0ac3ccc15d",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-26T02:44+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 62.3,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 16.3,
     "corroborated": 10
    },
    "keywords": [
@@ -439,13 +1090,189 @@
    "verdict": "weak"
   },
   {
-   "score": 61.7,
+   "score": 62.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "seat",
+    "airport",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "0bdb11b22652",
+   "title": "Norway Travel Changes as Ryanair Plans Oslo Gardermoen Exit and Torp Expansion",
+   "url": "https://www.travelandtourworld.com/news/article/norway-travel-changes-as-ryanair-plans-oslo-gardermoen-exit-and-torp-expansion",
+   "summary": "Image Credit: Ryanair Norway's holidaymakers planning European trips in summer 2027 will need to reconsider their airport choices as Ryanair prepares to discontinue services from Oslo Gardermoen Airport at the end of March. The airline announced its decision on 23 December 2026, citing rising airport charges and estimating that the withdrawal will remove 365,000 annual seats from Gardermoen. Howev",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport",
+    "beach",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.38,
+   "id": "e2b7b5d4ceb7",
+   "title": "Sri Lanka to Welcome Beijing Capital Airlines Flights Ahead of Chinese New Year",
+   "url": "https://www.travelandtourworld.com/news/article/sri-lanka-to-welcome-beijing-capital-airlines-flights-ahead-of-chinese-new-year",
+   "summary": "Sri Lanka is set to welcome the return of Beijing Capital Airlines' nonstop flights from Beijing Daxing International Airport to Colombo on 16 January 2027, providing Chinese holidaymakers with another travel option ahead of the Lunar New Year celebrations. The Embassy of Sri Lanka in Beijing confirmed the restoration of the twice-weekly service, which will operate until at least 27 March 2027 und",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "fdea622a8856",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-25T22:37+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 61.6,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "dc38bbc198e3",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-25T19:37+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 60.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "de2d0143cc8e",
+   "title": "Aircalin 1Q27 Tahiti Service Changes",
+   "url": "https://www.aeroroutes.com/eng/261225-sb1q27ppt",
+   "summary": "Published at 0500PCT / 1200GMT 25DEC26 Aircalin in the first quarter of 2027 schedules operation changes on Noumea \u2013 Papeete (Tahiti) route. From 15FEB27 to 22MAR27, the weekly service will be operated by Airbus A320neo instead of A330-900neo. Operational day will shift from Friday-Thursday to Monday. SB600 NOU0845 \u2013 1735-1PPT 32N 1 SB601 PPT1635 \u2013 2010+1NOU 32N 1",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-25T19:37+03:00",
+   "published": "2026-12-25",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.3,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 11.3,
+    "freshness": 7.9,
     "corroborated": 10
    },
    "keywords": [
@@ -477,13 +1304,86 @@
    "verdict": "weak"
   },
   {
-   "score": 61.4,
+   "score": 58.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport",
+    "tourism",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "96da6ffc922d",
+   "title": "Australia Tourism Growth Reflects Festival Shift as 2027 Year of Tourism Approaches",
+   "url": "https://www.travelandtourworld.com/news/article/australia-tourism-growth-reflects-festival-shift-as-2027-year-of-tourism-approaches",
+   "summary": "International holiday travel to Australia reached 3.7 million trips through September 2026, with seasonal timing playing a visible role in the figures. Data from Tourism Research Australia shows holiday expenditure rose 10 percent year-on-year to A$13.3 billion while shorter stays persisted. The Mid-Autumn Festival moved into the September quarter of 2026 rather than the December quarter of 2025, ",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 58.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "247b19456a72",
+   "title": "16-Year-Old Girl Dies in Suspected Christmas Night Arson Attack in Buyende",
+   "url": "https://nilepost.co.ug/crime/396935/16-year-old-girl-dies-in-suspected-christmas-night-arson-attack-in-buyende",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 58.0,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "undated": -6,
     "page_change": -4
    },
@@ -513,13 +1413,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.4,
+   "score": 58.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 17.0,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -535,871 +1435,6 @@
    "kind": "item",
    "source": "Kenyans.co.ke news",
    "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "60fc82c05639",
-   "title": "Gachagua Names 3 Officials in Alleged 2027 Election Scheme",
-   "url": "https://www.kenyans.co.ke/news/130526-gachagua-alleges-secret-ruto-meeting-iebc-boss-miru-systems-ahead-2027-polls",
-   "summary": "As the August 2027 general election draws closer, the united opposition and the government continue to trade allegations over plots to undermine the process.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 11.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cacbdf5dff31",
-   "title": "Floating cargo containers disrupt fishing and boat operations in Lamu",
-   "url": "https://nation.africa/kenya/counties/lamu/floating-cargo-containers-disrupt-fishing-boat-operations-lamu-11260954",
-   "summary": "Boat operators warn that the drifting metal structures could cause deadly accidents.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T07:58+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.4,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "flood",
-    "hotel",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "47fd6b8d7000",
-   "title": "Nepal\u2019s Thamel Gains Festive Tourism Momentum Ahead of New Year 2027 Celebrations",
-   "url": "https://www.travelandtourworld.com/news/article/nepals-thamel-gains-festive-tourism-momentum-ahead-of-new-year-2027-celebrations",
-   "summary": "As Christmas and New Year 2027 approaches Nepal\u2019s Thamel sees an upsurge in tourist activity both from within and outside the country. The prominent Tourism area in Kathmandu, Thamel, is seeing more domestic and international visitors before the New Year 2027. The Christmas celebrations, 24 hour business and special tourism programs and the 4 day Govt Holiday have added to the numbers giving new o",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "f40b8e4e758c",
-   "title": "Govt targets 10pc fisheries contribution to national income",
-   "url": "https://dailynews.co.tz/govt-targets-10pc-fisheries-contribution-to-national-income",
-   "summary": "BAGAMOYO: THE Government is pursuing strategies to increase the fisheries sector\u2019s contribution to national income to 10 per cent from the current 2.2 per cent, in line with the ambitions outlined in Vision 2050. Deputy Minister for Fisheries, Subira Mgalu, said the target would require investment in infrastructure, modern fishing technology, training and policies capable \u2026 The post Govt targets 1",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T15:36+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 4,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "329b27d8189f",
-   "title": "1.4tri/- Nyanzaga gold mine set to transform economy",
-   "url": "https://dailynews.co.tz/1-4tri-nyanzaga-gold-mine-set-to-transform-economy",
-   "summary": "MWANZA: THE Nyanzaga Gold Mine project in Sengerema District, Mwanza Region, has attracted an investment of approximately 1.4tri/-, making it one of the largest investments in the country\u2019s mining sector in the past 17 years. The project is expected to stimulate economic activities, create employment and expand business opportunities, with production scheduled to begin in \u2026 The post 1.4tri/- Nyanz",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T15:36+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.7,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 11.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "wildlife",
-    "tourism",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "b24ad966590c",
-   "title": "Uganda Advances Tourism Investment Through Digital Diplomacy and Destination Development",
-   "url": "https://www.travelandtourworld.com/news/article/uganda-advances-tourism-investment-through-digital-diplomacy-and-destination-development",
-   "summary": "Uganda is strengthening its tourism investment strategy through digital innovation, international partnerships and destination development. The Integrated Foreign Affairs System (IFAS) , launched on 7 December 2026, aims to improve coordination between government institutions and diplomatic missions, supporting international commercial engagement. The initiative complements Uganda's efforts to att",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T07:58+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "cf39d238c194",
-   "title": "Ruto Advisor Explains Ksh1.9 Trillion Data Centre Project Planned for Kilifi",
-   "url": "https://www.kenyans.co.ke/news/130528-ndii-defends-ksh19-trillion-kilifi-data-centre-amid-water-land-concerns",
-   "summary": "The proposed investment will sit on 405 acres of the Kilifi Creek and is estimated at Ksh1.9 trillion, with the first phase expected to cost approximately Ksh520 billion.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "d441af2168ba",
-   "title": "5 Dilemmas Facing Luxury Hotel Companies in 2027",
-   "url": "https://skift.com/2026/12/26/5-dilemmas-facing-luxury-hotel-companies-in-2027",
-   "summary": "Luxury hotel groups want to grow without compromising their brands\u2019 exclusivity or pricing power. The choices in 2026 on brands, ownership, revenue, and AI set up five dilemmas for 2027.",
-   "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 4,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.18,
-   "id": "9870eae38682",
-   "title": "Government Plans to Start Pangani Urban Planning in 2027/28 to Develop Tourism and Improve Land Use",
-   "url": "https://www.tanzaniainvest.com/tourism/pangani-urban-planning-tourism",
-   "summary": "Tanzania plans to begin urban planning in Pangani in the 2027/28 financial year to develop tourism and improve land use. The initiative aims to modernise the coastal town in the Tanga Region and reduce land ownership and use disputes.",
-   "kind": "item",
-   "source": "TanzaniaInvest \u2014 tourism",
-   "source_id": "tp-tanzaniainvest",
-   "tier": 2,
-   "country": "TZ",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-25",
-   "verdict": "weak"
-  },
-  {
-   "score": 55.4,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "visa",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "be8d5f355c92",
-   "title": "Saudi Arabia Extends Tourist Visa Stays to 90 Days and Eases Entry for GCC Residents",
-   "url": "https://www.travelandtourworld.com/news/article/saudi-arabia-extends-tourist-visa-stays-to-90-days-and-eases-entry-for-gcc-residents",
-   "summary": "Saudi Arabia extends tourist visas to 90 days and makes other changes. It has amended its Tourist Visa Regulations by increasing the allowed duration of stay for a single entry visa from 30 to 90 days, removing the profession based restriction on GCC Nationals wishing to visit Saudi Arabia and making it easier for International visitors to get a visa. This is aimed at simplifying travel procedures",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 55.4,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [
-    "advisory",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "b5c5b622f3e6",
-   "title": "Italy Highlights Wildfire and Extreme Weather Risks for Travellers to New Zealand",
-   "url": "https://www.travelandtourworld.com/news/article/italy-highlights-wildfire-and-extreme-weather-risks-for-travellers-to-new-zealand",
-   "summary": "Italy advises travellers to New Zealand to exercise caution due to the risk of wildfires and extreme weather. In light of the recent fire emergency in the Canterbury Region and the forecast for an intensification of El Nino throughout the South Pacific, Italy has highlighted the above issues for those travelling to NZ. The Italian Ministry of Foreign Affairs via their official travel advice site, ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 55.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 20,
-    "freshness": 17.0,
-    "undated": -6
-   },
-   "keywords": [
-    "collapse",
-    "flood"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "b71ebb970a89",
-   "title": "Environment Floods leave at least 115 dead in DR Congo capital The downpour, which lasted until Thursday, caused landslides and widespread havoc in the huge city of 17 million people that is stricken with poor drainage and infrastructure. Kinshasa provincial governor Daniel Bumba said clogged rivers had overflowed and buildings collapsed. \u00b7 2 min read",
-   "url": "https://www.newvision.co.ug/category/agriculture/floods-leave-at-least-115-dead-in-dr-congo-ca-NV_246338_122026",
-   "summary": "",
-   "kind": "item",
-   "source": "New Vision (Uganda)",
-   "source_id": "np-newvision-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 53.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "12ce49ba0c30",
-   "title": "IGP calls for discipline among officers",
-   "url": "https://dailynews.co.tz/igp-calls-for-discipline-among-officers",
-   "summary": "DAR ES SALAAM: INSPECTOR General of Police (IGP) Camillus Wambura has urged newly promoted senior police officers to use their positions to strengthen discipline, professionalism and public confidence in the Police Force, saying their new ranks carry greater responsibility to the nation. He said the promotions should translate into improved service delivery, timely responses to \u2026 The post IGP call",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T15:36+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "dc64bb438e32",
-   "title": "Digital shift set to reshape government legal services",
-   "url": "https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services",
-   "summary": "DAR ES SALAAM: TANZANIA is moving to reduce reliance on paperwork in government legal services through a digital platform designed to centralise legal processes, improve contract management, strengthen accountability and make legal information more accessible to citizens and public institutions. The Legal Sector Management Information System (LSMIS), developed under the Office of the Attorney Gene",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T15:36+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "92486a23ab62",
-   "title": "CHRISTMAS MESSAGE: Leaders urge love, unity",
-   "url": "https://dailynews.co.tz/christmas-message-leaders-urge-love-unity",
-   "summary": "DODOMA: PRESIDENT Dr Samia Suluhu Hassan has urged Tanzanians to use Christmas celebrations to strengthen love, unity and peaceful coexistence while observing road safety regulations during festive season travels. In her Christmas message shared on Instagram, President Samia said the commemoration of the birth of Jesus Christ offered an opportunity for Christians and other Tanzanians \u2026 The post CH",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T15:36+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.7,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 11.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "resort",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.18,
-   "id": "8982f9f7daa8",
-   "title": "USA Disney World Tightens Hotel Parking Rules During the Holiday Season",
-   "url": "https://www.travelandtourworld.com/news/article/usa-disney-world-tightens-hotel-parking-rules-during-the-holiday-season",
-   "summary": "Walt Disney World in Orlando, Florida, is attracting attention for its stricter hotel parking arrangements during the busy Christmas and New Year holiday season. With festive decorations, themed restaurants, elaborate Christmas displays and seasonal entertainment, Disney's resort hotels remain popular destinations for visitors who want experiences beyond the theme parks. However, reported changes ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T07:58+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "b0c9b5667358",
-   "title": "Drama as Khalwale Raises Alarm Over Police Presence Outside Kakamega Home",
-   "url": "https://www.kenyans.co.ke/news/130532-khalwale-raises-alarm-over-four-police-land-cruisers-outside-his-gate",
-   "summary": "Footage seen by this publication showed police officers in Land Cruiser vehicles stationed outside the gate, while one officer was seen walking around as he spoke on the phone.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "faa659d10efd",
-   "title": "Counties With the Most and Fewest Hospital Beds in 2026",
-   "url": "https://www.kenyans.co.ke/news/130387-counties-most-and-fewest-hospital-beds-2026",
-   "summary": "President William Ruto\u2019s administration is addressing county hospital bed shortages through national infrastructure projects and a Ksh177.2 billion health budget.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "accb5551e690",
-   "title": "Popular Kikuyu Musician Dies",
-   "url": "https://www.kenyans.co.ke/news/130530-kikuyu-musician-peter-kigia-dead-family-confirms",
-   "summary": "The legendary musician was famed for hit songs as the lead member of the Chania River Boys Band, which later rebranded as Chania River Band.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "e7a9a9bce6c5",
-   "title": "NTSA Explains What Inspectors Check Before Banning Vehicles From Roads",
-   "url": "https://www.kenyans.co.ke/news/130522-ntsa-outlines-vehicle-checks-festive-season-inspections-continue",
-   "summary": "The authority is currently undertaking inspections along major highways amid the festive rush in an effort to reduce road crashes.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "1670f60c4c7c",
-   "title": "Eugene Wamalwa sets tough terms for 2027 coalition talks",
-   "url": "https://nation.africa/kenya/news/politics/eugene-wamalwa-sets-tough-terms-for-2027-coalition-talks-11261374",
-   "summary": "DAP-Kenya vows to field candidates nationwide.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "967ca885dca8",
-   "title": "The land bill hanging over Ruto\u2019s mega projects",
-   "url": "https://nation.africa/kenya/news/the-land-bill-hanging-over-ruto-s-mega-projects-11261358",
-   "summary": "NLC grapples with delayed compensation, ownership disputes and funding gaps.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "7142f14f34a4",
-   "title": "Six arrested over Christmas Eve killing of young lawyer in Ringa",
-   "url": "https://nation.africa/kenya/counties/homa-bay/six-arrested-over-christmas-eve-killing-of-young-lawyer-in-ringa-11261328",
-   "summary": "A search of one of the suspects' residences led to the recovery of two machetes.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "3c21fb58e858",
-   "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
-   "url": "https://nation.africa/kenya/news/africa/crowd-crush-kills-19-in-nigeria-after-false-report-of-christmas-food-handout-11261306",
-   "summary": "Death toll includes 15 females and four males, one of them a minor.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 53.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.0,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5d303502eed3",
-   "title": "Governor Susan Kihika seeks to move street families to a rescue centre",
-   "url": "https://nation.africa/kenya/videos/governor-susan-kihika-seeks-to-move-street-families-to-a-rescue-centre-11261304",
-   "summary": "",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
    "tier": 2,
    "country": "KE",
    "category": "press",
