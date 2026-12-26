@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-26-evening",
+  "date": "2026-12-26",
+  "dateDisplay": "Saturday, 26 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Kenya wants a private partner for a 451km Nairobi–Mombasa toll road, and has not set the toll",
+  "bodyHtml": "<p><strong>Kenya wants a private partner for a 451km Nairobi–Mombasa toll road, and has not set the toll</strong><br><em>🌆 Evening Wrap · Sat 26 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Kenya wants a private partner for a 451km Nairobi–Mombasa toll road, and has not set the toll</span></p>\n<p>The National Infrastructure Fund and KeNHA want at least US$60 million in equity from the winner, who would help run the road for about 30 years. It would run from Mlolongo to Changamwe, with 399km made dual carriageway. Applications close on 21 January <strong>(joint release, 24 Dec)</strong>.</p>\n<p><strong>Careful with the KSh 6.</strong> Some reports quote KSh 6 to 36 a kilometre <strong>(Kenyans.co.ke, 26 Dec)</strong>. The release gives no rate. At KSh 6, the full run costs KSh 2,706 one way <strong>(our arithmetic)</strong>. The project still needs a feasibility study and board approval.</p>\n<p><strong>Read.</strong> Tsavo and coast lodges would pay on guest transfers and again on every supply truck <strong>(our inference)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: leave tolls out of 2027 rates. Add a toll pass-through clause to any transfer or supply contract running into 2028.</span><br><span class=\"tagline\">🏷 Beach, Bush, City | Kenya | Confirmed | impact:margin</span></p>\n<p><span class=\"item-head\">2️⃣ Airline passengers are barred from carrying power banks above 100Wh from Friday 1 January 2027</span></p>\n<p>Airlines could approve up to 160Wh; that route goes. The ceiling is two each, with no exceptions. Spare batteries fall from 20 to 18 unless the airline agrees to more <strong>(IATA, 2027 changes list)</strong>. We found no notice from an East African regulator.</p>\n<p>100Wh is roughly 27,000mAh. Film crews and photographers are the guests most likely to be over.</p>\n<p><span class=\"sowhat\">🎯 So what: warn guests flying out from Friday now, before they pack. Camps: offer charging in the vehicle.</span><br><span class=\"tagline\">🏷 Bush, Beach, City | Kenya, Uganda, Tanzania, Rwanda | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ Kampala police arrested 100 suspected drink-drivers in three hours this morning</span></p>\n<p>The sweep ran from 3am to 6am. Kabalagala had 10 arrests and Entebbe seven <strong>(Nile Post, 26 Dec)</strong>. All are due in court on Monday <strong>(NTV Uganda, 26 Dec)</strong>. A similar sweep on 13 December caught 106 <strong>(Daily Monitor)</strong>. Police say it will continue past New Year.</p>\n<p><span class=\"sowhat\">🎯 So what: sell the New Year&#x27;s Eve ticket with a room or a booked driver, and hold back a few rooms for guests who decide at 2am.</span><br><span class=\"tagline\">🏷 City | Uganda | Confirmed | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified deal in our five markets tonight.<br>🇪🇹 Ethiopian Airlines plans to open the 100-unit Chaka Skylight Hotel above Addis on 7 January <strong>(Birr Metrics, 20 Dec)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇹🇿 The heavy-rain advisory for Dar, Tanga, Mafia, Unguja and Pemba runs through Sunday <strong>(TMA via The Citizen, issued 23 Dec)</strong>. Check Sunday&#x27;s boat trips.<br>🇰🇪 A man of 28 drowned at Butwani Beach, Malindi, on Christmas Day <strong>(Nairobi News, 26 Dec)</strong>.<br>🇺🇬 Marine police advise no swimming after 6pm or where there is no lifeguard <strong>(Nile Post, 25 Dec)</strong>.<br>🇰🇪 Road inspectors can ground unroadworthy vehicles. Get idle vans checked first <strong>(NTSA via Kenyans.co.ke, 26 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇹🇿 Mainland parks took TSh 323.5bn from 884,383 visitors in July–November; the Serengeti earned 59% <strong>(TANAPA via Tranquillity News, 24 Dec)</strong>. No year-earlier figure was given.<br>🇹🇿 Draft civil aviation rules go to stakeholders in Dar on 28–30 December <strong>(TCAA, 16 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> Germany&#x27;s current Kenya advice; hotelsafrica.org&#x27;s front page.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-26-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-26-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-25-evening",
   "date": "2026-12-25",
   "dateDisplay": "Friday, 25 December 2026",
@@ -1630,6 +1639,67 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Kenya wants a private partner for a 451km Nairobi–Mombasa toll road, and has not set the toll",
+  "body": "The National Infrastructure Fund and KeNHA want at least US$60 million in equity from the winner, who would help run the road for about 30 years. It would run from Mlolongo to Changamwe, with 399km made dual carriageway. Applications close on 21 January *(joint release, 24 Dec)*. **Careful with the KSh 6.** Some reports quote KSh 6 to 36 a kilometre *(Kenyans.co.ke, 26 Dec)*. The release gives no rate. At KSh 6, the full run costs KSh 2,706 one way *(our arithmetic)*. The project still needs a feasibility study and board approval. **Read.** Tsavo and coast lodges would pay on guest transfers and again on every supply truck *(our inference)*.",
+  "sowhat": "🎯 So what: leave tolls out of 2027 rates. Add a toll pass-through clause to any transfer or supply contract running into 2028.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-26-evening",
+  "date": "2026-12-26",
+  "dateDisplay": "Saturday, 26 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Airline passengers are barred from carrying power banks above 100Wh from Friday 1 January 2027",
+  "body": "Airlines could approve up to 160Wh; that route goes. The ceiling is two each, with no exceptions. Spare batteries fall from 20 to 18 unless the airline agrees to more *(IATA, 2027 changes list)*. We found no notice from an East African regulator. 100Wh is roughly 27,000mAh. Film crews and photographers are the guests most likely to be over.",
+  "sowhat": "🎯 So what: warn guests flying out from Friday now, before they pack. Camps: offer charging in the vehicle.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda, Tanzania, Rwanda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-26-evening",
+  "date": "2026-12-26",
+  "dateDisplay": "Saturday, 26 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kampala police arrested 100 suspected drink-drivers in three hours this morning",
+  "body": "The sweep ran from 3am to 6am. Kabalagala had 10 arrests and Entebbe seven *(Nile Post, 26 Dec)*. All are due in court on Monday *(NTV Uganda, 26 Dec)*. A similar sweep on 13 December caught 106 *(Daily Monitor)*. Police say it will continue past New Year.",
+  "sowhat": "🎯 So what: sell the New Year's Eve ticket with a room or a booked driver, and hold back a few rooms for guests who decide at 2am.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-26-evening",
+  "date": "2026-12-26",
+  "dateDisplay": "Saturday, 26 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Tanzania's hotels, restaurants and tour firms must take electronic payment only from 1 January 2027",
   "body": "The revenue authority confirmed the enforcement date to operators in Arusha on Tuesday *(Daily News, 24 Dec)*. Government Notice 158C covers rooms, food, drinks and \"tourism-related services\". It binds the guest as well as the property. Cards, transfers and mobile money count. **The gap.** The Order sets no penalty and never defines tourism services *(Bowmans, 2 Aug)*. Nor does it say whether Zanzibar is covered. Tour operators back the switch but want a ruling on tips *(Daily News)*. **Read.** Trouble starts with the bar bill at a camp whose network is down *(our inference)*.",
@@ -10283,4 +10353,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-26 11:35";
+window.BUILT_AT = "2026-12-26 15:04";

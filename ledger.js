@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-26 11:37",
+ "updated": "2026-12-26 15:05",
  "stats": {
-  "total": 309,
-  "open": 149,
+  "total": 311,
+  "open": 151,
   "resolved": 153,
   "correct": 111,
   "partial": 2,
@@ -1692,6 +1692,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P320",
+   "made_date": "2026-12-26",
+   "edition": "pulse-2026-12-26-evening",
+   "claim": "No official toll rate for the Nairobi-Mombasa toll road will be published by 31 March 2027, although some reports already quote KSh 6 to KSh 36 a kilometre",
+   "resolution_criteria": "Search nifkenya.co.ke, kenha.co.ke, the Kenya Gazette and Kenyan national press to 31 Mar 2027. An official NIF, KeNHA or gazetted document setting a per-kilometre toll for this road = incorrect; a proposal or interview figure does not count; none found = correct",
+   "resolve_by": "2027-03-31",
+   "market": "KE",
+   "segment": "Beach|Bush|City",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://nifkenya.co.ke/2026/12/24/firms-invited-to-prequalify-nairobi-mombasa-road/",
+   "overdue": false
+  },
+  {
    "id": "P308",
    "made_date": "2026-12-21",
    "edition": "pulse-2026-12-21-evening",
@@ -2217,6 +2233,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://support.google.com/hotelprices/answer/9238461",
+   "overdue": false
+  },
+  {
+   "id": "P321",
+   "made_date": "2026-12-26",
+   "edition": "pulse-2026-12-26-evening",
+   "claim": "Main construction of the 451km Nairobi-Mombasa toll road will not start by 30 June 2027, despite press reports of an early-2027 start - the feasibility study, board approval and main tender all come first",
+   "resolution_criteria": "KeNHA, NIF or Kenyan national press to 30 Jun 2027. A signed main contract with the contractor on site on the Kyumvi-Mariakani section by that date = incorrect; otherwise = correct",
+   "resolve_by": "2027-06-30",
+   "market": "KE",
+   "segment": "Beach|Bush|City",
+   "confidence": "medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://nifkenya.co.ke/2026/12/24/firms-invited-to-prequalify-nairobi-mombasa-road/",
    "overdue": false
   },
   {
