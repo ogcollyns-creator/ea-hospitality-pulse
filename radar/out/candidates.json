@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-26T18:45:46+03:00",
+ "generated": "2026-12-26T21:40:35+03:00",
  "slot": "evening",
  "window_start": 1798200000,
- "observations_in_window": 337,
+ "observations_in_window": 356,
  "deduped_against": 27,
  "candidates": [
   {
-   "score": 61.9,
+   "score": 58.7,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 16.3,
+    "freshness": 13.1,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +40,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 47.8,
+   "score": 45.6,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 2.2,
+    "freshness": 0.0,
     "undated": -6,
     "page_change": -4
    },
@@ -74,13 +74,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 100.0,
+   "score": 96.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 32,
-    "freshness": 13.6,
+    "freshness": 10.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -114,13 +114,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 90.0,
+   "score": 86.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 13.6,
+    "freshness": 10.4,
     "corroborated": 10
    },
    "keywords": [],
@@ -143,16 +143,49 @@
    ],
    "first_seen": "2026-12-26T13:09+03:00",
    "published": "2026-12-26",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 84.3,
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "ed7fe40c753d",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-26T21:40+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 81.1,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 7.9,
+    "freshness": 4.7,
     "corroborated": 10,
     "shock": 18
    },
@@ -185,39 +218,6 @@
    "first_seen": "2026-12-26T07:58+03:00",
    "published": "2026-12-26",
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.4,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.8,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "a0bef209cef1",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-26T18:43+03:00",
-   "published": "2026-12-22",
-   "verdict": "CHECK \u2014 source date older than the window"
   },
   {
    "score": 78.4,
@@ -260,29 +260,27 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.6,
+   "score": 78.2,
    "components": {
     "tier": 40,
     "category": 32,
-    "lead": 12.0,
-    "relevance": 8,
-    "freshness": 13.6,
-    "stale_trap": -25,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 16.6,
+    "stale_trap": -10,
     "page_change": -4
    },
-   "keywords": [
-    "fee"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "55c52c3b13db",
-   "title": "[page changed] Federal Register \u2014 CDC notices",
-   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
-   "summary": "Federal Register Documents published on or after 11/26/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Mon, 28 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "dedupe_similarity": 0.12,
+   "id": "a0bef209cef1",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
    "kind": "page-change",
-   "source": "Federal Register \u2014 CDC notices",
-   "source_id": "us-fedreg-cdc",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
    "tier": 1,
    "country": "REG",
    "category": "advisory",
@@ -290,8 +288,8 @@
     "city",
     "bush"
    ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-17",
+   "first_seen": "2026-12-26T18:43+03:00",
+   "published": "2026-12-22",
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
@@ -333,13 +331,122 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.0,
+   "score": 74.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "camp",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "fb1146d5d5a5",
+   "title": "How to Choose the Best AI Tools for Campgrounds and RV Parks in 2027: Missed Calls, Reservations and Guest Messages",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136248/how-to-choose-the-best-ai-tools-for-campgrounds-and-rv-parks-in-2027-missed-calls-reservations-and-guest-messages",
+   "summary": "Dextr AI compares four types of AI tools for campgrounds and RV parks, with case studies showing 94% staff-free call handling and 34% revenue growth at two Texas properties.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T21:40+03:00",
+   "published": "2026-12-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 74.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "564c419976c3",
+   "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
+   "summary": "A buyer's guide comparing AI reservation platforms on PMS write-access, cost per confirmed booking, and setup time, with Dextr AI presented as the primary solution.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T21:40+03:00",
+   "published": "2026-12-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 10.4,
+    "stale_trap": -25,
+    "page_change": -4
+   },
+   "keywords": [
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "55c52c3b13db",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/26/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Mon, 28 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-26T13:09+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 72.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 13.6,
+    "freshness": 10.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -367,114 +474,6 @@
     "beach"
    ],
    "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 75.2,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 13.6,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "0ee3e12c037b",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-22",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 74.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "permit",
-    "route",
-    "summit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "e2a54f4f5fb9",
-   "title": "Taiwan Sets Winter Rules for Adventure Travel on Seven Yushan National Park Trails in 2027",
-   "url": "https://www.travelandtourworld.com/news/article/taiwan-sets-winter-rules-for-adventure-travel-on-seven-yushan-national-park-trails-in-2027",
-   "summary": "Image Source: Yushan National Park Headquarters Taiwan will apply its annual winter hiking restrictions on seven designated routes in Yushan National Park from 1 January to 31 March 2027. The Yushan National Park Headquarters announced the measures on 22 December to protect hikers from freezing conditions in ecological protection areas above 3,000 metres. Applications for single-day ascents of Mou",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "5d7e5e0b9537",
-   "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
-   "summary": "A buyer's guide comparing AI reservation platforms on PMS write-access, cost per confirmed booking, and setup time, with Dextr AI presented as the primary solution.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
    "published": "2026-12-26",
    "verdict": "CONSIDER"
   },
@@ -517,13 +516,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 69.5,
+   "score": 72.0,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 7.9,
+    "freshness": 10.4,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -531,7 +530,7 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "e903ce7c98c2",
+   "id": "0ee3e12c037b",
    "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
    "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
    "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
@@ -545,16 +544,54 @@
     "city",
     "bush"
    ],
-   "first_seen": "2026-12-26T07:57+03:00",
+   "first_seen": "2026-12-26T13:09+03:00",
    "published": "2026-12-22",
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 69.2,
+   "score": 71.0,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 32,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "permit",
+    "route",
+    "summit"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "e2a54f4f5fb9",
+   "title": "Taiwan Sets Winter Rules for Adventure Travel on Seven Yushan National Park Trails in 2027",
+   "url": "https://www.travelandtourworld.com/news/article/taiwan-sets-winter-rules-for-adventure-travel-on-seven-yushan-national-park-trails-in-2027",
+   "summary": "Image Source: Yushan National Park Headquarters Taiwan will apply its annual winter hiking restrictions on seven designated routes in Yushan National Park from 1 January to 31 March 2027. The Yushan National Park Headquarters announced the measures on 22 December to protect hikers from freezing conditions in ecological protection areas above 3,000 metres. Applications for single-day ascents of Mou",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.4,
    "components": {
     "tier": 20,
     "category": 5,
-    "lead": 2.4,
+    "lead": 3.6,
     "relevance": 12,
     "freshness": 19.8,
     "corroborated": 10
@@ -567,10 +604,47 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.22,
-   "id": "c18c2853331f",
+   "id": "e76e26cfb7a4",
    "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
    "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
    "summary": "A supplier-authored guide positioning Dextr AI as the top pick among five AI marketing platform types for converting past guests and inquiries into direct hotel bookings.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T21:40+03:00",
+   "published": "2026-12-26",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "hotel",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "5d7e5e0b9537",
+   "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
+   "summary": "A buyer's guide comparing AI reservation platforms on PMS write-access, cost per confirmed booking, and setup time, with Dextr AI presented as the primary solution.",
    "kind": "item",
    "source": "Hospitality Net: Africa openings",
    "source_id": "dev-hospitalitynet-openings",
@@ -584,7 +658,7 @@
    ],
    "first_seen": "2026-12-26T18:44+03:00",
    "published": "2026-12-26",
-   "verdict": "weak"
+   "verdict": "CONSIDER"
   },
   {
    "score": 68.4,
@@ -661,13 +735,83 @@
    "verdict": "weak"
   },
   {
-   "score": 68.2,
+   "score": 66.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 4.7,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "e903ce7c98c2",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-26T07:57+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 66.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "booking",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.22,
+   "id": "c18c2853331f",
+   "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
+   "summary": "A supplier-authored guide positioning Dextr AI as the top pick among five AI marketing platform types for converting past guests and inquiries into direct hotel bookings.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 16.6,
     "corroborated": 10
    },
    "keywords": [
@@ -697,13 +841,13 @@
    "verdict": "weak"
   },
   {
-   "score": 68.0,
+   "score": 64.8,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 13.6,
+    "freshness": 10.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -720,118 +864,6 @@
    "kind": "item",
    "source": "Nation Africa: Kenya business",
    "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 36,
-    "freshness": 7.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax",
-    "fee",
-    "visa",
-    "gazette",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.18,
-   "id": "d67f3dcef840",
-   "title": "Mexico to Increase Entry Fees and Visa Charges for International Travellers in 2027",
-   "url": "https://www.travelandtourworld.com/news/article/mexico-to-increase-entry-fees-and-visa-charges-for-international-travellers-in-2027",
-   "summary": "Mexico is to raise both entry and visa costs for foreign visitors from 1 January 2027. A federal tourism tax will be increased by 17.8% \u2013 rising to MXN 1,158 from MXN 983. Regular consular visa costs will also increase by around 65.5%. The Mexican government published the decree amending the Federal Fees Law (Ley Federal de Derechos) on 13 November 2026 in the Diario Oficial de la Federaci\u00f3n (DOF)",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T07:58+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "advisory",
-    "eta",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "93ef71b4863e",
-   "title": "Can Tourists Bring Vapes to Thailand? UK Updates Travel Advice With Fine Details",
-   "url": "https://www.travelandtourworld.com/news/article/can-tourists-bring-vapes-to-thailand-uk-updates-travel-advice-with-fine-details",
-   "summary": "The United Kingdom has updated its travel advice for Thailand, clarifying the penalties international visitors could face for carrying electronic cigarettes and associated vaping products into the country. The Foreign, Commonwealth and Development Office (FCDO) revised its guidance on 22 December 2026, highlighting typical fines ranging from 5,000 to 30,000 Thai baht, confiscation of equipment and",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 66.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 13.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee",
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.44,
-   "id": "65f84886e9fb",
-   "title": "State Unveils Details of 451KM Nairobi-Mombasa Toll Highway as Plans Take Shape",
-   "url": "https://www.kenyans.co.ke/news/130529-nairobi-mombasa-highway-project-awaits-final-approval-government-seeks-investors",
-   "summary": "Upon completion of the Ksh154 billion project, motorists using the highway will be charged toll fees ranging from Ksh6 to Ksh36.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
    "tier": 2,
    "country": "KE",
    "category": "press",
@@ -916,118 +948,163 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "36cab19ae7e9",
-   "title": "Murkomen Issues Fresh Warning to Clergy Ahead of 2027 General Election",
-   "url": "https://www.kenyans.co.ke/news/130539-murkomen-calls-out-religious-leaders-over-alleged-silence-opposition-politicians",
-   "summary": "Murkomen's remarks follow heated exchanges over alleged plots to interfere with the credibility of the August 2027 general elections.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "b6c4c00068da",
-   "title": "Mudavadi Reveals Key Decisions Reached at Bukhungu III",
-   "url": "https://www.kenyans.co.ke/news/130533-mudavadi-proposes-new-economic-body-drive-western-kenyas-development",
-   "summary": "The Bukhungu 3 declaration brought together leaders from Western Kenya and members of the public as the much-anticipated 2027 general election draws closer.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "71bfa7310199",
-   "title": "Mudavadi unveils Luhya nation economic plan as Bukhungu III backs Ruto re-election",
-   "url": "https://nation.africa/kenya/news/politics/mudavadi-unveils-luhya-nation-economic-plan-as-bukhungu-iii-backs-ruto-re-election-11261404",
-   "summary": "Bukhungu III comes at a time when Sifuna's rise has jolted veteran politicians into stepping up...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
    "score": 63.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "05824b914fa5",
+   "title": "World Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
+   "url": "https://www.newvision.co.ug/category/world/zelensky-warns-of-russia-strikes-before-new-y-NV_246354_122026",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T21:40+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 63.1,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 36,
+    "freshness": 4.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax",
+    "fee",
+    "visa",
+    "gazette",
+    "tourism"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "d67f3dcef840",
+   "title": "Mexico to Increase Entry Fees and Visa Charges for International Travellers in 2027",
+   "url": "https://www.travelandtourworld.com/news/article/mexico-to-increase-entry-fees-and-visa-charges-for-international-travellers-in-2027",
+   "summary": "Mexico is to raise both entry and visa costs for foreign visitors from 1 January 2027. A federal tourism tax will be increased by 17.8% \u2013 rising to MXN 1,158 from MXN 983. Regular consular visa costs will also increase by around 65.5%. The Mexican government published the decree amending the Federal Fees Law (Ley Federal de Derechos) on 13 November 2026 in the Diario Oficial de la Federaci\u00f3n (DOF)",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T07:58+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 63.0,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "advisory",
+    "eta",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "93ef71b4863e",
+   "title": "Can Tourists Bring Vapes to Thailand? UK Updates Travel Advice With Fine Details",
+   "url": "https://www.travelandtourworld.com/news/article/can-tourists-bring-vapes-to-thailand-uk-updates-travel-advice-with-fine-details",
+   "summary": "The United Kingdom has updated its travel advice for Thailand, clarifying the penalties international visitors could face for carrying electronic cigarettes and associated vaping products into the country. The Foreign, Commonwealth and Development Office (FCDO) revised its guidance on 22 December 2026, highlighting typical fines ranging from 5,000 to 30,000 Thai baht, confiscation of equipment and",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 62.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 10.4,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.44,
+   "id": "65f84886e9fb",
+   "title": "State Unveils Details of 451KM Nairobi-Mombasa Toll Highway as Plans Take Shape",
+   "url": "https://www.kenyans.co.ke/news/130529-nairobi-mombasa-highway-project-awaits-final-approval-government-seeks-investors",
+   "summary": "Upon completion of the Ksh154 billion project, motorists using the highway will be charged toll fees ranging from Ksh6 to Ksh36.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T13:09+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.6,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 2.2,
+    "freshness": 0.0,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -1052,117 +1129,6 @@
    "first_seen": "2026-12-26T02:44+03:00",
    "published": "2026-12-22",
    "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 62.3,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 12,
-    "freshness": 16.3,
-    "corroborated": 10
-   },
-   "keywords": [
-    "electricity",
-    "investment"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "3af91ee42d5a",
-   "title": "Africa advised to scale up clean energy investment",
-   "url": "https://dailynews.co.tz/africa-advised-to-scale-up-clean-energy-investment",
-   "summary": "DAR ES SALAAM: AFRICA must significantly accelerate investment in renewable energy, particularly solar and wind power, if it is to address its widening electricity generation gap and achieve universal access to affordable, reliable and sustainable energy, Prof Sospeter Muhongo has said. Prof Muhongo, a former President of the Geological Society of Africa, argues that the \u2026 The post Africa advised ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T15:36+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "seat",
-    "airport",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "0bdb11b22652",
-   "title": "Norway Travel Changes as Ryanair Plans Oslo Gardermoen Exit and Torp Expansion",
-   "url": "https://www.travelandtourworld.com/news/article/norway-travel-changes-as-ryanair-plans-oslo-gardermoen-exit-and-torp-expansion",
-   "summary": "Image Credit: Ryanair Norway's holidaymakers planning European trips in summer 2027 will need to reconsider their airport choices as Ryanair prepares to discontinue services from Oslo Gardermoen Airport at the end of March. The airline announced its decision on 23 December 2026, citing rising airport charges and estimating that the withdrawal will remove 365,000 annual seats from Gardermoen. Howev",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport",
-    "beach",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.38,
-   "id": "e2b7b5d4ceb7",
-   "title": "Sri Lanka to Welcome Beijing Capital Airlines Flights Ahead of Chinese New Year",
-   "url": "https://www.travelandtourworld.com/news/article/sri-lanka-to-welcome-beijing-capital-airlines-flights-ahead-of-chinese-new-year",
-   "summary": "Sri Lanka is set to welcome the return of Beijing Capital Airlines' nonstop flights from Beijing Daxing International Airport to Colombo on 16 January 2027, providing Chinese holidaymakers with another travel option ahead of the Lunar New Year celebrations. The Embassy of Sri Lanka in Beijing confirmed the restoration of the twice-weekly service, which will operate until at least 27 March 2027 und",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
   },
   {
    "score": 61.6,
@@ -1231,6 +1197,111 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
+   "score": 61.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "36cab19ae7e9",
+   "title": "Murkomen Issues Fresh Warning to Clergy Ahead of 2027 General Election",
+   "url": "https://www.kenyans.co.ke/news/130539-murkomen-calls-out-religious-leaders-over-alleged-silence-opposition-politicians",
+   "summary": "Murkomen's remarks follow heated exchanges over alleged plots to interfere with the credibility of the August 2027 general elections.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "b6c4c00068da",
+   "title": "Mudavadi Reveals Key Decisions Reached at Bukhungu III",
+   "url": "https://www.kenyans.co.ke/news/130533-mudavadi-proposes-new-economic-body-drive-western-kenyas-development",
+   "summary": "The Bukhungu 3 declaration brought together leaders from Western Kenya and members of the public as the much-anticipated 2027 general election draws closer.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.0,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "71bfa7310199",
+   "title": "Mudavadi unveils Luhya nation economic plan as Bukhungu III backs Ruto re-election",
+   "url": "https://nation.africa/kenya/news/politics/mudavadi-unveils-luhya-nation-economic-plan-as-bukhungu-iii-backs-ruto-re-election-11261404",
+   "summary": "Bukhungu III comes at a time when Sifuna's rise has jolted veteran politicians into stepping up...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
    "score": 60.4,
    "components": {
     "tier": 20,
@@ -1266,184 +1337,113 @@
    "verdict": "weak"
   },
   {
-   "score": 58.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 7.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "cancel",
-    "airport",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "909046013e7a",
-   "title": "US Winter Storms Disrupt Christmas Air Travel With 360 Flight Cancellations",
-   "url": "https://www.travelandtourworld.com/news/article/us-winter-storms-disrupt-christmas-air-travel-with-360-flight-cancellations",
-   "summary": "Christmas is one of the busiest periods for US air travel, as families reunite and holidaymakers head to seasonal destinations. This year, severe winter weather complicated plans on December 25, with snow, strong winds and heavy rain affecting airport operations in several regions. Flight-tracking figures reported on Christmas Day indicated more than 3 60 cancellations and around 1,860 delays acro",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T07:58+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "airport",
-    "tourism",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "96da6ffc922d",
-   "title": "Australia Tourism Growth Reflects Festival Shift as 2027 Year of Tourism Approaches",
-   "url": "https://www.travelandtourworld.com/news/article/australia-tourism-growth-reflects-festival-shift-as-2027-year-of-tourism-approaches",
-   "summary": "International holiday travel to Australia reached 3.7 million trips through September 2026, with seasonal timing playing a visible role in the figures. Data from Tourism Research Australia shows holiday expenditure rose 10 percent year-on-year to A$13.3 billion while shorter stays persisted. The Mid-Autumn Festival moved into the September quarter of 2026 rather than the December quarter of 2025, ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.2,
+   "score": 59.1,
    "components": {
     "tier": 20,
     "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6,
-    "shock": 18
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 13.1,
+    "corroborated": 10
    },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
+   "keywords": [
+    "electricity",
+    "investment"
    ],
+   "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "247b19456a72",
-   "title": "16-Year-Old Girl Dies in Suspected Christmas Night Arson Attack in Buyende",
-   "url": "https://nilepost.co.ug/crime/396935/16-year-old-girl-dies-in-suspected-christmas-night-arson-attack-in-buyende",
-   "summary": "",
+   "id": "3af91ee42d5a",
+   "title": "Africa advised to scale up clean energy investment",
+   "url": "https://dailynews.co.tz/africa-advised-to-scale-up-clean-energy-investment",
+   "summary": "DAR ES SALAAM: AFRICA must significantly accelerate investment in renewable energy, particularly solar and wind power, if it is to address its widening electricity generation gap and achieve universal access to affordable, reliable and sustainable energy, Prof Sospeter Muhongo has said. Prof Muhongo, a former President of the Geological Society of Africa, argues that the \u2026 The post Africa advised ",
    "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
+   "source": "Daily News (Tanzania)",
+   "source_id": "np-dailynews-tz",
    "tier": 2,
-   "country": "UG",
+   "country": "TZ",
    "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": null,
+   "first_seen": "2026-12-26T15:36+03:00",
+   "published": "2026-12-26",
    "verdict": "weak"
   },
   {
-   "score": 58.0,
+   "score": 59.0,
    "components": {
-    "tier": 20,
-    "category": 24,
+    "tier": 5,
+    "category": 5,
     "lead": 2.4,
-    "relevance": 8,
-    "freshness": 13.6,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "15bad268d49c",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sat Dec 26 2026 ANTIMICROBIAL STEWARDSHIP (374): ANTIMICROBIAL RESISTANCE, INTENSIVE CARE ",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T13:09+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 58.0,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 13.6,
+    "relevance": 20,
+    "freshness": 16.6,
     "corroborated": 10
    },
    "keywords": [
-    "fuel"
+    "seat",
+    "airport",
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.25,
-   "id": "453d39cac413",
-   "title": "Former Petroleum PS Reveals Fuel Blunder Which Led to Resignation from Ruto Govt",
-   "url": "https://www.kenyans.co.ke/news/130531-former-ps-mohamed-liban-breaks-silence-controversial-fuel-importation-deal",
-   "summary": "The former Ruto PS was among five officials accused of manipulating fuel stock data, which, according to the government, was used to justify the irregular procurement of an emergency fuel cargo that resulted in a Ksh4.8 billion loss.",
+   "id": "0bdb11b22652",
+   "title": "Norway Travel Changes as Ryanair Plans Oslo Gardermoen Exit and Torp Expansion",
+   "url": "https://www.travelandtourworld.com/news/article/norway-travel-changes-as-ryanair-plans-oslo-gardermoen-exit-and-torp-expansion",
+   "summary": "Image Credit: Ryanair Norway's holidaymakers planning European trips in summer 2027 will need to reconsider their airport choices as Ryanair prepares to discontinue services from Oslo Gardermoen Airport at the end of March. The airline announced its decision on 23 December 2026, citing rising airport charges and estimating that the withdrawal will remove 365,000 annual seats from Gardermoen. Howev",
    "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-26T13:09+03:00",
+   "first_seen": "2026-12-26T18:44+03:00",
+   "published": "2026-12-26",
+   "verdict": "weak"
+  },
+  {
+   "score": 59.0,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 16.6,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airport",
+    "beach",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.38,
+   "id": "e2b7b5d4ceb7",
+   "title": "Sri Lanka to Welcome Beijing Capital Airlines Flights Ahead of Chinese New Year",
+   "url": "https://www.travelandtourworld.com/news/article/sri-lanka-to-welcome-beijing-capital-airlines-flights-ahead-of-chinese-new-year",
+   "summary": "Sri Lanka is set to welcome the return of Beijing Capital Airlines' nonstop flights from Beijing Daxing International Airport to Colombo on 16 January 2027, providing Chinese holidaymakers with another travel option ahead of the Lunar New Year celebrations. The Embassy of Sri Lanka in Beijing confirmed the restoration of the twice-weekly service, which will operate until at least 27 March 2027 und",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-26T18:44+03:00",
    "published": "2026-12-26",
    "verdict": "weak"
   }
