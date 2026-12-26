@@ -4,8 +4,9 @@ slug: tanzania-cashless-order-11803-card-terminals
 description: The tourism payment order has been law since July. What runs out on 31 December is the fit-out window, and the consequence Parliament attached to the power is a condition on asset transfers.
 category: Big Read
 updated: 2026-12-26
+image: "img/editions/tanzania-cashless-order-11803-card-terminals.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 In Arusha this week, in a room of tour operators and bankers, the question that mattered was not whether Tanzanian tourism would go cashless. It was what happens on 1 January. Mathew Dismass, described by the Daily News as the acting TRA regional manager, supplied the date. He was reported as saying that "the mandatory cashless system for all tourism transactions will commence on January 1, 2027". Wilbard Chambulo, who chairs the Tanzania Association of Tour Operators, supplied the industry's answer in one sentence. "We as tour operators are ready to embrace the new cashless transaction system."
 
 Both remarks are slightly misleading, because the rule everyone in that room is preparing for has been law since the first of July.
