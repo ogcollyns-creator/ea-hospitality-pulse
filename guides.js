@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "tanzania-cashless-order-11803-card-terminals",
+  "title": "Tanzania goes cashless on 1 January. The country has 11,803 card terminals",
+  "description": "The tourism payment order has been law since July. What runs out on 31 December is the fit-out window, and the consequence Parliament attached to the power is a condition on asset transfers.",
+  "category": "Big Read",
+  "updated": "2026-12-26",
+  "readMins": 8,
+  "image": "img/editions/tanzania-cashless-order-11803-card-terminals.jpg"
+ },
+ {
   "slug": "mombasa-christmas-charters-no-rate-in-the-account",
   "title": "Three charters, 1,050 Italians, 95 to 98 per cent full. Not one account of Mombasa's Christmas carries a rate.",
   "description": "Three charter flights put 1,050 Italian visitors on Kenya's coast on Christmas Eve, and coastal occupancy sat at 95 to 98 per cent on 23 December. None of the week's accounts of the arrivals says what the beds were sold for, every link above the bedroom door belongs to somebody else, and the same Italian group cancelled possible Kenya charter departures once before.",
