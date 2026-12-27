@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-27T07:49:53+03:00",
- "slot": "morning",
- "window_start": 1798297200,
- "observations_in_window": 179,
+ "generated": "2026-12-27T13:25:21+03:00",
+ "slot": "midday",
+ "window_start": 1798344000,
+ "observations_in_window": 101,
  "deduped_against": 24,
  "candidates": [
   {
-   "score": 65.3,
+   "score": 59.2,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +40,153 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 86.1,
+   "score": 96.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "24023ebb3f24",
+   "title": "SitRep N\u00b0225/MVE-BDBV/25/12/2026",
+   "url": "https://insp.cd/sitrep-n225-mve-bdbv-25-12-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 82.8,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "stale_trap": -25,
+    "page_change": -4
+   },
+   "keywords": [
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "4238babd4ab2",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/27/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Mon, 28 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 82.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "suspend",
+    "protest",
+    "flight"
+   ],
+   "shock_terms": [
+    "suspends all"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "7468db498ef5",
+   "title": "News By Agencies | Dec 27, 2026 3. Beirut suspends all flights as protests block roads again after Christmas pause",
+   "url": "https://nilepost.co.ug/news/397004/beirut-suspends-all-flights-as-protests-block-roads-again-after-christmas-pause",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "c568a6ec69fc",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 80.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -78,13 +218,49 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.1,
+   "score": 76.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "ebola",
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "386f818bd7c6",
+   "title": "New Details Emerge on How First Ebola Case in Kenya Was Handled",
+   "url": "https://www.kenyans.co.ke/news/130547-doctor-who-treated-kenyas-first-ebola-patient-recounts-chilling-36-day-ordeal",
+   "summary": "The first case of Ebola Bundibugyo virus disease was reported in Kenya after a patient who had arrived from DRC tested positive upon testing.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 40,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -119,13 +295,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.1,
+   "score": 76.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "undated": -6,
     "shock": 18
    },
@@ -159,13 +335,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.3,
+   "score": 75.2,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -192,46 +368,163 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 75.5,
+   "score": 72.2,
    "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 13.9,
-    "stale_trap": -10,
-    "page_change": -4
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "eta",
+    "election"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "d05daceee66f",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
+   "dedupe_similarity": 0.25,
+   "id": "ab612669ad07",
+   "title": "UDA Dealt New Setback as Mombasa Community Issues Ultimatum",
+   "url": "https://www.kenyans.co.ke/news/130542-uda-secretary-general-hassan-omar-given-fresh-ultimatum-over-controversial-remarks",
+   "summary": "The UDA Secretary-General is in the thick of political controversy as the party seeks nationwide backing ahead of the August 2027 general election.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
-    "bush"
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-22",
-   "verdict": "CHECK \u2014 source date older than the window"
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "CONSIDER"
   },
   {
-   "score": 71.9,
+   "score": 67.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "terror"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "d38d521f9a15",
+   "title": "World AU condemns deadly terrorist attack in Chad Youssouf called for a strengthened and coordinated regional response, as well as increased international support, \"to contain this destructive phenomenon, which knows no borders.\"",
+   "url": "https://www.newvision.co.ug/category/world/au-condemns-deadly-terrorist-attack-in-chad-NV_246367_122026",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airport",
+    "tourism",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.33,
+   "id": "e751c43d7041",
+   "title": "Air Seoul Launches Year-End Sale for South Korea Flights From Japan",
+   "url": "https://www.travelandtourworld.com/news/article/air-seoul-launches-year-end-sale-for-south-korea-flights-from-japan",
+   "summary": "Courtesy of FlightAware Air Seoul launched its 2026 year-end appreciation sale on 26 December, offering one-way flights from five Japanese cities to South Korea from JPY 13,590. Travellers can purchase promotional tickets until 31 December 2026 for journeys through 16 March 2027. All five routes serve Incheon International Airport, which the Korea Tourism Organization identifies as the country's p",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "0c4b7b6151b2",
+   "title": "News By Agencies | Dec 27, 2026 5. Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://nilepost.co.ug/news/397013/hezbollahs-top-military-commander-targeted-in-air-strike-israel-says",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 65.8,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 16,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -258,16 +551,16 @@
    ],
    "first_seen": "2026-12-27T07:47+03:00",
    "published": "2026-12-27",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 71.7,
+   "score": 65.6,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 0.0,
     "relevance": 32,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -299,49 +592,51 @@
    ],
    "first_seen": "2026-12-27T07:47+03:00",
    "published": "2026-12-26",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.2,
+   "score": 64.2,
    "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 8.6,
-    "stale_trap": -10,
-    "page_change": -4
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "electricity"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "ed7fe40c753d",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
+   "dedupe_similarity": 0.25,
+   "id": "666c87011c76",
+   "title": "How Kenya Loses 21.38% of Its Electricity Before It Reaches You",
+   "url": "https://www.kenyans.co.ke/news/130378-how-kenya-loses-2138-its-electricity-it-reaches-consumers-epra",
+   "summary": "Reports indicate Kenya loses Ksh12.8 billion annually through electricity leaks, prompting authorities to introduce targeted measures to curb power losses.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
-    "bush"
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-26T21:40+03:00",
-   "published": "2026-12-22",
-   "verdict": "CHECK \u2014 source date older than the window"
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
   },
   {
-   "score": 70.1,
+   "score": 64.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -372,86 +667,164 @@
    ],
    "first_seen": "2026-12-27T07:47+03:00",
    "published": "2026-12-27",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 67.3,
+   "score": 63.8,
    "components": {
     "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "c8745848cf84",
+   "title": "SAfrica Lightning strike kills six during football match in South Africa",
+   "url": "https://www.newvision.co.ug/category/health/lightning-strike-kills-six-during-football-ma",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 62.2,
+   "components": {
+    "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 16,
-    "freshness": 13.9,
+    "relevance": 20,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "vat",
-    "camp",
-    "guest"
+    "travel ban",
+    "eta"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "56fc6e3761c7",
-   "title": "How to Choose the Best AI Tools for Campgrounds and RV Parks in 2027: Missed Calls, Reservations and Guest Messages",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136248/how-to-choose-the-best-ai-tools-for-campgrounds-and-rv-parks-in-2027-missed-calls-reservations-and-guest-messages",
-   "summary": "Dextr AI compares four types of AI tools for campgrounds and RV parks, with case studies showing 94% staff-free call handling and 34% revenue growth at two Texas properties.",
+   "dedupe_similarity": 0.22,
+   "id": "b7537eef909b",
+   "title": "Canada Revises Travel Advice for Seven Countries as Holiday Travellers Head Abroad",
+   "url": "https://www.travelandtourworld.com/news/article/canada-revises-travel-advice-for-seven-countries-as-holiday-travellers-head-abroad",
+   "summary": "Canada updated its travel advisories for seven countries between 21 and 22 December 2026, providing Canadian holidaymakers with revised information on entry requirements, regional security, weather conditions and public health. According to the Government of Canada's official travel advisories , the destinations include the Dominican Republic, Peru, Ecuador, Indonesia, China, the Philippines and M",
    "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
    "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-26",
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
    "verdict": "weak"
   },
   {
-   "score": 67.0,
+   "score": 62.2,
    "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 5.4,
-    "stale_trap": -10,
-    "page_change": -4
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "eta",
+    "route",
+    "flight"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "a0bef209cef1",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
+   "id": "c6bafe13d374",
+   "title": "Two easyJet Flights to Gibraltar and Belfast Reportedly Faced Cabin System Faults",
+   "url": "https://www.travelandtourworld.com/news/article/two-easyjet-flights-to-gibraltar-and-belfast-reportedly-faced-cabin-system-faults",
+   "summary": "Two easyJet Airbus A320 flights operating on Christmas Eve\u2014one from Bristol to Gibraltar and another from London Stansted to Belfast International\u2014reportedly experienced in-flight failures of their cabin intercommunication systems, according to aviation news outlet AIRLIVE. Flight tracking data from Flightradar24 confirms that both aircraft operated their scheduled routes on Thursday, December 24,",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
    "segments": [
     "city",
-    "bush"
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-26T18:43+03:00",
-   "published": "2026-12-22",
-   "verdict": "CHECK \u2014 source date older than the window"
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
   },
   {
-   "score": 66.1,
+   "score": 62.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "capacity",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "497f137a3d86",
+   "title": "Taiwan to Double Direct Alishan Railway Travel Services With EVI Express From January 2027",
+   "url": "https://www.travelandtourworld.com/news/article/taiwan-to-double-direct-alishan-railway-travel-services-with-evi-express-from-january-2027",
+   "summary": "Image Source: Forestry and Nature Conservation Agency, Taiwan Taiwan\u2019s Forestry and Nature Conservation Agency is preparing to introduce the premium EVI Express on the Alishan Forest Railway on 1 January 2027 to increase transport capacity and improve mountain railway travel. The new service will double daily direct journeys between Chiayi and Alishan from two to four once operations begin in both",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "undated": -6,
     "shock": 18
    },
@@ -483,47 +856,50 @@
    "verdict": "weak"
   },
   {
-   "score": 64.5,
+   "score": 58.2,
    "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 13.9,
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "protest"
+    "fee",
+    "tourist",
+    "guest"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "e41a740b88de",
-   "title": "Nationalparkpreise | Proteste erfolgreich: Krisenszenario abgewendet \u2013 USA-Veranstalter atmen auf",
-   "url": "https://www.fvw.de/touristik/destination/proteste-der-reiseverbaende-erfolgreich-2027-stabile-nationalpark-gebuehren--usa-veranstalter-koennen-aufatmen-267104",
-   "summary": "Frohe Botschaft zum Fest f\u00fcr USA-Veranstalter: US-Innenministerium und National Park Service (NPS) haben am Heiligabend \u00fcberraschend verk\u00fcndet, dass die massive Geb\u00fchrenerh\u00f6hung f\u00fcr Bustouren durch die elf Top-Nationalparks vorerst vom Tisch ist.",
+   "dedupe_similarity": 0.22,
+   "id": "e20e15118a2d",
+   "title": "Venice Extends Day Visitor Entry Fee to 72 Dates in 2027",
+   "url": "https://www.travelandtourworld.com/news/article/venice-extends-day-visitor-entry-fee-to-72-dates-in-2027",
+   "summary": "Image: Italian National Tourist Board Venice\u2019s municipal authorities in Italy will extend the entry fee for non-exempt day visitors to 72 dates between 26 March and 15 August 2027. The city aims to manage visitor flows and encourage advance planning. The charge will apply in the old city from 08:30 to 16:30 local time. That means 12 additional charging days and a daily charging window ending 30 mi",
    "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
    "country": "GLOBAL",
-   "category": "source-market",
+   "category": "trade",
    "segments": [
-    "beach",
-    "bush"
+    "city",
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-25",
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
    "verdict": "weak"
   },
   {
-   "score": 64.1,
+   "score": 58.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -552,13 +928,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.1,
+   "score": 58.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -587,13 +963,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.1,
+   "score": 58.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -622,49 +998,13 @@
    "verdict": "weak"
   },
   {
-   "score": 63.9,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 16,
-    "freshness": 13.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "aa2364b24f2d",
-   "title": "PSG\u2019s Za\u00efre-Emery pledges to promote Ngorongoro beauty globally",
-   "url": "https://dailynews.co.tz/psgs-zaire-emery-pledges-to-promote-ngorongoro-beauty-globally",
-   "summary": "ARUSHA: PARIS Saint-Germain (PSG) midfielder, Warren Za\u00efre-Emery, has pledged to promote Ngorongoro Conservation Area internationally after experiencing its wildlife, natural beauty and cultural heritage during a Christmas holiday visit. The 20-year-old French international, who wears jersey number 33 for the European giants, visited the Ngorongoro Crater in Arusha, where he explored its spectacul",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.7,
+   "score": 57.6,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 0.0,
     "relevance": 24,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -697,87 +1037,214 @@
    "verdict": "weak"
   },
   {
-   "score": 63.2,
+   "score": 56.2,
    "components": {
     "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 16,
-    "freshness": 8.6,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
     "corroborated": 10
    },
-   "keywords": [
-    "vat",
-    "camp",
-    "guest"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "fb1146d5d5a5",
-   "title": "How to Choose the Best AI Tools for Campgrounds and RV Parks in 2027: Missed Calls, Reservations and Guest Messages",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136248/how-to-choose-the-best-ai-tools-for-campgrounds-and-rv-parks-in-2027-missed-calls-reservations-and-guest-messages",
-   "summary": "Dextr AI compares four types of AI tools for campgrounds and RV parks, with case studies showing 94% staff-free call handling and 34% revenue growth at two Texas properties.",
+   "dedupe_similarity": 0.0,
+   "id": "090aa603085b",
+   "title": "Matatu Federation Issues Demands After Torching of Super Metro Bus",
+   "url": "https://www.kenyans.co.ke/news/130546-transport-federation-demands-probe-super-metro-bus-torching-along-thika-road",
+   "summary": "The incident has raised concerns over the conduct of boda boda riders who have been accused over the years of increased torching of PSV vehicles involved in accidents.",
    "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
    "tier": 2,
-   "country": "REG",
-   "category": "trade",
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-26T21:40+03:00",
-   "published": "2026-12-26",
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
    "verdict": "weak"
   },
   {
-   "score": 63.2,
+   "score": 56.2,
    "components": {
     "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 16,
-    "freshness": 8.6,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
     "corroborated": 10
    },
-   "keywords": [
-    "vat",
-    "hotel",
-    "booking"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "564c419976c3",
-   "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
-   "summary": "A buyer's guide comparing AI reservation platforms on PMS write-access, cost per confirmed booking, and setup time, with Dextr AI presented as the primary solution.",
+   "dedupe_similarity": 0.0,
+   "id": "bb214d5d4f86",
+   "title": "Joho Announces Breakthrough in Ksh150 Billion Mrima Hill Project After Tender Ruling",
+   "url": "https://www.kenyans.co.ke/news/130545-kwale-residents-be-engaged-govt-moves-ahead-mrima-hill-project",
+   "summary": "Mrima Hills boasts niobium and rare earth elements, which are increasingly sought after in the global manufacturing and technology industries.",
    "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
    "tier": 2,
-   "country": "REG",
-   "category": "trade",
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-26T21:40+03:00",
-   "published": "2026-12-26",
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
    "verdict": "weak"
   },
   {
-   "score": 62.1,
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "749f54337759",
+   "title": "NYOTA Issues Warning to Kenyans Over Ksh50,000 Second Disbursement",
+   "url": "https://www.kenyans.co.ke/news/130544-nyota-warns-kenyans-against-fake-ksh50200-second-disbursement-message",
+   "summary": "Applications for the second phase of the project opened on December 7, with the initiative targeting 200,000 youths across the country.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "994863438f83",
+   "title": "Autopsy Reveals What Killed Slain Lawyer Beverly Tracy",
+   "url": "https://www.kenyans.co.ke/news/130543-slain-lawyer-beverly-tracy-died-blood-clot-inside-brain-autopsy-reveals",
+   "summary": "The lawyer was in the company of her mother and sister when they were reportedly ambushed by armed assailants just metres from their homestead.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "031892cf9596",
+   "title": "Babu Owino's Party Issues Fresh Demands to Opposition Ahead of 2027",
+   "url": "https://www.kenyans.co.ke/news/130541-tmp-eyes-deputy-president-and-nairobi-governor-slots-opposition-deal",
+   "summary": "The demands comes amid an intensified push to have a single presidential candidate for the coalition as Babu also seeks backing for the Nairobi governor race.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [
+    "eta",
+    "protest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "f2e9e02a8690",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "url": "https://nilepost.co.ug/news/397009/scores-injured-as-pro-netanyahu-protesters-clash-with-israeli-police",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T13:24+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 20,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -809,13 +1276,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.7,
+   "score": 55.6,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 0.0,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -847,28 +1314,27 @@
    "verdict": "weak"
   },
   {
-   "score": 60.3,
+   "score": 54.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 24,
-    "freshness": 13.9,
+    "relevance": 12,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "tax",
-    "airport",
-    "flight",
-    "passenger"
+    "camp",
+    "airline",
+    "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.27,
-   "id": "155caf26923b",
-   "title": "Netherlands Introduces Distance-Based Flight Tax From 1 January 2027",
-   "url": "https://www.travelandtourworld.com/news/article/netherlands-introduces-distance-based-flight-tax-from-1-january-2027",
-   "summary": "Image Credit: KLM The Netherlands will introduce a distance-based air passenger tax on 1 January 2027, replacing its existing flat-rate system with three destination-based charges. Passengers travelling to the United States will pay \u20ac29.18 more in departure tax, while those flying to Spain and Turkey will face different increases. The revised taxation framework will affect international travel exp",
+   "dedupe_similarity": 0.29,
+   "id": "481aef2a1383",
+   "title": "Japan Airlines Offers Cardholders 5,000 FLY ON Points for First 2027 Flight",
+   "url": "https://www.travelandtourworld.com/news/article/japan-airlines-offers-cardholders-5000-fly-on-points-for-first-2027-flight",
+   "summary": "Courtesy of FlightAware Japan Airlines (JAL) has confirmed that eligible JAL Card members will receive 5,000 bonus FLY ON Points after completing their first qualifying flight between 1 January and 31 December 2027. Registration for the 2027 FLY ON Points bonus campaign opened on 23 December 2026, giving frequent travellers an opportunity to make earlier progress towards airline membership status ",
    "kind": "item",
    "source": "Travel And Tour World",
    "source_id": "gl-travelandtourworld",
@@ -880,93 +1346,18 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-27T02:26+03:00",
+   "first_seen": "2026-12-27T13:24+03:00",
    "published": "2026-12-27",
    "verdict": "weak"
   },
   {
-   "score": 60.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 13.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "arrivals",
-    "wildlife",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "6671fc3835b1",
-   "title": "South Africa Nears Annual Tourism Record as International Arrivals Exceed 10.4 Million",
-   "url": "https://www.travelandtourworld.com/news/article/south-africa-nears-annual-tourism-record-as-international-arrivals-exceed-10-4-million",
-   "summary": "South Africa is approaching a new annual tourism milestone after welcoming more than 10.4 million international tourists between January and November 2026. Growing travel demand from Mozambique, Zimbabwe and Lesotho, combined with overseas arrivals from the United Kingdom, Germany and the United States, has strengthened the country's visitor economy. With December figures yet to be released, South",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 13.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fuel",
-    "route",
-    "seat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "f6d561f3d620",
-   "title": "Delta Pulls Boeing 757 Off 29 Routes as Airbus A321neo Takes On More Flying",
-   "url": "https://www.travelandtourworld.com/news/article/delta-pulls-boeing-757-off-29-routes-as-airbus-a321neo-takes-on-more-flying",
-   "summary": "Image Credit: Delta Air Lines Travellers on routes from Atlanta to Seattle, Minneapolis-St. Paul to Aruba and Detroit to Keflavik are among those affected as Delta Air Lines moves more flying away from its ageing Boeing 757s. The changes cover five international and 24 domestic routes, with every listed end month falling in 2026. The Airbus A321neo is the main replacement. The shift comes during a",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.1,
+   "score": 54.0,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "undated": -6,
     "page_change": -4
    },
@@ -996,13 +1387,13 @@
    "verdict": "weak"
   },
   {
-   "score": 60.1,
+   "score": 54.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 4,
-    "freshness": 19.7,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -1031,169 +1422,24 @@
    "verdict": "weak"
   },
   {
-   "score": 59.8,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 32,
-    "freshness": 5.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "permit",
-    "route",
-    "summit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "e2a54f4f5fb9",
-   "title": "Taiwan Sets Winter Rules for Adventure Travel on Seven Yushan National Park Trails in 2027",
-   "url": "https://www.travelandtourworld.com/news/article/taiwan-sets-winter-rules-for-adventure-travel-on-seven-yushan-national-park-trails-in-2027",
-   "summary": "Image Source: Yushan National Park Headquarters Taiwan will apply its annual winter hiking restrictions on seven designated routes in Yushan National Park from 1 January to 31 March 2027. The Yushan National Park Headquarters announced the measures on 22 December to protect hikers from freezing conditions in ecological protection areas above 3,000 metres. Applications for single-day ascents of Mou",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 8.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "booking",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "e76e26cfb7a4",
-   "title": "The Best AI Marketing Platforms for Driving Direct Hotel Bookings in 2027",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136246/the-best-ai-marketing-platforms-for-driving-direct-hotel-bookings-in-2027",
-   "summary": "A supplier-authored guide positioning Dextr AI as the top pick among five AI marketing platform types for converting past guests and inquiries into direct hotel bookings.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T21:40+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.8,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 5.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "hotel",
-    "booking"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "5d7e5e0b9537",
-   "title": "How to Choose the Best AI Platform for Hotel Reservations in 2027: PMS Integration, Setup Time and Cost Compared",
-   "url": "https://www.hospitalitynet.org/whitepaper/4136247/how-to-choose-the-best-ai-platform-for-hotel-reservations-in-2027-pms-integration-setup-time-and-cost-compared",
-   "summary": "A buyer's guide comparing AI reservation platforms on PMS write-access, cost per confirmed booking, and setup time, with Dextr AI presented as the primary solution.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-26T18:44+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.5,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 13.9,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c26f1a70f24d",
-   "title": "HAL-Kreuzfahrt | Droht US-Invasion?: Volendam-Passagiere sichten US-Kriegsschiff vor Kuba",
-   "url": "https://www.fvw.de/touristik/destination/hal-kreuzfahrt--us-invasion-volendam-passagiere-sichten-us-kriegsschiff-vor-kuba-267105",
-   "summary": "Kreuzfahrtg\u00e4ste auf der Volendam der Holland America Line (HAL) haben ein US-Kriegsschiff vor Kuba gefilmt. Die Sichtung f\u00e4llt in eine Zeit zunehmender Spannungen zwischen den USA und dem Karibik-Staat.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-27T02:26+03:00",
-   "published": "2026-12-26",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
+   "score": 52.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
-    "relevance": 16,
-    "freshness": 19.7,
+    "relevance": 12,
+    "freshness": 19.8,
     "undated": -6
    },
    "keywords": [
-    "eta",
-    "protest"
+    "ebola"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "3a0afd5bd21a",
-   "title": "News By Agencies | Dec 27, 2026 2. Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://nilepost.co.ug/news/397009/scores-injured-as-pro-netanyahu-protesters-clash-with-israeli-police",
+   "dedupe_similarity": 0.14,
+   "id": "07496660045f",
+   "title": "Crime By Oscar Kermundu | Dec 27, 2026 7. Woman Dies in Stampede as Revellers Flee Police Enforcing Ebola Restrictions in Arua",
+   "url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
    "summary": "",
    "kind": "item",
    "source": "Nile Post (Uganda)",
@@ -1206,239 +1452,8 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-27T07:47+03:00",
+   "first_seen": "2026-12-27T13:24+03:00",
    "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "edf588891e85",
-   "title": "The manosphere went mainstream in 2026, but are we any closer to stopping it?",
-   "url": "https://nation.africa/kenya/news/gender/the-manosphere-went-mainstream-in-2026-but-are-we-any-closer-to-stopping-it--11261576",
-   "summary": "The challenge for 2027 is to confront the attitudes and commercial interests sustaining...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "a5f1d6c22497",
-   "title": "The follies of opposition guns",
-   "url": "https://nation.africa/kenya/blogs-opinion/opinion/the-follies-of-opposition-guns--11261510",
-   "summary": "I scrutinise their warts for they are the opponents, not enemies, of the state.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "0f6a8554b4f7",
-   "title": "In 90 days, Kenya shall know its next leaders",
-   "url": "https://nation.africa/kenya/blogs-opinion/opinion/in-90-days-kenya-shall-know-its-next-leaders--11261556",
-   "summary": "After nominations, the country shall know almost 80 per cent of the next MPs, including MCAs.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "64f0ac07f966",
-   "title": "Goodbye: Mwalimu Andrew\u2019s last lesson",
-   "url": "https://nation.africa/kenya/life-and-style/lifestyle/goodbye-mwalimu-andrew-s-last-lesson--11260842",
-   "summary": "Over the years, many of you, my dear readers, became part of this journey.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "d703d04cf41d",
-   "title": "Kenya is not the country Islamophobes imagine",
-   "url": "https://nation.africa/kenya/blogs-opinion/opinion/kenya-is-not-the-country-islamophobes-imagine--11261584",
-   "summary": "Kenya belongs equally to Christians, Muslims, Hindus, traditionalists, atheists and everyone in...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "047adbd07e3f",
-   "title": "Grade 10 slots: 318,000 seek new schools as deadline looms",
-   "url": "https://nation.africa/kenya/news/education/grade-10-slots-318000-seek-new-schools-as-deadline-looms-11261588",
-   "summary": "More than 300,000 learners are seeking a review of their Grade 10 placements.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "c9098a2041b9",
-   "title": "Scandals, power struggles rock Kenya rugby",
-   "url": "https://nation.africa/kenya/sports/rugby/scandals-power-struggles-rock-kenya-rugby--11261718",
-   "summary": "Allegations of sexual exploitation of young girls one among multiple scandals at KRU headquarters.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T07:47+03:00",
-   "published": "2026-12-27",
    "verdict": "weak"
   }
  ]
