@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "foresight-2026-12-27",
+  "date": "2026-12-27",
+  "dateDisplay": "Sunday, 27 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight",
+  "summary": "TANZANIA'S CASH RULE BINDS THE GUEST, AND THE ADVICE IS MIXED",
+  "bodyHtml": "<p><strong>An American guest combining Kenya and Tanzania in January 2027 must clear six travel rules that have all taken full effect since 1 October</strong><br><em>🏨 EA Hospitality Pulse · Sunday Foresight · Sun 27 Dec 2026</em></p>\n<p>The six: Tanzania&#x27;s US$44 insurance (1 Oct), Kenya&#x27;s US$44 insurance (5 Oct), Tanzania&#x27;s online health form (17 Oct), the US no-Congo declaration (3 Nov) and, from Friday, electronic-only payment on the Tanzanian mainland and a flat 100Wh cap on power banks. A European guest faces five.</p>\n<p><strong>What everyone is missing:</strong> anyone who booked by September was confirmed before all six. The checks happen at an airline desk or a till, so you hear when the guest is already stuck. And who sold the room decides whether you can warn them. You can email a direct guest. Booking.com hides the address and won&#x27;t carry a PDF <strong>(its partner help page)</strong>. For operator guests, you may hold no contact at all. <strong>(Our inference.)</strong><br>━━━━━━━━━<br>THE WEEK&#x27;S SIGNALS</p>\n<p><span class=\"item-head\">1️⃣ TANZANIA&#x27;S CASH RULE BINDS THE GUEST, AND THE ADVICE IS MIXED</span><br>From Friday the Order covers whoever pays as well as whoever is paid <strong>(GN 158C, clause 2)</strong>. Britain&#x27;s Tanzania entry page covers insurance and the health form but not cash <strong>(gov.uk, read 27 Dec)</strong>. One operator tells guests to bring cash for tips <strong>(Tanzania-Experience, 7 Dec)</strong>; operators have asked government for a ruling <strong>(The Respondents, 24 Dec)</strong>.<br><span class=\"sowhat\">🎯 So what: tell January guests extras go on card and the tips rule is unsettled.</span><br><span class=\"tagline\">🏷 Bush, City, Beach | 🇹🇿 | Confirmed (order) / Reported (tips) | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ KENYA&#x27;S INSURANCE IS CHECKED AT THE AIRLINE DESK</span><br>Airlines ask for the Kenyan policy at check-in. Travellers whose eTA was approved before 5 October must buy it separately <strong>(Mwakilishi, 26 Dec)</strong>. It costs US$44, or about US$52 with fees.<br><span class=\"sowhat\">🎯 So what: list every arrival booked before 5 October and message them this week.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | 🇰🇪 | Reported | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ THE US FORM RUNS TO 18 MARCH, AND COMMENTS CLOSE 28 DEC</span><br>The declaration was renewed for 90 days <strong>(Federal Register, 22 Dec)</strong>. Comments on its paperwork go to docket CDC-2026-1750. The Uganda entry ban is a separate docket, CDC-2026-0892, closing on the 29th.<br><span class=\"sowhat\">🎯 So what: file on both, and put the form in every US guest&#x27;s departure pack.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | 🇰🇪 🇺🇬 🇹🇿 🇷🇼 | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">4️⃣ KENYA&#x27;S ALL-CLEAR CAME WITH 90 MORE DAYS OF CHECKS</span><br>Kenya declared its Ebola outbreak over on 23 December. Britain says screening continues <strong>(gov.uk, 24 Dec)</strong>, to about 23 March <strong>(our arithmetic)</strong>.<br><span class=\"sowhat\">🎯 So what: leave slack before safari flights all quarter.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | 🇰🇪 | Confirmed / Inference (end date) | impact:watch</span><br>━━━━━━━━━<br>✅ Ledger, right: Kenya Ebola-free by year end (P259); UN support in Somalia renewed (P264).<br>❌ Wrong: we said Kenya&#x27;s insurance would not be enforced in 2026 (P066), and that the Act abolishing its tourism research institute would not pass (P109).</p>\n<p><span class=\"meta-line\">📡 30/90-DAY DEMAND CALENDAR</span><br>🇰🇪 31 Dec: tourism licences expire; have renewal papers ready<br>🇷🇼 31 Dec: gorilla promo ends; no 2027 rate seen<br>🇹🇿 1 Jan: e-payment only; test a second network<br>🇰🇪 5 Jan: Bayern v Ajax; hold city rates<br>🇰🇪 8 Jan: aviation strike back in court; move flyers early<br>🇺🇸 9 Jan: US entry order lapses or renews<br>🇰🇪 12, 14 Jan: fuel VAT relief ends; EPRA<br>🇰🇪 2 to 4 Feb: Air Cargo Africa; sell Westlands<br>🇺🇬 17 to 19 Feb: AFCA, Munyonyo<br>🇷🇼 28 Feb to 3 Mar: AHAIC, Kigali<br>🇹🇿 21 Mar: Hainan starts Beijing to Dar<br>🌍 28 Mar: Easter; set minimum stays</p>\n<p>Who in your team owns the pre-arrival message?</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/foresight-2026-12-27.html\" rel=\"noopener\">eahospitalitypulse.com/editions/foresight-2026-12-27.html</a><br>💼 This week&#x27;s Big Read on LinkedIn: <a href=\"https://www.linkedin.com/company/ea-hospitality-pulse/\" rel=\"noopener\">linkedin.com/company/ea-hospitality-pulse/</a><br>EA Hospitality Pulse | Daily intelligence for city, bush &amp; beach properties</p>"
+ },
+ {
   "id": "pulse-2026-12-26-evening",
   "date": "2026-12-26",
   "dateDisplay": "Saturday, 26 December 2026",
@@ -1639,6 +1648,90 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "TANZANIA'S CASH RULE BINDS THE GUEST, AND THE ADVICE IS MIXED",
+  "body": "From Friday the Order covers whoever pays as well as whoever is paid *(GN 158C, clause 2)*. Britain's Tanzania entry page covers insurance and the health form but not cash *(gov.uk, read 27 Dec)*. One operator tells guests to bring cash for tips *(Tanzania-Experience, 7 Dec)*; operators have asked government for a ruling *(The Respondents, 24 Dec)*.",
+  "sowhat": "🎯 So what: tell January guests extras go on card and the tips rule is unsettled.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇹🇿",
+  "confidence": "Confirmed (order) / Reported (tips)",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-27",
+  "date": "2026-12-27",
+  "dateDisplay": "Sunday, 27 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "KENYA'S INSURANCE IS CHECKED AT THE AIRLINE DESK",
+  "body": "Airlines ask for the Kenyan policy at check-in. Travellers whose eTA was approved before 5 October must buy it separately *(Mwakilishi, 26 Dec)*. It costs US$44, or about US$52 with fees.",
+  "sowhat": "🎯 So what: list every arrival booked before 5 October and message them this week.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Reported",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "foresight-2026-12-27",
+  "date": "2026-12-27",
+  "dateDisplay": "Sunday, 27 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "THE US FORM RUNS TO 18 MARCH, AND COMMENTS CLOSE 28 DEC",
+  "body": "The declaration was renewed for 90 days *(Federal Register, 22 Dec)*. Comments on its paperwork go to docket CDC-2026-1750. The Uganda entry ban is a separate docket, CDC-2026-0892, closing on the 29th.",
+  "sowhat": "🎯 So what: file on both, and put the form in every US guest's departure pack.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪 🇺🇬 🇹🇿 🇷🇼",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-27",
+  "date": "2026-12-27",
+  "dateDisplay": "Sunday, 27 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
+ {
+  "headline": "KENYA'S ALL-CLEAR CAME WITH 90 MORE DAYS OF CHECKS",
+  "body": "Kenya declared its Ebola outbreak over on 23 December. Britain says screening continues *(gov.uk, 24 Dec)*, to about 23 March *(our arithmetic)*.",
+  "sowhat": "🎯 So what: leave slack before safari flights all quarter.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "🇰🇪",
+  "confidence": "Confirmed / Inference (end date)",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "foresight-2026-12-27",
+  "date": "2026-12-27",
+  "dateDisplay": "Sunday, 27 December 2026",
+  "edition": "Sunday Foresight",
+  "editionKey": "foresight"
+ },
  {
   "headline": "Kenya wants a private partner for a 451km Nairobi–Mombasa toll road, and has not set the toll",
   "body": "The National Infrastructure Fund and KeNHA want at least US$60 million in equity from the winner, who would help run the road for about 30 years. It would run from Mlolongo to Changamwe, with 399km made dual carriageway. Applications close on 21 January *(joint release, 24 Dec)*. **Careful with the KSh 6.** Some reports quote KSh 6 to 36 a kilometre *(Kenyans.co.ke, 26 Dec)*. The release gives no rate. At KSh 6, the full run costs KSh 2,706 one way *(our arithmetic)*. The project still needs a feasibility study and board approval. **Read.** Tsavo and coast lodges would pay on guest transfers and again on every supply truck *(our inference)*.",
@@ -10353,4 +10446,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-27 15:07";
+window.BUILT_AT = "2026-12-27 15:12";
