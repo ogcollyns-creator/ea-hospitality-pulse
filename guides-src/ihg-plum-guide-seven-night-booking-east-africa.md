@@ -4,8 +4,9 @@ slug: ihg-plum-guide-seven-night-booking-east-africa
 description: IHG announced on 23 December that it had acquired Plum Guide. The release says a Plum stay averages about seven nights and four people, and that houses with two or more bedrooms produce 88 per cent of revenue. On the argument made here, and not on any published regional figure, that is the East African exclusive-use booking described almost exactly.
 category: Big Read
 updated: 2026-12-27
+image: "img/editions/ihg-plum-guide-seven-night-booking-east-africa.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 IHG put the release out on 23 December, two days before Christmas, when nobody in the trade is reading. IHG Hotels & Resorts, which runs Holiday Inn and Crowne Plaza among others, said it had acquired Plum Guide, a company CoStar dates to a 2015 founding in London by Doron Meyassed, its chief executive. CoStar also counts it as IHG's twentieth standalone brand. Around 35,000 private houses, and a claim to take only the top 3 per cent. The easy reading is a hotel group going after Airbnb. The numbers that matter sit further down the page.
 
 A Plum Guide stay, the release says, averages about seven nights and four people. Houses with two or more bedrooms generate 88 per cent of the company's revenue.
