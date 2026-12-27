@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "ihg-plum-guide-seven-night-booking-east-africa",
+  "title": "IHG is buying 35,000 private houses, most of them in Europe. The guest profile reads like East Africa.",
+  "description": "IHG announced on 23 December that it had acquired Plum Guide. The release says a Plum stay averages about seven nights and four people, and that houses with two or more bedrooms produce 88 per cent of revenue. On the argument made here, and not on any published regional figure, that is the East African exclusive-use booking described almost exactly.",
+  "category": "Big Read",
+  "updated": "2026-12-27",
+  "readMins": 8,
+  "image": "img/editions/ihg-plum-guide-seven-night-booking-east-africa.jpg"
+ },
+ {
   "slug": "tanzania-cashless-order-11803-card-terminals",
   "title": "Tanzania goes cashless on 1 January. The country has 11,803 card terminals",
   "description": "The tourism payment order has been law since July. What runs out on 31 December is the fit-out window, and the consequence Parliament attached to the power is a condition on asset transfers.",
