@@ -322,12 +322,26 @@
   .count-note{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:var(--muted)}
 
   /* Guides */
+  /* Latest Big Read beside the latest edition: equal height, photo on top */
+  .lead-pair{display:grid;grid-template-columns:1fr 1fr;gap:26px;padding-top:34px}
+  .lead-pair>section{display:flex;flex-direction:column;min-width:0;padding:0}
+  .lead-pair>section>div:last-child{flex:1;display:flex}
+  .lead-pair .latest{flex:1;min-width:0;flex-direction:column;gap:18px}
+  .latest img.hero{padding:0;border:0}
+  .lead-pair .latest .hero{width:100%}
+  .lead-pair .latest .lbody{display:flex;flex-direction:column;align-items:flex-start}
+  .lead-pair .latest .lbody time{margin:9px 0 0}
+  .lead-pair .latest h3{font-size:20px}
+  .lead-pair .latest .go{margin-top:auto}
+  .lead-pair .latest p{margin-bottom:16px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+  @media(max-width:900px){.lead-pair{grid-template-columns:1fr}}
   .gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
   .gcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px;display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .12s,box-shadow .12s}
   .gcard:hover{transform:translateY(-3px);box-shadow:0 10px 24px rgba(31,36,33,.10);text-decoration:none}
   .gcard .gcat{align-self:flex-start;font-family:'Helvetica Neue',Arial,sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1px;padding:4px 9px;border-radius:20px;background:#123f39;color:#ffe6b8;margin-bottom:11px}
   .gcard h3{margin:0 0 8px;font-size:18px;line-height:1.32}
-  .spcards{grid-template-columns:repeat(auto-fit,minmax(145px,1fr))}
+  .spcards{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+  @media(max-width:640px){.spcards{grid-template-columns:1fr 1fr}.spcards>:last-child:nth-child(odd){grid-column:1/-1}.spcards>:last-child:nth-child(odd) img{aspect-ratio:5/2}}
   .gcard.spcard{padding:0 0 14px;overflow:hidden}
   .spcard img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;margin:0 0 12px}
   .gcard.spcard h3{margin:0 14px 2px}
@@ -484,7 +498,7 @@
   .imp-demand{color:var(--sage)} .imp-margin{color:var(--coral)} .imp-risk{color:#ff5b5b} .imp-watch{color:var(--amber)}
   @media(max-width:520px){.imp{position:static;display:inline-flex;margin:0 0 9px}.insight h3,.insight .imeta{padding-right:0}}
 </style>
-<!--BUILD_STAMP:20261228-1341--></head>
+<!--BUILD_STAMP:20261228-1404--></head>
 <body>
 <header class="site">
   <div class="wrap topbar">
@@ -548,14 +562,27 @@
     </form>
     <div id="mc-msg-hero" class="mc-msg"></div>
     <div class="cta-row">
-      <a class="btn btn-ghost" href="#archive">Browse every edition</a>
+      <a class="btn btn-ghost" href="archive">Browse every edition</a>
       <a class="btn btn-ghost" href="start-here">New here? Start here →</a>
     </div>
   </div>
   <span class="hero-credit" id="hero-credit">Crater lake, East Africa</span>
 </div>
 
-<section id="latest-bigread" class="wrap" style="padding:34px 0 0">
+<section id="specials" class="wrap" style="padding-top:34px;padding-bottom:0">
+  <div class="section-head">
+    <div>
+      <span class="kicker">Travel guides</span>
+      <h2>Specials by country</h2>
+    </div>
+    <span class="count-note"><a href="specials">See all Specials →</a></span>
+  </div>
+  <p style="margin:0 0 18px;color:var(--muted);max-width:70ch">Where to stay, when to go, what it costs and how to plan the route, with the prices and park fees set out in tables.</p>
+  <div class="gcards spcards" id="special-cards"><!--SSR:special-cards--><a class="gcard spcard" href="specials#kenya"><img src="img/editions/kenya-itinerary-10-days.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Kenya</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#tanzania"><img src="img/editions/tanzania-safari-itinerary.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Tanzania</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#zanzibar"><img src="img/editions/zanzibar-honeymoon-guide.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Zanzibar</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#uganda"><img src="img/editions/chimpanzee-trekking-uganda.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Uganda</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#rwanda"><img src="img/editions/rwanda-itinerary.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Rwanda</h3><div class="gmeta">8 guides</div></a><!--/SSR:special-cards--></div>
+</section>
+
+<div class="wrap lead-pair">
+<section id="latest-bigread">
   <div class="section-head">
     <div><div class="kicker">Long-form, sourced, reviewed</div><h2>Latest Big Read</h2></div>
     <a class="backlink" style="display:inline" href="big-reads">See all Big Reads →</a>
@@ -563,13 +590,14 @@
   <div id="latest-bigread-card"><!--SSR:latest-bigread-card--><a class="latest br" href="guides/star-grade-rate-inversion-2027-east-africa"><img class="hero" fetchpriority="high" decoding="async" src="img/editions/star-grade-rate-inversion-2027-east-africa.jpg" alt="" loading="eager"><div class="lbody"><span class="lbadge">Big Read</span><time>28 Dec 2026 · 8 min read</time><h3>Across seven regions, three-star hotels are asking 5.4 per cent more for the first ten months of 2027 than they actualised in 2026. Five-star hotels are asking slightly less.</h3><p>Lighthouse&#x27;s 2027 forecast sets advertised rates for the first ten months of 2027 against what each grade actualised in 2026, and the asking power sits at the bottom of the three grades it reports. It carries no Africa breakdown by grade. In its separate Q4 outlook, Nairobi, the only Kenyan destination covered, went into the quarter with hotel search down a third and its lowest advertised rates nearly a fifth below the same quarter of 2024.</p><span class="go">Read the Big Read →</span></div></a><!--/SSR:latest-bigread-card--></div>
 </section>
 
-<section id="latest" class="wrap" style="padding:34px 0 0">
+<section id="latest">
   <div class="section-head">
     <div><div class="kicker">Hot off the press</div><h2>Latest edition</h2></div>
-    <a class="backlink" style="display:inline" href="#archive">Browse every edition →</a>
+    <a class="backlink" style="display:inline" href="archive">See all editions →</a>
   </div>
-  <div id="latest-card"></div>
+  <div id="latest-card"><!--DIR:LATEST--><a class="latest" href="editions/foresight-2026-12-27"><img class="hero" src="og/foresight-2026-12-27-clean.png" alt="" loading="lazy"><div class="lbody"><span class="lbadge">Sunday Foresight</span><time>2026-12-27</time><h3>Tanzania&#x27;s Cash Rule Binds the Guest, and the Advice Is Mixed.</h3><span class="go">Read this edition →</span></div></a><!--/DIR:LATEST--></div>
 </section>
+</div>
 
 <div class="wrap">
   <div class="topstrip">
@@ -632,30 +660,6 @@
     <span id="count" class="count-note"></span>
     <button id="loadmore" class="btn btn-load" style="display:none">Load older editions ↓</button>
   </div>
-</section>
-
-<section id="bigreads" class="wrap">
-  <div class="section-head">
-    <div>
-      <span class="kicker">Long-form</span>
-      <h2>More Big Reads</h2>
-    </div>
-    <span class="count-note"><a href="big-reads">See all Big Reads →</a></span>
-  </div>
-  <p style="margin:0 0 18px;color:var(--muted);max-width:70ch">Sourced, on-the-record, long-form analysis &mdash; continuous narrative, named sources, no vendor hype. Reviewed before it runs.</p>
-  <div class="gcards" id="bigread-cards"><!--SSR:bigread-cards--><a class="gcard" href="guides/ihg-plum-guide-seven-night-booking-east-africa"><span class="gcat" style="background:var(--gold);color:#231a06">Big Read</span><h3>IHG is buying 35,000 private houses, most of them in Europe. The guest profile reads like East Africa.</h3><p>IHG announced on 23 December that it had acquired Plum Guide. The release says a Plum stay averages about seven nights and four people, and that houses with two or more bedrooms produce 88 per cent of revenue. On the argument made here, and not on any published regional figure, that is the East African exclusive-use booking described almost exactly.</p><div class="gmeta">27 Dec 2026 · 8 min read</div><div class="gread">Read the Big Read →</div></a><a class="gcard" href="guides/tanzania-cashless-order-11803-card-terminals"><span class="gcat" style="background:var(--gold);color:#231a06">Big Read</span><h3>Tanzania goes cashless on 1 January. The country has 11,803 card terminals</h3><p>The tourism payment order has been law since July. What runs out on 31 December is the fit-out window, and the consequence Parliament attached to the power is a condition on asset transfers.</p><div class="gmeta">26 Dec 2026 · 8 min read</div><div class="gread">Read the Big Read →</div></a><a class="gcard" href="guides/mombasa-christmas-charters-no-rate-in-the-account"><span class="gcat" style="background:var(--gold);color:#231a06">Big Read</span><h3>Three charters, 1,050 Italians, 95 to 98 per cent full. Not one account of Mombasa&#x27;s Christmas carries a rate.</h3><p>Three charter flights put 1,050 Italian visitors on Kenya&#x27;s coast on Christmas Eve, and coastal occupancy sat at 95 to 98 per cent on 23 December. None of the week&#x27;s accounts of the arrivals says what the beds were sold for, every link above the bedroom door belongs to somebody else, and the same Italian group cancelled possible Kenya charter departures once before.</p><div class="gmeta">25 Dec 2026 · 8 min read</div><div class="gread">Read the Big Read →</div></a><!--/SSR:bigread-cards--></div>
-</section>
-
-<section id="specials" class="wrap" style="padding-top:30px;padding-bottom:30px">
-  <div class="section-head">
-    <div>
-      <span class="kicker">Travel guides</span>
-      <h2>Specials by country</h2>
-    </div>
-    <span class="count-note"><a href="specials">See all Specials →</a></span>
-  </div>
-  <p style="margin:0 0 18px;color:var(--muted);max-width:70ch">Where to stay, when to go, what it costs and how to plan the route, with the prices and park fees set out in tables.</p>
-  <div class="gcards spcards" id="special-cards"><!--SSR:special-cards--><a class="gcard spcard" href="specials#kenya"><img src="img/editions/kenya-itinerary-10-days.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Kenya</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#tanzania"><img src="img/editions/tanzania-safari-itinerary.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Tanzania</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#zanzibar"><img src="img/editions/zanzibar-honeymoon-guide.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Zanzibar</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#uganda"><img src="img/editions/chimpanzee-trekking-uganda.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Uganda</h3><div class="gmeta">8 guides</div></a><a class="gcard spcard" href="specials#rwanda"><img src="img/editions/rwanda-itinerary.jpg" alt="" width="1200" height="630" loading="lazy" decoding="async"><h3>Rwanda</h3><div class="gmeta">8 guides</div></a><!--/SSR:special-cards--></div>
 </section>
 
 <section id="guides" class="wrap">
@@ -786,9 +790,6 @@
 
 
 <div class="band">
-<!--DIR:BROWSE-->
-<section id="browse" class="wrap" style="padding:30px 0 6px"><div class="section-head"><div><div class="kicker">Browse the record</div><h2>East African hospitality news by market and topic</h2></div></div><p class="chips"><a class="chip" href="topics/kenya" style="margin:0 6px 8px 0;display:inline-block">Kenya</a><a class="chip" href="topics/uganda" style="margin:0 6px 8px 0;display:inline-block">Uganda</a><a class="chip" href="topics/tanzania" style="margin:0 6px 8px 0;display:inline-block">Tanzania</a><a class="chip" href="topics/zanzibar" style="margin:0 6px 8px 0;display:inline-block">Zanzibar</a><a class="chip" href="topics/rwanda" style="margin:0 6px 8px 0;display:inline-block">Rwanda</a><a class="chip" href="topics/ethiopia" style="margin:0 6px 8px 0;display:inline-block">Ethiopia</a><a class="chip" href="topics/travel-advisories" style="margin:0 6px 8px 0;display:inline-block">Travel advisories</a><a class="chip" href="topics/aviation" style="margin:0 6px 8px 0;display:inline-block">Aviation and air connectivity</a><a class="chip" href="topics/hotel-development" style="margin:0 6px 8px 0;display:inline-block">Hotel development and openings</a><a class="chip" href="topics/mice-and-events" style="margin:0 6px 8px 0;display:inline-block">MICE, conferences and events</a><a class="chip" href="topics/fees-levies-regulation" style="margin:0 6px 8px 0;display:inline-block">Park fees, levies and regulation</a><a class="chip" href="topics/costs-and-currency" style="margin:0 6px 8px 0;display:inline-block">Operating costs, energy and currency</a><a class="chip" href="topics/health-and-outbreaks" style="margin:0 6px 8px 0;display:inline-block">Health, outbreaks and entry rules</a><a class="chip" href="topics/security" style="margin:0 6px 8px 0;display:inline-block">Security and crisis response</a><a class="chip" href="topics/conservation-and-safari" style="margin:0 6px 8px 0;display:inline-block">Safari, parks and conservation</a><a class="chip" href="topics/distribution-and-rates" style="margin:0 6px 8px 0;display:inline-block">Distribution, rates and demand</a><a class="chip" href="archive" style="display:inline-block">Full archive →</a></p><h3 style="margin:18px 0 8px">Recent editions</h3><ul style="padding-left:18px;line-height:1.7"><li><a href="editions/foresight-2026-12-27">Tanzania&#x27;s Cash Rule Binds the Guest, and the Advice Is Mixed.</a> <small>(2026-12-27, Sunday Foresight)</small></li><li><a href="editions/pulse-2026-12-26-evening">Kenya wants a private partner for a 451km Nairobi–Mombasa toll road, and has not set the toll.</a> <small>(2026-12-26, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-25-evening">Tanzania&#x27;s hotels, restaurants and tour firms must take electronic payment only from 1 January 2027.</a> <small>(2026-12-25, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-24-evening">Three Neos charters brought 1,050 Italian holidaymakers to Mombasa on Christmas Eve.</a> <small>(2026-12-24, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-23-evening">Kenya is Ebola-free and Canada has already changed its advice; Washington and Riyadh have not.</a> <small>(2026-12-23, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-22-evening">WHO tells governments to drop Uganda&#x27;s Ebola curbs, and Washington&#x27;s comment window shuts on 29 December.</a> <small>(2026-12-22, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-21-evening">Hainan Airlines puts Dar es Salaam on a nonstop from Beijing from 21 March.</a> <small>(2026-12-21, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-20-evening">An Ebola-free Kenya on Wednesday does not mean Level 2 in January.</a> <small>(2026-12-20, Evening Wrap)</small></li><li><a href="editions/foresight-2026-12-20">Kenya Put Its Strike and Its Fuel-tax Cliff in One Week.</a> <small>(2026-12-20, Sunday Foresight)</small></li><li><a href="editions/pulse-2026-12-19-evening">KAWU and KCAA push the strike date to 8 January.</a> <small>(2026-12-19, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-16-evening">Dutch travellers to East Africa pay €29.18 more in tax from 1 January.</a> <small>(2026-12-16, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-14-evening">Wandayi promises flat fuel for the festive month; the tax holding it down runs out first.</a> <small>(2026-12-14, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-13-evening">Congo&#x27;s outbreak is still growing; Kenya&#x27;s ends on 23 Dec if no case appears.</a> <small>(2026-12-13, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-10-evening">Entebbe lost almost 400,000 international passengers in ten months.</a> <small>(2026-12-10, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-09-evening">CBK holds at 8.75% and names international airfares as a cause of 7.6% inflation.</a> <small>(2026-12-09, Evening Wrap)</small></li><li><a href="editions/pulse-2026-12-08-evening">RwandAir opens Frankfurt on 24 February, three flights a week.</a> <small>(2026-12-08, Evening Wrap)</small></li><li><a href="editions/foresight-2026-12-06">Kenya&#x27;s Grid Runs Short after 6PM.</a> <small>(2026-12-06, Sunday Foresight)</small></li><li><a href="editions/pulse-2026-11-30-evening">Ol Pejeta&#x27;s CEO is in custody; the board says the conservancy is &quot;fully operational&quot;.</a> <small>(2026-11-30, Evening Wrap)</small></li><li><a href="editions/foresight-2026-11-29">Google&#x27;s Hotel Bid Can&#x27;t Tell One Night from Seven.</a> <small>(2026-11-29, Sunday Foresight)</small></li><li><a href="editions/pulse-2026-11-25-evening">Africa CDC and WHO plan for Ebola to run through May 2027.</a> <small>(2026-11-25, Evening Wrap)</small></li></ul></section>
-<!--/DIR:BROWSE-->
 <section id="about" class="wrap">
     <div class="about-grid">
       <div>
@@ -851,22 +852,22 @@
   </div>
 </div>
 
-<script src="advisories.js?v=202612281342"></script>
-<script src="pdf.js?v=202612281342"></script>
-<script src="rates.js?v=202612281342"></script>
-<script src="ledger.js?v=202612281342"></script>
-<script src="rules.js?v=202612281342"></script>
-<script src="costs.js?v=202612281342"></script>
-<script src="costs-history.js?v=202612281342"></script>
-<script src="calendar.js?v=202612281342"></script>
-<script src="connectivity.js?v=202612281342"></script>
-<script src="pipeline.js?v=202612281342"></script>
-<script src="mice.js?v=202612281342"></script>
-<script src="rivals.js?v=202612281342"></script>
-<script src="guides.js?v=202612281342"></script>
-<script src="data-lite.js?v=202612281342"></script>
+<script src="advisories.js?v=202612281405"></script>
+<script src="pdf.js?v=202612281405"></script>
+<script src="rates.js?v=202612281405"></script>
+<script src="ledger.js?v=202612281405"></script>
+<script src="rules.js?v=202612281405"></script>
+<script src="costs.js?v=202612281405"></script>
+<script src="costs-history.js?v=202612281405"></script>
+<script src="calendar.js?v=202612281405"></script>
+<script src="connectivity.js?v=202612281405"></script>
+<script src="pipeline.js?v=202612281405"></script>
+<script src="mice.js?v=202612281405"></script>
+<script src="rivals.js?v=202612281405"></script>
+<script src="guides.js?v=202612281405"></script>
+<script src="data-lite.js?v=202612281405"></script>
 <!--DIR:LAZY-->
-<script>window.__ensureBodies=(function(){var st=0,q=[];return function(cb){if(st===2){if(cb)cb();return}if(cb)q.push(cb);if(st)return;st=1;var s=document.createElement('script');s.src='data-bodies.js?v=202612281342';s.onload=function(){var B=window.EDITION_BODIES||{};(window.EDITIONS||[]).forEach(function(e){if(B[e.id])e.bodyHtml=B[e.id]});st=2;q.splice(0).forEach(function(f){try{f()}catch(x){}})};s.onerror=function(){st=0};document.head.appendChild(s)}})();window.addEventListener('load',function(){setTimeout(function(){window.__ensureBodies()},4000)});</script>
+<script>window.__ensureBodies=(function(){var st=0,q=[];return function(cb){if(st===2){if(cb)cb();return}if(cb)q.push(cb);if(st)return;st=1;var s=document.createElement('script');s.src='data-bodies.js?v=202612281405';s.onload=function(){var B=window.EDITION_BODIES||{};(window.EDITIONS||[]).forEach(function(e){if(B[e.id])e.bodyHtml=B[e.id]});st=2;q.splice(0).forEach(function(f){try{f()}catch(x){}})};s.onerror=function(){st=0};document.head.appendChild(s)}})();window.addEventListener('load',function(){setTimeout(function(){window.__ensureBodies()},4000)});</script>
 <!--/DIR:LAZY-->
 <script>
   // Emoji flags render as bare letter pairs (KE, TZ) on Windows. Convert to CSS flags
@@ -1375,10 +1376,12 @@
     const box=document.getElementById('latest-card');
     if(!box || !editions.length) return;
     const e=editions[0];
+    // A one-line summary is already the headline, so don't print it twice.
+    const head=e.summary.split(".")[0].slice(0,110), more=e.summary.trim().length>head.length+1;
     box.innerHTML='<div class="latest"><img class="hero" src="og/'+e.id+'-clean.png" alt="" loading="eager" onerror="this.remove()">'+
       '<div class="lbody"><span class="lbadge">'+e.edition+'</span><time>'+e.dateDisplay+'</time>'+
-      '<h3>'+e.summary.split(".")[0].slice(0,110)+'.</h3>'+
-      '<p>'+e.summary.slice(0,190)+(e.summary.length>190?'…':'')+'</p>'+
+      '<h3>'+head+'.</h3>'+
+      (more?'<p>'+e.summary.slice(0,190)+(e.summary.length>190?'…':'')+'</p>':'')+
       '<span class="go">Read this edition →</span></div></div>';
     box.querySelector('.latest').onclick=()=>openEdition(e);
   }
@@ -1432,24 +1435,7 @@
       '<div class="gmeta">Updated '+fmt(g.updated)+' · '+g.readMins+' min read</div>'+
       '<div class="gread">Read the guide →</div></a>').join('');
   }
-  function renderBigReads(){
-    const box=document.getElementById('bigread-cards'); if(!box) return;
-    const ALL=window.GUIDES||[];
-    const B=ALL.filter(g=>(g.category||'').trim().toLowerCase()==='big read')
-               .sort((a,b)=>(b.updated||'').localeCompare(a.updated||'')).slice(1,4);
-    const sec=document.getElementById('bigreads');
-    if(!B.length){ if(sec) sec.style.display='none'; return; }
-    const fmt=d=>{ try{ return new Date(d+'T00:00:00').toLocaleDateString('en-GB',{day:'numeric',month:'short',year:'numeric'}); }catch(e){ return d; } };
-    box.innerHTML=B.map(g=>
-      '<a class="gcard" href="guides/'+g.slug+'">'+
-      '<span class="gcat" style="background:var(--gold);color:#231a06">Big Read</span>'+
-      '<h3>'+g.title+'</h3>'+
-      '<p>'+g.description+'</p>'+
-      '<div class="gmeta">'+fmt(g.updated)+' · '+g.readMins+' min read</div>'+
-      '<div class="gread">Read the Big Read →</div></a>').join('');
-  }
   renderGuides();
-  renderBigReads();
   renderLatestBigRead();
   renderLatest();
   initTabs();

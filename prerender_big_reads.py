@@ -165,7 +165,7 @@ def render_specials(index=None):
 
 
 # ---------------------------------------------------------------------------
-# Homepage: the "Latest Big Read", "More Big Reads" and "Guides & playbooks"
+# Homepage: the "Latest Big Read", "Specials by country" and "Guides & playbooks"
 # blocks on index.html were also filled only by JavaScript from guides.js, so
 # the most-visited page on the site showed no long-form content to link-preview
 # bots and AI crawlers. Same fix: write the cards into the static HTML. The
@@ -197,13 +197,6 @@ def render_home(index=None):
                   f'<h3>{e(g["title"])}</h3><p>{e(g.get("description", ""))}</p>'
                   f'<span class="go">Read the Big Read →</span></div></a>')
         s, n = _fill(s, "latest-bigread-card", latest); done.append(("latest", n))
-        more = "".join(
-            f'<a class="gcard" href="guides/{e(x["slug"])}">'
-            f'<span class="gcat" style="background:var(--gold);color:#231a06">Big Read</span>'
-            f'<h3>{e(x["title"])}</h3><p>{e(x.get("description", ""))}</p>'
-            f'<div class="gmeta">{_date(x.get("updated"))} · {x.get("readMins", "")} min read</div>'
-            f'<div class="gread">Read the Big Read →</div></a>' for x in brs[1:4])
-        s, n = _fill(s, "bigread-cards", more); done.append(("more", n))
     if guides:
         gc = "".join(
             f'<a class="gcard" href="guides/{e(x["slug"])}">'

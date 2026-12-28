@@ -16,7 +16,7 @@ Google's AI answer for "East Africa hospitality news" rejected the site as
                       conservation, distribution & rates), each answer-first, with
                       CollectionPage / ItemList / Breadcrumb JSON-LD.
   3. topics/index.html - the directory of hubs.
-  4. index.html     - a static "Browse by market / Recent editions" block.
+  4. index.html     - the latest edition card, as static HTML.
   5. sitemap.xml    - hub URLs appended; sitemap-news.xml for the last 48 hours.
   6. robots.txt     - adds the news sitemap.
   7. llms.txt       - a hubs block.
@@ -416,29 +416,36 @@ def main():
         hub_links = "".join(f'<a class="chip" href="/topics/{h[0]}">{esc(h[1])}</a>' for h in hubs)
         block = (f'<section id="directory" class="panel" style="padding:18px 22px">'
                  f'<h2 style="margin-top:0">Full index: all {len(docs)} editions, Big Reads and guides</h2>'
-                 f'<p style="font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:var(--muted)">Browse by market or topic: </p>'
-                 f'<div class="chips">{hub_links}</div>'
                  f'<style>#directory ul.idx{{list-style:none;padding:0}}#directory li{{padding:6px 0;border-bottom:1px dashed #e2d8c4;font-size:15px}}'
                  f'#directory time{{font:12px Helvetica,Arial,sans-serif;color:#6b6656;display:inline-block;min-width:92px}}'
                  f'#directory .k{{font:11px Helvetica,Arial,sans-serif;text-transform:uppercase;color:#a86f1f;margin-left:6px}}</style>'
                  + "".join(blocks) + "</section>")
         arc = replace_block(arc, "ARCHIVE", block, anchor="</div>\n<footer>")
+        # "Browse the record" moved here from the homepage (28 Dec 2026). It sits
+        # above the results so it is not buried under a few hundred editions.
+        browse = ('<section id="browse" class="panel" style="padding:18px 22px">'
+                  '<h2 style="margin:0 0 4px;font-size:20px">Browse the record</h2>'
+                  '<p style="font-family:Helvetica,Arial,sans-serif;font-size:13.5px;margin:0 0 12px;color:var(--muted)">'
+                  'East African hospitality news by market and topic.</p>'
+                  f'<div class="chips">{hub_links}</div></section>')
+        arc = replace_block(arc, "BROWSE", browse, anchor='<div id="results"></div>')
         open(arc_path, "w", encoding="utf-8").write(arc)
 
-    # index.html: static browse block + verification meta
+    # index.html: latest edition + verification meta
     home = os.path.join(HERE, "index.html")
     if os.path.exists(home):
         h = open(home, encoding="utf-8").read()
-        recent = [d for d in docs if not d["url"].startswith("guides/")][:20]
-        block = ('<section id="browse" class="wrap" style="padding:30px 0 6px">'
-                 '<div class="section-head"><div><div class="kicker">Browse the record</div>'
-                 '<h2>East African hospitality news by market and topic</h2></div></div>'
-                 '<p class="chips">' + "".join(f'<a class="chip" href="topics/{x[0]}" style="margin:0 6px 8px 0;display:inline-block">{esc(x[1])}</a>' for x in hubs) +
-                 '<a class="chip" href="archive" style="display:inline-block">Full archive →</a></p>'
-                 '<h3 style="margin:18px 0 8px">Recent editions</h3><ul style="padding-left:18px;line-height:1.7">' +
-                 "".join(f'<li><a href="{d["url"]}">{esc(d["title"])}</a> <small>({d["date"]}, {esc(d["label"])})</small></li>' for d in recent) +
-                 '</ul></section>')
-        h = replace_block(h, "BROWSE", block, anchor='<section id="about"')
+        # Latest edition, written into the page so it can be read without
+        # JavaScript. The homepage script redraws the same card in a browser.
+        latest = next((x for x in docs if x["url"].startswith("editions/")), None)
+        if latest:
+            eid = latest["url"].split("/", 1)[1]
+            block = (f'<a class="latest" href="{latest["url"]}"><img class="hero" src="og/{eid}-clean.png" alt="" loading="lazy">'
+                     f'<div class="lbody"><span class="lbadge">{esc(latest["label"])}</span><time>{latest["date"]}</time>'
+                     f'<h3>{esc(latest["title"])}</h3><span class="go">Read this edition →</span></div></a>')
+            h = re.sub(r'(<div id="latest-card">).*?(</div>\n</section>)',
+                       lambda m: m.group(1) + "<!--DIR:LATEST-->" + block + "<!--/DIR:LATEST-->" + m.group(2),
+                       h, count=1, flags=re.S)
         meta = ""
         if CFG.get("google_site_verification"):
             meta += f'<meta name="google-site-verification" content="{esc(CFG["google_site_verification"])}">\n'
