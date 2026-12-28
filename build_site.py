@@ -1475,6 +1475,7 @@ _SEO_SKIP = {"index.html", "archive.html", "radar.html", "404.html", "signals.ht
 
 # Pages whose real schema.org type is not a plain WebPage.
 _SEO_PAGE_TYPE = {"big-reads.html": "CollectionPage",
+                  "specials.html": "CollectionPage",
                   "archive.html": "CollectionPage",
                   "faq.html": "FAQPage"}
 
@@ -2405,6 +2406,7 @@ def main():
     try:
         import prerender_big_reads
         big_reads = prerender_big_reads.render()
+        prerender_big_reads.render_specials()
         prerender_big_reads.render_home()
     except Exception as ex:
         print("big-reads prerender skipped:", ex)
@@ -2459,7 +2461,7 @@ def main():
     # The home page and the archive genuinely change every build (a new edition
     # lands in both); everything else states the date it actually last changed.
     _STATIC = [("index.html", "daily"), ("archive", "daily"),
-               ("signals", "daily"),
+               ("signals", "daily"), ("specials", "weekly"),
                ("republish", "monthly"), ("methodology", "monthly"),
                ("faq", "monthly"), ("start-here", "monthly"),
                ("survey", "monthly"), ("survey-pay", "monthly"),

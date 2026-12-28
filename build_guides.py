@@ -152,6 +152,39 @@ def render_md(md):
     return "\n".join(out)
 
 
+# ---------------------------------------------------------------- specials
+# Travel guides (category: Special) are grouped by country on /specials. Put
+# `country: Kenya` in the frontmatter to set the group. Without that line, the
+# first country or place named in the slug, then in the title, decides it.
+SPECIAL_COUNTRIES = ("Kenya", "Tanzania", "Zanzibar", "Uganda", "Rwanda")
+_PLACES = {
+    "Kenya": ("kenya", "nairobi", "maasai mara", "amboseli", "diani", "laikipia",
+              "samburu", "tsavo", "lamu", "watamu", "malindi", "mombasa", "naivasha"),
+    "Tanzania": ("tanzania", "serengeti", "ngorongoro", "tarangire", "ruaha", "nyerere",
+                 "selous", "mahale", "katavi", "arusha", "kilimanjaro", "dar es salaam"),
+    "Zanzibar": ("zanzibar", "stone town", "nungwi", "kendwa", "paje", "jambiani",
+                 "pemba", "matemwe", "michamvi"),
+    "Uganda": ("uganda", "bwindi", "kibale", "queen elizabeth", "murchison", "kidepo",
+               "mgahinga", "kampala", "entebbe", "jinja", "fort portal"),
+    "Rwanda": ("rwanda", "kigali", "volcanoes national park", "akagera", "nyungwe",
+               "lake kivu", "gisenyi", "musanze"),
+}
+
+
+def special_country(meta, slug, title):
+    """The /specials group for a guide, or "" when nothing identifies one."""
+    named = meta.get("country", "").strip().lower()
+    for c in SPECIAL_COUNTRIES:
+        if named == c.lower():
+            return c
+    for text in (slug.replace("-", " "), title):
+        hits = [(m.start(), c) for c, places in _PLACES.items() for p in places
+                for m in [re.search(rf"\b{p}\b", text, re.I)] if m]
+        if hits:
+            return min(hits)[1]
+    return ""
+
+
 # ---------------------------------------------------------------- parsing
 def parse_guide(path):
     raw = open(path, encoding="utf-8").read()
@@ -164,11 +197,13 @@ def parse_guide(path):
                 meta[k.strip()] = v.strip().strip('"').strip("'")
         body = m.group(2)
     slug = meta.get("slug") or os.path.basename(path).rsplit(".", 1)[0]
+    special = meta.get("category", "").strip().lower() == "special"
     return {
         "slug": slug,
         "title": meta.get("title", slug),
         "description": meta.get("description", ""),
         "category": meta.get("category", "Guide"),
+        "country": special_country(meta, slug, meta.get("title", "")) if special else "",
         "updated": meta.get("updated", datetime.date.today().isoformat()),
         "author": meta.get("author", ""),          # blank = published under the masthead
         "authorRole": meta.get("author_role", ""),
@@ -250,6 +285,9 @@ header.s a{color:#fff;text-decoration:none}
 .upd{font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:8px}
 .art .hero{display:block;width:calc(100% + 68px);height:auto;margin:-30px -34px 20px -34px;aspect-ratio:1200/630;object-fit:cover;background:var(--teal-d)}
 .art .hero.graphic{object-fit:contain}
+/* The hero's negative top margin assumed it was the first thing in the card.
+   The back link sits above it, so the photograph was covering the link. */
+.art .nav + .hero{margin-top:4px}
 .share-wrap{position:relative;display:inline-flex;align-items:center;margin:4px 0 18px}
 .share-btn{display:inline-flex;align-items:center;gap:7px;font-family:var(--sans);font-size:13px;font-weight:700;color:var(--teal-d);background:var(--sand-2);border:1px solid var(--line);border-radius:20px;padding:7px 14px;cursor:pointer}
 .share-btn:hover{border-color:var(--gold);color:var(--gold-d)}
@@ -291,6 +329,7 @@ footer.s{text-align:center;color:var(--muted);font-family:var(--sans);font-size:
   .wrap{padding:0 16px}
   .art{padding:22px 18px 28px;margin:16px auto;border-radius:12px}
   .art .hero{width:calc(100% + 36px);margin:-22px -18px 18px -18px}
+  .art .nav + .hero{margin-top:2px}
   .art h1{font-size:24px}
   .lede{font-size:16.5px}
   .art h2{font-size:20px}
@@ -364,6 +403,13 @@ footer.s a:hover{color:var(--teal-d);border-bottom-color:var(--gold)}
 
 def guide_page(g):
     url = f"{BASE}/guides/{g['slug']}"
+    # A Special goes back to its own country on /specials, everything else to
+    # the guides list on the homepage.
+    if g["category"].strip().lower() == "special":
+        hub_path = "specials" + (f"#{g['country'].lower()}" if g["country"] else "")
+        hub_name, hub_link = "Specials", (f"{g['country']} guides" if g["country"] else "All Specials")
+    else:
+        hub_path, hub_name, hub_link = "#guides", "Guides", "All guides"
     og_image = f"{BASE}/og/default.png"
     hero_html = ""
     if g.get("image"):
@@ -412,7 +458,7 @@ def guide_page(g):
         "@context": "https://schema.org", "@type": "BreadcrumbList",
         "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": BASE + "/"},
-            {"@type": "ListItem", "position": 2, "name": "Guides", "item": BASE + "/#guides"},
+            {"@type": "ListItem", "position": 2, "name": hub_name, "item": f"{BASE}/{hub_path}"},
             {"@type": "ListItem", "position": 3, "name": g["title"], "item": url},
         ]}
     upd = g["updated"]
@@ -465,7 +511,7 @@ def guide_page(g):
 <header class="s"><div class="wrap"><div class="logo">🏨</div><a href="../"><b>EA Hospitality Pulse</b></a></div></header>
 <div class="wrap">
   <article class="art">
-    <a class="nav" href="../#guides">← All guides</a>{hero_html}
+    <a class="nav" href="../{hub_path}">← {hub_link}</a>{hero_html}
     <div><span class="cat">{html.escape(g['category'])}</span><span class="upd">Updated {upd} · {g['readMins']} min read</span></div>
     <h1>{html.escape(g['title'])}</h1>{byline_html}
     <p class="lede">{html.escape(g['description'])}</p>
@@ -476,7 +522,7 @@ def guide_page(g):
       <a href="{CHANNELS.get('telegram','#')}" target="_blank" rel="noopener">📣 Telegram</a>
       <a href="{CHANNELS.get('whatsapp','#')}" target="_blank" rel="noopener">💬 WhatsApp</a>
       <a href="{CHANNELS.get('linkedin','#')}" target="_blank" rel="noopener">💼 LinkedIn</a>
-      <a href="../#guides">📚 All guides</a>
+      <a href="../{hub_path}">📚 {hub_link}</a>
     </div>
   </article>
 </div>
@@ -498,7 +544,8 @@ def build():
         open(os.path.join(OUT, g["slug"] + ".html"), "w", encoding="utf-8").write(guide_page(g))
         guides.append(g)
     guides.sort(key=lambda x: x["updated"], reverse=True)
-    index = [{k: g[k] for k in ("slug", "title", "description", "category", "updated", "readMins", "image")}
+    index = [{k: g[k] for k in ("slug", "title", "description", "category", "updated", "readMins", "image")
+              + (("country",) if g["country"] else ())}
              for g in guides]
     with open(os.path.join(HERE, "guides.js"), "w", encoding="utf-8") as f:
         f.write("window.GUIDES = " + json.dumps(index, ensure_ascii=False, indent=1) + ";\n")

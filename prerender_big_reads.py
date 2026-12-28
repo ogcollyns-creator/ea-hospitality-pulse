@@ -97,6 +97,74 @@ def render(index=None):
 
 
 # ---------------------------------------------------------------------------
+# Specials: the travel guides (category: Special), grouped by country on
+# specials.html. The page is static: everything between the markers is written
+# here on each build, so a new Special appears without editing the page.
+SPECIALS_PAGE = os.path.join(HERE, "specials.html")
+SPECIAL_ORDER = ("Kenya", "Tanzania", "Zanzibar", "Uganda", "Rwanda")
+SPECIAL_OTHER = "More of East Africa"
+
+
+def is_special(g):
+    return (g.get("category") or "").strip().lower() == "special"
+
+
+def specials_by_country(index=None):
+    """[(country, guides)], newest first. Empty countries are left out, and a
+    guide with no recognised country goes in a last group, not missing."""
+    idx = index if index is not None else load_index()
+    sp = sorted((g for g in idx if is_special(g)), key=lambda g: g["title"])
+    sp.sort(key=lambda g: g.get("updated") or "", reverse=True)
+    groups = [(c, [g for g in sp if g.get("country") == c]) for c in SPECIAL_ORDER]
+    groups.append((SPECIAL_OTHER, [g for g in sp if g.get("country") not in SPECIAL_ORDER]))
+    return [(c, gs) for c, gs in groups if gs]
+
+
+def _anchor(country):
+    return re.sub(r"[^a-z0-9]+", "-", country.lower()).strip("-")
+
+
+def _count(n):
+    return f"{n} guide" + ("" if n == 1 else "s")
+
+
+def special_card(g):
+    e = html.escape
+    thumb = (f'<img class="thumb" src="{e(g["image"])}" alt="" width="1200" height="630" loading="lazy" decoding="async">'
+             if g.get("image") else '<div class="thumb"></div>')
+    return (f'<a class="sp-card" href="guides/{e(g["slug"])}">{thumb}'
+            f'<div class="body"><h3>{e(g["title"])}</h3><p>{e(g.get("description", ""))}</p>'
+            f'<div class="meta">Updated {_date(g.get("updated"))} · {g.get("readMins", "")} min read</div>'
+            f'</div></a>')
+
+
+def render_specials(index=None):
+    groups = specials_by_country(index)
+    s = open(SPECIALS_PAGE, encoding="utf-8").read()
+    jump = "".join(f'<a href="#{_anchor(c)}">{html.escape(c)} <span>{len(gs)}</span></a>' for c, gs in groups)
+    body = "".join(
+        f'<section id="{_anchor(c)}"><div class="section-head"><h2>{html.escape(c)}</h2>'
+        f'<span class="count-note">{_count(len(gs))}</span></div>'
+        f'<div class="grid">' + "".join(special_card(g) for g in gs) + "</div></section>"
+        for c, gs in groups)
+    items = [g for _, gs in groups for g in gs]
+    ld = ('<script type="application/ld+json">' + json.dumps({
+        "@context": "https://schema.org", "@type": "ItemList",
+        "@id": f"{BASE}/specials#list", "name": "EA Hospitality Pulse Specials",
+        "numberOfItems": len(items),
+        "itemListElement": [{"@type": "ListItem", "position": i + 1,
+                             "url": f"{BASE}/guides/{g['slug']}", "name": g["title"]}
+                            for i, g in enumerate(items)]}, ensure_ascii=False).replace("</", "<\\/") + "</script>")
+    for name, inner in (("JUMP", jump), ("SPECIALS", body), ("ITEMLIST", ld)):
+        s, n = re.subn(f"<!--{name}-->.*?<!--/{name}-->",
+                       lambda m: f"<!--{name}-->{inner}<!--/{name}-->", s, count=1, flags=re.S)
+        if not n:
+            print(f"specials.html: marker {name} missing")
+    open(SPECIALS_PAGE, "w", encoding="utf-8").write(s)
+    print("Specials pre-rendered:", ", ".join(f"{c}={len(gs)}" for c, gs in groups) or "none")
+
+
+# ---------------------------------------------------------------------------
 # Homepage: the "Latest Big Read", "More Big Reads" and "Guides & playbooks"
 # blocks on index.html were also filled only by JavaScript from guides.js, so
 # the most-visited page on the site showed no long-form content to link-preview
@@ -116,7 +184,8 @@ def render_home(index=None):
     idx = index if index is not None else load_index()
     e = html.escape
     brs = big_reads(idx)
-    guides = [g for g in idx if (g.get("category") or "").strip().lower() != "big read"]
+    # Specials have their own page; the homepage shows one card per country.
+    guides = [g for g in idx if (g.get("category") or "").strip().lower() != "big read" and not is_special(g)]
     s = open(HOME, encoding="utf-8").read()
     done = []
     if brs:
@@ -143,10 +212,19 @@ def render_home(index=None):
             f'<div class="gmeta">Updated {_date(x.get("updated"))} · {x.get("readMins", "")} min read</div>'
             f'<div class="gread">Read the guide →</div></a>' for x in guides)
         s, n = _fill(s, "guide-cards", gc); done.append(("guides", n))
+    groups = specials_by_country(idx)
+    if groups:
+        sc = "".join(
+            f'<a class="gcard spcard" href="specials#{_anchor(c)}">'
+            + (f'<img src="{e(gs[0]["image"])}" alt="" width="1200" height="630" loading="lazy" decoding="async">'
+               if gs[0].get("image") else "")
+            + f'<h3>{e(c)}</h3><div class="gmeta">{_count(len(gs))}</div></a>' for c, gs in groups)
+        s, n = _fill(s, "special-cards", sc); done.append(("specials", n))
     open(HOME, "w", encoding="utf-8").write(s)
     print("Homepage long-form pre-rendered:", ", ".join(f"{k}={'ok' if n else 'container missing'}" for k, n in done))
 
 
 if __name__ == "__main__":
     render()
+    render_specials()
     render_home()
