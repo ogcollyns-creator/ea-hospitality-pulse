@@ -3,7 +3,7 @@ title: Where to stay in Tanzania: six safari lodges and camps, from the Serenget
 slug: where-to-stay-tanzania-six-lodges-serengeti-to-mahale
 description: A first Tanzanian safari runs Arusha, Tarangire, Ngorongoro and the Serengeti over seven to nine nights; a second goes south to Ruaha and west to Mahale. Six places covering both, with the Ngorongoro Crater Lodge reopening date and the mandatory insurance rates set out at the end.
 category: Special
-updated: 2026-12-24
+updated: 2026-12-25
 image: "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg"
 image_credit: "Handout: Asilia Africa - editorial use"
 ---
@@ -34,7 +34,7 @@ Children can stay from the age of 10 and join bush walks from 16. The airstrip i
 
 *A tree house wrapped around a baobab. Photo: Elewana Collection.*
 
-You sleep in a treehouse here, among baobab and marula trees. The main lodge is built around a baobab said to be a thousand years old. Because it sits on private land outside Tarangire National Park, guests can go on night drives and walk with a Maasai guide.
+You sleep in a treehouse here, among baobab and marula trees. The main lodge is built around a baobab said to be a thousand years old. It stands in the [Randilen Wildlife Management Area](https://www.elewanacollection.com/tarangire-treetops/at-a-glance), community land that borders Tarangire National Park. That means night drives, and bush walks for guests of 16 and over.
 
 The drive from Kilimanjaro Airport takes about four hours. [All 20 rooms](https://elewanacollection.com/news-information/latest-news/all-20-guest-rooms-and-public-areas-upgraded-at-tarangire-treetops) have been refurbished, so older photos are out of date.
 
@@ -46,7 +46,7 @@ The drive from Kilimanjaro Airport takes about four hours. [All 20 rooms](https:
 
 Neptune is close to the Ngorongoro gate, in gardens on the edge of the conservation area. Guests have their own cottage, with a fireplace, a canopy bed and a large deck. It is not on the crater rim, and plenty of people assume it is.
 
-It is worth a look while andBeyond's Ngorongoro Crater Lodge is being rebuilt. That lodge is closed until [December 2027](https://www.hospitalitynet.org/announcement/41015584/legacies-take-time-andbeyond-ngorongoro-crater-lodge-returns-december-2027).
+It is an option while andBeyond's Ngorongoro Crater Lodge is being rebuilt. That lodge is closed until [December 2027](https://www.hospitalitynet.org/announcement/41015584/legacies-take-time-andbeyond-ngorongoro-crater-lodge-returns-december-2027).
 
 ## The Arusha Hotel, Arusha
 
@@ -80,8 +80,8 @@ You have to fly in, and the flights only run on certain days, so fix those befor
 
 ## Two Tanzania safari routes
 
-1.  **First trip, seven to nine nights:** Arusha, Tarangire, Ngorongoro, Serengeti.
-2.  **Second trip, eight nights:** four in Ruaha, then four in Mahale.
+1. **First trip, seven to nine nights:** Arusha, Tarangire, Ngorongoro, Serengeti.
+2. **Second trip, eight nights:** four in Ruaha, then four in Mahale.
 
 Zanzibar works at the end of either one.
 
@@ -93,7 +93,11 @@ andBeyond says December 2027. The lodge is closed for rebuilding until then.
 
 ### Do I need travel insurance for Tanzania?
 
-Yes. Since 1 October 2026, visitors have had to buy [Tanzania's own policy](https://atta.travel/resource/tanzania-s-mandatory-travel-insurance-implementation-update.html). It costs US\$44 for adults and US\$22 for children aged 3 to 17, and under-threes are free. One policy covers the mainland and Zanzibar.
+Most visitors do. Since 1 October 2026 they've had to buy [Tanzania's own policy](https://atta.travel/resource/tanzania-s-mandatory-travel-insurance-implementation-update.html). It costs US$44 for adults and US$22 for children aged 3 to 17, and under-threes are free. One policy covers the mainland and Zanzibar. If you live in an East African Community or SADC country, you [don't need it for the mainland](https://lexafrica.com/2026/10/mandatory-travel-insurance-for-visitors/). Zanzibar [charges US$22](https://zic.co.tz/inbound-insurance) for travellers from those countries.
+
+### Is it safe to visit Tanzania?
+
+The United States has Tanzania at [Level 2, "exercise increased caution"](https://travel.state.gov/en/international-travel/travel-advisories/tanzania.html), since 16 October 2026, with a stronger warning for the Mtwara region in the far south-east. None of the places in this guide is there. Read your own government's page before you pay.
 
 ### Where can you see chimpanzees in Tanzania?
 
@@ -103,6 +107,6 @@ In the Mahale Mountains, on Lake Tanganyika. Greystoke Mahale is the camp we pic
 
 For a second safari, yes. Ruaha gets far fewer visitors. The migration doesn't pass through it, so choose the Serengeti if that is what you're coming for.
 
-For the beach, read our guide to where to stay in Zanzibar. For the other half of the migration, see where to stay in Kenya.
+For the beach, read our guide to [where to stay in Zanzibar](https://eahospitalitypulse.com/guides/where-to-stay-in-zanzibar). For the other half of the migration, see [where to stay in Kenya](https://eahospitalitypulse.com/guides/where-to-stay-kenya-six-lodges-mara-to-diani).
 
 *Sources: [Singita Sabora](https://singita.com/lodge/singita-sabora-tented-camp/information), [Elewana](https://elewanacollection.com/news-information/latest-news/all-20-guest-rooms-and-public-areas-upgraded-at-tarangire-treetops) and [Kuoni](https://www.kuoni.co.uk/destinations/africa/tanzania/tarangire/hotels/elewana-tarangire-treetops/) on Treetops, [Go2Africa on Neptune](https://www.go2africa.com/accommodation/neptune-ngorongoro-luxury-lodge), [Crater Lodge reopening](https://www.hospitalitynet.org/announcement/41015584/legacies-take-time-andbeyond-ngorongoro-crater-lodge-returns-december-2027), [Marriott](https://www.marriott.com/en-us/hotels/jrofp-four-points-arusha-the-arusha-hotel/overview/) and [Wikipedia](https://en.wikipedia.org/wiki/The_Arusha_Hotel) on the Arusha Hotel, [Asilia](https://www.asiliaafrica.com/camps-lodges/jabali-ridge/), [Nomad](https://www.nomad-tanzania.com/camps/western-tanzania/mahale-national-park/greystoke-mahale), [ATTA on insurance](https://atta.travel/resource/tanzania-s-mandatory-travel-insurance-implementation-update.html).*

@@ -3,7 +3,7 @@ title: Where to stay in Kenya: six luxury lodges and hotels, from the Mara to Di
 slug: where-to-stay-kenya-six-lodges-mara-to-diani
 description: A first trip to Kenya works as Nairobi, Laikipia, the Maasai Mara and Diani Beach over ten or eleven nights. Six places along that route: two Mara camps, a Laikipia lodge, two Nairobi hotels and a beach resort, with the Mara entrance fee, the migration months and the new eTA insurance requirement set out at the end.
 category: Special
-updated: 2026-12-24
+updated: 2026-12-25
 image: "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
 image_credit: "Handout: Angama Mara - editorial use"
 ---
@@ -56,7 +56,7 @@ The land is private, so guests can walk, ride horses, go out with camels and dri
 
 Giraffe Manor often sells out more than a year ahead, so book it before the rest of the trip. There are only 12 rooms, split between the 1932 house and the newer Garden Manor, on about 140 acres of forest in Langata.
 
-One rule surprises people: rooms in the original house are kept for guests who are also staying at another Safari Collection property.
+Rooms in the original house are kept for guests who are also staying at another Safari Collection property.
 
 ## Sarova Stanley, Nairobi
 
@@ -80,16 +80,16 @@ Ukunda airstrip is five minutes away. From Mombasa airport, allow about an hour 
 
 ## A 10 or 11-night Kenya itinerary
 
-1.  **Nairobi, one night.** The Stanley if you land late, or Giraffe Manor if you booked early enough.
-2.  **Laikipia, three nights.** Walks and night drives, with few other vehicles.
-3.  **Maasai Mara, three nights.**
-4.  **Diani Beach, three or four nights.**
+1. **Nairobi, one night.** The Stanley if you land late, or Giraffe Manor if you booked early enough.
+2. **Laikipia, three nights.** Walks and night drives, with few other vehicles.
+3. **Maasai Mara, three nights.**
+4. **Diani Beach, three or four nights.**
 
 ## Questions people ask about staying in Kenya
 
 ### How much is the Maasai Mara entrance fee?
 
-Non-resident adults pay US\$100 a day from January to June and US\$200 a day from July to December ([2026 fees](https://thekenyatimes.com/lifestyle/travel-tourism/masai-mara-entrance-fees-and-park-charges-2026-updated-for-tourists/)). For two adults over three days, that is US\$600 in the first half of the year and US\$1,200 in the second. Check whether your lodge rate includes it.
+Non-resident adults pay US$100 a day from January to June and US$200 a day from July to December ([2026 fees](https://thekenyatimes.com/lifestyle/travel-tourism/masai-mara-entrance-fees-and-park-charges-2026-updated-for-tourists/)). For two adults over three days, that is US$600 in the first half of the year and US$1,200 in the second. We found no price list for 2027 when we checked, so ask, and check whether your lodge rate includes the fee.
 
 ### When is the wildebeest migration in the Maasai Mara?
 
@@ -105,8 +105,12 @@ More than a year, if your dates are fixed.
 
 ### Do I need travel insurance to enter Kenya?
 
-Yes. Since October 2026, most foreign visitors have to buy [Kenya's own health cover](https://theoutofafricaexperience.com/kenya-mandatory-travel-insurance-2026/) when they apply for the eTA, the online travel authorisation. It is US\$44 for an adult, plus charges, and [about half](https://nativeafrikavoyages.com/blog/2026/12/04/kenya-travel-insurance-requirement/) for a child. Under-threes and East African Community citizens are exempt. Keep your usual travel policy as well.
+Yes. Since October 2026, most foreign visitors have to buy [Kenya's own health cover](https://theoutofafricaexperience.com/kenya-mandatory-travel-insurance-2026/) when they apply for the eTA, the online travel authorisation. It is US$44 for an adult, plus charges, and [about half](https://nativeafrikavoyages.com/blog/2026/12/04/kenya-travel-insurance-requirement/) for a child. It [covers you for 90 days](https://www.gov.uk/foreign-travel-advice/kenya/entry-requirements). Under-threes and East African Community citizens are exempt. Keep your usual travel policy as well.
 
-Going on to Tanzania? Our guide to where to stay in Tanzania picks up on the Serengeti side of the border.
+### Is it safe to visit Kenya?
+
+Governments differ. The United States has had Kenya at [Level 3, "reconsider travel"](https://travel.state.gov/en/international-travel/travel-advisories/kenya.html), since 19 October 2026. It names areas to stay out of, including two parts of Nairobi, the north-east and the coast north of Malindi, and none of the places in this guide is in them. The [British advice](https://www.gov.uk/foreign-travel-advice/kenya/regional-risks) also mentions security operations in parts of Laikipia, so ask the lodge how things are. Read your own government's page before you pay, and check that your insurer agrees.
+
+Going on to Tanzania? Our guide to [where to stay in Tanzania](https://eahospitalitypulse.com/guides/where-to-stay-tanzania-six-lodges-serengeti-to-mahale) picks up on the Serengeti side of the border.
 
 *Sources: [Angama](https://www.angama.com/angama-mara/), [Yellow Zebra on Wilderness Mara](https://yellowzebrasafaris.com/kenya/accommodation/wilderness-mara/), [AFAR](https://www.afar.com/hotels/andbeyond-suyian-lodge-opens-in-kenya) and [TravelAge West](https://www.travelagewest.com/Travel/Hotels/andbeyond-kenya-safari-suyian-lodge) on Suyian, [Travel Market Report](https://www.travelmarketreport.com/destinations/articles/safari-news-travel-advisors-can-use), [Yellow Zebra on Giraffe Manor](https://yellowzebrasafaris.com/kenya/accommodation/giraffe-manor/), [Stanley Hotel](https://en.wikipedia.org/wiki/Stanley_Hotel,_Nairobi), [Kuoni](https://www.kuoni.co.uk/destinations/africa/kenya/mombasa-and-diani-beach/hotels/swahili-beach/), [World Travel Awards](https://www.worldtravelawards.com/award-africas-leading-beach-resort-2026), [Mara fees](https://thekenyatimes.com/lifestyle/travel-tourism/masai-mara-entrance-fees-and-park-charges-2026-updated-for-tourists/), [Angama on the migration](https://angama.com/migration-experience/), [visitor insurance](https://nativeafrikavoyages.com/blog/2026/12/04/kenya-travel-insurance-requirement/).*
