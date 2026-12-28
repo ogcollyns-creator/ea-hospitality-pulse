@@ -45,6 +45,15 @@ window.GUIDES = [
   "image": "img/editions/family-safari-kenya.jpg"
  },
  {
+  "slug": "great-migration-tanzania-by-month",
+  "title": "The Great Migration in Tanzania, month by month",
+  "description": "Where the wildebeest usually are in each month, from calving at Ndutu to the Mara River crossings. It says which part of the Serengeti to sleep in, what the entry fees are, and where to go if you would sooner skip the migration.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/great-migration-tanzania-by-month.jpg"
+ },
+ {
   "slug": "kenya-itinerary-10-days",
   "title": "A 10-day Kenya itinerary, day by day",
   "description": "One night in Nairobi, two in Laikipia, three in the Maasai Mara and three at Diani Beach, with flights between them. Each day is set out with what to do when you land, the baggage limit on small planes, and the fees and entry rules to budget for.",
@@ -72,6 +81,33 @@ window.GUIDES = [
   "image": "img/editions/mombasa-christmas-charters-no-rate-in-the-account.jpg"
  },
  {
+  "slug": "tanzania-safari-and-zanzibar",
+  "title": "How to combine a Tanzania safari with Zanzibar",
+  "description": "A ten-night plan with six nights on safari and four in Zanzibar, and the reasons the safari comes first. It lists the 2027 flights from the Serengeti to the island with times and fares, sample trip prices and how the insurance works.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/tanzania-safari-and-zanzibar.jpg"
+ },
+ {
+  "slug": "tanzania-safari-cost",
+  "title": "What a Tanzania safari costs in 2027",
+  "description": "What budget, mid-range and luxury safaris cost a day, with the park fees for a week in the north added up line by line. It includes advertised lodge rates by season, the extras people forget and five ways to pay less.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/tanzania-safari-cost.jpg"
+ },
+ {
+  "slug": "tanzania-safari-itinerary",
+  "title": "A Tanzania safari itinerary: three routes, night by night",
+  "description": "Three routes with the nights already divided: the northern parks, Ruaha and Mahale, and a shorter safari that ends in Zanzibar. Each has its best months, and the flights and park fees are set out so you can check a quote.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/tanzania-safari-itinerary.jpg"
+ },
+ {
   "slug": "where-to-stay-diani-beach",
   "title": "Where to stay in Diani Beach, Kenya",
   "description": "Six places to stay on Diani and Galu, from a small lodge with everything included to a 178-room resort and an island. It compares prices, explains when the sea is calmest and covers how to get there by air, train or road.",
@@ -88,6 +124,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/where-to-stay-in-amboseli.jpg"
+ },
+ {
+  "slug": "where-to-stay-in-the-serengeti",
+  "title": "Where to stay in the Serengeti, area by area",
+  "description": "The month decides which part of the Serengeti to sleep in, and the lodge comes second. Six places across the centre, north, west and south, with prices, where the herds usually are and what the park adds to the bill each night.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-in-the-serengeti.jpg"
  },
  {
   "slug": "where-to-stay-kenya-six-lodges-mara-to-diani",
@@ -108,6 +153,33 @@ window.GUIDES = [
   "image": "img/editions/where-to-stay-maasai-mara.jpg"
  },
  {
+  "slug": "where-to-stay-ngorongoro-crater",
+  "title": "Where to stay in Ngorongoro: on the crater rim or in Karatu",
+  "description": "Four places to stay in the Ngorongoro highlands and two on the farms at Karatu, with their lowest prices. It explains how a day on the crater floor works, what it costs to go in and the vehicle fee that many quotes leave out.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-ngorongoro-crater.jpg"
+ },
+ {
+  "slug": "where-to-stay-tanzania-six-lodges-serengeti-to-mahale",
+  "title": "Where to stay in Tanzania: six safari lodges and camps, from the Serengeti to Mahale",
+  "description": "A first Tanzanian safari runs Arusha, Tarangire, Ngorongoro and the Serengeti over seven to nine nights; a second goes south to Ruaha and west to Mahale. Six places covering both, with the Ngorongoro Crater Lodge reopening date and the mandatory insurance rates set out at the end.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg"
+ },
+ {
+  "slug": "where-to-stay-tarangire",
+  "title": "Where to stay in Tarangire National Park",
+  "description": "Six places to stay for Tarangire's elephants, inside the park and just outside it, with prices for 2026 and 2027. It says which months are best, what the park charges and whether Lake Manyara is worth adding.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-tarangire.jpg"
+ },
+ {
   "slug": "tanzania-district-gate-levies-year-notice-nobody-signed",
   "title": "The year's notice on park fees came from TANAPA. The new charges are coming from the councils at the gate",
   "description": "Ngorongoro District Council is reported to be moving to enforce a gate levy at Loduare under a by-law its citation dates to June 2024, and Karatu District Council replaced its Lake Eyasi charges on 12 November. The twelve months' notice TANAPA told the trade it intended to give in March 2025 was an undertaking about national park fees, which is not what either council is charging. The charge-setting authority on a Tanzanian safari is moving down a tier of government, and the 2027 season was priced on the tier above.",
@@ -115,15 +187,6 @@ window.GUIDES = [
   "updated": "2026-12-24",
   "readMins": 8,
   "image": "img/editions/tanzania-district-gate-levies-year-notice-nobody-signed.jpg"
- },
- {
-  "slug": "where-to-stay-tanzania-six-lodges-serengeti-to-mahale",
-  "title": "Where to stay in Tanzania: six safari lodges and camps, from the Serengeti to Mahale",
-  "description": "A first Tanzanian safari runs Arusha, Tarangire, Ngorongoro and the Serengeti over seven to nine nights; a second goes south to Ruaha and west to Mahale. Six places covering both, with the Ngorongoro Crater Lodge reopening date and the mandatory insurance rates set out at the end.",
-  "category": "Special",
-  "updated": "2026-12-24",
-  "readMins": 4,
-  "image": "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg"
  },
  {
   "slug": "kenya-lodge-not-a-reporting-institution",
