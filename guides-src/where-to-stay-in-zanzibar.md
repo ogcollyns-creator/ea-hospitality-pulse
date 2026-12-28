@@ -4,6 +4,8 @@ slug: where-to-stay-in-zanzibar
 description: Two nights in Stone Town and four on one coast suits most first trips to Zanzibar. Six places to stay, from a seafront hotel in the old town to a bedroom under the sea off Pemba, with advice on tides, insurance and how to split the week.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-in-zanzibar.jpg"
+image_credit: "Handout: Zuri Zanzibar - editorial use"
 ---
 Spend two nights in Stone Town, then four on one coast. Pick the north-west, around Kendwa and Nungwi, if you want to swim at any hour. Pick the east for space and long walks at low tide. If the budget stretches, finish on Mnemba or Pemba. Two of our six places to stay are in the old town.
 

@@ -4,6 +4,8 @@ slug: best-beaches-in-zanzibar
 description: Nine beaches compared by coast, swimming and crowds, from Kendwa and Nungwi to Bwejuu and Jambiani. It explains how the tide works, when the seaweed comes in and which beach suits which kind of trip.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-beaches-in-zanzibar.jpg"
+image_credit: "Handout: andBeyond - editorial use"
 ---
 Kendwa is the best beach in Zanzibar for swimming, because the sea stays deep enough at any tide. For a long, quiet walk choose Matemwe or Bwejuu. For kite surfing go to Paje. Ask about the tide before you book anything on the east coast. The water there rises and falls by three to four metres, and at low tide it can be a long way from your sunbed.
 

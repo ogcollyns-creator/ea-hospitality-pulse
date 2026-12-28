@@ -4,6 +4,8 @@ slug: best-time-to-visit-zanzibar
 description: Rain, heat and sea temperature for every month, with what the wind does on each coast. It includes the 2027 dates to plan around, among them Ramadan, Sauti za Busara and the Africa Cup of Nations.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-time-to-visit-zanzibar.jpg"
+image_credit: "Handout: Zuri Zanzibar - editorial use"
 ---
 September is the best month for most people: about 37 mm of rain, 30°C by day, and fewer visitors than July and August. February is the one for heat and calm, clear water. Avoid April, which gets around 400 mm of rain. In 2027 there are two extra things to plan for, Ramadan in February and March, and the Africa Cup of Nations in June and July.
 

@@ -4,6 +4,8 @@ slug: paje-or-jambiani-where-to-stay
 description: Six hotels along one long beach, from bungalows at US$70 to villas at more than US$1,200. It compares the two villages and Michamvi, and explains the tide, the kite surfing months and what there is to do besides the beach.
 category: Special
 updated: 2026-12-25
+image: "img/editions/paje-or-jambiani-where-to-stay.jpg"
+image_credit: "Handout: Zanzibar White Sand Luxury Villas & Spa - editorial use"
 ---
 Stay in Paje if you want to kite surf, eat somewhere new every night and meet people. Stay in Jambiani, about nine kilometres south, if you want a village, a quieter beach and an early night. Michamvi, at the north end, is for couples who want to be left alone. All three share one thing you need to know before you pay. The sea goes a long way out at low tide, so you swim by the tide table.
 

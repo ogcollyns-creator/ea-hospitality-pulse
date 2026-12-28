@@ -4,6 +4,8 @@ slug: nungwi-or-kendwa-where-to-stay
 description: Two beaches three kilometres apart, where you can swim at almost any tide. Six hotels compared by price and by who they suit, with the differences between the villages, the full moon party and the months when some hotels close.
 category: Special
 updated: 2026-12-25
+image: "img/editions/nungwi-or-kendwa-where-to-stay.jpg"
+image_credit: "Handout: Gold Zanzibar Beach House & Spa - editorial use"
 ---
 Stay in Kendwa for the beach and in Nungwi for the things to do. Both face west, and in both you can swim at almost any tide, which isn't true of most of the island. Kilindi is the most private hotel here and Gold is the easiest all-round choice in Kendwa. In Nungwi, The Z Hotel suits couples and Langi Langi is right on the sand from US$100 a night. They're only three kilometres apart, so you can visit one from the other.
 

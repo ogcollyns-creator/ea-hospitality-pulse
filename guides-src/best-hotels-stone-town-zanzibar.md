@@ -4,6 +4,8 @@ slug: best-hotels-stone-town-zanzibar
 description: Six hotels in the old town, from restored old houses to seafront hotels with a pool. It covers which part of town is quieter, the stairs and the luggage, how long to stay, and the 2027 festival and Ramadan dates.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-hotels-stone-town-zanzibar.jpg"
+image_credit: "Handout: Tembo House Hotel - editorial use"
 ---
 For an old house with a good dinner on the roof, book Emerson Spice. For a pool by the sea, book the Zanzibar Serena or Tembo House. Jafferji House costs the least of the six in this guide, and The Neela is the newest in style. One or two nights is right for most people, at the start or the end of a beach stay. The cars stop where the lanes begin, so bring a bag you can carry.
 

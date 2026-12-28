@@ -4,6 +4,8 @@ slug: zanzibar-honeymoon-guide
 description: Where to stay for a honeymoon, from a villa at Bwejuu to one night in a room under the sea. It covers the tides, the months to choose, how hotels handle honeymoon offers, and the insurance, tax and visa costs on top of the room.
 category: Special
 updated: 2026-12-25
+image: "img/editions/zanzibar-honeymoon-guide.jpg"
+image_credit: "Handout: The Manta Resort - editorial use"
 ---
 For a first honeymoon in Zanzibar, spend one or two nights in Stone Town and five on the coast. Go in September if you can: it is dry, and quieter than July and August. Stay in the north-west if you want to swim whenever you like, or in the south-east if you'd rather have a long, empty beach and don't mind the tide going out.
 

@@ -4,6 +4,8 @@ slug: things-to-do-in-zanzibar
 description: Stone Town, a spice farm, red colobus monkeys, the reef at Mnemba and diving off Pemba. Nine things to do, with how long each takes, what it costs where we could find a price, and which side of the island to stay on.
 category: Special
 updated: 2026-12-25
+image: "img/editions/things-to-do-in-zanzibar.jpg"
+image_credit: "Handout: The Manta Resort - editorial use"
 ---
 Start with Stone Town, a spice farm and Jozani Forest, which you can fit into two days. Then choose the sea you want: Mnemba for snorkelling, Kendwa for swimming at any time of day, or Paje for kite surfing. Three or four of these make a good week. The table shows how long each one takes and which side of the island to stay on.
 
