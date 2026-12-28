@@ -71,6 +71,22 @@
   .hero>.wrap{position:relative;z-index:1}
   .hero-credit{position:absolute;right:16px;bottom:10px;z-index:1;font-family:'Helvetica Neue',Arial,sans-serif;font-size:10.5px;color:rgba(255,255,255,.55);text-decoration:none}
   .hero-credit:hover{color:rgba(255,255,255,.85);text-decoration:underline}
+  /* Banner: the day's actions beside the headline, on screens wide enough for both */
+  .hero-now{display:none}
+  @media(min-width:960px){
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:44px;align-items:center}
+    .hero-now.on{display:block;background:rgba(8,13,24,.62);border:1px solid rgba(255,255,255,.16);border-top:3px solid var(--gold);border-radius:12px;padding:20px 22px 16px}
+  }
+  .hero-now .now-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12.5px;color:rgba(255,255,255,.75)}
+  .hero-now .now-head b{font-family:Georgia,Cambria,serif;font-size:20px;color:#fff}
+  .hero-now .now-item{display:block;color:#fff;text-decoration:none;padding:13px 0;border-top:1px solid rgba(255,255,255,.14)}
+  .hero-now .now-head+.now-item{margin-top:12px}
+  .hero-now .now-item:hover .now-hl{text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+  .hero-now .now-tag{display:block;font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;font-weight:700;color:var(--gold);margin-bottom:4px}
+  .hero-now .now-hl{display:block;font-weight:700;font-size:16px;line-height:1.35;margin-bottom:4px}
+  .hero-now .now-do{font-family:'Helvetica Neue',Arial,sans-serif;font-size:13.5px;line-height:1.5;color:rgba(255,255,255,.85);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  .hero-now .now-foot{margin:0;padding-top:12px;border-top:1px solid rgba(255,255,255,.14);font-family:'Helvetica Neue',Arial,sans-serif;font-size:13px;color:rgba(255,255,255,.85)}
+  .hero-now .now-foot a{color:var(--gold);font-weight:600;white-space:nowrap}
   .hero h2{font-size:clamp(26px,4vw,40px);margin:0 0 14px;line-height:1.15;max-width:16ch}
   .hero p.lead{font-size:18px;max-width:60ch;opacity:.95}
   .flags{font-size:22px;letter-spacing:3px;margin:10px 0 22px}
@@ -553,7 +569,8 @@
     <div class="hero-bg-layer" data-bg="background-image:linear-gradient(135deg,rgba(8,13,24,.90),rgba(11,20,36,.82)),url('img/hero/amboseli-kilimanjaro.jpg')" data-caption="Amboseli, Kenya"></div>
     <div class="hero-bg-layer" data-bg="background-image:linear-gradient(135deg,rgba(8,13,24,.90),rgba(11,20,36,.82)),url('img/hero/mara-migration.jpg')" data-caption="Maasai Mara migration"></div>
   </div>
-  <div class="wrap">
+  <div class="wrap hero-grid">
+   <div>
     <h2>Daily market intelligence for East Africa&rsquo;s hospitality and travel trade.</h2>
     <p class="hero-sub">For operators, tour operators and DMCs &mdash; what today&rsquo;s developments mean for your pricing, your bookings and your next decision across Kenya, Uganda, Tanzania, Zanzibar and Rwanda.</p>
     <p class="lead">Daily Briefs for property owners in Kenya, Uganda, Tanzania, Zanzibar and Rwanda — travel advisories, demand patterns and market moves, each with a clear "so what" for your business.</p>
@@ -575,6 +592,8 @@
       <a class="btn btn-ghost" href="archive">Browse every edition</a>
       <a class="btn btn-ghost" href="start-here">New here? Start here →</a>
     </div>
+   </div>
+   <aside class="hero-now" id="hero-now" aria-label="What the latest edition means for you"></aside>
   </div>
   <span class="hero-credit" id="hero-credit">Crater lake, East Africa</span>
 </div>
@@ -1421,6 +1440,23 @@
     if(unit){ const u=document.createElement('span'); u.className='cu'; u.textContent=' '+unit; c.appendChild(u); }
   }
 
+  // ---- Banner: the "so what" of each signal in the latest edition ----
+  function renderHeroNow(){
+    const box=document.getElementById('hero-now'); if(!box || !editions.length) return;
+    const e=editions[0];
+    const clean=t=>(t||'').replace(/[*_`]/g,'').replace(/^[^A-Za-z0-9]*so what[^:]*:\s*/i,'').trim().replace(/&/g,'&amp;').replace(/</g,'&lt;');
+    const items=(window.INSIGHTS||[]).filter(i=>i.source===e.id && clean(i.sowhat)).slice(0,3);
+    if(!items.length) return;
+    const names={city:'City',bush:'Bush',beach:'Beach',trade:'Trade'};
+    const L=window.LEDGER&&window.LEDGER.stats;
+    box.innerHTML='<div class="now-head"><b>What it means for you</b><span>'+e.dateDisplay+'</span></div>'+
+      items.map(i=>{ const t=clean(i.sowhat);
+        const tag=[fx(clean(i.countries)),(i.segments||[]).map(s=>names[s]||s).join(', ')].filter(Boolean).join(' · ');
+        return '<a class="now-item" href="editions/'+e.id+'"><span class="now-tag">'+tag+'</span><span class="now-hl">'+clean(i.headline)+'</span><span class="now-do">'+t.charAt(0).toUpperCase()+t.slice(1)+'</span></a>'; }).join('')+
+      (L&&L.resolved?'<p class="now-foot">'+L.correct+' of our '+L.resolved+' settled forecasts were right. <a href="#track">See the track record →</a></p>':'');
+    box.classList.add('on');
+  }
+
   // ---- Tabs ----
   function initTabs(){
     const tabs=[...document.querySelectorAll('.tab')];
@@ -1461,6 +1497,7 @@
   renderGuides();
   renderLatestBigRead();
   renderLatest();
+  renderHeroNow();
   initTabs();
   renderConnect();
   renderPipeline();
