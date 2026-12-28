@@ -1,18 +1,95 @@
 {
- "generated": "2026-12-28T14:43:56+03:00",
- "slot": "midday",
- "window_start": 1798430400,
- "observations_in_window": 188,
- "deduped_against": 22,
+ "generated": "2026-12-28T18:49:33+03:00",
+ "slot": "evening",
+ "window_start": 1798372800,
+ "observations_in_window": 465,
+ "deduped_against": 25,
  "candidates": [
   {
-   "score": 65.3,
+   "score": 122.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.33,
+   "id": "f042060c1350",
+   "title": "Kenya Officially Declares End of Ebola Bundibugyo Outbreak",
+   "url": "https://www.health.go.ke/index.php/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 110.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "level 3"
+   ],
+   "shock_terms": [
+    "level 3"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "01d0d6a181c0",
+   "title": "Kenya Achieves Historic WHO Maturity Level 3 in Medicines and Vaccines Regulation",
+   "url": "https://www.health.go.ke/index.php/kenya-achieves-historic-who-maturity-level-3-medicines-and-vaccines-regulation",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 60.8,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.7,
+    "freshness": 15.2,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +117,89 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.2,
+   "score": 45.6,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 0.0,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "5848a01c3d3a",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1016000220604034452-403516274924586420",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T22:08+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 106.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 32,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "collapse",
+    "strike",
+    "tourism",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "fb8a21f59007",
+   "title": "U.S. Strikes on Cuba Disrupt Flights Across the Caribbean",
+   "url": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela",
+   "summary": "Tourism to Cuba has collapsed. Yet the island remains central to Caribbean aviation, even for airlines that don\u2019t fly to Havana.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 91.7,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -80,11 +233,121 @@
   {
    "score": 88.2,
    "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.38,
+   "id": "e8955c531e44",
+   "title": "Hainan Extends A330-900neo Berlin Flights into Jan 2027",
+   "url": "https://www.aeroroutes.com/eng/261228-hujan27ber",
+   "summary": "Published at 0600PCT / 1300GMT 28DEC26 Hainan Airlines earlier this month extends Airbus A330-900neo operation on international route into January 2027. The airline will continue to operate A330-900neo on Beijing Capital \u2013 Berlin route, on 3 of 4 weekly flights, except 21JAN27 \u2013 24JAN27. HU489 PEK0320 \u2013 0640BER 339 135 HU489 PEK0320 \u2013 0640BER 333 7 HU490 BER1255 \u2013 0505+1PEK 339 135 HU490 BER1255 \u2013",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.38,
+   "id": "f7e8f00c263d",
+   "title": "Hainan Airlines Adds Shenzhen \u2013 Batam in late-Dec 2026",
+   "url": "https://www.aeroroutes.com/eng/261228-hudec26szxbth",
+   "summary": "Published at 0500PCT / 1200GMT 28DEC26 Hainan Airlines this week is launching new service to Indonesia, as the carrier schedules nonstop Shenzhen \u2013 Batam flight. Boeing 737-800 aircraft to serve this route twice weekly from 29DEC26. Schedule below focuses on the period of 12JAN27 \u2013 27MAR27. HU409 SZX1850 \u2013 2205BTH 73H 26 HU410 BTH2305 \u2013 0420+1SZX 73H 26",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "b907fe23fbd5",
+   "title": "Loong Air 1Q27 China \u2013 Vietnam Network Additions",
+   "url": "https://www.aeroroutes.com/eng/261228-gj1q27vn",
+   "summary": "Published at 0700PCT / 1400GMT 28DEC26 Loong Air in the first quarter of 2027 plans to add new routes to Vietnam, as the carrier schedules following service. Hangzhou \u2013 Ho Chi Minh City eff 06FEB27 3 weekly A320 GJ8515 HGH2315 \u2013 0240+1SGN 320 246 GJ8516 SGN0340 \u2013 0850HGH 320 357 Wenzhou \u2013 Ho Chi Minh City eff 29JAN27 A320 operates every 4-5 days. This route was originally scheduled from 16NOV26, h",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.7,
+   "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -120,13 +383,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.2,
+   "score": 83.7,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -156,13 +419,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.2,
+   "score": 83.7,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -193,13 +456,229 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.4,
+   "score": 82.3,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 40,
+    "freshness": 1.9,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola",
+    "vat",
+    "fuel"
+   ],
+   "shock_terms": [
+    "outbreak",
+    "confirmed case",
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "930ab3aff95a",
+   "title": "Congo Ebola Tops 14,000 Cases as Conflict and Vaccine Gaps Fuel Rapid Spread",
+   "url": "https://www.travelandtourworld.com/news/article/congo-ebola-tops-14000-cases-as-conflict-and-vaccine-gaps-fuel-rapid-spread",
+   "summary": "Congo\u2019s 2026 Ebola outbreak has surpassed 14,001 confirmed cases and 7,066 deaths across eight provinces, becoming the fastest-growing Ebola epidemic on record. Driven by the rare Bundibugyo ebolavirus\u2014for which no approved vaccine or specific medicine currently exists\u2014the emergency is being amplified by violent conflict, attacks on clinics, and missed diagnoses in eastern Congo. Why is this Ebola",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T02:33+03:00",
+   "published": "2026-12-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "544f4c60333a",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":124,\"results\":[{\"agencies\":[{\"raw_name\":\"CONSUMER PRODUCT SAFETY COMMISSION\",\"name\":\"Consumer Product Safety Commission\",\"id\":84,\"url\":\"https://www.federalregister.gov/agencies/consumer-product-safety-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/84\",\"parent_id\":null,\"slug\":\"consumer-product-safety-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Consumer Produ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": "2026-12-23",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "6841b91a65a0",
+   "title": "Cambodia Airways 1Q27 China Network Additions",
+   "url": "https://www.aeroroutes.com/eng/261228-kr1q27cn",
+   "summary": "Published at 0800PCT / 1500GMT 28DEC26 Cambodia Airways in the first quarter of 2027 plans to add 3 routes to China, from both Phnom Penh and Siem Reap. Phnom Penh Krong Ta Khmau \u2013 Changsha eff 15JAN27 2 weekly A320 KR941 KTI0710 \u2013 1115CSX 32A 15 KR942 CSX1215 \u2013 1430KTI 32A 15 Siem Reap \u2013 Hangzhou eff 06MAR27 3 weekly A320 KR907 SAI1530 \u2013 2030HGH 32A 246 KR908 HGH2130 \u2013 0030+1SAI 32A 246 Siem Reap",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9e33aa94ade7",
+   "title": "PS Oluga Challenges Pharmacists to Champion Healthcare Reforms",
+   "url": "https://www.health.go.ke/index.php/ps-oluga-challenges-pharmacists-champion-healthcare-reforms",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "ccbf74730b16",
+   "title": "Kwale Strengthens Specialised Maternal and Newborn Healthcare Services",
+   "url": "https://www.health.go.ke/index.php/kwale-strengthens-specialised-maternal-and-newborn-healthcare-services",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.4,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "10927a88eab0",
+   "title": "Congo says Ebola outbreak death toll tops 7,000",
+   "url": "https://nation.africa/kenya/news/africa/congo-says-ebola-outbreak-death-toll-tops-7-000--11261778",
+   "summary": "Over half of patients have died.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-27T19:12+03:00",
+   "published": "2026-12-27",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.9,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -231,13 +710,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 76.9,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -264,13 +743,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 81.2,
+   "score": 76.7,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -302,13 +781,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 75.7,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -337,13 +816,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.8,
+   "score": 75.3,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -376,13 +855,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 77.8,
+   "score": 73.3,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 0.0,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -418,13 +897,86 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.2,
+   "score": 72.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "protest",
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "12ab2efd69ad",
+   "title": "Twist as Opposition-Allied Party Denounces Planned January Protests",
+   "url": "https://www.kenyans.co.ke/news/130567-tna-breaks-ranks-opposition-over-planned-january-5-iebc-protests",
+   "summary": "The United Opposition has maintained that the planned January 5 protests will serve to compel IEBC to listen to the public's electoral concerns ahead of the general election.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 72.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "seat",
+    "airline",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "bf9e08e0174d",
+   "title": "What a Year of War and Sky-High Costs Revealed About Air Travel",
+   "url": "https://skift.com/2026/12/28/what-a-year-of-war-and-sky-high-costs-revealed-about-air-travel",
+   "summary": "Airlines got through 2026 on higher fares rather than more passengers, with a relative scarcity of seats doing much of the work.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.7,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 4,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10
    },
    "keywords": [
@@ -453,13 +1005,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.8,
+   "score": 71.3,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 4,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "corroborated": 10,
     "shock": 18
    },
@@ -491,13 +1043,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.6,
+   "score": 71.1,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 12.6,
+    "freshness": 8.1,
     "stale_trap": -25,
     "page_change": -4
    },
@@ -526,13 +1078,88 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 74.2,
+   "score": 70.3,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 1.9,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "seat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "351f4974e477",
+   "title": "Emirates Adds A350 Brisbane Service in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261227-ek1q27bne",
+   "summary": "Published at 1400PCT / 2100GMT 27DEC26 Emirates in the first quarter of 2027 schedules aircraft changes on Dubai \u2013 Brisbane route. From 01FEB27 to 27MAR27, 1 of 2 daily EK430/431 service to be operated by the 298-seater A350-900, instead of 777-300ER. EK430 DXB0250 \u2013 2240BNE 359 D EK434 DXB1020 \u2013 0625+1BNE 388 D EK431 BNE0155 \u2013 1015DXB 359 D EK435 BNE2055 \u2013 0530+1DXB 388 D",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T02:33+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 28,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "capacity",
+    "tourist",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.29,
+   "id": "05c23e919a0e",
+   "title": "China Cuts Beijing\u2013Shanghai Rail Journey to 4 Hours 8 Minutes With Non-Stop Trains",
+   "url": "https://www.travelandtourworld.com/news/article/china-cuts-beijing-shanghai-rail-journey-to-4-hours-8-minutes-with-non-stop-trains",
+   "summary": "China State Railway Group launched four daily non-stop high-speed rail services between Beijing and Shanghai on 28 December 2026, reducing the fastest scheduled journey to four hours and eight minutes. Connecting Beijing South Railway Station with Shanghai Hongqiao Railway Station, the services form part of China's first-quarter 2027 railway timetable, designed to increase passenger capacity and i",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 69.7,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 12.6,
+    "freshness": 8.1,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -559,13 +1186,80 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 71.8,
+   "score": 69.0,
+   "components": {
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 0,
+    "freshness": 0.0,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "11802d0f738c",
+   "title": "ZAA YAFANYA ZOEZI LA MAANDALIZI YA KIUTENDAJI NA UHAMISHO WA SHUGHULI ZA UWANJA WA NDEGE (ORAT) KATIKA TERMINAL 2 AAKIA.",
+   "url": "https://zaa.go.tz/index.php/2026/12/27/zaa-yafanya-zoezi-la-maandalizi-ya-kiutendaji-na-uhamisho-wa-shughuli-za-uwanja-wa-ndege-orat-katika-terminal-2-aakia",
+   "summary": "Mamlaka ya Viwanja vya Ndege Zanzibar (ZAA) imefanya zoezi la maandalizi ya kiutendaji na uhamisho wa shughuli za uwanja wa ndege (ORAT) katika jengo jipya la Terminal 2 la Uwanja wa Ndege wa Kimataifa wa Abeid Amani Karume (AAKIA), tarehe 26 Desemba 2026, ikiwa ni sehemu ya maandalizi ya kuhakikisha miundombinu hiyo inaanza kutoa huduma",
+   "kind": "item",
+   "source": "Zanzibar Airports Authority",
+   "source_id": "zn-zaa",
+   "tier": 1,
+   "country": "ZNZ",
+   "category": "aviation",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-27T22:09+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "fee",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "9ff7e65ee0b0",
+   "title": "Kenya's Position Revealed as World Bank Names Africa's Most Restricted Freight Markets",
+   "url": "https://www.kenyans.co.ke/news/130566-world-bank-names-kenya-among-african-countries-fewest-trucking-restrictions",
+   "summary": "The ranking comes even as Kenyan truck drivers and transport operators continue to decry costly roadblocks, cargo seal fees, and lengthy clearance delays across different countries.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 67.3,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 15.3,
     "undated": -6,
     "shock": 18
    },
@@ -595,16 +1289,16 @@
    ],
    "first_seen": "2026-12-28T14:42+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 71.0,
+   "score": 66.5,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 12.6,
+    "freshness": 8.1,
     "corroborated": 10
    },
    "keywords": [
@@ -635,16 +1329,16 @@
    ],
    "first_seen": "2026-12-28T08:11+03:00",
    "published": "2026-12-28",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 71.0,
+   "score": 66.5,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 12.6,
+    "freshness": 8.1,
     "corroborated": 10
    },
    "keywords": [
@@ -656,7 +1350,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.09,
+   "dedupe_similarity": 0.11,
    "id": "1b5e0b829d9c",
    "title": "UK Rail Operators Adjust Timetables Across Northern England and Routes to Scotland",
    "url": "https://www.travelandtourworld.com/news/article/uk-rail-operators-adjust-timetables-across-northern-england-and-routes-to-scotland",
@@ -674,32 +1368,33 @@
    ],
    "first_seen": "2026-12-28T08:11+03:00",
    "published": "2026-12-28",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.2,
+   "score": 66.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 28,
-    "freshness": 19.8,
+    "relevance": 44,
+    "freshness": 0.0,
     "corroborated": 10
    },
    "keywords": [
-    "vat",
-    "route",
-    "tourism",
-    "tourist",
-    "beach"
+    "advisory",
+    "cancel",
+    "airport",
+    "airline",
+    "flight",
+    "passenger"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "73edfe2e1d5e",
-   "title": "South Korea Busan Plans KRW 1,550 Tourist Bus Connecting Major Attractions in 2027",
-   "url": "https://www.travelandtourworld.com/news/article/south-korea-busan-plans-krw-1550-tourist-bus-connecting-major-attractions-in-2027",
-   "summary": "South Korea's Busan plans to introduce a tourism-focused electric bus service in June 2027, connecting popular beaches, cultural neighbourhoods and railway stations at an announced adult transport-card fare of KRW 1,550. According to the Republic of Korea's official government portal, the new route 777 will operate between Taejongdae and Sin-Haeundae Station. For holidaymakers hoping to explore Bu",
+   "dedupe_similarity": 0.2,
+   "id": "f448ca9004e9",
+   "title": "Emirates Cancels Eight Dubai\u2013Beirut Flights and Restricts Connecting Travel",
+   "url": "https://www.travelandtourworld.com/news/article/emirates-cancels-eight-dubai-beirut-flights-and-restricts-connecting-travel",
+   "summary": "Emirates has cancelled eight flights between Dubai and Beirut on 27 and 28 December 2026 following operational disruption at Lebanon\u2019s Beirut-Rafic Hariri International Airport. The UAE airline has also restricted passengers travelling from other destinations with onward connections to Beirut through Dubai. Although Lebanese authorities announced the resumption of airport operations on Sunday morn",
    "kind": "item",
    "source": "Travel And Tour World",
    "source_id": "gl-travelandtourworld",
@@ -711,724 +1406,54 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-27T19:12+03:00",
+   "published": "2026-12-27",
+   "verdict": "weak"
   },
   {
-   "score": 68.2,
+   "score": 66.3,
    "components": {
     "tier": 20,
-    "category": 4,
-    "lead": 2.4,
+    "category": 14,
+    "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 1.9,
     "corroborated": 10
    },
    "keywords": [
-    "advisory"
+    "route",
+    "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "ae06d67268de",
-   "title": "Kenya Railways Issues Advisory on Job Advert Promising Up to Ksh120,000",
-   "url": "https://www.kenyans.co.ke/news/130559-kenya-railways-flags-fake-job-recruitment-drive-issues-advisory-kenyans",
-   "summary": "The job advertisement notice doing rounds online is announcing various positions at the state corporation, with some purportedly paying up to Ksh120,000.",
+   "dedupe_similarity": 0.17,
+   "id": "a6217519d115",
+   "title": "Trinity Airways Schedules Seoul \u2013 Cairo Flights in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261227-tw1q27cai",
+   "summary": "Published at 1600PCT / 2300GMT 27DEC26 Korean carrier Trinity Airways in the first quarter of 2027 plans to operate flights to Egypt, as the carrier lists Seoul Incheon \u2013 Cairo nonstop flight. From Seoul, Airbus A330-200 aircraft to operate this route on weekly basis from 04JAN27 to 15FEB27. TW413 ICN1640 \u2013 2235CAI 332 1 TW414 CAI0035 \u2013 1805ICN 332 1",
    "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
    "tier": 2,
-   "country": "KE",
-   "category": "press",
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T14:42+03:00",
+   "first_seen": "2026-12-28T02:33+03:00",
    "published": "2026-12-28",
    "verdict": "weak"
   },
   {
    "score": 66.2,
    "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "visa",
-    "opening"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "1b96e486e907",
-   "title": "Indonesia Visa Processing Due to Resume Today With New Year Travel Guidance for Applicants",
-   "url": "https://www.travelandtourworld.com/news/article/indonesia-visa-processing-due-to-resume-today-with-new-year-travel-guidance-for-applicants",
-   "summary": "Indonesia\u2019s Directorate General of Immigration is scheduled to resume advance visa processing today after temporarily suspending services on 24 and 25 December over Christmas. The authority has confirmed that applications received between 21 and 23 December will begin processing on 28 December, while visa exemption and visa on arrival remain available to eligible international travellers. Two nati",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "fe8eeca6008a",
-   "title": "Hotel pricing software: what small hotels should look for",
-   "url": "https://www.hospitalitynet.org/explainer/4136226/hotel-pricing-software-what-small-hotels-should-look-for",
-   "summary": "A buyer's guide for small independent hotels comparing pricing optimization tools vs. full RMS, with an eight-point evaluation framework and a side-by-side comparison of Lighthouse, RoomPriceGenie, and Cloudbeds.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "078f7c3654eb",
-   "title": "Most read in 2026 on Hospitality Net",
-   "url": "https://www.hospitalitynet.org/editorial/4136093/most-read-in-2026-on-hospitality-net",
-   "summary": "A year in hospitality, seen through what our readers chose to read. Below are the five most read articles on Hospitality Net for every month of 2026, followed each quarter by the organizations, hotel brands, authors and categories that were most popular.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "c7255daaa30c",
-   "title": "Before You Blame GLP-1, Count the Banquet Plates",
-   "url": "https://www.hospitalitynet.org/opinion/4136245/before-you-blame-glp-1-count-the-banquet-plates",
-   "summary": "A data-driven argument for hotels to audit their own banquet production before attributing food surplus to GLP-1 drug use, with practical guidance on portion strategy, pricing, and waste measurement.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "6c25e5dbde3b",
-   "title": "HVS 2026 Canadian Hotel Development Cost Survey",
-   "url": "https://www.hospitalitynet.org/report/4136249/hvs-2026-canadian-hotel-development-cost-survey",
-   "summary": "HVS benchmarks Canadian hotel development costs across 86 budgets: median costs now range from $224,000/room (midscale) to $739,000/room (full-service), up 37\u2013100% since 2018.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1ba2788924de",
-   "title": "The Sleep Lab at Equinox Hotel New York as a Decade-Long Pursuit of Better Sleep",
-   "url": "https://www.hospitalitynet.org/opinion/4135639/the-sleep-lab-at-equinox-hotel-new-york-as-a-decade-long-pursuit-of-better-sleep",
-   "summary": "Equinox Hotel New York's Sleep Lab room category, a decade in the making, integrates air quality systems, temperature-controlled mattresses, steam showers, and curated recovery amenities into a luxury sleep-optimized environment.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "operator",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "81a398e47eee",
-   "title": "US Port Jefferson Ferry to Suspend Monday Travel Services Between New York and Connecticut",
-   "url": "https://www.travelandtourworld.com/news/article/us-port-jefferson-ferry-to-suspend-monday-travel-services-between-new-york-and-connecticut",
-   "summary": "The Bridgeport & Port Jefferson Steamboat Company will suspend ferry services between New York and Connecticut after 8:30 am local time on Monday, 28 December, because of forecast adverse weather and sea conditions across Long Island Sound. According to the official ferry operator , normal operations are expected to resume on Tuesday, 29 December. The temporary withdrawal of the direct maritime co",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "advisory",
-    "tourism",
-    "tourist"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "5aca0c30bc48",
-   "title": "Austria Reminds Ski Tourists to Check Mountain Rescue Insurance for 2026/27",
-   "url": "https://www.travelandtourworld.com/news/article/austria-reminds-ski-tourists-to-check-mountain-rescue-insurance-for-2026-27",
-   "summary": "Image: Alpbachtal Tourism Austria\u2019s air rescue service, \u00d6AMTC-Flugrettung, issued an advisory on 23 December 2026, reminding holidaymakers visiting the Austrian Alps during the 2026/27 winter season to review their mountain rescue insurance. The organisation highlighted that statutory health insurance generally excludes recovery and valley transport expenses following recreational skiing accidents",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "42a2011b4beb",
-   "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
-   "url": "https://dailynews.co.tz/organisers-detained-after-21-die-at-tiakola-concert-crush-in-cameroon",
-   "summary": "CAMEROON: The organisers of a concert in Cameroon\u2019s capital where 21 people died in a crowd crush have been detained, authorities say. Concertgoers were preparing to watch French rapper Tiakola perform at the Ngoa-Ekelle military stadium in the capital, Yaound\u00e9, on Saturday evening when witnesses say the crush happened at the entrance of the venue. \u2026 The post Organisers detained after 21 die at Ti",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "permit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "a80924fdf2bc",
-   "title": "Dar Police warn against unpermitted use of explosives to celebrate the New Year",
-   "url": "https://dailynews.co.tz/dar-police-warn-against-unpermitted-use-of-explosives-to-celebrate-the-new-year",
-   "summary": "DAR ES SALAAM: DAR ES SALAAM Special Police Zone Commander, Jumanne Muliro, has urged residents planning to use explosives during end-of-year celebrations to obtain permits from relevant authorities and comply with legal requirements. Speaking on December 28, 2026, Commander Muliro said the use of explosives must not be carried out arbitrarily under the pretext of \u2026 The post Dar Police warn agains",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "dc5847fdfab7",
-   "title": "Rwanda 2026: A Year of Nurturing the Minds Behind Tomorrow\u2019s Digital Economy",
-   "url": "https://www.ktpress.rw/2026/12/rwanda-2026-a-year-of-nurturing-the-minds-behind-tomorrows-digital-economy",
-   "summary": "KIGALI \u2013 With pieces of wood, metal, plastic and a collection of ordinary medical syringes, 19-year-old Olivier Ndayisaba can reproduce some of the intricate movements of heavy construction machinery. Mounted\u2026 The post Rwanda 2026: A Year of Nurturing the Minds Behind Tomorrow\u2019s Digital Economy appeared first on KT PRESS .",
-   "kind": "item",
-   "source": "KT Press (Rwanda)",
-   "source_id": "np-ktpress-rw",
-   "tier": 2,
-   "country": "RW",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "15e5a094c4f3",
-   "title": "Hotel pricing software: what small hotels should look for",
-   "url": "https://www.hospitalitynet.org/explainer/4136226/hotel-pricing-software-what-small-hotels-should-look-for",
-   "summary": "A buyer's guide for small independent hotels comparing pricing optimization tools vs. full RMS, with an eight-point evaluation framework and a side-by-side comparison of Lighthouse, RoomPriceGenie, and Cloudbeds.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "258855c4f574",
-   "title": "Most read in 2026 on Hospitality Net",
-   "url": "https://www.hospitalitynet.org/editorial/4136093/most-read-in-2026-on-hospitality-net",
-   "summary": "A year in hospitality, seen through what our readers chose to read. Below are the five most read articles on Hospitality Net for every month of 2026, followed each quarter by the organizations, hotel brands, authors and categories that were most popular.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "d40ead7e2b7e",
-   "title": "Before You Blame GLP-1, Count the Banquet Plates",
-   "url": "https://www.hospitalitynet.org/opinion/4136245/before-you-blame-glp-1-count-the-banquet-plates",
-   "summary": "A data-driven argument for hotels to audit their own banquet production before attributing food surplus to GLP-1 drug use, with practical guidance on portion strategy, pricing, and waste measurement.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "853c18616fe4",
-   "title": "HVS 2026 Canadian Hotel Development Cost Survey",
-   "url": "https://www.hospitalitynet.org/report/4136249/hvs-2026-canadian-hotel-development-cost-survey",
-   "summary": "HVS benchmarks Canadian hotel development costs across 86 budgets: median costs now range from $224,000/room (midscale) to $739,000/room (full-service), up 37\u2013100% since 2018.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "66a50ae37f72",
-   "title": "The Sleep Lab at Equinox Hotel New York as a Decade-Long Pursuit of Better Sleep",
-   "url": "https://www.hospitalitynet.org/opinion/4135639/the-sleep-lab-at-equinox-hotel-new-york-as-a-decade-long-pursuit-of-better-sleep",
-   "summary": "Equinox Hotel New York's Sleep Lab room category, a decade in the making, integrates air quality systems, temperature-controlled mattresses, steam showers, and curated recovery amenities into a luxury sleep-optimized environment.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "29ec028a64b8",
-   "title": "Judiciary Flags Fake Traffic Fines Portal Targeting Motorists",
-   "url": "https://www.kenyans.co.ke/news/130565-judiciary-flags-fake-traffic-fines-portal-targeting-motorists",
-   "summary": "The warning comes amid renewed confusion over how NTSA and the judiciary administer instant traffic fines, as traffic cameras continue to be erected along busy highways.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "shilling"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "ce12f2d6d1c4",
-   "title": "Nairobi Man Loses Ksh1.3 Million in Fake Gold Deal, Finds Live Snake in Safe",
-   "url": "https://www.kenyans.co.ke/news/130558-dci-arrests-56-year-old-suspect-ksh13-million-fake-gold-scam",
-   "summary": "This comes against the backdrop of rising incidents of fake precious mineral scams that have seen several unsuspecting Kenyans lose millions of shillings.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.18,
-   "id": "8377a37b0a5b",
-   "title": "Scores Injured as Matatu Full of Passengers Overturns Along Nairobi-Nakuru Highway",
-   "url": "https://www.kenyans.co.ke/news/130556-north-rift-shuttle-full-passengers-overturns-along-nairobi-nakuru-highway",
-   "summary": "The cause of the incident remains unknown, as investigations into the circumstances surrounding the accident commence.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.0,
-   "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 12.6,
+    "freshness": 19.8,
     "undated": -6,
     "shock": 18
    },
@@ -1440,8 +1465,8 @@
    ],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "de983a81133a",
-   "title": "News By Agencies | Dec 27, 2026 7. Hezbollah's top military commander targeted in air strike, Israel says",
+   "id": "4a8cebcae2db",
+   "title": "News By Agencies | Dec 27, 2026 10. Hezbollah's top military commander targeted in air strike, Israel says",
    "url": "https://nilepost.co.ug/news/397013/hezbollahs-top-military-commander-targeted-in-air-strike-israel-says",
    "summary": "",
    "kind": "item",
@@ -1455,7 +1480,7 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T08:10+03:00",
+   "first_seen": "2026-12-28T18:48+03:00",
    "published": null,
    "verdict": "weak"
   }
