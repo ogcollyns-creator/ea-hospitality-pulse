@@ -4,6 +4,8 @@ slug: rwanda-travel-tips
 description: Visas, plastic bags, cash, tipping, the monthly Umuganda morning and the travel advice near the Congo border. Twelve things that are easier to know before you land, with a quick table of facts and a few words of Kinyarwanda.
 category: Special
 updated: 2026-12-25
+image: "img/editions/rwanda-travel-tips.jpg"
+image_credit: "Handout: Hôtel des Mille Collines - editorial use"
 ---
 Rwanda is one of the easier countries in Africa for a first visit. Most people can get a 30-day visa when they land, the main roads are good and Kigali is orderly. A few rules do surprise visitors: plastic bags are taken from you at the airport, much of the country stops on the last Saturday morning of the month, and you can't trek to the gorillas with a cold.
 

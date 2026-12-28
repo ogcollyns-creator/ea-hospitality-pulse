@@ -4,6 +4,8 @@ slug: where-to-stay-volcanoes-national-park-rwanda
 description: Everyone starts the gorilla trek at the same office at 7am, whatever they paid for the room. Six places to stay near it, from a community hostel to a forest resort, with prices, drive times and the four questions to ask before you book.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-volcanoes-national-park-rwanda.jpg"
+image_credit: "Handout: Songa Africa - editorial use"
 ---
 You don't need a US$2,000 room to see the gorillas. Everyone meets at the park headquarters at 7am, with the same permit, which is US$1,500 for visitors from outside Africa. Le Bambou, at US$250 for two with breakfast, is ten minutes from the start and it's the sensible middle choice. Red Rocks is for small budgets. If you want a lodge that's part of the holiday, look at Wilderness Sabyinyo, Amakoro or One&Only. Stay two nights, and sleep in Kinigi or Musanze the night before you trek.
 

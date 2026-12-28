@@ -4,6 +4,8 @@ slug: gorilla-trekking-rwanda-guide
 description: What happens from the 7am start in Kinigi to the walk back down, how hard it is and what to wear. It also covers the 30% low-season discount, what you get back if the gorillas can't be found, and how Rwanda compares with Uganda.
 category: Special
 updated: 2026-12-25
+image: "img/editions/gorilla-trekking-rwanda-guide.jpg"
+image_credit: "Handout: Volcanoes Safaris - editorial use"
 ---
 You meet at the park headquarters in Kinigi at 7am, walk uphill for anything from half an hour to four hours or more, and spend one hour with a gorilla family. The permit is US$1,500 for visitors from outside Africa. From November to May you can get 30% off if you also spend two nights in Akagera or Nyungwe. You need to be at least 15, reasonably fit, and free of coughs and colds on the day.
 

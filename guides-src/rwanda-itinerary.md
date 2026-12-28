@@ -4,6 +4,8 @@ slug: rwanda-itinerary
 description: Kigali, the volcanoes, Nyungwe and Akagera in eight nights, with the drive times between them. The permits and park fees are added up for one adult, along with the low-season discount that takes US$450 off the total.
 category: Special
 updated: 2026-12-25
+image: "img/editions/rwanda-itinerary.jpg"
+image_credit: "Handout: Wilderness - editorial use"
 ---
 Eight nights is enough for the best of Rwanda: one in Kigali, three near Volcanoes National Park, two in Nyungwe and two in Akagera. You can see gorillas, golden monkeys, chimpanzees and a lake full of hippos. The permits and park fees for all of it come to about US$2,135 for a visitor from outside Africa, and US$1,500 of that is the gorilla permit.
 

@@ -4,6 +4,8 @@ slug: best-hotels-in-kigali
 description: Six Kigali hotels compared by area, size and price, from a 20-room retreat in Kiyovu to a hotel beside the arena. It also has a one-day plan for the city and the reason most people sleep nearer the park before a gorilla trek.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-hotels-in-kigali.jpg"
+image_credit: "Handout: Hemingways Collection - editorial use"
 ---
 Hemingways Retreat is the best small hotel in Kigali, with 20 rooms and a saltwater pool. The Kigali Serena and the Marriott are the easiest for a night before the gorillas. For meetings, choose the Radisson Blu, and for a concert or a match, Zaria Court. Give the city two nights if you can. The first day after a long flight is a poor time to visit the Genocide Memorial, and you should visit it.
 

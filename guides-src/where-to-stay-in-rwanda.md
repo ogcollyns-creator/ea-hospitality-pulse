@@ -4,6 +4,8 @@ slug: where-to-stay-in-rwanda
 description: Eight nights is enough to see Rwanda properly: Kigali, Volcanoes National Park, Nyungwe and Akagera. Six places to stay along that route, three of them near the gorillas, with the permit price, drive times and current travel advice set out at the end.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-in-rwanda.jpg"
+image_credit: "Handout: Crookes and Jackson / Wilderness - editorial use"
 ---
 For gorilla trekking in Rwanda, stay three nights near Volcanoes National Park. Eight nights is enough to see the country properly: add a night in Kigali, two in the rainforest at Nyungwe and two on the lake at Akagera. Our six picks include three lodges near the gorillas and one place to stay in each of the other areas.
 

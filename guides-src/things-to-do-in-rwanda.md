@@ -4,6 +4,8 @@ slug: things-to-do-in-rwanda
 description: Kayaking on Lake Kivu, the canopy bridge at Nyungwe, lions and hippos at Akagera and a full day in Kigali. Ten things to do, with what each costs a visitor from outside Africa and a five-day route that needs no gorilla permit.
 category: Special
 updated: 2026-12-25
+image: "img/editions/things-to-do-in-rwanda.jpg"
+image_credit: "Handout: Nyungwe Tea Forest Resort - editorial use"
 ---
 You can have a good week in Rwanda without a gorilla permit. Kayak on Lake Kivu, walk the canopy bridge at Nyungwe, look for lions and hippos at Akagera, and give Kigali a full day. Several cost under US$100, against US$1,500 for the gorillas. If you are trekking too, they fill the days on either side.
 

@@ -4,6 +4,8 @@ slug: where-to-stay-akagera-national-park
 description: Six places to stay in and around Akagera, from a tented lodge on Lake Ihema to simple rooms by the south gate. It compares the south of the park with the north, and gives the official entry, boat and night drive prices.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-akagera-national-park.jpg"
+image_credit: "Handout: African Parks - editorial use"
 ---
 Stay in the south for the lake, the boat trips and the short drive from Kigali. Stay in the north for open plains, more animals and hardly any cars. With one night, choose the south, and Ruzizi Tented Lodge is the pick. With two or three, start at Ruzizi and finish at Karenge Bush Camp. Both are run by the park itself, and Ruzizi's profits go into looking after it. If your budget is small, there are two good places just outside the south gate.
 
