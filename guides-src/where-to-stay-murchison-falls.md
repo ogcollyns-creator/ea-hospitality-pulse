@@ -4,6 +4,8 @@ slug: where-to-stay-murchison-falls
 description: Six places to stay on both banks of the Nile, from a camping tent with all meals to an all-inclusive river lodge. It explains which side to choose, what the boat and the falls cost in 2027, and what to check in the travel advice first.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-murchison-falls.jpg"
+image_credit: "Handout: Nile Safari Lodge - editorial use"
 ---
 Stay on the north bank if you want to be out with the giraffes and lions at first light. Paraa and Pakuba are both inside the park on that side. Nile Safari Lodge, on the south bank, is the most comfortable place here and it's on the river. Murchison River Lodge is close to it and costs much less. Give the park two nights, or three if you're driving from Kampala. Read the travel advice below before you book anything.
 

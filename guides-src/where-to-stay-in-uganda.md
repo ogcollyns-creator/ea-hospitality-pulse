@@ -4,6 +4,8 @@ slug: where-to-stay-in-uganda
 description: The gorillas are in the south-west of Uganda, chimpanzees live in Kyambura Gorge, and the Nile runs through Murchison Falls. Six places to stay that cover all three, plus Kampala and Kidepo Valley. The 2027 permit prices, the travel advice and the Ebola position are at the end.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-in-uganda.jpg"
+image_credit: "Handout: Serena Hotels - editorial use"
 ---
 For gorilla trekking in Uganda, stay near Bwindi Impenetrable Forest or at Mount Gahinga, and give it three nights. With a week or more, add Murchison Falls on the Nile and Queen Elizabeth National Park, where chimpanzees live in Kyambura Gorge. Kidepo Valley, in the far north-east, is for people with extra days.
 

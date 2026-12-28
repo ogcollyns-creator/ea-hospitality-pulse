@@ -4,6 +4,8 @@ slug: chimpanzee-trekking-uganda
 description: Kibale, Kyambura Gorge and Budongo compared, with the 2027 permit prices and the age rule that the wildlife authority's own pages disagree on. A nine-night route adds gorillas and golden monkeys. The travel advice and Ebola position are at the end.
 category: Special
 updated: 2026-12-25
+image: "img/editions/chimpanzee-trekking-uganda.jpg"
+image_credit: "Handout: Volcanoes Safaris - editorial use"
 ---
 Kibale Forest is the surest place to see chimpanzees in Uganda, with about a 90% chance on a trek. Kyambura Gorge is smaller and part of a savannah park, so you can see lions on the same trip. In 2027 a permit for visitors from outside Africa is US$250 in Kibale and US$240 in Kyambura, with park entry included. With nine nights you can add gorillas and golden monkeys as well.
 

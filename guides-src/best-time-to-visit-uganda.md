@@ -4,6 +4,8 @@ slug: best-time-to-visit-uganda
 description: Rain and temperature for each month, and what they mean for gorillas, chimpanzees, birds and the savannah parks. It shows when permits are cheaper and why Kidepo runs on a different calendar. Check the travel advice before you choose.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-time-to-visit-uganda.jpg"
+image_credit: "Handout: Volcanoes Safaris - editorial use"
 ---
 June to August and December to February are the best times to visit Uganda. Those are the drier months, when forest trails are firmer and the roads are in better shape. April is the wettest. If you want a cheaper gorilla permit, look at April, May and November, when it's US$600 and not US$800 for visitors from outside Africa. Temperatures hardly change, at about 27°C by day all year.
 

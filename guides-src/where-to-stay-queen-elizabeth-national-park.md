@@ -4,6 +4,8 @@ slug: where-to-stay-queen-elizabeth-national-park
 description: The north of the park has the boat trip and the chimpanzees, and the south has the lions that climb trees. Six places to stay across both, with the 2027 fees and driving times. The travel advice names this park, so read that section first.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-queen-elizabeth-national-park.jpg"
+image_credit: "Handout: Katara Lodge - editorial use"
 ---
 Stay in the north for your first two nights. The boat trip, the open plains and the chimpanzees at Kyambura are all there. Mweya Safari Lodge is the closest to the boat, and Elephant Plains and Katara have the best views. Then, if you're driving south to the gorillas at Bwindi, spend one night at Ishasha to look for lions in the fig trees. Before any of that, read the travel advice below.
 

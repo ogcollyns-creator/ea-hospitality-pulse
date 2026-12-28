@@ -4,6 +4,8 @@ slug: best-national-parks-uganda
 description: Bwindi, Kibale, Queen Elizabeth, Murchison Falls, Mgahinga and Kidepo compared by what you go for, how you get there and how many nights to give them. Read the travel advice first. A ten-night route joins four of the parks.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-national-parks-uganda.jpg"
+image_credit: "Handout: Volcanoes Safaris - editorial use"
 ---
 Bwindi is the park to choose if you're coming for gorillas, and Kibale if it's chimpanzees. For a savannah safari, Murchison Falls is bigger and has the Nile, while Queen Elizabeth is easier to combine with the forests. Kidepo is the wildest and the hardest to reach. Most people can fit four parks into ten nights.
 

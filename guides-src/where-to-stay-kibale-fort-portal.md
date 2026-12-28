@@ -4,6 +4,8 @@ slug: where-to-stay-kibale-fort-portal
 description: Six places to stay for the chimpanzees, close to the forest or by the crater lakes near Fort Portal. It gives the 2027 permit price, the minimum age question and the journey times. Read the travel advice before you book.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-kibale-fort-portal.jpg"
+image_credit: "Handout: Kyaninga Lodge - editorial use"
 ---
 If you're here for the chimpanzees, sleep close to the forest. Primate Lodge is a few minutes' walk from the place where the trek starts. Turaco Treetops is the good-value choice for families, and Kibale Lodge is the most comfortable. If you want a pretty place to rest as well, Kyaninga Lodge sits above its own crater lake near Fort Portal. Stay two nights. Read the travel advice below before you book anything.
 

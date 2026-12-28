@@ -4,6 +4,8 @@ slug: gorilla-trekking-bwindi-uganda
 description: Buhoma, Ruhija, Rushaga and Nkuringo compared by gorilla families, difficulty and nearest airstrip. It also sets out what a 2027 permit costs for each kind of visitor, how to buy one and what happens on the day.
 category: Special
 updated: 2026-12-25
+image: "img/editions/gorilla-trekking-bwindi-uganda.jpg"
+image_credit: "Handout: Volcanoes Safaris - editorial use"
 ---
 For a first trek, choose Buhoma, in the north. The trails are usually the gentlest and there are plenty of lodges. Choose Rushaga, in the south, if you want the most gorilla families or are driving from Kigali. Ruhija is the highest and best for birds, and Nkuringo is the steepest. A permit costs visitors from outside Africa US$800 wherever you go, and it is only good for the sector printed on it.
 
