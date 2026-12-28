@@ -27,6 +27,24 @@ window.GUIDES = [
   "image": "img/editions/tanzania-cashless-order-11803-card-terminals.jpg"
  },
  {
+  "slug": "best-beaches-in-zanzibar",
+  "title": "The best beaches in Zanzibar, and where you can swim",
+  "description": "Nine beaches compared by coast, swimming and crowds, from Kendwa and Nungwi to Bwejuu and Jambiani. It explains how the tide works, when the seaweed comes in and which beach suits which kind of trip.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/best-beaches-in-zanzibar.jpg"
+ },
+ {
+  "slug": "best-hotels-stone-town-zanzibar",
+  "title": "The best hotels in Stone Town, Zanzibar",
+  "description": "Six hotels in the old town, from restored old houses to seafront hotels with a pool. It covers which part of town is quieter, the stairs and the luggage, how long to stay, and the 2027 festival and Ramadan dates.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/best-hotels-stone-town-zanzibar.jpg"
+ },
+ {
   "slug": "best-time-to-visit-kenya",
   "title": "The best time to visit Kenya, month by month",
   "description": "The migration, the rain, the sea at Diani and the Maasai Mara entrance fee all change with the month. This guide compares them side by side for the Mara, Laikipia, Nairobi and the coast, and says which month we would choose.",
@@ -34,6 +52,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/best-time-to-visit-kenya.jpg"
+ },
+ {
+  "slug": "best-time-to-visit-zanzibar",
+  "title": "The best time to visit Zanzibar, month by month",
+  "description": "Rain, heat and sea temperature for every month, with what the wind does on each coast. It includes the 2027 dates to plan around, among them Ramadan, Sauti za Busara and the Africa Cup of Nations.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/best-time-to-visit-zanzibar.jpg"
  },
  {
   "slug": "family-safari-kenya",
@@ -81,6 +108,24 @@ window.GUIDES = [
   "image": "img/editions/mombasa-christmas-charters-no-rate-in-the-account.jpg"
  },
  {
+  "slug": "nungwi-or-kendwa-where-to-stay",
+  "title": "Nungwi or Kendwa? Where to stay in north Zanzibar",
+  "description": "Two beaches three kilometres apart, where you can swim at almost any tide. Six hotels compared by price and by who they suit, with the differences between the villages, the full moon party and the months when some hotels close.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/nungwi-or-kendwa-where-to-stay.jpg"
+ },
+ {
+  "slug": "paje-or-jambiani-where-to-stay",
+  "title": "Paje or Jambiani? Where to stay on Zanzibar's south-east coast",
+  "description": "Six hotels along one long beach, from bungalows at US$70 to villas at more than US$1,200. It compares the two villages and Michamvi, and explains the tide, the kite surfing months and what there is to do besides the beach.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/paje-or-jambiani-where-to-stay.jpg"
+ },
+ {
   "slug": "tanzania-safari-and-zanzibar",
   "title": "How to combine a Tanzania safari with Zanzibar",
   "description": "A ten-night plan with six nights on safari and four in Zanzibar, and the reasons the safari comes first. It lists the 2027 flights from the Serengeti to the island with times and fares, sample trip prices and how the insurance works.",
@@ -108,6 +153,15 @@ window.GUIDES = [
   "image": "img/editions/tanzania-safari-itinerary.jpg"
  },
  {
+  "slug": "things-to-do-in-zanzibar",
+  "title": "Nine things to do in Zanzibar, and where to stay for each",
+  "description": "Stone Town, a spice farm, red colobus monkeys, the reef at Mnemba and diving off Pemba. Nine things to do, with how long each takes, what it costs where we could find a price, and which side of the island to stay on.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/things-to-do-in-zanzibar.jpg"
+ },
+ {
   "slug": "where-to-stay-diani-beach",
   "title": "Where to stay in Diani Beach, Kenya",
   "description": "Six places to stay on Diani and Galu, from a small lodge with everything included to a 178-room resort and an island. It compares prices, explains when the sea is calmest and covers how to get there by air, train or road.",
@@ -133,6 +187,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/where-to-stay-in-the-serengeti.jpg"
+ },
+ {
+  "slug": "where-to-stay-in-zanzibar",
+  "title": "Where to stay in Zanzibar: six hotels, from Stone Town to an underwater room",
+  "description": "Two nights in Stone Town and four on one coast suits most first trips to Zanzibar. Six places to stay, from a seafront hotel in the old town to a bedroom under the sea off Pemba, with advice on tides, insurance and how to split the week.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/where-to-stay-in-zanzibar.jpg"
  },
  {
   "slug": "where-to-stay-kenya-six-lodges-mara-to-diani",
@@ -178,6 +241,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/where-to-stay-tarangire.jpg"
+ },
+ {
+  "slug": "zanzibar-honeymoon-guide",
+  "title": "A Zanzibar honeymoon: where to stay, when to go and what to ask for",
+  "description": "Where to stay for a honeymoon, from a villa at Bwejuu to one night in a room under the sea. It covers the tides, the months to choose, how hotels handle honeymoon offers, and the insurance, tax and visa costs on top of the room.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/zanzibar-honeymoon-guide.jpg"
  },
  {
   "slug": "tanzania-district-gate-levies-year-notice-nobody-signed",
