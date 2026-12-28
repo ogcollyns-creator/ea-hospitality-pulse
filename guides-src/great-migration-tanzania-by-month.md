@@ -4,6 +4,8 @@ slug: great-migration-tanzania-by-month
 description: Where the wildebeest usually are in each month, from calving at Ndutu to the Mara River crossings. It says which part of the Serengeti to sleep in, what the entry fees are, and where to go if you would sooner skip the migration.
 category: Special
 updated: 2026-12-25
+image: "img/editions/great-migration-tanzania-by-month.jpg"
+image_credit: "Handout: Asilia Africa - editorial use"
 ---
 The herds are in Tanzania for most of the year. From December to March they are in the south of the Serengeti, around Ndutu. They move through the centre in April and May, reach the west in June, and are in the north and across the river in Kenya from about July to October. In November they come back. There is somewhere to see them in every month, as long as you sleep in the right part of the park.
 

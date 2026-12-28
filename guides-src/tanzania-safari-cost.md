@@ -4,6 +4,8 @@ slug: tanzania-safari-cost
 description: What budget, mid-range and luxury safaris cost a day, with the park fees for a week in the north added up line by line. It includes advertised lodge rates by season, the extras people forget and five ways to pay less.
 category: Special
 updated: 2026-12-25
+image: "img/editions/tanzania-safari-cost.jpg"
+image_credit: "Handout: Asilia Africa - editorial use"
 ---
 Expect to pay US$400 to US$700 a person a day for a comfortable private safari in Tanzania, and US$700 to US$3,500 or more for a luxury one. A budget trip starts at about US$210. Those figures leave out international flights. The month matters nearly as much as the lodge: one lodge in Ruaha charges US$920 on 30 June and US$1,660 the next day.
 

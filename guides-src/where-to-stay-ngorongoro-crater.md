@@ -4,6 +4,8 @@ slug: where-to-stay-ngorongoro-crater
 description: Four places to stay in the Ngorongoro highlands and two on the farms at Karatu, with their lowest prices. It explains how a day on the crater floor works, what it costs to go in and the vehicle fee that many quotes leave out.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-ngorongoro-crater.jpg"
+image_credit: "Handout: Serena Hotels - editorial use"
 ---
 Stay on the rim if you want the view and an early start on the crater floor. Stay in Karatu, the farming town below the gate, if you'd like a garden, a warmer evening and a lower bill. One night is enough for the crater itself. Take a second if you want to walk in the highlands or spend a day on a coffee farm.
 

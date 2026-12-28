@@ -4,6 +4,8 @@ slug: where-to-stay-in-the-serengeti
 description: The month decides which part of the Serengeti to sleep in, and the lodge comes second. Six places across the centre, north, west and south, with prices, where the herds usually are and what the park adds to the bill each night.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-in-the-serengeti.jpg"
+image_credit: "Handout: Four Seasons Safari Lodge Serengeti - editorial use"
 ---
 Choose the area first and the lodge second. The centre has animals all year, so it's right for most first visits. Go to the south from December to March, when the wildebeest have their calves, and to the north from July to October for the Mara River. The west is best in June. The Serengeti is about the size of Northern Ireland, and a good lodge in the wrong place means hours in the car every day.
 

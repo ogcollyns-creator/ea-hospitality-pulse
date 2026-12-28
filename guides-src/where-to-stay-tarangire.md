@@ -4,6 +4,8 @@ slug: where-to-stay-tarangire
 description: Six places to stay for Tarangire's elephants, inside the park and just outside it, with prices for 2026 and 2027. It says which months are best, what the park charges and whether Lake Manyara is worth adding.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-tarangire.jpg"
+image_credit: "Handout: Tarangire Safari Lodge - editorial use"
 ---
 Sleep inside the park if you have two nights, because the best hours are early and late, when day visitors aren't there. Tarangire Safari Lodge has the view and the fairest price. Oliver's Camp and Kuro are deeper in, for people who want to walk. If you have one night on the way to Ngorongoro, or a smaller budget, Lake Burunge Tented Lodge is ten minutes from the gate. Come between June and October for the elephants.
 

@@ -4,6 +4,8 @@ slug: tanzania-safari-itinerary
 description: Three routes with the nights already divided: the northern parks, Ruaha and Mahale, and a shorter safari that ends in Zanzibar. Each has its best months, and the flights and park fees are set out so you can check a quote.
 category: Special
 updated: 2026-12-25
+image: "img/editions/tanzania-safari-itinerary.jpg"
+image_credit: "Handout: Nomad Tanzania - editorial use"
 ---
 Allow eight nights for a first safari in northern Tanzania: one in Arusha, two in Tarangire, one at Ngorongoro and four in the Serengeti. If you want a beach as well, nine nights is enough for a shorter safari and Zanzibar. For a second visit, spend eight nights in Ruaha and Mahale. The flights and fees for each one are below.
 

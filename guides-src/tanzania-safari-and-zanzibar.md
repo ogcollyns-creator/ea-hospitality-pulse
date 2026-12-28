@@ -4,6 +4,8 @@ slug: tanzania-safari-and-zanzibar
 description: A ten-night plan with six nights on safari and four in Zanzibar, and the reasons the safari comes first. It lists the 2027 flights from the Serengeti to the island with times and fares, sample trip prices and how the insurance works.
 category: Special
 updated: 2026-12-25
+image: "img/editions/tanzania-safari-and-zanzibar.jpg"
+image_credit: "Handout: Park Hyatt Zanzibar - editorial use"
 ---
 Take ten nights: six on safari and four in Zanzibar. Do the safari first, then fly from the Serengeti straight to the island. The quickest scheduled flight leaves at 10am and lands at 11.40am, for about US$555 with the fuel surcharge. Go between June and October, or in January and February. Expect to pay about US$3,900 to US$5,500 a person for a mid-range trip, without international flights.
 
