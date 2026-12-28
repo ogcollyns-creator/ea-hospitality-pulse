@@ -4,6 +4,8 @@ slug: kenya-itinerary-10-days
 description: One night in Nairobi, two in Laikipia, three in the Maasai Mara and three at Diani Beach, with flights between them. Each day is set out with what to do when you land, the baggage limit on small planes, and the fees and entry rules to budget for.
 category: Special
 updated: 2026-12-25
+image: "img/editions/kenya-itinerary-10-days.jpg"
+image_credit: "Handout: andBeyond - editorial use"
 ---
 Ten days gives you one night in Nairobi, two in Laikipia, three in the Maasai Mara and three at Diani Beach. Fly between all of them. By road the same trip would take up most of your mornings. Below is each day with the flights, what to do when you land, and the fees and entry rules to budget for.
 

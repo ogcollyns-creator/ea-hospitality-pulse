@@ -4,6 +4,8 @@ slug: family-safari-kenya
 description: Malaria tablets, lodge age rules and a private vehicle are the three things to settle before you pay a deposit. This guide goes through each one, works out the Maasai Mara fees for a family of four and ends with a nine-night route.
 category: Special
 updated: 2026-12-25
+image: "img/editions/family-safari-kenya.jpg"
+image_credit: "Handout: Angama - editorial use"
 ---
 Kenya suits children from about six. At that age most lodges will take them on game drives, they can sit still long enough to enjoy one, and the flights between parks are short. Spend two nights in Nairobi, four on safari and three at the beach. Check three things before you pay a deposit: malaria tablets, the lodge's age rules, and whether you need your own vehicle.
 

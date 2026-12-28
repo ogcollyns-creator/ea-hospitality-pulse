@@ -4,6 +4,8 @@ slug: best-time-to-visit-kenya
 description: The migration, the rain, the sea at Diani and the Maasai Mara entrance fee all change with the month. This guide compares them side by side for the Mara, Laikipia, Nairobi and the coast, and says which month we would choose.
 category: Special
 updated: 2026-12-25
+image: "img/editions/best-time-to-visit-kenya.jpg"
+image_credit: "Handout: Angama - editorial use"
 ---
 Come between July and October if you want the wildebeest migration in the Maasai Mara. If you'd rather have fewer vehicles, a lower park fee and a calm, clear sea at the end, come in January or February. The months to be careful with are April and May, when the long rains fall and some lodges close.
 

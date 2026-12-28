@@ -4,6 +4,8 @@ slug: where-to-stay-diani-beach
 description: Six places to stay on Diani and Galu, from a small lodge with everything included to a 178-room resort and an island. It compares prices, explains when the sea is calmest and covers how to get there by air, train or road.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-diani-beach.jpg"
+image_credit: "Handout: Chale Island Resort - editorial use"
 ---
 For a small, private place at the quiet end of the beach, book Kinondo Kwetu. Families do well at Baobab, Leopard Beach or Pinewood, which are proper resorts with pools and children's activities. Almanara is best for a group who want a villa and a cook. If you'd like an island to yourselves, or nearly, there's Chale. Come between December and March for the calmest, clearest sea.
 

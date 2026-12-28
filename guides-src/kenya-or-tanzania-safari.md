@@ -4,6 +4,8 @@ slug: kenya-or-tanzania-safari
 description: The two countries side by side: park size, entry fees, lodge prices, migration months, beaches and entry rules. It says what each does better, which costs less, and how to cross from the Maasai Mara to the Serengeti if you want both.
 category: Special
 updated: 2026-12-25
+image: "img/editions/kenya-or-tanzania-safari.jpg"
+image_credit: "Handout: Angama - editorial use"
 ---
 Choose Kenya for a first trip of a week or so, with short flights, night drives and a beach at the end. Choose Tanzania if you have ten days or more and want bigger parks, the Ngorongoro Crater or chimpanzees. Wildlife is excellent in both. Tanzania usually costs a little more per night, and Kenya charges more at the gate of its most famous reserve.
 

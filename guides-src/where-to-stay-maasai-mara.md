@@ -4,6 +4,8 @@ slug: where-to-stay-maasai-mara
 description: The reserve has the river crossings, and the conservancies have the walks, the night drives and fewer vehicles. Six camps compared by price and position, with the park fees and the rules in each area set out in a table.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-maasai-mara.jpg"
+image_credit: "Handout: Virgin Limited Edition - editorial use"
 ---
 Stay in the reserve if the river crossings are the reason for your trip, or if your budget is tight. Stay in a conservancy if you want few vehicles, a walk and a night drive. With four nights or more, do two and two. The reserve is public land run by the county. The conservancies are private land next to it, rented from Maasai families, and only their own guests can drive there.
 

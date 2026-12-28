@@ -4,6 +4,8 @@ slug: where-to-stay-in-amboseli
 description: Two lodges are inside Amboseli National Park and four more are outside it, three of those on private land. This guide compares all six, says when Kilimanjaro is usually clear, and sets out the park fee and who now collects it.
 category: Special
 updated: 2026-12-25
+image: "img/editions/where-to-stay-in-amboseli.jpg"
+image_credit: "Handout: Tawi Lodge - editorial use"
 ---
 Stay inside Amboseli National Park if you want to be with the elephants at six in the morning without a drive to the gate. Ol Tukai Lodge and Amboseli Serena are both inside. Stay on a private conservancy next door if you want to walk with a guide and see fewer vehicles. That means Tortilis, Tawi or Angama. Two nights is enough for most people. A third gives you another chance at a clear view of Kilimanjaro.
 
