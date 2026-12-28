@@ -4,8 +4,9 @@ slug: star-grade-rate-inversion-2027-east-africa
 description: Lighthouse's 2027 forecast sets advertised rates for the first ten months of 2027 against what each grade actualised in 2026, and the asking power sits at the bottom of the three grades it reports. It carries no Africa breakdown by grade. In its separate Q4 outlook, Nairobi, the only Kenyan destination covered, went into the quarter with hotel search down a third and its lowest advertised rates nearly a fifth below the same quarter of 2024.
 category: Big Read
 updated: 2026-12-28
+image: "img/editions/star-grade-rate-inversion-2027-east-africa.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 The forecast landed on 10 December, and the figure worth an hour of an owner's time is not the one about artificial intelligence.
 
 Lighthouse, the pricing and benchmarking firm formerly trading as OTA Insight, published its 2027 travel and hospitality forecast that day. Across seven regions it set advertised room rates for the first ten months of 2027 against 2026, and sorted the answer by star grade. Three-star hotels are asking 5.4 per cent more. Four-star hotels are asking 3.3 per cent more. Five-star hotels are asking 0.3 per cent less. The report summarises that sequence in one line: "Pricing growth is progressively stronger further down the market."
