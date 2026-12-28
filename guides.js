@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "star-grade-rate-inversion-2027-east-africa",
+  "title": "Across seven regions, three-star hotels are asking 5.4 per cent more for the first ten months of 2027 than they actualised in 2026. Five-star hotels are asking slightly less.",
+  "description": "Lighthouse's 2027 forecast sets advertised rates for the first ten months of 2027 against what each grade actualised in 2026, and the asking power sits at the bottom of the three grades it reports. It carries no Africa breakdown by grade. In its separate Q4 outlook, Nairobi, the only Kenyan destination covered, went into the quarter with hotel search down a third and its lowest advertised rates nearly a fifth below the same quarter of 2024.",
+  "category": "Big Read",
+  "updated": "2026-12-28",
+  "readMins": 8,
+  "image": "img/editions/star-grade-rate-inversion-2027-east-africa.jpg"
+ },
+ {
   "slug": "ihg-plum-guide-seven-night-booking-east-africa",
   "title": "IHG is buying 35,000 private houses, most of them in Europe. The guest profile reads like East Africa.",
   "description": "IHG announced on 23 December that it had acquired Plum Guide. The release says a Plum stay averages about seven nights and four people, and that houses with two or more bedrooms produce 88 per cent of revenue. On the argument made here, and not on any published regional figure, that is the East African exclusive-use booking described almost exactly.",
