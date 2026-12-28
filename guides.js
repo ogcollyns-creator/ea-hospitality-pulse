@@ -27,6 +27,42 @@ window.GUIDES = [
   "image": "img/editions/tanzania-cashless-order-11803-card-terminals.jpg"
  },
  {
+  "slug": "best-time-to-visit-kenya",
+  "title": "The best time to visit Kenya, month by month",
+  "description": "The migration, the rain, the sea at Diani and the Maasai Mara entrance fee all change with the month. This guide compares them side by side for the Mara, Laikipia, Nairobi and the coast, and says which month we would choose.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/best-time-to-visit-kenya.jpg"
+ },
+ {
+  "slug": "family-safari-kenya",
+  "title": "A family safari in Kenya: ages, costs and where to stay",
+  "description": "Malaria tablets, lodge age rules and a private vehicle are the three things to settle before you pay a deposit. This guide goes through each one, works out the Maasai Mara fees for a family of four and ends with a nine-night route.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/family-safari-kenya.jpg"
+ },
+ {
+  "slug": "kenya-itinerary-10-days",
+  "title": "A 10-day Kenya itinerary, day by day",
+  "description": "One night in Nairobi, two in Laikipia, three in the Maasai Mara and three at Diani Beach, with flights between them. Each day is set out with what to do when you land, the baggage limit on small planes, and the fees and entry rules to budget for.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/kenya-itinerary-10-days.jpg"
+ },
+ {
+  "slug": "kenya-or-tanzania-safari",
+  "title": "Kenya or Tanzania for a safari: how to choose",
+  "description": "The two countries side by side: park size, entry fees, lodge prices, migration months, beaches and entry rules. It says what each does better, which costs less, and how to cross from the Maasai Mara to the Serengeti if you want both.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/kenya-or-tanzania-safari.jpg"
+ },
+ {
   "slug": "mombasa-christmas-charters-no-rate-in-the-account",
   "title": "Three charters, 1,050 Italians, 95 to 98 per cent full. Not one account of Mombasa's Christmas carries a rate.",
   "description": "Three charter flights put 1,050 Italian visitors on Kenya's coast on Christmas Eve, and coastal occupancy sat at 95 to 98 per cent on 23 December. None of the week's accounts of the arrivals says what the beds were sold for, every link above the bedroom door belongs to somebody else, and the same Italian group cancelled possible Kenya charter departures once before.",
@@ -36,6 +72,42 @@ window.GUIDES = [
   "image": "img/editions/mombasa-christmas-charters-no-rate-in-the-account.jpg"
  },
  {
+  "slug": "where-to-stay-diani-beach",
+  "title": "Where to stay in Diani Beach, Kenya",
+  "description": "Six places to stay on Diani and Galu, from a small lodge with everything included to a 178-room resort and an island. It compares prices, explains when the sea is calmest and covers how to get there by air, train or road.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 7,
+  "image": "img/editions/where-to-stay-diani-beach.jpg"
+ },
+ {
+  "slug": "where-to-stay-in-amboseli",
+  "title": "Where to stay in Amboseli, and how to plan it",
+  "description": "Two lodges are inside Amboseli National Park and four more are outside it, three of those on private land. This guide compares all six, says when Kilimanjaro is usually clear, and sets out the park fee and who now collects it.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-in-amboseli.jpg"
+ },
+ {
+  "slug": "where-to-stay-kenya-six-lodges-mara-to-diani",
+  "title": "Where to stay in Kenya: six luxury lodges and hotels, from the Mara to Diani Beach",
+  "description": "A first trip to Kenya works as Nairobi, Laikipia, the Maasai Mara and Diani Beach over ten or eleven nights. Six places along that route: two Mara camps, a Laikipia lodge, two Nairobi hotels and a beach resort, with the Mara entrance fee, the migration months and the new eTA insurance requirement set out at the end.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
+ },
+ {
+  "slug": "where-to-stay-maasai-mara",
+  "title": "Where to stay in the Maasai Mara: reserve or conservancy?",
+  "description": "The reserve has the river crossings, and the conservancies have the walks, the night drives and fewer vehicles. Six camps compared by price and position, with the park fees and the rules in each area set out in a table.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-maasai-mara.jpg"
+ },
+ {
   "slug": "tanzania-district-gate-levies-year-notice-nobody-signed",
   "title": "The year's notice on park fees came from TANAPA. The new charges are coming from the councils at the gate",
   "description": "Ngorongoro District Council is reported to be moving to enforce a gate levy at Loduare under a by-law its citation dates to June 2024, and Karatu District Council replaced its Lake Eyasi charges on 12 November. The twelve months' notice TANAPA told the trade it intended to give in March 2025 was an undertaking about national park fees, which is not what either council is charging. The charge-setting authority on a Tanzanian safari is moving down a tier of government, and the 2027 season was priced on the tier above.",
@@ -43,15 +115,6 @@ window.GUIDES = [
   "updated": "2026-12-24",
   "readMins": 8,
   "image": "img/editions/tanzania-district-gate-levies-year-notice-nobody-signed.jpg"
- },
- {
-  "slug": "where-to-stay-kenya-six-lodges-mara-to-diani",
-  "title": "Where to stay in Kenya: six luxury lodges and hotels, from the Mara to Diani Beach",
-  "description": "A first trip to Kenya works as Nairobi, Laikipia, the Maasai Mara and Diani Beach over ten or eleven nights. Six places along that route: two Mara camps, a Laikipia lodge, two Nairobi hotels and a beach resort, with the Mara entrance fee, the migration months and the new eTA insurance requirement set out at the end.",
-  "category": "Special",
-  "updated": "2026-12-24",
-  "readMins": 5,
-  "image": "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
  },
  {
   "slug": "where-to-stay-tanzania-six-lodges-serengeti-to-mahale",
