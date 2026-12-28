@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-28T02:35:01+03:00",
+ "generated": "2026-12-28T08:12:11+03:00",
  "slot": "morning",
  "window_start": 1798383600,
- "observations_in_window": 169,
- "deduped_against": 28,
+ "observations_in_window": 238,
+ "deduped_against": 22,
  "candidates": [
   {
-   "score": 60.5,
+   "score": 54.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 14.9,
+    "freshness": 8.7,
     "undated": -6,
     "page_change": -4
    },
@@ -40,13 +40,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 100.2,
+   "score": 94.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 40,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -62,7 +62,7 @@
     "attack"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
+   "dedupe_similarity": 0.11,
    "id": "930ab3aff95a",
    "title": "Congo Ebola Tops 14,000 Cases as Conflict and Vaccine Gaps Fuel Rapid Spread",
    "url": "https://www.travelandtourworld.com/news/article/congo-ebola-tops-14000-cases-as-conflict-and-vaccine-gaps-fuel-rapid-spread",
@@ -83,13 +83,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 90.1,
+   "score": 83.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "corroborated": 10,
     "shock": 18
    },
@@ -101,7 +101,7 @@
     "outbreak"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
+   "dedupe_similarity": 0.11,
    "id": "10927a88eab0",
    "title": "Congo says Ebola outbreak death toll tops 7,000",
    "url": "https://nation.africa/kenya/news/africa/congo-says-ebola-outbreak-death-toll-tops-7-000--11261778",
@@ -122,13 +122,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 88.2,
+   "score": 82.8,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 12.0,
+    "relevance": 8,
+    "freshness": 19.8,
+    "stale_trap": -25,
+    "page_change": -4
+   },
+   "keywords": [
+    "fee"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "d68788a4e76b",
+   "title": "[page changed] Federal Register \u2014 CDC notices",
+   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
+   "summary": "Federal Register Documents published on or after 11/28/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Mon, 28 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 CDC notices",
+   "source_id": "us-fedreg-cdc",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-17",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 82.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -137,7 +172,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
+   "dedupe_similarity": 0.12,
    "id": "351f4974e477",
    "title": "Emirates Adds A350 Brisbane Service in 1Q27",
    "url": "https://www.aeroroutes.com/eng/261227-ek1q27bne",
@@ -158,13 +193,125 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.2,
+   "score": 81.4,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "76f796d39630",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-22",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 78.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 36,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "route",
+    "airport",
+    "safari",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.4,
+   "id": "b76f5b325e78",
+   "title": "AirKenya Adds New All-Air Maasai Mara\u2013Serengeti Safari Connection from January 2027",
+   "url": "https://www.travelandtourworld.com/news/article/airkenya-adds-new-all-air-maasai-mara-serengeti-safari-connection-from-january-2027",
+   "summary": "Image Credit - AirKenya AirKenya will introduce a new all-air connection between Kenya\u2019s Maasai Mara and Tanzania\u2019s Serengeti from 1 January 2027, following a three-hour advance in its daily Nairobi Wilson\u2013Arusha departure under the airline\u2019s 2027 route network and flight timetable . The revised schedule lets safari travellers connect through Wilson and Arusha airports before continuing to the Ser",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:11+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 36,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "advisory",
+    "eta",
+    "route",
+    "operator",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.09,
+   "id": "1b5e0b829d9c",
+   "title": "UK Rail Operators Adjust Timetables Across Northern England and Routes to Scotland",
+   "url": "https://www.travelandtourworld.com/news/article/uk-rail-operators-adjust-timetables-across-northern-england-and-routes-to-scotland",
+   "summary": "Image Credit: TransPennine Express Rail passengers were advised to avoid affected routes across northern England and between England and Scotland on Sunday, 27 December 2026. National Rail identified the East Coast Main Line and parts of the North West as areas where reduced services and additional passenger demand were expected to affect journeys. The advisory covered travel through major station",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:11+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 78.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -194,13 +341,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.9,
+   "score": 77.7,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 14.9,
+    "freshness": 8.7,
     "corroborated": 10
    },
    "keywords": [],
@@ -225,13 +372,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.2,
+   "score": 76.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "undated": -6,
     "shock": 18
    },
@@ -265,13 +412,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 75.2,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -298,13 +445,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 78.2,
+   "score": 72.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 36,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -316,7 +463,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.14,
+   "dedupe_similarity": 0.12,
    "id": "6d7937b35953",
    "title": "South Africa\u2019s Wilderness Lakes Offer Birdwatching and Nature Tourism Experiences",
    "url": "https://www.travelandtourworld.com/news/article/south-africas-wilderness-lakes-offer-birdwatching-and-nature-tourism-experiences",
@@ -337,13 +484,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.1,
+   "score": 71.9,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 44,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "corroborated": 10
    },
    "keywords": [
@@ -377,13 +524,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.5,
+   "score": 70.3,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 14.9,
+    "freshness": 8.7,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -410,13 +557,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 74.1,
+   "score": 67.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "undated": -6,
     "shock": 18
    },
@@ -447,16 +594,16 @@
    ],
    "first_seen": "2026-12-27T19:12+03:00",
    "published": null,
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 73.3,
+   "score": 67.1,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -483,13 +630,89 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 72.2,
+   "score": 66.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "de983a81133a",
+   "title": "News By Agencies | Dec 27, 2026 7. Hezbollah's top military commander targeted in air strike, Israel says",
+   "url": "https://nilepost.co.ug/news/397013/hezbollahs-top-military-commander-targeted-in-air-strike-israel-says",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "328cf04864ea",
+   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
+   "url": "https://nilepost.co.ug/news/397100/funeral-held-for-hezbollah-commander-killed-in-israeli-strike",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 66.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [],
@@ -513,16 +736,16 @@
    ],
    "first_seen": "2026-12-28T02:33+03:00",
    "published": "2026-12-28",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 72.1,
+   "score": 65.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "corroborated": 10
    },
    "keywords": [
@@ -532,7 +755,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
+   "dedupe_similarity": 0.12,
    "id": "9ed81c6124cd",
    "title": "Ruto Breaks Silence After Gachagua's IEBC Protest Threat",
    "url": "https://www.kenyans.co.ke/news/130548-ruto-warns-politicians-against-interfering-iebcs-management-2027-elections",
@@ -550,16 +773,16 @@
    ],
    "first_seen": "2026-12-27T19:12+03:00",
    "published": "2026-12-27",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 70.4,
+   "score": 64.2,
    "components": {
     "tier": 20,
     "category": 9,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -585,16 +808,150 @@
    ],
    "first_seen": "2026-12-28T02:33+03:00",
    "published": "2026-12-27",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 66.2,
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "camp"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "d8c5b24a5c71",
+   "title": "How politicians, top officials used festive season \u2018gifts\u2019 for 2027 campaigns",
+   "url": "https://nation.africa/kenya/news/politics/politicians-top-officials-festive-season-gifts-2027-campaigns-11262292",
+   "summary": "Politicians turn food donations and community events into early campaigns.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 4,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "camp"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "e244663dafaa",
+   "title": "Year in review: Mau\u2019s unfinished business",
+   "url": "https://nation.africa/kenya/counties/narok/year-in-review-mau-unfinished-business-11262022",
+   "summary": "Unresolved compensation and resettlement of evictees is becoming a major campaign issue yet again.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.0,
+   "components": {
+    "tier": 40,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "da97a43eb601",
+   "title": "27 Dec 2026 \u00b7 State House President Museveni Honours Pioneer Families in Nshwere, Urges Descendants to Preserve Their Legacy President Yoweri Kaguta Museveni has honoured two pioneering families in Nshwere, Kiruhura District, recognising the con... Read more",
+   "url": "https://mediacentre.go.ug/press-room/president-museveni-honours-pioneer-families-in-nshwere-urges-descendants-to-preserve-their-legacy",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Media Centre \u2014 press room",
+   "source_id": "ug-mediacentre",
+   "tier": 1,
+   "country": "UG",
+   "category": "gov-comms",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 60.0,
+   "components": {
+    "tier": 40,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "8bd5d0b409bd",
+   "title": "25 Dec 2026 \u00b7 State House President Museveni Urges Ugandans to Shun Destructive Lifestyles, Embrace Hard Work And Wealth Creation President Yoweri Kaguta Museveni has cautioned Ugandans, particularly young people, against destructive habits such as p... Read more",
+   "url": "https://mediacentre.go.ug/press-room/president-museveni-urges-ugandans-to-shun-destructive-lifestyles-embrace-hard-work-and-wealth-creation",
+   "summary": "",
+   "kind": "item",
+   "source": "Uganda Media Centre \u2014 press room",
+   "source_id": "ug-mediacentre",
+   "tier": 1,
+   "country": "UG",
+   "category": "gov-comms",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 13.6,
     "undated": -6,
     "shock": 18
    },
@@ -605,7 +962,7 @@
     "strike"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
+   "dedupe_similarity": 0.17,
    "id": "eaead4294175",
    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
    "url": "https://nilepost.co.ug/news/397013/hezbollahs-top-military-commander-targeted-in-air-strike-israel-says",
@@ -626,13 +983,13 @@
    "verdict": "weak"
   },
   {
-   "score": 66.1,
+   "score": 59.9,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 32,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "corroborated": 10
    },
    "keywords": [
@@ -645,7 +1002,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.29,
+   "dedupe_similarity": 0.12,
    "id": "c7d80b496835",
    "title": "Beijing, Tianjin and Hebei Launch Winter Tourism Season With Five Routes in Jizhou",
    "url": "https://www.travelandtourworld.com/news/article/beijing-tianjin-and-hebei-launch-winter-tourism-season-with-five-routes-in-jizhou",
@@ -666,13 +1023,13 @@
    "verdict": "weak"
   },
   {
-   "score": 66.1,
+   "score": 59.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 11.7,
+    "freshness": 5.5,
     "corroborated": 10,
     "shock": 18
    },
@@ -702,137 +1059,27 @@
    "verdict": "weak"
   },
   {
-   "score": 62.4,
-   "components": {
-    "tier": 20,
-    "category": 9,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "9b2d1a1c4473",
-   "title": "Probleme bei Gep\u00e4ckabfertigung: Situation am Flughafen D\u00fcsseldorf normalisiert sich",
-   "url": "https://www.fvw.de/touristik/verkehr/probleme-bei-gepaeckabfertigung-situation-am-flughafen-duesseldorf-normalisiert-sich-267106",
-   "summary": "Am Morgen des 26. Dezember 2026 kam es zu einer St\u00f6rung innerhalb der Gep\u00e4ckf\u00f6rderanlage am Flughafen D\u00fcsseldorf, die die Gep\u00e4ckabfertigung erheblich verz\u00f6gerte. Das Problem konnte am selben Tag behoben werden. Alle geplanten Fl\u00fcge fanden statt.",
-   "kind": "item",
-   "source": "FVW / German travel trade",
-   "source_id": "sm-derreise",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "source-market",
-   "segments": [
-    "beach",
-    "bush"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
+   "score": 58.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 20,
+    "relevance": 16,
     "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "resort",
-    "beach",
-    "opening",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "f2858ecf210d",
-   "title": "Hyatt Plans to Add Four Beachfront Resorts in T\u00fcrkiye With 1,058 Rooms",
-   "url": "https://www.travelandtourworld.com/news/article/hyatt-plans-to-add-four-beachfront-resorts-in-turkiye-with-1058-rooms",
-   "summary": "Image Source: Hyatt Hyatt Hotels Corporation and the Mart\u0131 Hotel Group have entered into an agreement whereby four existing beachfront resorts in T\u00fcrkiye will be brought into Hyatt\u2019s expanding leisure portfolio. This was announced on 24 Dec 2026 and encompasses 1,058 rooms located at 4 resorts in Marmaris and the Antalya region. With this agreement Hyatt will be introducing its Destination by Hyat",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "conference",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "84d14657fcb2",
-   "title": "Mexico Considers Mid-2027 Return for Interoceanic Train Passenger Services",
-   "url": "https://www.travelandtourworld.com/news/article/mexico-considers-mid-2027-return-for-interoceanic-train-passenger-services",
-   "summary": "Mexico is considering restoring Interoceanic Train passenger services between Salina Cruz in Oaxaca and Coatzacoalcos in Veracruz around mid-2027. President Claudia Sheinbaum outlined the possible timeframe during her 23 December 2026 press conference, according to the Presidency\u2019s official transcript. Passenger services on Line Z have been suspended since the fatal derailment near Nizanda, Oaxaca",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 11.7,
     "corroborated": 10
    },
    "keywords": [
     "route",
-    "airport",
-    "resort",
-    "flight",
-    "traffic"
+    "booking",
+    "franc"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "3e6d219b797c",
-   "title": "US FAA Sets Three Ski Flight Routes as Five Colorado Airports Face Delay Risks",
-   "url": "https://www.travelandtourworld.com/news/article/us-faa-sets-three-ski-flight-routes-as-five-colorado-airports-face-delay-risks",
-   "summary": "Travellers heading to Colorado\u2019s ski resorts on Sunday, 27 December 2026, could face flight delays as the Federal Aviation Administration (FAA) introduces three mandatory routing measures to manage post-Christmas air traffic. Five mountain airports serving destinations including Aspen, Vail, Steamboat Springs and Telluride face possible restrictions after 8 am Mountain Standard Time (MST). The mea",
+   "dedupe_similarity": 0.11,
+   "id": "0ffc12b03987",
+   "title": "Viking Opens 2028 Rhine River Cruise Bookings for New 10-Day Amsterdam\u2013Basel Itinerary",
+   "url": "https://www.travelandtourworld.com/news/article/viking-opens-2028-rhine-river-cruise-bookings-for-new-10-day-amsterdam-basel-itinerary",
+   "summary": "Image credit- viking river cruise Viking has opened bookings for its new 10-day Rhine Castles & Culture river cruise itinerary between Amsterdam and Basel, running in both directions starting in 2028. Announced on 22 December 2026 in Viking's official press release , the voyage includes eight guided tours as part of the cruise package and overnight stays in Amsterdam, Wiesbaden and Basel. The sche",
    "kind": "item",
    "source": "Travel And Tour World",
    "source_id": "gl-travelandtourworld",
@@ -844,106 +1091,32 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-27T19:12+03:00",
-   "published": "2026-12-27",
+   "first_seen": "2026-12-28T08:11+03:00",
+   "published": "2026-12-28",
    "verdict": "weak"
   },
   {
-   "score": 60.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 11.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "ebola"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.29,
-   "id": "835746761cf0",
-   "title": "Doctor who handled Kenya's first Ebola case opens up on the ordeal",
-   "url": "https://nation.africa/kenya/videos/doctor-who-handled-kenya-s-first-ebola-case-opens-up-on-the-ordeal-11261780",
-   "summary": "",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T19:12+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.9,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 0.0,
-    "relevance": 24,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity",
-    "hotel",
-    "tourism",
-    "tourist",
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "68771ef50eaf",
-   "title": "Africa: Egypt Boost its Tourism, Plans 400,000 Hotel Rooms to Support 20 Million Tourist Target",
-   "url": "https://atqnews.com/africa-egypt-boost-its-tourism-plans-400000-hotel-rooms-to-support-20-million-tourist-target",
-   "summary": "Egypt is targeting an expansion of its hotel capacity to 400,000 rooms as it steps up efforts to attract 20 million tourists\u2026 The post Africa: Egypt Boost its Tourism, Plans 400,000 Hotel Rooms to Support 20 Million Tourist Target appeared first on ATQ News .",
-   "kind": "item",
-   "source": "ATQ News",
-   "source_id": "tp-atqnews",
-   "tier": 3,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T22:09+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.1,
+   "score": 58.2,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 24,
-    "freshness": 11.7,
+    "relevance": 16,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [
-    "cancel",
-    "airport",
-    "flight"
+    "route",
+    "camp",
+    "booking"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "9a7517dfea31",
-   "title": "Kashmir Snowfall Halts 40 Flights, Over 16 Trains and Gondola Ops",
-   "url": "https://www.travelandtourworld.com/news/article/kashmir-snowfall-halts-40-flights-over-16-trains-and-gondola-ops",
-   "summary": "Heavy snow and rain disrupted transport across Jammu and Kashmir on Saturday, 26 December 2026, prompting the cancellation of 40 flights at Srinagar International Airport, the suspension of 16 train services in the valley and the relocation of 22 people from a snow-damaged home in Kulgam. Authorities urged residents and visitors to defer non-essential journeys while crews cleared runways, tracks a",
+   "dedupe_similarity": 0.12,
+   "id": "0620454fbe7a",
+   "title": "Hurtigruten Launches 2027 Sale to 30% Off Selected Norway Cruises for UK Travellers",
+   "url": "https://www.travelandtourworld.com/news/article/hurtigruten-launches-2027-sale-to-30-off-selected-norway-cruises-for-uk-travellers",
+   "summary": "Image credit - Hurtigruten cruise Hurtigruten has launched its 2027 Wave campaign for UK travellers, offering savings of up to 30% on selected Norwegian coastal voyages. According to Hurtigruten's 17 December 2026 press release , the promotion applies to eligible new bookings made between 17 December 2026 and 1 March 2027, with qualifying departures running through April 2028. The campaign spans b",
    "kind": "item",
    "source": "Travel And Tour World",
    "source_id": "gl-travelandtourworld",
@@ -955,46 +1128,8 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-27T19:12+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 11.7,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "4d39eb68ae2f",
-   "title": "News By Agencies | Dec 27, 2026 3. Hezbollah's top military commander targeted in air strike, Israel says",
-   "url": "https://nilepost.co.ug/news/397013/hezbollahs-top-military-commander-targeted-in-air-strike-israel-says",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T19:12+03:00",
-   "published": null,
+   "first_seen": "2026-12-28T08:11+03:00",
+   "published": "2026-12-28",
    "verdict": "weak"
   },
   {
@@ -1011,11 +1146,11 @@
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "59df7592da92",
+   "dedupe_similarity": 0.11,
+   "id": "837367b7a8ca",
    "title": "[page changed] ProMED-mail",
    "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Sun Dec 27 2026 UNDIAGNOSED DIE-OFF, OYSTER - JAPAN (03): (HIROSHIMA) MASS MORTALITY, WATE",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Mon Dec 28 2026 UNDIAGNOSED DEATHS, CHICKEN - INDIA: (TAMIL NADU) NATIVE CHICKEN, AVIAN IN",
    "kind": "page-change",
    "source": "ProMED-mail",
    "source_id": "promed",
@@ -1027,7 +1162,7 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T02:33+03:00",
+   "first_seen": "2026-12-28T08:11+03:00",
    "published": null,
    "verdict": "weak"
   },
@@ -1037,55 +1172,19 @@
     "tier": 20,
     "category": 4,
     "lead": 2.4,
-    "relevance": 16,
+    "relevance": 0,
     "freshness": 19.8,
-    "undated": -6
+    "corroborated": 10
    },
-   "keywords": [
-    "eta",
-    "protest"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "c6471b77cf32",
-   "title": "News By Agencies | Dec 27, 2026 9. Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-   "url": "https://nilepost.co.ug/news/397009/scores-injured-as-pro-netanyahu-protesters-clash-with-israeli-police",
+   "dedupe_similarity": 0.2,
+   "id": "c3731ac4e886",
+   "title": "Why are teens dying by suicide in Ndabibi, Naivasha?",
+   "url": "https://nation.africa/kenya/videos/why-are-teens-dying-by-suicide-in-ndabibi-naivasha--11262512",
    "summary": "",
    "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "d71d8fc3859a",
-   "title": "Let\u2019s not carry goon culture into 2027",
-   "url": "https://nation.africa/kenya/blogs-opinion/blogs/let-s-not-carry-goon-culture-into-2027--11262122",
-   "summary": "The goon culture we\u2019ve witnessed recent years epitomises political intolerance.",
-   "kind": "item",
    "source": "Nation Africa: Kenya business",
    "source_id": "ke-nation-business",
    "tier": 2,
@@ -1096,7 +1195,7 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T02:33+03:00",
+   "first_seen": "2026-12-28T08:10+03:00",
    "published": "2026-12-28",
    "verdict": "weak"
   },
@@ -1111,340 +1210,224 @@
     "corroborated": 10
    },
    "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "5b172fc086a6",
-   "title": "Ensure transparency in final Grade 10 placement",
-   "url": "https://nation.africa/kenya/blogs-opinion/editorials/ensure-transparency-in-final-grade-10-placement--11262386",
-   "summary": "There must be transparency in the placements with appropriate information shared.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "41c0cabe9ac7",
-   "title": "Restore motorsport glory",
-   "url": "https://nation.africa/kenya/blogs-opinion/editorials/restore-motorsport-glory-11262388",
-   "summary": "Motorsport Kenya Federation must turn this breakthrough into meaningful reforms.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-28",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ee411b96e9fd",
-   "title": "Turkana festival: Ruto\u2019s goodies for the cradle of mankind",
-   "url": "https://nation.africa/kenya/counties/turkana/turkana-festival-ruto-s-goodies-for-the-cradle-of-mankind-11262440",
-   "summary": "President graced the 10th edition of Tobong\u2019u Lore festival that brings together communities...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ac0dfe6be0df",
-   "title": "Bukhungu vs Amalemba: Linda Mwananchi team adopt own resolutions",
-   "url": "https://nation.africa/kenya/news/politics/bukhungu-vs-amalemba-linda-mwananchi-team-adopt-own-resolutions--11262378",
-   "summary": "Sifuna's movement on Sunday launched a counter-offensive against the resolutions passed on...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "851ea0cdaaf3",
-   "title": "Gachagua backs Malala\u2019s move to Linda Mwananchi, says he remains DCP deputy leader",
-   "url": "https://nation.africa/kenya/news/politics/gachagua-backs-malala-s-move-to-linda-mwananchi-says-he-remains-dcp-deputy-leader-11262344",
-   "summary": "Malala declared his move during Sifuna-led rally at Amalemba Grounds in Kakamega.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 11.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.17,
-   "id": "731da85d7cd4",
-   "title": "Cleophas Malala Ditches Gachagua's DCP",
-   "url": "https://www.kenyans.co.ke/news/130553-cleophas-malala-officially-ditches-dcp-linda-mwananchi-movement",
-   "summary": "The DCP deputy leader brings to an end months of speculation over his political allegiance heading into the 2027 general election.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T19:12+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 55.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "bfa1b0d599ed",
-   "title": "World Sudan declares Ethiopia 'aggressor state' as thousands flee border fighting Clashes erupted Friday near the eastern Sudanese border town of Gallabat in Gedaref state, where Sudan's army said fighters from the rival paramilitary Rapid Support Forces (RSF) crossed from Ethiopia to attack its positions.",
-   "url": "https://www.newvision.co.ug/category/world/sudan-declares-ethiopia-aggressor-state-as-th-NV_246391_122026",
-   "summary": "",
-   "kind": "item",
-   "source": "New Vision (Uganda)",
-   "source_id": "np-newvision-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 54.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "camp",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "2167e2600774",
-   "title": "Aer Lingus Launches 2027 Sale With Up to 25% Off Europe and \u20ac199 Each Way US Fares",
-   "url": "https://www.travelandtourworld.com/news/article/aer-lingus-launches-2027-sale-with-up-to-25-off-europe-and-e199-each-way-us-fares",
-   "summary": "Image Credit- Aer Lingus A wide-ranging Aer Lingus January Sale has been officially introduced for travelers seeking discounted airfare across Europe, the UK, and North America for the 2027 travel season. Through this annual campaign, return flights and transatlantic fares have been made accessible at reduced rates ahead of peak spring and summer demand. Historically launched during the final week",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 54.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "investment",
-    "opening"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "f24f8567f76a",
-   "title": "Eurostars Acquires Former Regent Berlin as Luxury Hotel Targets 2027 Reopening",
-   "url": "https://www.travelandtourworld.com/news/article/eurostars-acquires-former-regent-berlin-as-luxury-hotel-targets-2027-reopening",
-   "summary": "Eurostars Hotel Company, the hotel division of Spain's Grupo Hotusa, has acquired the former Regent Berlin from US investment firm Blackstone. The five-star property, located beside Gendarmenmarkt in Berlin's Mitte district, has remained closed since December 2024. The acquisition gives Eurostars its second hotel in the German capital and increases its German portfolio to five properties. The grou",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
-   "verdict": "weak"
-  },
-  {
-   "score": 54.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "flight",
-    "passenger"
-   ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "b56e54879fbc",
-   "title": "Why Dubai\u2019s Approach to Luxury Travel Goes Far Beyond Wealth and Glamour",
-   "url": "https://www.travelandtourworld.com/news/article/why-dubais-approach-to-luxury-travel-goes-far-beyond-wealth-and-glamour",
-   "summary": "A midnight flight home can leave a family with an awkward stretch of holiday. The hotel wants the room back at noon. The children want another swim. Someone has to decide where to leave the suitcases and when to come back for them. In Dubai, Emirates passengers can arrange for an agent to check them in at their hotel and collect their bags. That small change can give a family the freedom to spend ",
+   "id": "154d095ca2bb",
+   "title": "EADB joins court battle over immunity and public funds",
+   "url": "https://nation.africa/kenya/business/eadb-joins-court-battle-over-immunity-and-public-funds--11262190",
+   "summary": "Regional bank allowed to join case challenging provisions of law governing its access to public...",
    "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "05acaf7481b6",
+   "title": "2026: The year women's rights made legislative gains",
+   "url": "https://nation.africa/kenya/news/gender/2026-the-year-women-s-rights-made-legislative-gains-11262250",
+   "summary": "Proposed legislation on online sexual abuse, female genital mutilation and inheritance seeks to...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "59d90ba78798",
+   "title": "Schools face fresh test as 1.2 million join Grade 10",
+   "url": "https://nation.africa/kenya/news/education/schools-face-fresh-test-as-1-2-million-join-grade-10--11262240",
+   "summary": "Increased enrolment raises questions over schools' infrastructure and staffing capacities.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "943f3a1e83e4",
+   "title": "Bumps ahead for Judiciary in 2027",
+   "url": "https://nation.africa/kenya/blogs-opinion/opinion/bumps-ahead-for-judiciary-in-2027--11262278",
+   "summary": "Kenyan study identifies inadequate funding as a structural threat to judicial autonomy.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "9e6e7364810b",
+   "title": "Mrima Hill: The Scramble for Minerals, Money and Power",
+   "url": "https://nation.africa/kenya/news/mrima-hill-the-scramble-for-minerals-money-power-11262112",
+   "summary": "Will 2027 finally turn that buried wealth into a shared national fortune?",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "5148ebcf45f9",
+   "title": "Corruption: Kenya turning tide with jailing of \u2018Big Fish\u2019",
+   "url": "https://nation.africa/kenya/blogs-opinion/opinion/corruption-kenya-turning-tide-with-jailing-of-big-fish--11262136",
+   "summary": "The noose is slowly tightening around the necks of corrupt officials.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "99f97f5185ca",
+   "title": "The Christmas births that kept KNH nurses on their toes",
+   "url": "https://nation.africa/kenya/news/christmas-births-that-kept-knh-nurses-on-their-toes-11262326",
+   "summary": "Between Christmas Eve and Christmas Day, 28 babies were born at Kenyatta National Hospital.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T08:10+03:00",
+   "published": "2026-12-28",
    "verdict": "weak"
   }
  ]
