@@ -285,13 +285,19 @@
   .editor-mini p{margin:0;font-size:14px;line-height:1.5;font-family:'Helvetica Neue',Arial,sans-serif;color:var(--muted)}
   .editor-mini p b{color:var(--ink);font-size:14.5px}
   .editor-mini p a{white-space:nowrap}
+  .editor-text{flex:1;min-width:0;display:flex;flex-direction:column}
+  .editor-how{list-style:none;margin:16px 0;padding:0;font-size:14px;line-height:1.5;font-family:'Helvetica Neue',Arial,sans-serif;color:var(--muted)}
+  .editor-how li{padding:9px 0;border-top:1px solid var(--line)}
+  .editor-how b{color:var(--ink)}
+  .editor-mini .editor-links{margin-top:auto;display:flex;gap:18px;font-weight:600}
   .adv-mini{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
   .adv-mini-head{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px;flex-wrap:wrap}
   .adv-mini-updated{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12px;color:var(--muted)}
   .adv-table--mini th,.adv-table--mini td{padding:8px 10px}
   .adv-table--mini .pn{display:none}
   .adv-mini .backlink{display:inline;margin-top:10px;font-size:13px}
-  @media(max-width:720px){.topstrip{grid-template-columns:1fr}}
+  .editor-mini{align-items:stretch}
+  @media(max-width:900px){.topstrip{grid-template-columns:1fr}.editor-how,.editor-mini .editor-links{display:none}}
 
   /* Sections */
   section{padding:40px 0}
@@ -333,6 +339,10 @@
   .lead-pair .latest .lbody time{margin:9px 0 0}
   .lead-pair .latest h3{font-size:20px}
   .lead-pair .latest .go{margin-top:auto}
+  .lead-pair .also{margin:2px 0 16px;font-size:14.5px;line-height:1.45}
+  .lead-pair .also b{font-family:'Helvetica Neue',Arial,sans-serif;font-size:12.5px;color:var(--gold)}
+  .lead-pair .also ul{margin:6px 0 0;padding-left:18px}
+  .lead-pair .also li{margin:0 0 6px}
   .lead-pair .latest p{margin-bottom:16px;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
   @media(max-width:900px){.lead-pair{grid-template-columns:1fr}}
   .gcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
@@ -603,7 +613,15 @@
   <div class="topstrip">
     <div class="editor-mini">
       <div class="editor-avatar sm">OG</div>
-      <p><b>OG</b>, founder &amp; editor &mdash; writes and verifies every edition. <a href="#about">Full bio &amp; how we work &rarr;</a></p>
+      <div class="editor-text">
+        <p><b>OG</b>, founder &amp; editor &mdash; writes and verifies every edition. <a href="#about">Full bio &amp; how we work &rarr;</a></p>
+        <ul class="editor-how">
+          <li><b>Sources.</b> Every claim is attributed to a named source and graded by confidence.</li>
+          <li><b>Forecasts.</b> Every one is logged in our public <a href="#track">track record</a>, including the calls we get wrong.</li>
+          <li><b>Corrections.</b> Published, not quietly edited.</li>
+        </ul>
+        <p class="editor-links"><a href="methodology">Methodology</a><a href="faq">FAQ</a><a href="mailto:eahospitalitypulse@gmail.com">Contact</a></p>
+      </div>
     </div>
     <div class="adv-mini">
       <div class="adv-mini-head">
@@ -1378,10 +1396,15 @@
     const e=editions[0];
     // A one-line summary is already the headline, so don't print it twice.
     const head=e.summary.split(".")[0].slice(0,110), more=e.summary.trim().length>head.length+1;
+    // The edition's other headlines, so the card fills the height of the Big Read beside it.
+    const norm=t=>(t||'').toLowerCase().replace(/[^a-z0-9]+/g,'');
+    const also=(window.INSIGHTS||[]).filter(i=>i.source===e.id && i.headline && !norm(i.headline).startsWith(norm(head).slice(0,60)))
+                 .slice(0,3).map(i=>i.headline.replace(/[*_`]/g,'').replace(/</g,'&lt;'));
     box.innerHTML='<div class="latest"><img class="hero" src="og/'+e.id+'-clean.png" alt="" loading="eager" onerror="this.remove()">'+
       '<div class="lbody"><span class="lbadge">'+e.edition+'</span><time>'+e.dateDisplay+'</time>'+
       '<h3>'+head+'.</h3>'+
       (more?'<p>'+e.summary.slice(0,190)+(e.summary.length>190?'…':'')+'</p>':'')+
+      (also.length?'<div class="also"><b>Also in this edition</b><ul>'+also.map(h=>'<li>'+h+'</li>').join('')+'</ul></div>':'')+
       '<span class="go">Read this edition →</span></div></div>';
     box.querySelector('.latest').onclick=()=>openEdition(e);
   }
