@@ -1,10 +1,10 @@
 window.LEDGER = {
- "updated": "2026-12-28 14:13",
+ "updated": "2026-12-28 14:31",
  "stats": {
-  "total": 312,
-  "open": 142,
-  "resolved": 163,
-  "correct": 118,
+  "total": 315,
+  "open": 144,
+  "resolved": 164,
+  "correct": 119,
   "partial": 2,
   "incorrect": 43,
   "void": 7,
@@ -25,22 +25,6 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24, STILL OPEN: one more search; no TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24 (evening), STILL OPEN: no August 2026 monthly figure found; CBK-sourced Jan-Aug 2026 total of 1,702,683 (Eastleigh Voice) gives no August split. Void if none by 31 May 2027.",
    "source_url": "",
-   "overdue": true
-  },
-  {
-   "id": "P169",
-   "made_date": "2026-09-10",
-   "edition": "Morning Brief",
-   "claim": "IndiGo will be operating Mumbai–Dar es Salaam at daily frequency on 20 December 2026 — the 20 November launch holds and the filed daily A320neo pattern is not cut below 7 weekly within its first month",
-   "resolution_criteria": "Check the IndiGo published timetable or an AeroRoutes/ch-aviation schedule report for the week commencing 20 Dec 2026. Fewer than 7 weekly Mumbai–Dar rotations, or a launch postponed beyond 20 Dec 2026, makes the call incorrect",
-   "resolve_by": "2026-12-27",
-   "market": "TZ",
-   "segment": "City/Beach",
-   "confidence": "Confirmed",
-   "status": "open",
-   "resolved_date": "",
-   "evidence": "",
-   "source_url": "https://www.aeroroutes.com/eng/260909-6enw26dar",
    "overdue": true
   },
   {
@@ -668,6 +652,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P325",
+   "made_date": "2026-12-28",
+   "edition": "pulse-2026-12-28-evening",
+   "claim": "Kenya Railways will carry fans by train to the Bayern v Ajax match at the Raila Odinga International Stadium on 5 January 2027, although the line gets its first test run only on 1 January",
+   "resolution_criteria": "Kenyan national press or Kenya Railways statements dated 5 to 8 Jan 2027 confirming at least one passenger train ran from Nairobi Central to the stadium station on match day = correct; service cancelled or match not played on 5 Jan = incorrect",
+   "resolve_by": "2027-01-08",
+   "market": "KE",
+   "segment": "City",
+   "confidence": "Reported",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://k24.digital/sports/bayern-vs-ajax-kenya-railways-to-deploy-8-trains-to-ferry-fans-to-talanta-stadium",
+   "overdue": false
+  },
+  {
    "id": "P309",
    "made_date": "2026-12-21",
    "edition": "pulse-2026-12-21-evening",
@@ -937,6 +937,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://allafrica.com/stories/202612240508.html",
+   "overdue": false
+  },
+  {
+   "id": "P324",
+   "made_date": "2026-12-28",
+   "edition": "pulse-2026-12-28-evening",
+   "claim": "Uganda will still require written health ministry clearance for mass gatherings in its high-risk border districts on 31 January 2027",
+   "resolution_criteria": "Uganda Ministry of Health, police and national press to 31 Jan 2027. An official statement lifting the 19 November 2026 clearance rule in all affected districts on or before that date = incorrect; otherwise = correct",
+   "resolve_by": "2027-01-31",
+   "market": "UG",
+   "segment": "Bush|City",
+   "confidence": "Confirmed",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
    "overdue": false
   },
   {
@@ -2108,6 +2124,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P323",
+   "made_date": "2026-12-28",
+   "edition": "pulse-2026-12-28-evening",
+   "claim": "AirKenya will not bring back scheduled flights to Meru National Park by 30 June 2027, after ending them on 1 January 2027",
+   "resolution_criteria": "AirKenya published timetable or booking engine and trade press to 30 Jun 2027. A scheduled (non-charter) AirKenya flight to a Meru park airstrip on sale or operating between 2 Jan and 30 Jun 2027 = incorrect; none = correct",
+   "resolve_by": "2027-06-30",
+   "market": "KE",
+   "segment": "Bush",
+   "confidence": "Reported",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://atcnews.org/air-kenya-2027-flight-schedule-updates/",
+   "overdue": false
+  },
+  {
    "id": "P271",
    "made_date": "2026-11-19",
    "edition": "Evening Wrap",
@@ -2285,6 +2317,22 @@ window.LEDGER = {
   }
  ],
  "resolved": [
+  {
+   "id": "P169",
+   "made_date": "2026-09-10",
+   "edition": "Morning Brief",
+   "claim": "IndiGo will be operating Mumbai–Dar es Salaam at daily frequency on 20 December 2026 — the 20 November launch holds and the filed daily A320neo pattern is not cut below 7 weekly within its first month",
+   "resolution_criteria": "Check the IndiGo published timetable or an AeroRoutes/ch-aviation schedule report for the week commencing 20 Dec 2026. Fewer than 7 weekly Mumbai–Dar rotations, or a launch postponed beyond 20 Dec 2026, makes the call incorrect",
+   "resolve_by": "2026-12-27",
+   "market": "TZ",
+   "segment": "City/Beach",
+   "confidence": "Confirmed",
+   "status": "correct",
+   "resolved_date": "2026-12-28",
+   "evidence": "6E1851 Mumbai-Dar landed on each of the seven days 22-28 Dec 2026 on Flightradar24 and is scheduled daily to 5 Jan, the route launched on 20 Nov. The log no longer showed 20 and 21 Dec, so those two days are not directly confirmed",
+   "source_url": "https://www.flightradar24.com/data/flights/6e1851",
+   "overdue": false
+  },
   {
    "id": "P066",
    "made_date": "2026-08-11",

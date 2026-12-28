@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-28-evening",
+  "date": "2026-12-28",
+  "dateDisplay": "Monday, 28 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Kenya Railways will bar fans without a match ticket from its 5 January trains to Bayern v Ajax in Nairobi",
+  "bodyHtml": "<p><strong>Kenya Railways will bar fans without a match ticket from its 5 January trains to Bayern v Ajax in Nairobi</strong><br><em>🌆 Evening Wrap · Mon 28 Dec 2026 · two-day catch-up</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Kenya Railways will bar fans without a match ticket from its 5 January trains to Bayern v Ajax in Nairobi</span></p>\n<p>Boarding is only at Nairobi Central, from 9am to about 7pm, for an 8pm kick-off. Train tickets were due on sale there today at KSh 50 one way <strong>(Kenyans.co.ke and K24, 27 Dec)</strong>.</p>\n<p><strong>The trip back is the weak part.</strong> Trains return from about 11pm. K24 has them stopping at midnight; Kenyans.co.ke says noon the next day. The line&#x27;s first test run is on 1 January <strong>(K24)</strong>. At 4,000 people a trip, moving half the expected 50,000 takes more than six trips <strong>(our arithmetic)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: check that every match guest holds both tickets. Put a van at Nairobi Central from 11pm, and keep hot food on until 2am.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ A woman of 20 died in Arua as revellers fled police enforcing Uganda&#x27;s Ebola ban on mass gatherings</span></p>\n<p>She was trampled at an unauthorised disco early on Saturday <strong>(Nile Post, 27 Dec)</strong>. Mass gatherings in 34 border districts need the health ministry&#x27;s written clearance <strong>(allAfrica, 19 Nov)</strong>.</p>\n<p>The zone runs through West Nile, Bunyoro, Rwenzori and Kigezi <strong>(The Independent, Nov)</strong>: Murchison, Queen Elizabeth and Bwindi country. We found nothing on whether a hotel gala counts.</p>\n<p><span class=\"sowhat\">🎯 So what: western Uganda lodges, ask the ministry for clearance tomorrow. Without it, refund outside tickets and serve Thursday&#x27;s dinner to residents only.</span><br><span class=\"tagline\">🏷 Bush, City | Uganda | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ AirKenya ends scheduled flights to Meru National Park on Friday 1 January</span></p>\n<p>Meru becomes charter-only <strong>(AirKenya via ATC News, 13 Oct)</strong>. Some agents still list the daily flight. Also from Friday, guests can fly all the way from the Mara to the Serengeti via Wilson and Arusha. It needs four passengers and costs at least US$100 more than the route that crosses the border by road <strong>(Go Places Digital, 30 Oct; ATC News)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: Meru lodges, send agents charter and road prices tomorrow, and ring anyone booked in from Friday.</span><br><span class=\"tagline\">🏷 Bush | Kenya, Tanzania | Reported | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>🇰🇪 Voyager Beach Resort, Mombasa, has finished refurbishing: 272 rooms, up from 236 <strong>(The Standard, 28 Dec)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇹🇿 Tour operators back the cashless rule and want a review by March <strong>(Pan African Visions, 28 Dec)</strong>. Cash ends on the mainland on Thursday night.<br>🇪🇹 Sudan declared Ethiopia an &quot;aggressor state&quot; and recalled its ambassador <strong>(Al Jazeera, 27 Dec; Addis Standard, 28 Dec)</strong>.<br>🇨🇩 Congo has 14,001 confirmed Ebola cases and 7,066 deaths <strong>(health ministry via UPI, 27 Dec)</strong>.<br>🇰🇪 A bus crash at Kinungi, on the Nairobi–Nakuru road, killed two on Saturday <strong>(The Star, 27 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>✏️ Correction: our rules page called Tanzania&#x27;s cashless rule a licence condition. It binds guest and hotel on every covered payment.<br>🇰🇪 The opposition meets on 5 January, match day, and threatens a general strike over the election contract <strong>(Mwakilishi, 25 Dec)</strong>.<br>🇹🇿 The Lux Collective signed a 14-tent Serengeti camp for early 2028 <strong>(Hospitality Tribune, 8 Dec)</strong>.<br>🇺🇬 Bwindi&#x27;s fifth gorilla sector, Nyabaremura, opened in November <strong>(Nkuringo, 30 Nov)</strong>.<br>🇷🇼 Hotels and bars may trade round the clock to 18 January <strong>(IGIHE, 16 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> The gazettes and France&#x27;s Kenya page.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-28-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-28-evenin…</a></p>"
+ },
+ {
   "id": "foresight-2026-12-27",
   "date": "2026-12-27",
   "dateDisplay": "Sunday, 27 December 2026",
@@ -1648,6 +1657,64 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Kenya Railways will bar fans without a match ticket from its 5 January trains to Bayern v Ajax in Nairobi",
+  "body": "Boarding is only at Nairobi Central, from 9am to about 7pm, for an 8pm kick-off. Train tickets were due on sale there today at KSh 50 one way *(Kenyans.co.ke and K24, 27 Dec)*. **The trip back is the weak part.** Trains return from about 11pm. K24 has them stopping at midnight; Kenyans.co.ke says noon the next day. The line's first test run is on 1 January *(K24)*. At 4,000 people a trip, moving half the expected 50,000 takes more than six trips *(our arithmetic)*.",
+  "sowhat": "🎯 So what: check that every match guest holds both tickets. Put a van at Nairobi Central from 11pm, and keep hot food on until 2am.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-28-evening",
+  "date": "2026-12-28",
+  "dateDisplay": "Monday, 28 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "A woman of 20 died in Arua as revellers fled police enforcing Uganda's Ebola ban on mass gatherings",
+  "body": "She was trampled at an unauthorised disco early on Saturday *(Nile Post, 27 Dec)*. Mass gatherings in 34 border districts need the health ministry's written clearance *(allAfrica, 19 Nov)*. The zone runs through West Nile, Bunyoro, Rwenzori and Kigezi *(The Independent, Nov)*: Murchison, Queen Elizabeth and Bwindi country. We found nothing on whether a hotel gala counts.",
+  "sowhat": "🎯 So what: western Uganda lodges, ask the ministry for clearance tomorrow. Without it, refund outside tickets and serve Thursday's dinner to residents only.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-28-evening",
+  "date": "2026-12-28",
+  "dateDisplay": "Monday, 28 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "AirKenya ends scheduled flights to Meru National Park on Friday 1 January",
+  "body": "Meru becomes charter-only *(AirKenya via ATC News, 13 Oct)*. Some agents still list the daily flight. Also from Friday, guests can fly all the way from the Mara to the Serengeti via Wilson and Arusha. It needs four passengers and costs at least US$100 more than the route that crosses the border by road *(Go Places Digital, 30 Oct; ATC News)*.",
+  "sowhat": "🎯 So what: Meru lodges, send agents charter and road prices tomorrow, and ring anyone booked in from Friday.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Kenya, Tanzania",
+  "confidence": "Reported",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-28-evening",
+  "date": "2026-12-28",
+  "dateDisplay": "Monday, 28 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "TANZANIA'S CASH RULE BINDS THE GUEST, AND THE ADVICE IS MIXED",
   "body": "From Friday the Order covers whoever pays as well as whoever is paid *(GN 158C, clause 2)*. Britain's Tanzania entry page covers insurance and the health form but not cash *(gov.uk, read 27 Dec)*. One operator tells guests to bring cash for tips *(Tanzania-Experience, 7 Dec)*; operators have asked government for a ruling *(The Respondents, 24 Dec)*.",
@@ -10446,4 +10513,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-28 14:12";
+window.BUILT_AT = "2026-12-28 14:30";
