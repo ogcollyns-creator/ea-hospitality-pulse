@@ -33,7 +33,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/best-beaches-in-zanzibar.jpg"
+  "image": "img/editions/best-beaches-in-zanzibar.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "best-hotels-in-kigali",
@@ -42,7 +43,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/best-hotels-in-kigali.jpg"
+  "image": "img/editions/best-hotels-in-kigali.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "best-hotels-stone-town-zanzibar",
@@ -51,7 +53,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/best-hotels-stone-town-zanzibar.jpg"
+  "image": "img/editions/best-hotels-stone-town-zanzibar.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "best-national-parks-uganda",
@@ -60,7 +63,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/best-national-parks-uganda.jpg"
+  "image": "img/editions/best-national-parks-uganda.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "best-time-to-visit-kenya",
@@ -69,7 +73,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/best-time-to-visit-kenya.jpg"
+  "image": "img/editions/best-time-to-visit-kenya.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "best-time-to-visit-uganda",
@@ -78,7 +83,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/best-time-to-visit-uganda.jpg"
+  "image": "img/editions/best-time-to-visit-uganda.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "best-time-to-visit-zanzibar",
@@ -87,7 +93,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/best-time-to-visit-zanzibar.jpg"
+  "image": "img/editions/best-time-to-visit-zanzibar.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "chimpanzee-trekking-uganda",
@@ -96,7 +103,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/chimpanzee-trekking-uganda.jpg"
+  "image": "img/editions/chimpanzee-trekking-uganda.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "family-safari-kenya",
@@ -105,7 +113,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/family-safari-kenya.jpg"
+  "image": "img/editions/family-safari-kenya.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "gorilla-trekking-bwindi-uganda",
@@ -114,7 +123,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/gorilla-trekking-bwindi-uganda.jpg"
+  "image": "img/editions/gorilla-trekking-bwindi-uganda.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "gorilla-trekking-rwanda-guide",
@@ -123,7 +133,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/gorilla-trekking-rwanda-guide.jpg"
+  "image": "img/editions/gorilla-trekking-rwanda-guide.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "great-migration-tanzania-by-month",
@@ -132,7 +143,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/great-migration-tanzania-by-month.jpg"
+  "image": "img/editions/great-migration-tanzania-by-month.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "kenya-itinerary-10-days",
@@ -141,7 +153,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/kenya-itinerary-10-days.jpg"
+  "image": "img/editions/kenya-itinerary-10-days.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "kenya-or-tanzania-safari",
@@ -150,7 +163,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/kenya-or-tanzania-safari.jpg"
+  "image": "img/editions/kenya-or-tanzania-safari.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "mombasa-christmas-charters-no-rate-in-the-account",
@@ -168,7 +182,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/nungwi-or-kendwa-where-to-stay.jpg"
+  "image": "img/editions/nungwi-or-kendwa-where-to-stay.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "paje-or-jambiani-where-to-stay",
@@ -177,7 +192,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/paje-or-jambiani-where-to-stay.jpg"
+  "image": "img/editions/paje-or-jambiani-where-to-stay.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "rwanda-itinerary",
@@ -186,7 +202,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/rwanda-itinerary.jpg"
+  "image": "img/editions/rwanda-itinerary.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "rwanda-travel-tips",
@@ -195,7 +212,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/rwanda-travel-tips.jpg"
+  "image": "img/editions/rwanda-travel-tips.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "tanzania-safari-and-zanzibar",
@@ -204,7 +222,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/tanzania-safari-and-zanzibar.jpg"
+  "image": "img/editions/tanzania-safari-and-zanzibar.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "tanzania-safari-cost",
@@ -213,7 +232,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/tanzania-safari-cost.jpg"
+  "image": "img/editions/tanzania-safari-cost.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "tanzania-safari-itinerary",
@@ -222,7 +242,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/tanzania-safari-itinerary.jpg"
+  "image": "img/editions/tanzania-safari-itinerary.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "things-to-do-in-rwanda",
@@ -231,7 +252,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/things-to-do-in-rwanda.jpg"
+  "image": "img/editions/things-to-do-in-rwanda.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "things-to-do-in-zanzibar",
@@ -240,7 +262,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/things-to-do-in-zanzibar.jpg"
+  "image": "img/editions/things-to-do-in-zanzibar.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "where-to-stay-akagera-national-park",
@@ -249,7 +272,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 7,
-  "image": "img/editions/where-to-stay-akagera-national-park.jpg"
+  "image": "img/editions/where-to-stay-akagera-national-park.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "where-to-stay-diani-beach",
@@ -258,7 +282,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 7,
-  "image": "img/editions/where-to-stay-diani-beach.jpg"
+  "image": "img/editions/where-to-stay-diani-beach.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "where-to-stay-in-amboseli",
@@ -267,7 +292,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-in-amboseli.jpg"
+  "image": "img/editions/where-to-stay-in-amboseli.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "where-to-stay-in-rwanda",
@@ -276,7 +302,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/where-to-stay-in-rwanda.jpg"
+  "image": "img/editions/where-to-stay-in-rwanda.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "where-to-stay-in-the-serengeti",
@@ -285,7 +312,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-in-the-serengeti.jpg"
+  "image": "img/editions/where-to-stay-in-the-serengeti.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "where-to-stay-in-uganda",
@@ -294,7 +322,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/where-to-stay-in-uganda.jpg"
+  "image": "img/editions/where-to-stay-in-uganda.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "where-to-stay-in-zanzibar",
@@ -303,7 +332,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/where-to-stay-in-zanzibar.jpg"
+  "image": "img/editions/where-to-stay-in-zanzibar.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "where-to-stay-kenya-six-lodges-mara-to-diani",
@@ -312,7 +342,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
+  "image": "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "where-to-stay-kibale-fort-portal",
@@ -321,7 +352,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 7,
-  "image": "img/editions/where-to-stay-kibale-fort-portal.jpg"
+  "image": "img/editions/where-to-stay-kibale-fort-portal.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "where-to-stay-maasai-mara",
@@ -330,7 +362,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-maasai-mara.jpg"
+  "image": "img/editions/where-to-stay-maasai-mara.jpg",
+  "country": "Kenya"
  },
  {
   "slug": "where-to-stay-murchison-falls",
@@ -339,7 +372,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 7,
-  "image": "img/editions/where-to-stay-murchison-falls.jpg"
+  "image": "img/editions/where-to-stay-murchison-falls.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "where-to-stay-ngorongoro-crater",
@@ -348,7 +382,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-ngorongoro-crater.jpg"
+  "image": "img/editions/where-to-stay-ngorongoro-crater.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "where-to-stay-queen-elizabeth-national-park",
@@ -357,7 +392,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-queen-elizabeth-national-park.jpg"
+  "image": "img/editions/where-to-stay-queen-elizabeth-national-park.jpg",
+  "country": "Uganda"
  },
  {
   "slug": "where-to-stay-tanzania-six-lodges-serengeti-to-mahale",
@@ -366,7 +402,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 5,
-  "image": "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg"
+  "image": "img/editions/where-to-stay-tanzania-six-lodges-serengeti-to-mahale.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "where-to-stay-tarangire",
@@ -375,7 +412,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-tarangire.jpg"
+  "image": "img/editions/where-to-stay-tarangire.jpg",
+  "country": "Tanzania"
  },
  {
   "slug": "where-to-stay-volcanoes-national-park-rwanda",
@@ -384,7 +422,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/where-to-stay-volcanoes-national-park-rwanda.jpg"
+  "image": "img/editions/where-to-stay-volcanoes-national-park-rwanda.jpg",
+  "country": "Rwanda"
  },
  {
   "slug": "zanzibar-honeymoon-guide",
@@ -393,7 +432,8 @@ window.GUIDES = [
   "category": "Special",
   "updated": "2026-12-25",
   "readMins": 6,
-  "image": "img/editions/zanzibar-honeymoon-guide.jpg"
+  "image": "img/editions/zanzibar-honeymoon-guide.jpg",
+  "country": "Zanzibar"
  },
  {
   "slug": "tanzania-district-gate-levies-year-notice-nobody-signed",

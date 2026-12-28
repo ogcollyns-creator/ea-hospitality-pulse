@@ -48,6 +48,9 @@ header.s a{color:#fff;text-decoration:none}
 .upd{font-family:var(--sans);font-size:13px;color:var(--muted);margin-left:8px}
 .art .hero{display:block;width:calc(100% + 68px);height:auto;margin:-30px -34px 20px -34px;aspect-ratio:1200/630;object-fit:cover;background:var(--teal-d)}
 .art .hero.graphic{object-fit:contain}
+/* The hero's negative top margin assumed it was the first thing in the card.
+   The back link sits above it, so the photograph was covering the link. */
+.art .nav + .hero{margin-top:4px}
 .share-wrap{position:relative;display:inline-flex;align-items:center;margin:4px 0 18px}
 .share-btn{display:inline-flex;align-items:center;gap:7px;font-family:var(--sans);font-size:13px;font-weight:700;color:var(--teal-d);background:var(--sand-2);border:1px solid var(--line);border-radius:20px;padding:7px 14px;cursor:pointer}
 .share-btn:hover{border-color:var(--gold);color:var(--gold-d)}
@@ -89,6 +92,7 @@ footer.s{text-align:center;color:var(--muted);font-family:var(--sans);font-size:
   .wrap{padding:0 16px}
   .art{padding:22px 18px 28px;margin:16px auto;border-radius:12px}
   .art .hero{width:calc(100% + 36px);margin:-22px -18px 18px -18px}
+  .art .nav + .hero{margin-top:2px}
   .art h1{font-size:24px}
   .lede{font-size:16.5px}
   .art h2{font-size:20px}
