@@ -36,6 +36,15 @@ window.GUIDES = [
   "image": "img/editions/best-beaches-in-zanzibar.jpg"
  },
  {
+  "slug": "best-hotels-in-kigali",
+  "title": "The best hotels in Kigali, and how to spend your time there",
+  "description": "Six Kigali hotels compared by area, size and price, from a 20-room retreat in Kiyovu to a hotel beside the arena. It also has a one-day plan for the city and the reason most people sleep nearer the park before a gorilla trek.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/best-hotels-in-kigali.jpg"
+ },
+ {
   "slug": "best-hotels-stone-town-zanzibar",
   "title": "The best hotels in Stone Town, Zanzibar",
   "description": "Six hotels in the old town, from restored old houses to seafront hotels with a pool. It covers which part of town is quieter, the stairs and the luggage, how long to stay, and the 2027 festival and Ramadan dates.",
@@ -108,6 +117,15 @@ window.GUIDES = [
   "image": "img/editions/gorilla-trekking-bwindi-uganda.jpg"
  },
  {
+  "slug": "gorilla-trekking-rwanda-guide",
+  "title": "Gorilla trekking in Rwanda: what to expect on your first trek",
+  "description": "What happens from the 7am start in Kinigi to the walk back down, how hard it is and what to wear. It also covers the 30% low-season discount, what you get back if the gorillas can't be found, and how Rwanda compares with Uganda.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/gorilla-trekking-rwanda-guide.jpg"
+ },
+ {
   "slug": "great-migration-tanzania-by-month",
   "title": "The Great Migration in Tanzania, month by month",
   "description": "Where the wildebeest usually are in each month, from calving at Ndutu to the Mara River crossings. It says which part of the Serengeti to sleep in, what the entry fees are, and where to go if you would sooner skip the migration.",
@@ -162,6 +180,24 @@ window.GUIDES = [
   "image": "img/editions/paje-or-jambiani-where-to-stay.jpg"
  },
  {
+  "slug": "rwanda-itinerary",
+  "title": "A Rwanda itinerary: eight nights, day by day, with what it costs",
+  "description": "Kigali, the volcanoes, Nyungwe and Akagera in eight nights, with the drive times between them. The permits and park fees are added up for one adult, along with the low-season discount that takes US$450 off the total.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/rwanda-itinerary.jpg"
+ },
+ {
+  "slug": "rwanda-travel-tips",
+  "title": "Rwanda travel tips: 12 things to know before you go",
+  "description": "Visas, plastic bags, cash, tipping, the monthly Umuganda morning and the travel advice near the Congo border. Twelve things that are easier to know before you land, with a quick table of facts and a few words of Kinyarwanda.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/rwanda-travel-tips.jpg"
+ },
+ {
   "slug": "tanzania-safari-and-zanzibar",
   "title": "How to combine a Tanzania safari with Zanzibar",
   "description": "A ten-night plan with six nights on safari and four in Zanzibar, and the reasons the safari comes first. It lists the 2027 flights from the Serengeti to the island with times and fares, sample trip prices and how the insurance works.",
@@ -189,6 +225,15 @@ window.GUIDES = [
   "image": "img/editions/tanzania-safari-itinerary.jpg"
  },
  {
+  "slug": "things-to-do-in-rwanda",
+  "title": "Ten things to do in Rwanda besides gorilla trekking",
+  "description": "Kayaking on Lake Kivu, the canopy bridge at Nyungwe, lions and hippos at Akagera and a full day in Kigali. Ten things to do, with what each costs a visitor from outside Africa and a five-day route that needs no gorilla permit.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/things-to-do-in-rwanda.jpg"
+ },
+ {
   "slug": "things-to-do-in-zanzibar",
   "title": "Nine things to do in Zanzibar, and where to stay for each",
   "description": "Stone Town, a spice farm, red colobus monkeys, the reef at Mnemba and diving off Pemba. Nine things to do, with how long each takes, what it costs where we could find a price, and which side of the island to stay on.",
@@ -196,6 +241,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/things-to-do-in-zanzibar.jpg"
+ },
+ {
+  "slug": "where-to-stay-akagera-national-park",
+  "title": "Where to stay in Akagera National Park, Rwanda",
+  "description": "Six places to stay in and around Akagera, from a tented lodge on Lake Ihema to simple rooms by the south gate. It compares the south of the park with the north, and gives the official entry, boat and night drive prices.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 7,
+  "image": "img/editions/where-to-stay-akagera-national-park.jpg"
  },
  {
   "slug": "where-to-stay-diani-beach",
@@ -214,6 +268,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/where-to-stay-in-amboseli.jpg"
+ },
+ {
+  "slug": "where-to-stay-in-rwanda",
+  "title": "Where to stay in Rwanda: six hotels and lodges, for gorillas and the rest of the country",
+  "description": "Eight nights is enough to see Rwanda properly: Kigali, Volcanoes National Park, Nyungwe and Akagera. Six places to stay along that route, three of them near the gorillas, with the permit price, drive times and current travel advice set out at the end.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/where-to-stay-in-rwanda.jpg"
  },
  {
   "slug": "where-to-stay-in-the-serengeti",
@@ -313,6 +376,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/where-to-stay-tarangire.jpg"
+ },
+ {
+  "slug": "where-to-stay-volcanoes-national-park-rwanda",
+  "title": "Where to stay near Volcanoes National Park, for every budget",
+  "description": "Everyone starts the gorilla trek at the same office at 7am, whatever they paid for the room. Six places to stay near it, from a community hostel to a forest resort, with prices, drive times and the four questions to ask before you book.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-volcanoes-national-park-rwanda.jpg"
  },
  {
   "slug": "zanzibar-honeymoon-guide",
