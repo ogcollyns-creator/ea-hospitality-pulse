@@ -45,6 +45,15 @@ window.GUIDES = [
   "image": "img/editions/best-hotels-stone-town-zanzibar.jpg"
  },
  {
+  "slug": "best-national-parks-uganda",
+  "title": "The best national parks in Uganda, and how to choose between them",
+  "description": "Bwindi, Kibale, Queen Elizabeth, Murchison Falls, Mgahinga and Kidepo compared by what you go for, how you get there and how many nights to give them. Read the travel advice first. A ten-night route joins four of the parks.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/best-national-parks-uganda.jpg"
+ },
+ {
   "slug": "best-time-to-visit-kenya",
   "title": "The best time to visit Kenya, month by month",
   "description": "The migration, the rain, the sea at Diani and the Maasai Mara entrance fee all change with the month. This guide compares them side by side for the Mara, Laikipia, Nairobi and the coast, and says which month we would choose.",
@@ -52,6 +61,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/best-time-to-visit-kenya.jpg"
+ },
+ {
+  "slug": "best-time-to-visit-uganda",
+  "title": "The best time to visit Uganda, month by month",
+  "description": "Rain and temperature for each month, and what they mean for gorillas, chimpanzees, birds and the savannah parks. It shows when permits are cheaper and why Kidepo runs on a different calendar. Check the travel advice before you choose.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/best-time-to-visit-uganda.jpg"
  },
  {
   "slug": "best-time-to-visit-zanzibar",
@@ -63,6 +81,15 @@ window.GUIDES = [
   "image": "img/editions/best-time-to-visit-zanzibar.jpg"
  },
  {
+  "slug": "chimpanzee-trekking-uganda",
+  "title": "Chimpanzee trekking in Uganda, with gorillas and golden monkeys in the same trip",
+  "description": "Kibale, Kyambura Gorge and Budongo compared, with the 2027 permit prices and the age rule that the wildlife authority's own pages disagree on. A nine-night route adds gorillas and golden monkeys. The travel advice and Ebola position are at the end.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/chimpanzee-trekking-uganda.jpg"
+ },
+ {
   "slug": "family-safari-kenya",
   "title": "A family safari in Kenya: ages, costs and where to stay",
   "description": "Malaria tablets, lodge age rules and a private vehicle are the three things to settle before you pay a deposit. This guide goes through each one, works out the Maasai Mara fees for a family of four and ends with a nine-night route.",
@@ -70,6 +97,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/family-safari-kenya.jpg"
+ },
+ {
+  "slug": "gorilla-trekking-bwindi-uganda",
+  "title": "Gorilla trekking in Bwindi: which sector to choose",
+  "description": "Buhoma, Ruhija, Rushaga and Nkuringo compared by gorilla families, difficulty and nearest airstrip. It also sets out what a 2027 permit costs for each kind of visitor, how to buy one and what happens on the day.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/gorilla-trekking-bwindi-uganda.jpg"
  },
  {
   "slug": "great-migration-tanzania-by-month",
@@ -189,6 +225,15 @@ window.GUIDES = [
   "image": "img/editions/where-to-stay-in-the-serengeti.jpg"
  },
  {
+  "slug": "where-to-stay-in-uganda",
+  "title": "Where to stay in Uganda: six lodges for gorillas, chimpanzees and the Nile",
+  "description": "The gorillas are in the south-west of Uganda, chimpanzees live in Kyambura Gorge, and the Nile runs through Murchison Falls. Six places to stay that cover all three, plus Kampala and Kidepo Valley. The 2027 permit prices, the travel advice and the Ebola position are at the end.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 5,
+  "image": "img/editions/where-to-stay-in-uganda.jpg"
+ },
+ {
   "slug": "where-to-stay-in-zanzibar",
   "title": "Where to stay in Zanzibar: six hotels, from Stone Town to an underwater room",
   "description": "Two nights in Stone Town and four on one coast suits most first trips to Zanzibar. Six places to stay, from a seafront hotel in the old town to a bedroom under the sea off Pemba, with advice on tides, insurance and how to split the week.",
@@ -207,6 +252,15 @@ window.GUIDES = [
   "image": "img/editions/where-to-stay-kenya-six-lodges-mara-to-diani.jpg"
  },
  {
+  "slug": "where-to-stay-kibale-fort-portal",
+  "title": "Where to stay in Kibale Forest and Fort Portal, Uganda",
+  "description": "Six places to stay for the chimpanzees, close to the forest or by the crater lakes near Fort Portal. It gives the 2027 permit price, the minimum age question and the journey times. Read the travel advice before you book.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 7,
+  "image": "img/editions/where-to-stay-kibale-fort-portal.jpg"
+ },
+ {
   "slug": "where-to-stay-maasai-mara",
   "title": "Where to stay in the Maasai Mara: reserve or conservancy?",
   "description": "The reserve has the river crossings, and the conservancies have the walks, the night drives and fewer vehicles. Six camps compared by price and position, with the park fees and the rules in each area set out in a table.",
@@ -216,6 +270,15 @@ window.GUIDES = [
   "image": "img/editions/where-to-stay-maasai-mara.jpg"
  },
  {
+  "slug": "where-to-stay-murchison-falls",
+  "title": "Where to stay in Murchison Falls National Park",
+  "description": "Six places to stay on both banks of the Nile, from a camping tent with all meals to an all-inclusive river lodge. It explains which side to choose, what the boat and the falls cost in 2027, and what to check in the travel advice first.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 7,
+  "image": "img/editions/where-to-stay-murchison-falls.jpg"
+ },
+ {
   "slug": "where-to-stay-ngorongoro-crater",
   "title": "Where to stay in Ngorongoro: on the crater rim or in Karatu",
   "description": "Four places to stay in the Ngorongoro highlands and two on the farms at Karatu, with their lowest prices. It explains how a day on the crater floor works, what it costs to go in and the vehicle fee that many quotes leave out.",
@@ -223,6 +286,15 @@ window.GUIDES = [
   "updated": "2026-12-25",
   "readMins": 6,
   "image": "img/editions/where-to-stay-ngorongoro-crater.jpg"
+ },
+ {
+  "slug": "where-to-stay-queen-elizabeth-national-park",
+  "title": "Where to stay in Queen Elizabeth National Park",
+  "description": "The north of the park has the boat trip and the chimpanzees, and the south has the lions that climb trees. Six places to stay across both, with the 2027 fees and driving times. The travel advice names this park, so read that section first.",
+  "category": "Special",
+  "updated": "2026-12-25",
+  "readMins": 6,
+  "image": "img/editions/where-to-stay-queen-elizabeth-national-park.jpg"
  },
  {
   "slug": "where-to-stay-tanzania-six-lodges-serengeti-to-mahale",
