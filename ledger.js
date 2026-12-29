@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-29 08:13",
+ "updated": "2026-12-29 17:32",
  "stats": {
-  "total": 315,
-  "open": 144,
+  "total": 318,
+  "open": 147,
   "resolved": 164,
   "correct": 119,
   "partial": 2,
@@ -23,7 +23,7 @@ window.LEDGER = {
    "confidence": "Confirmed",
    "status": "open",
    "resolved_date": "",
-   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24, STILL OPEN: one more search; no TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24 (evening), STILL OPEN: no August 2026 monthly figure found; CBK-sourced Jan-Aug 2026 total of 1,702,683 (Eastleigh Voice) gives no August split. Void if none by 31 May 2027.",
+   "evidence": "CHECKED 2026-11-10, STILL OPEN: no Tourism Research Institute or ministry August 2026 arrivals figure found (searched tri.go.ke, tourism.go.ke, Star, KBC, Khusoko). KNBS Leading Economic Indicators Aug 2026 PDF exists (published Oct 2026) but its server blocks retrieval and it counts JKIA/MIA arrivals only. Void eligible from 2026-11-15 if no TRI/ministry figure appears. RE-CHECKED 2026-11-17, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure. tourism.go.ke Sub-Sector Report (Aug 2026) gives FY totals only (2.79m FY2025/26); Star 6 Oct 2026 gives cumulative-to-June only. Not voided: the August 2025 baseline came from an annual report published the following May, so an August 2026 figure is likely to exist in TRI's 2026 annual report. Void if none by 31 May 2027. RE-CHECKED 2026-11-18, STILL OPEN: still no TRI or ministry August 2026 monthly arrivals figure (search returns tourism.go.ke Aug sub-sector report with FY totals only). Data never published; left open rather than guessed. RE-CHECKED 2026-11-19, STILL OPEN: resolve_by passed but the named data still not found in tonight's sweep; left open rather than guessed. RE-CHECKED 2026-11-24, STILL OPEN: searched TRI/tourism.go.ke and Kenyan press for an August 2026 monthly arrivals figure; only FY2025/26 totals (2.79m) and the 2025 annual report (Star 4 May 2026) found. Void if none by 31 May 2027. RE-CHECKED 2026-12-08, STILL OPEN: searched TRI, tourism.go.ke and press for an August 2026 monthly arrivals figure; only the tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and Star 4 May 2026 (2025 annual report) found. Not voided: figure expected in TRI 2026 annual report (c. May 2027). Void if none by 31 May 2027. RE-CHECKED 2026-12-10, STILL OPEN: no TRI or ministry August 2026 monthly arrivals figure found; void if none by 31 May 2027. RE-CHECKED 2026-12-15, STILL OPEN: searched TRI, tourism.go.ke and Kenyan press again; only KNBS 2025 annual data (Aug 2025 = 277,155, Star 4 May 2026), tourism.go.ke Aug 2026 Sub-Sector Report (FY totals) and KNBS JKIA departures commentary found. No TRI or ministry August 2026 monthly figure. Not voided: figure expected in the 2026 annual report (c. May 2027). Void if none by 31 May 2027. , CHECKED 2026-12-21, STILL OPEN: no TRI or ministry August 2026 arrivals figure found. , CHECKED 2026-12-22, STILL OPEN: searched TRI/tourism.go.ke/KNBS and Kenyan press again; only Aug 2025 baseline (277,155; Star 4 May 2026) and FY2025/26 totals (2.79m; tourism.go.ke Aug 2026 Sub-Sector Report) found. No TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24, STILL OPEN: one more search; no TRI or ministry August 2026 monthly figure. Void if none by 31 May 2027. , CHECKED 2026-12-24 (evening), STILL OPEN: no August 2026 monthly figure found; CBK-sourced Jan-Aug 2026 total of 1,702,683 (Eastleigh Voice) gives no August split. Void if none by 31 May 2027. RE-CHECKED 2026-12-29, STILL OPEN: no TRI or ministry August 2026 monthly figure found (ledger reconciliation 29 Dec).",
    "source_url": "",
    "overdue": true
   },
@@ -716,6 +716,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P328",
+   "made_date": "2026-12-29",
+   "edition": "pulse-2026-12-29-evening",
+   "claim": "Kenya's United Opposition will announce at least one dated protest, rally or strike over the election technology contract by 12 January 2027",
+   "resolution_criteria": "The Star, Nation, The Standard, Kenyans.co.ke or Capital FM reports by 12 Jan 2027 that the United Opposition has named a specific calendar date for a protest, rally or strike over the Miru contract. If no date is named by then the call is incorrect",
+   "resolve_by": "2027-01-12",
+   "market": "KE",
+   "segment": "City",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.the-star.co.ke/news/2026-12-29-gachagua-sets-january-5-meeting-over-election-tech",
+   "overdue": false
+  },
+  {
    "id": "P270",
    "made_date": "2026-11-19",
    "edition": "Evening Wrap",
@@ -953,6 +969,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://nilepost.co.ug/crime/397022/woman-dies-in-stampede-as-revellers-flee-police-enforcing-ebola-restrictions-in-arua",
+   "overdue": false
+  },
+  {
+   "id": "P326",
+   "made_date": "2026-12-29",
+   "edition": "pulse-2026-12-29-evening",
+   "claim": "Rwanda Development Board will publish the US$1,050 low-season gorilla permit for foreign visitors without requiring nights in Akagera or Nyungwe, by 31 January 2027",
+   "resolution_criteria": "RDB's booking portal or an RDB notice read by 31 Jan 2027 lists US$1,050 for foreign non-residents in the 2027 low season with no Akagera or Nyungwe stay condition. If the portal still carries the two-night condition on 31 Jan 2027, or RDB confirms it stays, the call is incorrect",
+   "resolve_by": "2027-01-31",
+   "market": "RW",
+   "segment": "Bush",
+   "confidence": "Reported",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.ktpress.rw/2026/12/rwanda-extends-discounted-gorilla-permits-to-2028-includes-international-tourists/",
    "overdue": false
   },
   {
@@ -2137,6 +2169,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://atcnews.org/air-kenya-2027-flight-schedule-updates/",
+   "overdue": false
+  },
+  {
+   "id": "P327",
+   "made_date": "2026-12-29",
+   "edition": "pulse-2026-12-29-evening",
+   "claim": "Uganda Wildlife Authority will not cut its US$800 standard gorilla permit for foreign non-residents by 30 June 2027 in answer to Rwanda's US$1,050 low-season price",
+   "resolution_criteria": "No UWA tariff, notice or reputable press report by 30 Jun 2027 lowers the US$800 standard foreign non-resident gorilla permit or adds low-season months beyond April, May and November. Either change makes the call incorrect",
+   "resolve_by": "2027-06-30",
+   "market": "UG",
+   "segment": "Bush",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://ugandawildlife.org/wp-content/uploads/2026/10/UWA-Revised-Conservation-Tariff.pdf",
    "overdue": false
   },
   {

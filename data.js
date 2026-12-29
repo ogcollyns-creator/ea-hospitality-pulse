@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-29-evening",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, 29 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Rwanda cuts the gorilla permit for foreign visitors to US$1,050 from November to May, in 2027 and 2028",
+  "bodyHtml": "<p><strong>Rwanda cuts the gorilla permit for foreign visitors to US$1,050 from November to May, in 2027 and 2028</strong><br><em>🌆 Evening Wrap · Tue 29 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Rwanda cuts the gorilla permit for foreign visitors to US$1,050 from November to May, in 2027 and 2028</span></p>\n<p>That is 30% off US$1,500. June to October stays at full price <strong>(KT Press, 28 Dec, reporting the Rwanda Development Board)</strong>. Rwandans pay RWF 250,000, other East Africans US$200 and other Africans US$500, so those rates do not lapse on Thursday as our rules page warned.</p>\n<p><strong>Check one thing before you quote it.</strong> KT Press calls this the first discount for foreigners. RDB&#x27;s booking site already took 30% off in those months for guests who spent two nights in Akagera or Nyungwe, and it still showed that condition this morning. KT Press lists only a passport. We could not find RDB&#x27;s own notice.</p>\n<p>If the condition has gone, Akagera and Nyungwe lodges lose a selling point. Uganda&#x27;s US$800 permit, US$700 cheaper than Rwanda&#x27;s until now, is only US$250 cheaper in most of those months <strong>(our arithmetic)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: email info@rdb.rw tomorrow. Ask if the two-night rule is gone, and if permits already paid for January to May get the new price. Hold new quotes until RDB replies.</span><br><span class=\"tagline\">🏷 Bush, City | Rwanda, Uganda | Reported | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ Uganda&#x27;s gorilla habituation permit rises to US$1,800 on Friday 1 January, and lion tracking to US$500</span></p>\n<p>They were US$1,500 and US$200. Chimp habituation goes from US$300 to US$400, and Kyambura chimp tracking from US$100 to US$240 <strong>(Uganda Wildlife Authority tariff, January 2027 to June 2028)</strong>. The standard gorilla permit stays at US$800.</p>\n<p>Kibale chimp tracking is unclear. The tariff says US$250; operators quote US$300 from the authority&#x27;s February letter.</p>\n<p><span class=\"sowhat\">🎯 So what: re-quote every January trip with these activities tonight, and get the Kibale price from UWA in writing.</span><br><span class=\"tagline\">🏷 Bush | Uganda | Confirmed | impact:margin</span></p>\n<p><span class=\"item-head\">3️⃣ Kenya&#x27;s opposition will meet on 5 January, match day, after a review board upheld the election contract</span></p>\n<p>The board dismissed rival bidders&#x27; challenges to the Sh14.3bn deal <strong>(The Star, 29 Dec)</strong>. Rigathi Gachagua had said that result would bring protest dates and a general strike <strong>(Mwakilishi, 25 Dec)</strong>. Today he promised only a &quot;roadmap&quot;. No march or venue is announced.</p>\n<p><span class=\"sowhat\">🎯 So what: Nairobi hotels, take food deliveries on Monday 4 January and give match guests a pick-up point outside the city centre.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified EA deal flow in the window. Missed earlier: 🇷🇼 Lakeside Recreation Resort has opened on Lake Mugesera, Ngoma <strong>(RDB, 24 Dec)</strong>, with 63 keys <strong>(its job adverts, Oct)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇺🇬 Seven people drowned at two Masaka lake beaches on Boxing Day <strong>(New Vision, 28 Dec)</strong>. Lake hotels, put a lifeguard on for Thursday and close the water at dusk.<br>🇺🇬 Kampala: cars are stopped at three points short of Lubiri for Thursday&#x27;s Enkuuka <strong>(Nile Post, 28 Dec)</strong>.<br>🇹🇿 Dar police inspect the site before permitting New Year explosives <strong>(Daily News, 28 Dec)</strong>.<br>🇹🇿 NMB Bank expects card machines at all entry points by Friday <strong>(TravelDailyNews, 29 Dec)</strong>.<br>🏝 Zanzibar opened the 2.2km Uzi Island bridge <strong>(Daily News, 28 Dec)</strong>.<br>🌍 CAF&#x27;s president will inspect the three AFCON hosts in late January <strong>(Reuters, 28 Dec)</strong>.<br>🇰🇪 Rain is forecast to 4 January in Nairobi, Narok and Nakuru <strong>(Kenya Met via Kenyans.co.ke, 29 Dec)</strong>.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇷🇼 Volcanoes had a record 50,000-plus visitors by November <strong>(The New Times, 16 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> RDB&#x27;s permit notice, and the four gazettes&#x27; late-December issues.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-29-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-29-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-28-evening",
   "date": "2026-12-28",
   "dateDisplay": "Monday, 28 December 2026",
@@ -1657,6 +1666,64 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Rwanda cuts the gorilla permit for foreign visitors to US$1,050 from November to May, in 2027 and 2028",
+  "body": "That is 30% off US$1,500. June to October stays at full price *(KT Press, 28 Dec, reporting the Rwanda Development Board)*. Rwandans pay RWF 250,000, other East Africans US$200 and other Africans US$500, so those rates do not lapse on Thursday as our rules page warned. **Check one thing before you quote it.** KT Press calls this the first discount for foreigners. RDB's booking site already took 30% off in those months for guests who spent two nights in Akagera or Nyungwe, and it still showed that condition this morning. KT Press lists only a passport. We could not find RDB's own notice. If the condition has gone, Akagera and Nyungwe lodges lose a selling point. Uganda's US$800 permit, US$700 cheaper than Rwanda's until now, is only US$250 cheaper in most of those months *(our arithmetic)*.",
+  "sowhat": "🎯 So what: email info@rdb.rw tomorrow. Ask if the two-night rule is gone, and if permits already paid for January to May get the new price. Hold new quotes until RDB replies.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Rwanda, Uganda",
+  "confidence": "Reported",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-29-evening",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, 29 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Uganda's gorilla habituation permit rises to US$1,800 on Friday 1 January, and lion tracking to US$500",
+  "body": "They were US$1,500 and US$200. Chimp habituation goes from US$300 to US$400, and Kyambura chimp tracking from US$100 to US$240 *(Uganda Wildlife Authority tariff, January 2027 to June 2028)*. The standard gorilla permit stays at US$800. Kibale chimp tracking is unclear. The tariff says US$250; operators quote US$300 from the authority's February letter.",
+  "sowhat": "🎯 So what: re-quote every January trip with these activities tonight, and get the Kibale price from UWA in writing.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-29-evening",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, 29 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya's opposition will meet on 5 January, match day, after a review board upheld the election contract",
+  "body": "The board dismissed rival bidders' challenges to the Sh14.3bn deal *(The Star, 29 Dec)*. Rigathi Gachagua had said that result would bring protest dates and a general strike *(Mwakilishi, 25 Dec)*. Today he promised only a \"roadmap\". No march or venue is announced.",
+  "sowhat": "🎯 So what: Nairobi hotels, take food deliveries on Monday 4 January and give match guests a pick-up point outside the city centre.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-29-evening",
+  "date": "2026-12-29",
+  "dateDisplay": "Tuesday, 29 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Kenya Railways will bar fans without a match ticket from its 5 January trains to Bayern v Ajax in Nairobi",
   "body": "Boarding is only at Nairobi Central, from 9am to about 7pm, for an 8pm kick-off. Train tickets were due on sale there today at KSh 50 one way *(Kenyans.co.ke and K24, 27 Dec)*. **The trip back is the weak part.** Trains return from about 11pm. K24 has them stopping at midnight; Kenyans.co.ke says noon the next day. The line's first test run is on 1 January *(K24)*. At 4,000 people a trip, moving half the expected 50,000 takes more than six trips *(our arithmetic)*.",
@@ -10513,4 +10580,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-29 08:12";
+window.BUILT_AT = "2026-12-29 17:30";
