@@ -1,5 +1,5 @@
 window.RATE_INDEX = {
- "updated": "2026-12-28 13:52",
+ "updated": "2026-12-29 13:16",
  "convention": {
   "los": 2,
   "lead_days": 30,
