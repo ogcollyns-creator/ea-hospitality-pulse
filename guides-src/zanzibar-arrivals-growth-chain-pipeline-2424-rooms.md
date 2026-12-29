@@ -4,8 +4,9 @@ slug: zanzibar-arrivals-growth-chain-pipeline-2424-rooms
 description: Iberostar's 358 rooms on Muyuni Beach were reported open by mid-November, with no opening date given, in a market whose arrivals rose 24.5 per cent across 2025 and, on a total summed from the published monthly figures, 9.7 per cent across the first eleven months of 2026. Against that supply sits an argument that Africa's own travellers will absorb it. South Africa, which took 8.1 million arrivals from elsewhere in Africa last year, reports that hotels account for 8.5 per cent of its international bed nights and friends and relatives for 75.6 per cent, a split its statistics give for all international tourists without breaking it out by source region.
 category: Big Read
 updated: 2026-12-29
+image: "img/editions/zanzibar-arrivals-growth-chain-pipeline-2424-rooms.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
-
 In November the trade press reported that a chain which had never run a hotel anywhere in East Africa had opened one on Muyuni Beach, on Zanzibar's south-east coast. Iberostar Selection Zanzibar carries 358 rooms and suites. Two carriers described it as the group's first property in Tanzania and its debut in the region, neither gave an opening date, and both covered it as an arrival rather than as a bet.
 
 It is not the only box going up on that beach. TUI's ROBINSON brand has a 320-room club targeted at Muyuni for the winter season now running, announced by the TUI newsroom in June 2024, and a Victaura desk check at the end of November found no opening notice for it. Across the island, chain projects listed for 2026 and 2027 come to 2,424 rooms in thirteen schemes. Those figures reach us through Victaura, which took them from Nairametrics in April, which took them from W Hospitality Group, and Victaura grades them directional and press-reported. The full chain pipeline is put at 3,319 rooms. None of these counts take in the purely domestic operators, so whatever those operators are building sits outside the only tally in evidence, and no published figure found for this piece covers them.
