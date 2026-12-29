@@ -1,274 +1,170 @@
-# Radar candidates — morning slot
-_Window opens Mon 28 Dec 18:00 EAT · 265 observations in window · 22 headlines deduped against_
+# Radar candidates — midday slot
+_Window opens Tue 29 Dec 07:00 EAT · 102 observations in window · 22 headlines deduped against_
 
 Ranked by first-seen recency, source tier and hospitality relevance. `first seen` is when the radar observed the item, which is the date the recency gate runs on. `published` is what the source claims — where the two disagree, the disagreement is the story.
 
-### 🔴 [112.6] Kenya Officially Declares End of Ebola Bundibugyo Outbreak
+### 🔴 [129.0] Cuba - Level 3: Reconsider Travel
 - **Verdict:** LEAD CANDIDATE — tier-1 shock language
-- **Source:** Kenya Ministry of Health · tier 1 · KE · health
-- **First seen:** 2026-12-28T18:47+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.health.go.ke/index.php/kenya-officially-declares-end-ebola-bundibugyo-outbreak
-- **Shock language:** outbreak
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +24, freshness +10.2, undated -6, shock +18
+- **Source:** US State Dept travel advisories (EA feed) · tier 1 · REG · advisory
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** — none stated
+- **URL:** https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html
+- **Shock language:** level 3, reconsider travel
+- **Extract:** Reconsider travel to Cuba due to unrest , crime , unreliable electric power , and the U.S. prohibition on U.S. citizen travel to, from, or within Cuba for tourist activities . U.S. government employee travel restrictions U.S. government employees working in Cu
+- **Score parts:** tier +40, category +32, lead +1.2, relevance +24, freshness +19.8, undated -6, shock +18
 
-### 🔴 [100.6] Kenya Achieves Historic WHO Maturity Level 3 in Medicines and Vaccines Regulation
-- **Verdict:** LEAD CANDIDATE — tier-1 shock language
-- **Source:** Kenya Ministry of Health · tier 1 · KE · health
-- **First seen:** 2026-12-28T18:47+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.health.go.ke/index.php/kenya-achieves-historic-who-maturity-level-3-medicines-and-vaccines-regulation
-- **Shock language:** level 3
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +10.2, undated -6, shock +18
-
-### 🚨 [65.1] [page changed] Airlink news
-- **Verdict:** OPEN THIS — tier-1 airline page moved; content not auto-parsed, read it manually
-- **Source:** Airlink news · tier 1 · REG · airline
-- **First seen:** 2026-12-29T03:14+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.flyairlink.com/
-- **Extract:** Request unsuccessful. Incapsula incident ID: 1533000900038679078-116810491937756815
-- **Score parts:** tier +40, category +12, lead +3.6, relevance +0, freshness +19.5, undated -6, page_change -4
-
-### 🟡 [96.4] U.S. Strikes on Cuba Disrupt Flights Across the Caribbean
-- **Verdict:** CONSIDER
-- **Source:** Skift · tier 2 · GLOBAL · trade
-- **First seen:** 2026-12-28T18:48+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela
-- **Shock language:** strike
-- **Extract:** Tourism to Cuba has collapsed. Yet the island remains central to Caribbean aviation, even for airlines that don’t fly to Havana.
-- **Score parts:** tier +20, category +5, lead +1.2, relevance +32, freshness +10.2, corroborated +10, shock +18
-
-### 🟡 [95.9] Etihad Replaces Air Seychelles on Abu Dhabi – Seychelles Service in Feb 2027
+### 🟡 [100.2] Akasa Air Plans Navi Mumbai – Jeddah From Jan 2027
 - **Verdict:** CONSIDER
 - **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** 2026-12-29
-- **URL:** https://www.aeroroutes.com/eng/261228-eyhmfeb27
-- **Extract:** Published at 1500PCT / 2200GMT 28DEC26 Etihad in recent schedule update revised planned service suspension on Abu Dhabi – Mahe Island (Seychelles) route. As of 27DEC26, the airline plans to suspend this route from 14JAN27 to 07FEB27, a well as 03MAR27 – 07MAR2
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +24, freshness +19.5, corroborated +10
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261228-qpjan27jed
+- **Extract:** Published at 2100PCT 28DEC26 / 0400GMT 29DEC26 Indian carrier Akasa Air from January 2027 plans to add Navi Mumbai – Jeddah route, when it resumes overall service to Jeddah from 11JAN27 at the earliest. Service at Navi Mumbai (NMI) will replace service to/from
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +28, freshness +19.8, corroborated +10
 
-### 🟠 [95.9] SitRep N°226/MVE-BDBV/26/12/2026
-- **Verdict:** STRONG — tier-1, upstream
-- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** 2026-12-29
-- **URL:** https://insp.cd/sitrep-n226-mve-bdbv-26-12-2026
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +19.5, corroborated +10
-
-### 🟡 [87.9] Etihad 1Q27 Additional Regional Service Changes
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** 2026-12-29
-- **URL:** https://www.aeroroutes.com/eng/261228-ey1q27me
-- **Extract:** Published at 1400PCT / 2100GMT 28DEC2 Etihad in recent schedule update filed additional service changes on regional routes for the first quarter of 2027. Abu Dhabi – Beirut 09FEB27 – 28FEB27 Reduce from 7 to 5 weekly Abu Dhabi – Karachi 08FEB27 – 28FEB27 Reduc
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +19.5, corroborated +10
-
-### 🟡 [87.3] Air France NS27 Beijing Aircraft Changes
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-afns27pek
-- **Extract:** Published at 1000PCT / 1700GMT 28DEC26 Air France during Northern summer 2027 season schedules aircraft changes on Paris Charles de Gaulle – Beijing Capital route, with the addition of 324-seater Airbus A350-900 aircraft from 24MAY27, replacing 787-9. The A350
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +20, freshness +14.9, corroborated +10
-
-### 🟡 [87.3] Emergency 28 December 2026 | Feature Story How Rapid Response Teams are reinforcing Ebola response
-- **Verdict:** CONSIDER
-- **Source:** WHO AFRO — Kenya country newsroom · tier 1 · KE · health
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +14.9, undated -6
-
-### 🟡 [87.3] Emergency 22 December 2026 | Feature Story Central African Republic steps up Ebola preparedness
-- **Verdict:** CONSIDER
-- **Source:** WHO AFRO — Kenya country newsroom · tier 1 · KE · health
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/central-african-republic/news/central-african-republic-steps-ebola-preparedness
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +14.9, undated -6
-
-### 🟡 [87.3] Emergency 28 December 2026 | Feature Story How Rapid Response Teams are reinforcing Ebola response
-- **Verdict:** CONSIDER
-- **Source:** WHO AFRO — Rwanda country newsroom · tier 1 · RW · health
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +14.9, undated -6
-
-### 🟡 [87.3] Emergency 22 December 2026 | Feature Story Central African Republic steps up Ebola preparedness
-- **Verdict:** CONSIDER
-- **Source:** WHO AFRO — Rwanda country newsroom · tier 1 · RW · health
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/central-african-republic/news/central-african-republic-steps-ebola-preparedness
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +14.9, undated -6
-
-### 🟡 [87.3] Emergency 28 December 2026 | Feature Story How Rapid Response Teams are reinforcing Ebola response
-- **Verdict:** CONSIDER
-- **Source:** WHO AFRO — Uganda country newsroom · tier 1 · UG · health
-- **First seen:** 2026-12-28T23:02+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/democratic-republic-of-congo/news/how-rapid-response-teams-are-reinforcing-ebola-response
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +14.9, undated -6
-
-### 🟡 [87.3] Emergency 22 December 2026 | Feature Story Central African Republic steps up Ebola preparedness
-- **Verdict:** CONSIDER
-- **Source:** WHO AFRO — Uganda country newsroom · tier 1 · UG · health
-- **First seen:** 2026-12-28T23:02+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.afro.who.int/countries/central-african-republic/news/central-african-republic-steps-ebola-preparedness
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +12, freshness +14.9, undated -6
-
-### 🟡 [81.1] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** CHECK — source date older than the window
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-29T03:14+03:00 EAT · **Source date:** 2026-12-23
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":124,"results":[{"agencies":[{"raw_name":"CONSUMER PRODUCT SAFETY COMMISSION","name":"Consumer Product Safety Commission","id":84,"url":"https://www.federalregister.gov/agencies/consumer-product-safety-commission","json_url":"https://www.federalregiste
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +19.5, stale_trap -10, page_change -4
-
-### 🟡 [79.9] Kam Air Adds Mazar-I-Sharif – Dubai in 1Q27
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** 2026-12-29
-- **URL:** https://www.aeroroutes.com/eng/261228-rq1q27dxb
-- **Extract:** Published at 1600PCT / 2300GMT 28DEC26 Afghan carrier Kam Air in the first quarter of 2027 plans to add Mazar-I-Sharif – Dubai service, on board Boeing 737-300 aircraft. The airline currently schedules 1 weekly flight from 07JAN27. RQ929 MZR2020 – 2335DXB 733 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +19.5, corroborated +10
-
-### 🟡 [79.3] Saudia 1Q27 Jeddah – Sialkot Umrah Flights
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-sv1q27skt
-- **Extract:** Published at 1100PCT / 1800GMT 28DEC26 Saudia in recent schedule update filed planned Umrah flights on Jeddah – Sialkot route, scheduled in the first quarter of 2027. Airbus A330Regional would operate this route 3 times weekly from 07JAN27. SV3620 JED1730 – 00
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +14.9, corroborated +10
-
-### 🟡 [79.3] FlyArystan Adds Thailand Flights From late-Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-fsdec26th
-- **Extract:** Published at 0900PCT / 1600GMT 28DEC26 FlyArystan starting this week is adding service to Thailand, with the addition of 2 routes from Almaty. Almaty – Phuket eff 29DEC26 2 weekly A320 (schedule below eff 05FEB27) FS7683 ALA0255 – 1215HKT 320 5 FS7683 ALA0310 
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +14.9, corroborated +10
-
-### 🟡 [78.6] Hainan Extends A330-900neo Berlin Flights into Jan 2027
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T18:48+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-hujan27ber
-- **Extract:** Published at 0600PCT / 1300GMT 28DEC26 Hainan Airlines earlier this month extends Airbus A330-900neo operation on international route into January 2027. The airline will continue to operate A330-900neo on Beijing Capital – Berlin route, on 3 of 4 weekly flight
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +10.2, corroborated +10
-
-### 🟡 [78.6] Hainan Airlines Adds Shenzhen – Batam in late-Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T18:48+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-hudec26szxbth
-- **Extract:** Published at 0500PCT / 1200GMT 28DEC26 Hainan Airlines this week is launching new service to Indonesia, as the carrier schedules nonstop Shenzhen – Batam flight. Boeing 737-800 aircraft to serve this route twice weekly from 29DEC26. Schedule below focuses on t
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +10.2, corroborated +10
-
-### 🟡 [77.3] Europe Expands MICE Tourism with New Event Venues in 2027
-- **Verdict:** CONSIDER
-- **Source:** Travel And Tour World · tier 3 · GLOBAL · trade
-- **First seen:** 2026-12-28T23:04+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.travelandtourworld.com/news/article/europe-expands-mice-tourism-with-new-event-venues-in-2027
-- **Extract:** Several European cities are preparing to inaugurate new or expanded conference, congress, and exhibition facilities in 2027, adding dedicated capacity for international trade shows and corporate meetings. While no single European Union registry tracks every pr
-- **Score parts:** tier +5, category +5, lead +2.4, relevance +40, freshness +14.9, corroborated +10
-
-### 🟡 [76.5] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** CHECK — source date older than the window
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** 2026-12-23
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":124,"results":[{"agencies":[{"raw_name":"CONSUMER PRODUCT SAFETY COMMISSION","name":"Consumer Product Safety Commission","id":84,"url":"https://www.federalregister.gov/agencies/consumer-product-safety-commission","json_url":"https://www.federalregiste
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +14.9, stale_trap -10, page_change -4
-
-### 🟡 [75.9] Kenya Airways NW27 Preliminary Boeing 777 Operations – 27DEC26
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** 2026-12-29
-- **URL:** https://www.aeroroutes.com/eng/261228-kqnw2777w
-- **Extract:** Published at 1701PCT 28DEC26 / 0001GMT 29DEC26 Kenya Airways in its preliminary schedule listing for Northern winter 2027/28 season flight assignment changes to its Boeing 777-300ER fleet. As of 27DEC26, preliminary filing as follows. Nairobi – Bangkok Suvarna
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +4, freshness +19.5, corroborated +10
-
-### 🟡 [75.3] Press releases Yangzhou mass race registration opens 28/12/2026
-- **Verdict:** CONSIDER
-- **Source:** World Athletics — press releases · tier 1 · GLOBAL · mice
-- **First seen:** 2026-12-29T03:14+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.worldathletics.org/en/competitions/world-athletics-road-running-championships/news/yangzhou-mass-race-registration-opens
-- **Score parts:** tier +40, category +5, lead +16.8, relevance +0, freshness +19.5, undated -6
-
-### 🟡 [75.3] AirSial Adds Multan – Muscat From late-Dec 2026
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-pfdec26mct
-- **Extract:** Published at 1300PCT / 2000GMT 28DEC26 Pakistani carrier AirSial last week launched new route to Oman, which saw the inauguration of Multan – Muscat route on 23DEC26. This route is operated by Airbus A320 aircraft twice weekly. PF738 MUX1300 – 1435MCT 320 35 P
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +14.9, corroborated +10
-
-### 🟡 [75.3] PIA Dec 2026/Jan 2027 UK Aircraft Changes
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T23:03+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-pkjan27uk
-- **Extract:** Published at 1200PCT / 1900GMT 28DEC26 Pakistan International Airlines (PIA) has filed short term Boeing 777-300ER aircraft service to the UK, replacing 777-200ER/LR aircraft. Planned 777-300ER operations as of 27DEC26 as follows. Note despite the filing, cert
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +14.9, corroborated +10
-
-### 🟡 [74.6] Loong Air 1Q27 China – Vietnam Network Additions
-- **Verdict:** CONSIDER
-- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T18:48+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-gj1q27vn
-- **Extract:** Published at 0700PCT / 1400GMT 28DEC26 Loong Air in the first quarter of 2027 plans to add new routes to Vietnam, as the carrier schedules following service. Hangzhou – Ho Chi Minh City eff 06FEB27 3 weekly A320 GJ8515 HGH2315 – 0240+1SGN 320 246 GJ8516 SGN034
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +10.2, corroborated +10
-
-### 🟡 [74.1] Mit 103 Sitzplätzen: Turkish eröffnet neue Lounge in Hongkong
-- **Verdict:** CONSIDER
-- **Source:** FVW / German travel trade · tier 2 · GLOBAL · source-market
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.fvw.de/touristik/verkehr/mit-103-sitzplaetzen-turkish-eroeffnet-neue-lounge-in-hongkong-266928
-- **Extract:** Turkish Airlines hat Mitte Dezember 2026 einen eigenen Loungebereich am Hongkong International Airport eröffnet.
-- **Score parts:** tier +20, category +9, lead +3.6, relevance +12, freshness +19.5, corroborated +10
-
-### 🟡 [72.9] Rwanda Extends Discounted Gorilla Permits to 2028, Includes International Tourists
-- **Verdict:** CONSIDER
-- **Source:** KT Press (Rwanda) · tier 2 · RW · press
-- **First seen:** 2026-12-28T23:04+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.ktpress.rw/2026/12/rwanda-extends-discounted-gorilla-permits-to-2028-includes-international-tourists
-- **Extract:** KIGALI – International tourists will pay less to trek mountain gorillas in Rwanda during the low tourism season. The Rwanda Development Board (RDB) has extended its discounted permit programme to… The post Rwanda Extends Discounted Gorilla Permits to 2028, Inc
-- **Score parts:** tier +20, category +4, lead +0, relevance +24, freshness +14.9, corroborated +10
-
-### 🟡 [71.9] [page changed] ProMED-mail
+### 🟡 [98.2] [page changed] ProMED-mail
 - **Verdict:** CONSIDER
 - **Source:** ProMED-mail · tier 2 · GLOBAL · health
-- **First seen:** 2026-12-29T03:15+03:00 EAT · **Source date:** — none stated
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** — none stated
 - **URL:** https://promedmail.org/
+- **Shock language:** outbreak
 - **Extract:** Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the 
-- **Score parts:** tier +20, category +24, lead +2.4, relevance +16, freshness +19.5, undated -6, page_change -4
+- **Score parts:** tier +20, category +24, lead +2.4, relevance +24, freshness +19.8, undated -6, shock +18, page_change -4
 
-### 🟡 [71.8] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
-- **Verdict:** CHECK — source date older than the window
-- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
-- **First seen:** 2026-12-28T18:47+03:00 EAT · **Source date:** 2026-12-23
-- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
-- **Extract:** {"count":124,"results":[{"agencies":[{"raw_name":"CONSUMER PRODUCT SAFETY COMMISSION","name":"Consumer Product Safety Commission","id":84,"url":"https://www.federalregister.gov/agencies/consumer-product-safety-commission","json_url":"https://www.federalregiste
-- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +10.2, stale_trap -10, page_change -4
-
-### 🟡 [70.9] Marella Cruises to ring in 2027 with 8,500 glasses of Champagne and spectacular midnight celebrations across five ships 
-- **Verdict:** CONSIDER
-- **Source:** TUI Group press · tier 1 · GLOBAL · source-market
-- **First seen:** 2026-12-29T03:14+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.tuigroup.com/en/newsroom/news/marella-cruises-to-ring-in-2027-with-8500-glasses-of-champagne-and-spectacular-midnight-celebrations-across-five-ships
-- **Score parts:** tier +40, category +9, lead +8.4, relevance +0, freshness +19.5, undated -6
-
-### 🟡 [70.6] Cambodia Airways 1Q27 China Network Additions
+### 🟡 [96.2] Polaris Airlines NW26 Network Changes
 - **Verdict:** CONSIDER
 - **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
-- **First seen:** 2026-12-28T18:48+03:00 EAT · **Source date:** 2026-12-28
-- **URL:** https://www.aeroroutes.com/eng/261228-kr1q27cn
-- **Extract:** Published at 0800PCT / 1500GMT 28DEC26 Cambodia Airways in the first quarter of 2027 plans to add 3 routes to China, from both Phnom Penh and Siem Reap. Phnom Penh Krong Ta Khmau – Changsha eff 15JAN27 2 weekly A320 KR941 KTI0710 – 1115CSX 32A 15 KR942 CSX1215
-- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +10.2, corroborated +10
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261229-z9nw26
+- **Extract:** Published at 0000PCT / 0700GMT 29DEC26 Moldova’s Polaris Airlines earlier month launched 4 additional new routes, focusing on service to Germany and France. Planned network additions include the following: Chisinau – Berlin 12DEC26 – 09JAN27 2 weekly Chisinau 
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +24, freshness +19.8, corroborated +10
 
-### 🟡 [70.6] PS Oluga Challenges Pharmacists to Champion Healthcare Reforms
+### 🟡 [96.2] UNI Air to Resume Taipei – Chongqing Flights in NS27
 - **Verdict:** CONSIDER
-- **Source:** Kenya Ministry of Health · tier 1 · KE · health
-- **First seen:** 2026-12-28T18:47+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.health.go.ke/index.php/ps-oluga-challenges-pharmacists-champion-healthcare-reforms
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +10.2, undated -6
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261228-b7ns27ckg
+- **Extract:** Published at 2200PCT 28DEC26 / 0500GMT 29DEC26 UNI Air at the launch of Northern summer 2027 season plans to resume Taipei Taoyuan – Chongqing flight, last served until 2020. The airline currently lists 2 weekly flights from 29MAR27, operated by EVA Air Airbus
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +24, freshness +19.8, corroborated +10
 
-### 🟡 [70.6] Kwale Strengthens Specialised Maternal and Newborn Healthcare Services
+### 🟠 [96.2] Semaine Épidémiologique 50. Réunion du 23 Décembre 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://insp.cd/semaine-epidemiologique-50-reunion-du-23-decembre-2026
+- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +19.8, corroborated +10
+
+### 🟠 [96.2] Semaine Épidémiologique 49. Réunion du 16 Décembre 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://insp.cd/semaine-epidemiologique-49-reunion-du-16-decembre-2026
+- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +19.8, corroborated +10
+
+### 🟠 [96.2] Semaine Épidémiologique 48. Réunion du 09 Décembre 2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://insp.cd/semaine-epidemiologique-48-reunion-du-09-decembre-2026
+- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +19.8, corroborated +10
+
+### 🟠 [96.2] SitRep N°227/MVE-BDBV/27/12/2026
+- **Verdict:** STRONG — tier-1, upstream
+- **Source:** INSP RDC — Ebola daily situation reports (SitRep) · tier 1 · GLOBAL · health
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://insp.cd/sitrep-n227-mve-bdbv-27-12-2026
+- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +19.8, corroborated +10
+
+### 🟡 [92.2] China Airlines NS27 Taichung – Okinawa Service Changes
 - **Verdict:** CONSIDER
-- **Source:** Kenya Ministry of Health · tier 1 · KE · health
-- **First seen:** 2026-12-28T18:47+03:00 EAT · **Source date:** — none stated
-- **URL:** https://www.health.go.ke/index.php/kwale-strengthens-specialised-maternal-and-newborn-healthcare-services
-- **Score parts:** tier +40, category +24, lead +2.4, relevance +0, freshness +10.2, undated -6
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261228-cins27rmqoka
+- **Extract:** Published at 2300PCT 28DEC26 / 0600GMT 29DEC26 China Airlines in the last few days adjusted operations on Taichung – Okinawa route for Northern summer 2027 season. As of 28DEC26, the airline is only accepting reservations at highest Economy Class fares: Y / B 
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +20, freshness +19.8, corroborated +10
+
+### 🟡 [88.2] Nordwind Airlines 1H27 Moscow – Pyongyang Operations – 29DEC26
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261229-n41h27fnj
+- **Extract:** Published at 0200PCT / 0900GMT 29DEC26 Russian carrier Nordwind Airlines in the last few days extended schedule filing for North Korea service in the first half of 2027. As of 29DEC26, available flights for reservations on the airline’s website are showing unt
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +16, freshness +19.8, corroborated +10
+
+### 🟡 [84.2] Polaris Airlines Adds London / Nice in NS27
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261229-z9ns27
+- **Extract:** Published at 0100PCT / 0800GMT 29DEC26 Polaris Airlines during Northern summer 2027 season plans to launch 2 new routes, including service to London and Nice. Chisinau – London Stansted eff 28MAR27 3 weekly A320 Z9783 RMO1240 – 1410STN 320 6 Z9783 RMO1950 – 21
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +19.8, corroborated +10
+
+### 🟡 [84.2] Air India early-March 2027 Boeing 777 Delhi – Colombo Flight
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261228-aimar27cmb
+- **Extract:** Published at 2000PCT 28DEC26 / 0300GMT 29DEC26 Air India in March 2027 schedules one-time Boeing 777-300ER aircraft service to Sri Lanka, operating on Delhi – Colombo route. The 777-300ER to operate following schedules on 06MAR27. AI277 DEL0030 – 0410CMB 77W A
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +19.8, corroborated +10
+
+### 🟡 [84.2] Qatar Airways Expands Philippine Airlines Codeshare From Dec 2026
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261228-qrprcodeshare
+- **Extract:** Published at 1800PCT 28DEC26 / 0100GMT 29DEC26 Qatar Airways earlier this month expanded codeshare partnership with Philippine Airlines, covering 3 international routes to/from Manila. Following codeshare routes went into effect since mid-December 2026. Qatar 
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +12, freshness +19.8, corroborated +10
+
+### 🟡 [82.8] [page changed] Federal Register — CDC notices
+- **Verdict:** CHECK — source date older than the window
+- **Source:** Federal Register — CDC notices · tier 1 · REG · advisory
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** 2026-12-17
+- **URL:** https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest
+- **Extract:** Federal Register Documents published on or after 11/29/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Mon, 28 
+- **Score parts:** tier +40, category +32, lead +12, relevance +8, freshness +19.8, stale_trap -25, page_change -4
+
+### 🟡 [82.2] Kenya Breaks Silence on U.S. Strikes in Cuba
+- **Verdict:** CONSIDER
+- **Source:** Kenyans.co.ke news · tier 2 · KE · press
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.kenyans.co.ke/news/130575-kenya-urges-us-halt-further-strikes-cuba-warns-humanitarian-crisis
+- **Shock language:** strike
+- **Extract:** On Monday, the U.S. launched predawn airstrikes on a naval shipyard in Havana, prompting Cuba to sever diplomatic ties and vow resistance as President Donald Trump warned of further action.
+- **Score parts:** tier +20, category +4, lead +2.4, relevance +8, freshness +19.8, corroborated +10, shock +18
+
+### 🟡 [81.4] [page changed] Federal Register — public inspection (HHS/CDC), pre-publication
+- **Verdict:** CHECK — source date older than the window
+- **Source:** Federal Register — public inspection (HHS/CDC), pre-publication · tier 1 · REG · advisory
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** 2026-12-23
+- **URL:** https://www.federalregister.gov/api/v1/public-inspection-documents/current.json
+- **Extract:** {"count":124,"results":[{"agencies":[{"raw_name":"CONSUMER PRODUCT SAFETY COMMISSION","name":"Consumer Product Safety Commission","id":84,"url":"https://www.federalregister.gov/agencies/consumer-product-safety-commission","json_url":"https://www.federalregiste
+- **Score parts:** tier +40, category +32, lead +3.6, relevance +0, freshness +19.8, stale_trap -10, page_change -4
+
+### 🟡 [80.2] Royal Jordanian NS27 Amman City Network Additions
+- **Verdict:** CONSIDER
+- **Source:** AeroRoutes schedule filings · tier 2 · GLOBAL · aviation-tracker
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.aeroroutes.com/eng/261228-rjns27adj
+- **Extract:** Published at 1900PCT 28DEC26 / 0200GMT 29DEC26 Royal Jordanian during Northern summer 2027 season schedules additional 3 routes at Amman City , reflected in recent schedule update. Amman City – Baku 03JUN27 – 29AUG27 2 weekly A320neo Amman City – Batumi 06JUL2
+- **Score parts:** tier +20, category +14, lead +8.4, relevance +8, freshness +19.8, corroborated +10
+
+### 🟡 [74.2] Japan’s Crowne Plaza Nagoya to Relaunch 245 Rooms for Guests in April
+- **Verdict:** CONSIDER
+- **Source:** Travel And Tour World · tier 3 · GLOBAL · trade
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.travelandtourworld.com/news/article/japans-crowne-plaza-nagoya-to-relaunch-245-rooms-for-guests-in-april
+- **Extract:** Image Source: Crowne Plaza ANA Crowne Plaza Hotel Grand Court Nagoya in Japan is scheduled to relaunch its 245 renovated guest rooms on 1 April 2027. The second phase of refurbishment is currently underway, with construction scheduled to continue until the end
+- **Score parts:** tier +5, category +5, lead +2.4, relevance +32, freshness +19.8, corroborated +10
+
+### 🟡 [72.8] News The Tanzania Civil Aviation Authority (TCAA) has coordinated a three-day stakeholder consultation meeting organised
+- **Verdict:** CONSIDER
+- **Source:** Tanzania Civil Aviation Authority · tier 1 · TZ · aviation
+- **First seen:** 2026-12-29T12:13+03:00 EAT · **Source date:** — none stated
+- **URL:** https://www.tcaa.go.tz/news/tcaa-coordinates-stakeholder-consultations-on-draft-civil-aviation-regulations-2026
+- **Score parts:** tier +40, category +13, lead +6, relevance +0, freshness +19.8, undated -6
+
+### 🟡 [72.2] Gachagua Announces New Plan for January 5 Amid Concerns Over Protests
+- **Verdict:** CONSIDER
+- **Source:** Kenyans.co.ke news · tier 2 · KE · press
+- **First seen:** 2026-12-29T12:14+03:00 EAT · **Source date:** 2026-12-29
+- **URL:** https://www.kenyans.co.ke/news/130579-gachagua-announces-united-opposition-meeting-january-5-over-iebc-election-technology
+- **Extract:** The announcement follows a decision by the Public Procurement Administrative Review Board (PPARB) to clear IEBC in the procurement of election technology.
+- **Score parts:** tier +20, category +4, lead +2.4, relevance +16, freshness +19.8, corroborated +10
