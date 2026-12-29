@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-29T14:10:31+03:00",
- "slot": "midday",
- "window_start": 1798516800,
- "observations_in_window": 121,
- "deduped_against": 22,
+ "generated": "2026-12-29T20:22:42+03:00",
+ "slot": "evening",
+ "window_start": 1798459200,
+ "observations_in_window": 631,
+ "deduped_against": 25,
  "candidates": [
   {
-   "score": 126.9,
+   "score": 120.0,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 1.2,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "undated": -6,
     "shock": 18
    },
@@ -47,13 +47,259 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 98.1,
+   "score": 102.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 0.0,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.33,
+   "id": "f042060c1350",
+   "title": "Kenya Officially Declares End of Ebola Bundibugyo Outbreak",
+   "url": "https://www.health.go.ke/index.php/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 101.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "2ed2eac314c5",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":85,\"results\":[{\"agencies\":[{\"raw_name\":\"International Trade Administration\",\"name\":\"International Trade Administration\",\"id\":261,\"url\":\"https://www.federalregister.gov/agencies/international-trade-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/261\",\"parent_id\":54,\"slug\":\"international-trade-administration\"}],\"agency_letters\":[],\"agency_names\":[\"International T",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-29T20:18+03:00",
+   "published": "2026-12-29",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 90.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 0.0,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "level 3"
+   ],
+   "shock_terms": [
+    "level 3"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "01d0d6a181c0",
+   "title": "Kenya Achieves Historic WHO Maturity Level 3 in Medicines and Vaccines Regulation",
+   "url": "https://www.health.go.ke/index.php/kenya-achieves-historic-who-maturity-level-3-medicines-and-vaccines-regulation",
+   "summary": "",
+   "kind": "item",
+   "source": "Kenya Ministry of Health",
+   "source_id": "ke-moh",
+   "tier": 1,
+   "country": "KE",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:47+03:00",
+   "published": null,
+   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
+  },
+  {
+   "score": 65.3,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "e3cba6f405bf",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 958000180215418485-32803152088401056",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:17+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 46.6,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 1.0,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "05dcb41679bb",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1533000900038679078-116810491937756815",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T03:14+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 96.1,
+   "components": {
+    "tier": 40,
+    "category": 18,
+    "lead": 8.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "33c8eb90826b",
+   "title": "When Collaboration Led to the Rescue of an Injured Giant Pangolin",
+   "url": "https://kws.go.ke/when-collaboration-led-to-the-rescue-of-an-injured-giant-pangolin",
+   "summary": "At 0030 HRS on 28th December 2026, a patient arrived at our station. He was a male giant pangolin, and he was comatose. Word of him had come from Naisuyia, in the Mau; suspected internal injuries. He was bleeding from the nose and mouth, which raised fears for what lay beneath his armour. The Pangolin [...]",
+   "kind": "item",
+   "source": "Kenya Wildlife Service",
+   "source_id": "ke-kws",
+   "tier": 1,
+   "country": "KE",
+   "category": "parks",
+   "segments": [
+    "bush"
+   ],
+   "first_seen": "2026-12-29T20:18+03:00",
+   "published": "2026-12-29",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 92.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 20,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "charter",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "0a08db22fd63",
+   "title": "Discover Airlines Adds Frankfurt \u2013 Marsa Alam Charters in NS27",
+   "url": "https://www.aeroroutes.com/eng/261229-4yns27rmf",
+   "summary": "Published at 0500PCT / 1200GMT 29DEC26 Discover Airlines during Northern summer 2027 season plans to operate Frankfurt \u2013 Marsa Alam route, operating as scheduled charter. The airline plans to serve this route twice weekly from 03MAY27, with Airbus A320. 4Y2250 FRA0955 \u2013 1545RMF 32A 1 4Y2250 FRA1200 \u2013 1750RMF 32A 4 4Y2251 RMF1635 \u2013 2030FRA 32A 1 4Y2251 RMF1840 \u2013 2235FRA 32A 4",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 91.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 28,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -85,13 +331,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 96.1,
+   "score": 89.2,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -125,13 +371,153 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "flight",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "9173a4afb925",
+   "title": "Air France Extends A318 Schedule to late-August 2027",
+   "url": "https://www.aeroroutes.com/eng/261229-afns27318",
+   "summary": "Published at 0800PCT / 1500GMT 29DEC26 Air France in recent schedule update extended schedule filing for Airbus A318 aircraft, tentatively scheduled until 28AUG27 inclusive. Despite the filing, the last scheduled flight by the A318 aircraft remains subject to change and the final flight remains unconfirmed, despite other aviation news media\u2019s report in the last few months (previous claims were end",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.4,
+   "id": "508431e7525b",
+   "title": "Kenya Airways Expands Bangkok / Guangzhou Flights in NS27",
+   "url": "https://www.aeroroutes.com/eng/261229-kqns27bkkcan",
+   "summary": "Published at 0400PCT / 1100GMT 29DEC26 Kenya Airways in the second half of December 2026 filed service increases for Nairobi \u2013 Bangkok Suvarnabhumi \u2013 Guangzhou route in Northern summer 2027 season, where the airline now schedules 7 weekly flights from 28MAR27, instead of 4 weekly. Kenya Airways previously operated up to 7 weekly flight in 2018 and 2019. Boeing 787-8 operates this route. KQ886 NBO2",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "ce7fe7ca8d8f",
+   "title": "29 Dec 26 IMPLEMENTATION OF THE GUIDELINES ON SECURITY DEPOSIT AND INV... CLARIFICATION ON TRANSITIONALDate: December 23, 2026ADDENDUM TO CIRCULAR NO. 47/2026IMPLEMENTATION O... Read More",
+   "url": "https://www.tira.go.tz/news/implementation-of-the-guidelines-on-security-deposit-and-investment-of-minimum-capital-for-insurance-brokers",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
+   "source_id": "tz-tira",
+   "tier": 1,
+   "country": "TZ",
+   "category": "regulator",
+   "segments": [
+    "beach",
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-29T20:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
+   "components": {
+    "tier": 40,
+    "category": 17,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "dc035dec10f3",
+   "title": "29 Dec 26 Salamu za Pongezi Salamu za Pongezi Read More",
+   "url": "https://www.tira.go.tz/news/salamu-za-pongezi",
+   "summary": "",
+   "kind": "item",
+   "source": "Tanzania Insurance Regulatory Authority (TIRA)",
+   "source_id": "tz-tira",
+   "tier": 1,
+   "country": "TZ",
+   "category": "regulator",
+   "segments": [
+    "beach",
+    "bush",
+    "city"
+   ],
+   "first_seen": "2026-12-29T20:17+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -163,13 +549,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 87.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -201,13 +587,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 87.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [],
@@ -230,16 +616,16 @@
    ],
    "first_seen": "2026-12-29T12:13+03:00",
    "published": "2026-12-29",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 87.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [],
@@ -262,16 +648,16 @@
    ],
    "first_seen": "2026-12-29T12:13+03:00",
    "published": "2026-12-29",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 87.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [],
@@ -294,16 +680,16 @@
    ],
    "first_seen": "2026-12-29T12:13+03:00",
    "published": "2026-12-29",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 94.1,
+   "score": 87.2,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [],
@@ -326,16 +712,130 @@
    ],
    "first_seen": "2026-12-29T12:13+03:00",
    "published": "2026-12-29",
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 90.1,
+   "score": 86.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 32,
+    "freshness": 0.0,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "collapse",
+    "strike",
+    "tourism",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "fb8a21f59007",
+   "title": "U.S. Strikes on Cuba Disrupt Flights Across the Caribbean",
+   "url": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela",
+   "summary": "Tourism to Cuba has collapsed. Yet the island remains central to Caribbean aviation, even for airlines that don\u2019t fly to Havana.",
+   "kind": "item",
+   "source": "Skift",
+   "source_id": "tp-skift",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-28T18:48+03:00",
+   "published": "2026-12-28",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "0507d51edafe",
+   "title": "Croatia Airlines Extends A319 Schedule to late-Oct 2027",
+   "url": "https://www.aeroroutes.com/eng/261229-ouns27319",
+   "summary": "Published at 0900PCT / 1600GMT 29DEC26 Croatia Airlines in recent schedule update revised operational schedule for Northern summer 2027 season, which sees Airbus A319 scheduled service extended to 30OCT27 inclusive. During Northern summer 2027 season, the A319 primarily operates on following routes. Mostar \u2013 Munich 3 weekly Zadar \u2013 Pula 3 weekly Zagreb \u2013 Mostar 1 daily Zagreb \u2013 Pula 3 weekly Zagre",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.09,
+   "id": "237e37a28f2f",
+   "title": "Turkish Airlines Expands EGYPTAIR Codeshare From late-Dec 2026",
+   "url": "https://www.aeroroutes.com/eng/261229-tkmscodeshare",
+   "summary": "Published at 0600PCT / 1300GMT 29DEC26 Turkish Airlines recently further expanded codeshare partnership with EGYPTAIR, covering the latter\u2019s additional domestic routes. Following codeshare routes went into effect since late-December 2026. Turkish Airlines operated by EGYPTAIR Cairo \u2013 Hurghada Cairo \u2013 Sharm el Sheikh",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 83.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -366,13 +866,161 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.1,
+   "score": 82.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "d14b448dba8c",
+   "title": "Trump calls Cuba 'direct threat' to US after ordering overnight strikes on Havana",
+   "url": "https://nation.africa/kenya/news/world/trump-calls-cuba-direct-threat-to-us-after-ordering-overnight-strikes-on-havana-11263416",
+   "summary": "Cuban President Diaz-Canel said Cuba had no offensive weapons intended to strike US territory.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.1,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "outbreak",
+    "ebola"
+   ],
+   "shock_terms": [
+    "outbreak"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "e34342888664",
+   "title": "Ebola death toll surpasses 6,000 in DR Congo as outbreak persists",
+   "url": "https://en.igihe.com/health/article/ebola-death-toll-surpasses-6000-in-dr-congo-as-outbreak-persists",
+   "summary": "",
+   "kind": "item",
+   "source": "IGIHE (English)",
+   "source_id": "rw-igihe-en",
+   "tier": 2,
+   "country": "RW",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "92653f0a7ac0",
+   "title": "Emirates Expands Airlink Codeshare in NS27",
+   "url": "https://www.aeroroutes.com/eng/261229-ek4zcodeshare",
+   "summary": "Published at 0700PCT / 1400GMT 29DEC26 Emirates at the launch of Northern summer 2027 season plans to expand codeshare partnership with Airlink, covering additional 4 routes from Cape Town. Following codeshare routes to go into effect on 28MAR27. Emirates operated by Airlink Cape Town \u2013 Hoedspruit Cape Town \u2013 Maun Cape Town \u2013 Victoria Falls Cape Town \u2013 Walvis Bay",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "8e72b491384a",
+   "title": "China Southern Extends Guangzhou \u2013 Addis Ababa to late-Oct 2027",
+   "url": "https://www.aeroroutes.com/eng/261229-czns27canadd",
+   "summary": "Published at 0300PCT / 1000GMT 29DEC26 China Southern this week extends Guangzhou \u2013 Addis Ababa service into Northern summer 2027 season, on/after 28MAR27. The carrier will maintain 2 weekly flights with 787-9 aircraft. Previously reported, the airline will operate 2 weekly flights from 27JAN27. CZ5039 CAN1315 \u2013 2000ADD 789 37 CZ5040 ADD2300 \u2013 1620+1CAN 789 37",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -403,13 +1051,117 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.1,
+   "score": 77.4,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 1.0,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "787c72e18d91",
+   "title": "Etihad Replaces Air Seychelles on Abu Dhabi \u2013 Seychelles Service in Feb 2027",
+   "url": "https://www.aeroroutes.com/eng/261228-eyhmfeb27",
+   "summary": "Published at 1500PCT / 2200GMT 28DEC26 Etihad in recent schedule update revised planned service suspension on Abu Dhabi \u2013 Mahe Island (Seychelles) route. As of 27DEC26, the airline plans to suspend this route from 14JAN27 to 07FEB27, a well as 03MAR27 \u2013 07MAR27. The carrier previously planned to suspend this route from 11JAN27 for the majority of the first quarter of 2027. The airline will operate",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 77.4,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 1.0,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5fcc8a1c72f6",
+   "title": "SitRep N\u00b0226/MVE-BDBV/26/12/2026",
+   "url": "https://insp.cd/sitrep-n226-mve-bdbv-26-12-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 76.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.38,
+   "id": "b7f4f3e96bcd",
+   "title": "Icelandair Concludes Boeing 757/767 Service in early-Jan 2027",
+   "url": "https://www.aeroroutes.com/eng/261229-fijan27",
+   "summary": "Published at 1000PCT / 1700GMT 29DEC26 Icelandair in early-January 2027 plans to conclude Boeing 757-200 and 767-300ER aircraft operation, as schedule filing continues to list both flights until 05-06JAN27. Boeing 757-200 Reykjav\u00edk Keflav\u00edk \u2013 Copenhagen Last flight FI252/257 on 06JAN27 Reykjav\u00edk Keflav\u00edk \u2013 Geneva 02JAN27 Reykjav\u00edk Keflav\u00edk \u2013 London Heathrow until 04JAN27 Reykjav\u00edk Keflav\u00edk \u2013 Rome ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -439,13 +1191,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.1,
+   "score": 75.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -475,13 +1227,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.1,
+   "score": 75.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10
    },
    "keywords": [
@@ -511,13 +1263,50 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.7,
+   "score": 74.3,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "permit",
+    "hotel",
+    "booking"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "b40cd8235168",
+   "title": "Review Fraud on Booking.com: What Rules Apply to Hotels and When Does Account Closure Become a Risk?",
+   "url": "https://www.hospitalitynet.org/opinion/4136252/review-fraud-on-bookingcom-what-rules-apply-to-hotels-and-when-does-account-closure-become-a-risk",
+   "summary": "A hotel lawyer explains Booking.com's vague review rules, the legal boundaries under Dutch law, and what constitutes a closure-worthy violation versus a borderline or permitted practice.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 73.8,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 12.0,
     "relevance": 8,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "stale_trap": -25,
     "page_change": -4
    },
@@ -546,13 +1335,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 80.1,
+   "score": 73.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 17.7,
+    "freshness": 10.8,
     "corroborated": 10,
     "shock": 18
    },
@@ -584,129 +1373,59 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.3,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 17.7,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "1fb5f7c1636c",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":124,\"results\":[{\"agencies\":[{\"raw_name\":\"CONSUMER PRODUCT SAFETY COMMISSION\",\"name\":\"Consumer Product Safety Commission\",\"id\":84,\"url\":\"https://www.federalregister.gov/agencies/consumer-product-safety-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/84\",\"parent_id\":null,\"slug\":\"consumer-product-safety-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Consumer Produ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-23",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 78.1,
+   "score": 73.1,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "235c75803985",
-   "title": "Royal Jordanian NS27 Amman City Network Additions",
-   "url": "https://www.aeroroutes.com/eng/261228-rjns27adj",
-   "summary": "Published at 1900PCT 28DEC26 / 0200GMT 29DEC26 Royal Jordanian during Northern summer 2027 season schedules additional 3 routes at Amman City , reflected in recent schedule update. Amman City \u2013 Baku 03JUN27 \u2013 29AUG27 2 weekly A320neo Amman City \u2013 Batumi 06JUL27 \u2013 31AUG27 1 weekly A320neo Amman City \u2013 Giza Sphinx eff 29MAR27 3 weekly A320neo",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.1,
-   "components": {
-    "tier": 5,
     "category": 5,
     "lead": 2.4,
-    "relevance": 32,
-    "freshness": 17.7,
+    "relevance": 16,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
-    "suspend",
-    "vat",
+    "permit",
     "hotel",
-    "rooms",
-    "guest"
+    "booking"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.44,
-   "id": "91488854b516",
-   "title": "Japan\u2019s Crowne Plaza Nagoya to Relaunch 245 Rooms for Guests in April",
-   "url": "https://www.travelandtourworld.com/news/article/japans-crowne-plaza-nagoya-to-relaunch-245-rooms-for-guests-in-april",
-   "summary": "Image Source: Crowne Plaza ANA Crowne Plaza Hotel Grand Court Nagoya in Japan is scheduled to relaunch its 245 renovated guest rooms on 1 April 2027. The second phase of refurbishment is currently underway, with construction scheduled to continue until the end of March 2027. The hotel will also suspend overnight reservations on 11 January 2027 for a scheduled building-wide electrical inspection. T",
+   "dedupe_similarity": 0.1,
+   "id": "01a3a43aaa1a",
+   "title": "Review Fraud on Booking.com: What Rules Apply to Hotels and When Does Account Closure Become a Risk?",
+   "url": "https://www.hospitalitynet.org/opinion/4136252/review-fraud-on-bookingcom-what-rules-apply-to-hotels-and-when-does-account-closure-become-a-risk",
+   "summary": "A hotel lawyer explains Booking.com's vague review rules, the legal boundaries under Dutch law, and what constitutes a closure-worthy violation versus a borderline or permitted practice.",
    "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
    "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-29T12:14+03:00",
+   "first_seen": "2026-12-29T20:19+03:00",
    "published": "2026-12-29",
    "verdict": "CONSIDER"
   },
   {
-   "score": 70.7,
+   "score": 72.7,
    "components": {
     "tier": 40,
     "category": 13,
     "lead": 6.0,
     "relevance": 0,
-    "freshness": 17.7,
+    "freshness": 19.7,
     "undated": -6
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "2ba6875c2237",
-   "title": "News The Tanzania Civil Aviation Authority (TCAA) has coordinated a three-day stakeholder consultation meeting organised by the Ministry of Transport to ga... - 29 December, 2026",
-   "url": "https://www.tcaa.go.tz/news/tcaa-coordinates-stakeholder-consultations-on-draft-civil-aviation-regulations-2026",
+   "dedupe_similarity": 0.17,
+   "id": "c065150ad8d3",
+   "title": "Announcements ADDENDUM TO THE INVITATION TO A STAKEHOLDERS&#39; CONSULTATIVE MEETING ON DRAFT CIVIL AVIATION REGULATIONS - 29 December, 2026",
+   "url": "https://www.tcaa.go.tz/announcements/addendum-to-the-invitation-to-a-stakeholders-consultative-meeting-on-draft-civil-aviation-regulations",
    "summary": "",
    "kind": "item",
    "source": "Tanzania Civil Aviation Authority",
@@ -719,734 +1438,9 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-29T12:13+03:00",
+   "first_seen": "2026-12-29T20:18+03:00",
    "published": null,
    "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "protest",
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "35fc558a3fb8",
-   "title": "Gachagua Announces New Plan for January 5 Amid Concerns Over Protests",
-   "url": "https://www.kenyans.co.ke/news/130579-gachagua-announces-united-opposition-meeting-january-5-over-iebc-election-technology",
-   "summary": "The announcement follows a decision by the Public Procurement Administrative Review Board (PPARB) to clear IEBC in the procurement of election technology.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 64.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 8,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d2a25e1b6bdf",
-   "title": "Stop Calling Your Spa an Amenity",
-   "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
-   "summary": "An operator-focused argument for treating hotel spas as profit centers, covering room utilization, membership pricing, day passes, and how to quantify the spa's true contribution to hotel revenue.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c020da28cd93",
-   "title": "Democrats push war powers measure after Trump's strikes on Cuba",
-   "url": "https://nilepost.co.ug/news/397200/democrats-push-war-powers-measure-after-trumps-strikes-on-cuba",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 64.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "attack",
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "fc2184006894",
-   "title": "Uganda-Led NAM Condemns US Strikes on Cuba, Calls for Halt to Attacks",
-   "url": "https://nilepost.co.ug/news/397181/uganda-led-nam-condemns-us-strikes-on-cuba-calls-for-halt-to-attacks",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 63.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 19.8,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "59008734e332",
-   "title": "Economy Unsigned, unfunded CBAs raise new strike risks in 2027 20 hours ago - 6 min read",
-   "url": "https://www.businessdailyafrica.com/bd/economy/unsigned-unfunded-cbas-raise-new-strike-risks-in-2027-11263120",
-   "summary": "",
-   "kind": "item",
-   "source": "Business Daily Africa",
-   "source_id": "np-businessdaily",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T14:10+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 63.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "operator"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "71889628dc4e",
-   "title": "Stop Calling Your Spa an Amenity",
-   "url": "https://www.hospitalitynet.org/opinion/4136231/stop-calling-your-spa-an-amenity",
-   "summary": "An operator-focused argument for treating hotel spas as profit centers, covering room utilization, membership pricing, day passes, and how to quantify the spa's true contribution to hotel revenue.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "flood"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "44d1014d9217",
-   "title": "Kenya Met Lists Areas to Receive Rains Into The New Year",
-   "url": "https://www.kenyans.co.ke/news/130577-nairobi-among-counties-set-receive-rains-over-next-7-days-kenya-met",
-   "summary": "Residents living in the listed areas were urged to be on the lookout for potential flooding, as the country waits to welcome the new year.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "cbc9a6374f6f",
-   "title": "IEBC Cleared to Proceed With Ksh14.3 Billion Election Technology Deal",
-   "url": "https://www.kenyans.co.ke/news/130578-iebc-cleared-proceed-sh143-billion-election-technology-tender",
-   "summary": "The latest developments come against the backdrop of growing concerns over the firm's alleged ability to deliver credible elections on August 10, 2027.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "86db84458987",
-   "title": "Atwoli Explains Working With Government After Backing Losing Candidates",
-   "url": "https://www.kenyans.co.ke/news/130572-atwoli-defends-decision-work-government-after-losing-elections",
-   "summary": "The COTU secretary-general has been vocal in the political sphere and is currently drumming up support for the ruling UDA party ahead of 2027.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 17.7,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "3bc4c87332cc",
-   "title": "Uganda Premier League Lubwama's late strike sinks Vipers as NEC close in on BUL",
-   "url": "https://www.newvision.co.ug/category/health/lubwamas-late-strike-sinks-vipers-as-nec-clos",
-   "summary": "",
-   "kind": "item",
-   "source": "New Vision (Uganda)",
-   "source_id": "np-newvision-ug",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 61.7,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 17.7,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "bfde2438e3af",
-   "title": "Economy Unsigned, unfunded CBAs raise new strike risks in 2027 18 hours ago - 6 min read",
-   "url": "https://www.businessdailyafrica.com/bd/economy/unsigned-unfunded-cbas-raise-new-strike-risks-in-2027-11263120",
-   "summary": "",
-   "kind": "item",
-   "source": "Business Daily Africa",
-   "source_id": "np-businessdaily",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 60.9,
-   "components": {
-    "tier": 20,
-    "category": 24,
-    "lead": 1.2,
-    "relevance": 8,
-    "freshness": 17.7,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [
-    "flood"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "611cd5082388",
-   "title": "[page changed] ReliefWeb \u2014 East Africa updates",
-   "url": "https://reliefweb.int/updates/rss.xml?view=headlines",
-   "summary": "ReliefWeb - Updates (Headlines) ReliefWeb - Updates (Headlines) https://reliefweb.int https://reliefweb.int/themes/custom/common_design_subtheme/img/logos/ReliefWeb_RSS_logo.png ReliefWeb - Updates (Headlines) https://reliefweb.int 256 256 en You should respect the intellectual property rights of the original source. Please contact the source directly if you want to re-use their content. Mon, 28 D",
-   "kind": "page-change",
-   "source": "ReliefWeb \u2014 East Africa updates",
-   "source_id": "reliefweb-ea",
-   "tier": 2,
-   "country": "REG",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 60.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 4,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "74273cafea19",
-   "title": "\u201cJust a Glimpse of AI\u201d: Why Hospitality Technology Is Reliving the Dot-Com Bubble",
-   "url": "https://www.hospitalitynet.org/opinion/4136158/just-a-glimpse-of-ai-why-hospitality-technology-is-reliving-the-dot-com-bubble",
-   "summary": "Drawing on the dot-com bubble parallel, the authors argue hospitality tech vendors routinely overstate AI capabilities, leaving time-pressed hoteliers vulnerable to marketing over substance.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airport",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "2f5c18f21979",
-   "title": "American Airlines Plans 285 Peak Daily Phoenix Departures for Summer 2027",
-   "url": "https://www.travelandtourworld.com/news/article/american-airlines-plans-285-peak-daily-phoenix-departures-for-summer-2027",
-   "summary": "Image credit - American Airlines American Airlines plans up to 285 daily departures on peak days from Phoenix Sky Harbor International Airport to more than 100 destinations in summer 2027. Its announcement , published on 28 December 2026, combines additional routes, increased frequencies and longer operating seasons. The airline describes the programme as its largest Phoenix summer schedule in mor",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "capacity",
-    "wildlife",
-    "tourism"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "599415c2aca5",
-   "title": "Indonesia Records Christmas Nature Tourism Visits as National Parks Enforce Visitor Limits",
-   "url": "https://www.travelandtourworld.com/news/article/indonesia-records-christmas-nature-tourism-visits-as-national-parks-enforce-visitor-limits",
-   "summary": "Indonesia recorded approximately 182,000 visits to protected natural areas between 24 and 28 December 2026, according to the Ministry of Forestry . Domestic and international travellers visited national parks, nature tourism parks and wildlife reserves during the Christmas holiday period. Authorities are controlling visitor numbers according to ecological capacity and safety requirements. The figu",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.1,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "7ef1adc8dd7a",
-   "title": "\u201cJust a Glimpse of AI\u201d: Why Hospitality Technology Is Reliving the Dot-Com Bubble",
-   "url": "https://www.hospitalitynet.org/opinion/4136158/just-a-glimpse-of-ai-why-hospitality-technology-is-reliving-the-dot-com-bubble",
-   "summary": "Drawing on the dot-com bubble parallel, the authors argue hospitality tech vendors routinely overstate AI capabilities, leaving time-pressed hoteliers vulnerable to marketing over substance.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 58.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "summit"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "cc5d8211d172",
-   "title": "Motorists Flag Key Flaw in Rironi-Mau Summit Highway Design, Issue Demands",
-   "url": "https://www.kenyans.co.ke/news/130570-motorists-association-raises-concerns-over-highway-designs-and-pedestrian-safety-rironi",
-   "summary": "The concerns come even as the construction of the highway takes shape ahead of its scheduled completion in April 2027.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "1d88b4251f17",
-   "title": "The Hospitality Net World Panel in 2026",
-   "url": "https://www.hospitalitynet.org/editorial/4136103/the-hospitality-net-world-panel-in-2026",
-   "summary": "Hospitality Net's 2026 World Panel recap: 264 experts, 73 questions, 885 views across 11 panels, with AI featuring in nearly every discussion and three new panels launched.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 16,
-    "freshness": 17.7,
-    "corroborated": 10
-   },
-   "keywords": [
-    "arrivals",
-    "tourism",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "de070f49f856",
-   "title": "Bavaria\u2019s International Overnight Stays Outpace German Average in October 2026",
-   "url": "https://www.travelandtourworld.com/news/article/bavarias-international-overnight-stays-outpace-german-average-in-october-2026",
-   "summary": "Bavaria recorded stronger international tourism growth than Germany as a whole in October 2026. According to the Bavarian State Office for Statistics, overnight stays by international guests increased by 4.3% compared with October 2025, exceeding Germany\u2019s national growth rate of 0.8%. Figures released on 9 December 2026 also showed a 5% increase in international guest arrivals across Bavaria. The",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "weak"
-  },
-  {
-   "score": 56.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 17.7,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "ff948e03657b",
-   "title": "news Cuba's African Legacy Comes Into Focus After US Attack",
-   "url": "https://nilepost.co.ug/news/397188/cubas-african-legacy-comes-into-focus-after-us-attack",
-   "summary": "",
-   "kind": "item",
-   "source": "Nile Post (Uganda)",
-   "source_id": "ug-nilepost",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "weak"
   }
  ]
 }
