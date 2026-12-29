@@ -1,18 +1,18 @@
 {
- "generated": "2026-12-28T23:05:19+03:00",
- "slot": "evening",
- "window_start": 1798372800,
- "observations_in_window": 559,
- "deduped_against": 25,
+ "generated": "2026-12-29T03:18:10+03:00",
+ "slot": "morning",
+ "window_start": 1798470000,
+ "observations_in_window": 265,
+ "deduped_against": 22,
  "candidates": [
   {
-   "score": 117.5,
+   "score": 112.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "undated": -6,
     "shock": 18
    },
@@ -45,13 +45,13 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 105.5,
+   "score": 100.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "undated": -6,
     "shock": 18
    },
@@ -83,13 +83,13 @@
    "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
   },
   {
-   "score": 56.1,
+   "score": 65.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 10.5,
+    "freshness": 19.7,
     "undated": -6,
     "page_change": -4
    },
@@ -97,10 +97,10 @@
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.11,
-   "id": "7f2357470a2a",
+   "id": "05dcb41679bb",
    "title": "[page changed] Airlink news",
    "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 1707000180028104442-99587539948209342",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1533000900038679078-116810491937756815",
    "kind": "page-change",
    "source": "Airlink news",
    "source_id": "air-airlink",
@@ -112,52 +112,18 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T14:40+03:00",
+   "first_seen": "2026-12-29T03:14+03:00",
    "published": null,
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 45.6,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.0,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "5848a01c3d3a",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 1016000220604034452-403516274924586420",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T22:08+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 101.3,
+   "score": 96.6,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 1.2,
     "relevance": 32,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "corroborated": 10,
     "shock": 18
    },
@@ -193,13 +159,119 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 96.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 24,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "suspend",
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "787c72e18d91",
+   "title": "Etihad Replaces Air Seychelles on Abu Dhabi \u2013 Seychelles Service in Feb 2027",
+   "url": "https://www.aeroroutes.com/eng/261228-eyhmfeb27",
+   "summary": "Published at 1500PCT / 2200GMT 28DEC26 Etihad in recent schedule update revised planned service suspension on Abu Dhabi \u2013 Mahe Island (Seychelles) route. As of 27DEC26, the airline plans to suspend this route from 14JAN27 to 07FEB27, a well as 03MAR27 \u2013 07MAR27. The carrier previously planned to suspend this route from 11JAN27 for the majority of the first quarter of 2027. The airline will operate",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 96.1,
+   "components": {
+    "tier": 40,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "5fcc8a1c72f6",
+   "title": "SitRep N\u00b0226/MVE-BDBV/26/12/2026",
+   "url": "https://insp.cd/sitrep-n226-mve-bdbv-26-12-2026",
+   "summary": "",
+   "kind": "item",
+   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
+   "source_id": "cd-insp-sitrep",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "City",
+    "Bush"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
+   "verdict": "STRONG \u2014 tier-1, upstream"
+  },
+  {
+   "score": 88.1,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "702f3acf993f",
+   "title": "Etihad 1Q27 Additional Regional Service Changes",
+   "url": "https://www.aeroroutes.com/eng/261228-ey1q27me",
+   "summary": "Published at 1400PCT / 2100GMT 28DEC2 Etihad in recent schedule update filed additional service changes on regional routes for the first quarter of 2027. Abu Dhabi \u2013 Beirut 09FEB27 \u2013 28FEB27 Reduce from 7 to 5 weekly Abu Dhabi \u2013 Karachi 08FEB27 \u2013 28FEB27 Reduce from 4 to 2 daily Separately, Abu Dhabi \u2013 Muscat service will maintain 2 daily flights from 11JAN27, while 3rd daily to be resumed from 08",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -230,13 +302,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 87.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "undated": -6
    },
    "keywords": [
@@ -262,16 +334,16 @@
    ],
    "first_seen": "2026-12-28T23:03+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 87.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "undated": -6
    },
    "keywords": [
@@ -297,16 +369,16 @@
    ],
    "first_seen": "2026-12-28T23:03+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 87.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "undated": -6
    },
    "keywords": [
@@ -332,16 +404,16 @@
    ],
    "first_seen": "2026-12-28T23:03+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 87.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "undated": -6
    },
    "keywords": [
@@ -367,16 +439,16 @@
    ],
    "first_seen": "2026-12-28T23:03+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 87.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "undated": -6
    },
    "keywords": [
@@ -402,16 +474,16 @@
    ],
    "first_seen": "2026-12-28T23:02+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 92.2,
+   "score": 87.5,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "undated": -6
    },
    "keywords": [
@@ -437,31 +509,62 @@
    ],
    "first_seen": "2026-12-28T23:02+03:00",
    "published": null,
-   "verdict": "STRONG \u2014 tier-1, upstream"
+   "verdict": "CONSIDER"
   },
   {
-   "score": 87.0,
+   "score": 81.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.7,
+    "stale_trap": -10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "dc349ca668ae",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":124,\"results\":[{\"agencies\":[{\"raw_name\":\"CONSUMER PRODUCT SAFETY COMMISSION\",\"name\":\"Consumer Product Safety Commission\",\"id\":84,\"url\":\"https://www.federalregister.gov/agencies/consumer-product-safety-commission\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/84\",\"parent_id\":null,\"slug\":\"consumer-product-safety-commission\"}],\"agency_letters\":[],\"agency_names\":[\"Consumer Produ",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-29T03:14+03:00",
+   "published": "2026-12-23",
+   "verdict": "CHECK \u2014 source date older than the window"
+  },
+  {
+   "score": 80.1,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 24,
-    "freshness": 10.6,
+    "relevance": 8,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
-    "route",
-    "seat",
     "airline",
     "flight"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "5bc9d7499e12",
-   "title": "Korean Air Adds Seoul \u2013 Chongqing in NS27",
-   "url": "https://www.aeroroutes.com/eng/261228-kens27ckg",
-   "summary": "Published at 0400PCT / 1100GMT 28DEC26 Korean Air at the launch of Northern summer 2027 season is launching Seoul Incheon \u2013 Chongqing route, as it inherits this route from Asiana Airlines merger. Traditionally scheduled as summer seasonal flight, Korean Air currently schedule 188-seater Airbus A321neo on this route, effective 28MAR27. KE169 ICN2155 \u2013 0115+1CKG 32Q D KE170 CKG0215 \u2013 0635ICN 32Q D",
+   "dedupe_similarity": 0.25,
+   "id": "952204a0c455",
+   "title": "Kam Air Adds Mazar-I-Sharif \u2013 Dubai in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261228-rq1q27dxb",
+   "summary": "Published at 1600PCT / 2300GMT 28DEC26 Afghan carrier Kam Air in the first quarter of 2027 plans to add Mazar-I-Sharif \u2013 Dubai service, on board Boeing 737-300 aircraft. The airline currently schedules 1 weekly flight from 07JAN27. RQ929 MZR2020 \u2013 2335DXB 733 4 RQ930 DXB0235 \u2013 0635MZR 733 5",
    "kind": "item",
    "source": "AeroRoutes schedule filings",
    "source_id": "aeroroutes",
@@ -473,18 +576,18 @@
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.2,
+   "score": 79.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -514,13 +617,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.2,
+   "score": 79.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -550,13 +653,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.5,
+   "score": 78.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "corroborated": 10
    },
    "keywords": [
@@ -566,7 +669,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.38,
+   "dedupe_similarity": 0.27,
    "id": "e8955c531e44",
    "title": "Hainan Extends A330-900neo Berlin Flights into Jan 2027",
    "url": "https://www.aeroroutes.com/eng/261228-hujan27ber",
@@ -587,13 +690,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.5,
+   "score": 78.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "corroborated": 10
    },
    "keywords": [
@@ -603,7 +706,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.38,
+   "dedupe_similarity": 0.12,
    "id": "f7e8f00c263d",
    "title": "Hainan Airlines Adds Shenzhen \u2013 Batam in late-Dec 2026",
    "url": "https://www.aeroroutes.com/eng/261228-hudec26szxbth",
@@ -624,13 +727,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.2,
+   "score": 77.5,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 40,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -666,13 +769,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.4,
+   "score": 76.7,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -699,56 +802,79 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 80.4,
+   "score": 76.1,
    "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 40,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "shock": 18
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
    },
    "keywords": [
-    "outbreak",
-    "ebola",
-    "vat",
-    "fuel"
+    "flight"
    ],
-   "shock_terms": [
-    "outbreak",
-    "confirmed case",
-    "attack"
-   ],
+   "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "930ab3aff95a",
-   "title": "Congo Ebola Tops 14,000 Cases as Conflict and Vaccine Gaps Fuel Rapid Spread",
-   "url": "https://www.travelandtourworld.com/news/article/congo-ebola-tops-14000-cases-as-conflict-and-vaccine-gaps-fuel-rapid-spread",
-   "summary": "Congo\u2019s 2026 Ebola outbreak has surpassed 14,001 confirmed cases and 7,066 deaths across eight provinces, becoming the fastest-growing Ebola epidemic on record. Driven by the rare Bundibugyo ebolavirus\u2014for which no approved vaccine or specific medicine currently exists\u2014the emergency is being amplified by violent conflict, attacks on clinics, and missed diagnoses in eastern Congo. Why is this Ebola",
+   "dedupe_similarity": 0.22,
+   "id": "f5abc77cd1ca",
+   "title": "Kenya Airways NW27 Preliminary Boeing 777 Operations \u2013 27DEC26",
+   "url": "https://www.aeroroutes.com/eng/261228-kqnw2777w",
+   "summary": "Published at 1701PCT 28DEC26 / 0001GMT 29DEC26 Kenya Airways in its preliminary schedule listing for Northern winter 2027/28 season flight assignment changes to its Boeing 777-300ER fleet. As of 27DEC26, preliminary filing as follows. Nairobi \u2013 Bangkok Suvarnabhumi \u2013 Guangzhou eff 02NOV27 3 of 7 weekly 777-300ER replaces 787-8 KQ886 NBO2359 \u2013 1330+1BKK1440+1 \u2013 1835+1CAN 77W 246 KQ887 CAN2140 \u2013 233",
    "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
    "country": "GLOBAL",
-   "category": "trade",
+   "category": "aviation-tracker",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T02:33+03:00",
-   "published": "2026-12-27",
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-29",
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 75.5,
+   "components": {
+    "tier": 40,
+    "category": 5,
+    "lead": 16.8,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "1f934622b6b7",
+   "title": "Press releases Yangzhou mass race registration opens 28/12/2026",
+   "url": "https://www.worldathletics.org/en/competitions/world-athletics-road-running-championships/news/yangzhou-mass-race-registration-opens",
+   "summary": "",
+   "kind": "item",
+   "source": "World Athletics \u2014 press releases",
+   "source_id": "global-worldathletics-news",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "mice",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2026-12-29T03:14+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 75.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -777,13 +903,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 80.2,
+   "score": 75.5,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -813,13 +939,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.5,
+   "score": 74.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "corroborated": 10
    },
    "keywords": [
@@ -849,167 +975,48 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.0,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 28,
-    "freshness": 10.6,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "vat",
-    "strike",
-    "airline",
-    "flight",
-    "passenger"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "3409e0ee0033",
-   "title": "Cuba Travel Update as FAA Reportedly Restricts US Airlines Following Havana Strikes",
-   "url": "https://www.travelandtourworld.com/news/article/cuba-travel-update-as-faa-reportedly-restricts-us-airlines-following-havana-strikes",
-   "summary": "Cuba faces uncertainty over year-end international travel after the Federal Aviation Administration reportedly introduced temporary restrictions preventing US airlines from operating in Cuban airspace following reported US military strikes in Havana. According to Associated Press reporting on 28 December 2026, the restrictions concern aviation safety risks associated with military activity. For fa",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 79.0,
+   "score": 74.3,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 10.6,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 12,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
-    "adr",
-    "route"
+    "airport",
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "e7ae1dccb590",
-   "title": "Air China Jan 2027 Boeing 777 Brasil Operations",
-   "url": "https://www.aeroroutes.com/eng/261228-cajan27br",
-   "summary": "Published at 0200PCT / 0900GMT 28DEC26 Star Alliance member Air China in the first half of January 2027 schedules limited time Boeing 777-300ER aircraft service to Brazil. Planned 3-class 777-300ER service on Beijing Capital \u2013 Madrid \u2013 Sao Paulo Guarulhos route, replacing 787-9, as follows. CA897 PEK1500 \u2013 2030MAD2230 \u2013 0530+1GRU 773 03JAN27 CA897 PEK1500 \u2013 2030MAD2230 \u2013 0525+1GRU 773 06JAN27 CA89",
+   "dedupe_similarity": 0.0,
+   "id": "043cc1bb7972",
+   "title": "Mit 103 Sitzpl\u00e4tzen: Turkish er\u00f6ffnet neue Lounge in Hongkong",
+   "url": "https://www.fvw.de/touristik/verkehr/mit-103-sitzplaetzen-turkish-eroeffnet-neue-lounge-in-hongkong-266928",
+   "summary": "Turkish Airlines hat Mitte Dezember 2026 einen eigenen Loungebereich am Hongkong International Airport er\u00f6ffnet.",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
    "tier": 2,
    "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "category": "source-market",
    "segments": [
-    "city",
-    "bush",
-    "beach"
+    "beach",
+    "bush"
    ],
-   "first_seen": "2026-12-28T14:42+03:00",
+   "first_seen": "2026-12-29T03:15+03:00",
    "published": "2026-12-28",
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.0,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 16,
-    "freshness": 10.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "ef755ca14c8b",
-   "title": "Chengdu Airlines / China Southern Adds Yanji \u2013 Vladivostok in 1Q27",
-   "url": "https://www.aeroroutes.com/eng/261228-czeu1q27vvo",
-   "summary": "Published at 0100PCT / 0800GMT 28DEC26 Chengdu Airlines and China Southern in the first quarter of 2027 plans to add service on Yanji \u2013 Vladivostok route, on board Airbus A320neo aircraft. Chengdu Airlines (EU) to operate 1 daily flight from 22JAN27 to 29JAN27 with following schedule: EU3045 YNJ1245 \u2013 1530VVO 32N D EU3046 VVO1255 \u2013 1145YNJ 32N D China Southern (CZ) will operate 2 weekly flights du",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 78.4,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 0.0,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak",
-    "ebola"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "10927a88eab0",
-   "title": "Congo says Ebola outbreak death toll tops 7,000",
-   "url": "https://nation.africa/kenya/news/africa/congo-says-ebola-outbreak-death-toll-tops-7-000--11261778",
-   "summary": "Over half of patients have died.",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-27T19:12+03:00",
-   "published": "2026-12-27",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 77.8,
+   "score": 73.1,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 15.1,
     "corroborated": 10
    },
    "keywords": [
@@ -1041,13 +1048,50 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.7,
+   "score": 72.1,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 16,
+    "freshness": 19.7,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [
+    "vat",
+    "wildlife"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "120257dfcf41",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Mon Dec 28 2026 FOOD SAFETY (64): CHINA, SHEWANELLA SPECIES, RESISTANCE GENES AND PLASMIDS",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 72.0,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "stale_trap": -10,
     "page_change": -4
    },
@@ -1074,13 +1118,44 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 75.5,
+   "score": 71.1,
+   "components": {
+    "tier": 40,
+    "category": 9,
+    "lead": 8.4,
+    "relevance": 0,
+    "freshness": 19.7,
+    "undated": -6
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "ebc233db1d27",
+   "title": "Marella Cruises to ring in 2027 with 8,500 glasses of Champagne and spectacular midnight celebrations across five ships Marella Cruises December 28, 2026",
+   "url": "https://www.tuigroup.com/en/newsroom/news/marella-cruises-to-ring-in-2027-with-8500-glasses-of-champagne-and-spectacular-midnight-celebrations-across-five-ships",
+   "summary": "",
+   "kind": "item",
+   "source": "TUI Group press",
+   "source_id": "sm-tui",
+   "tier": 1,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach"
+   ],
+   "first_seen": "2026-12-29T03:14+03:00",
+   "published": null,
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 70.8,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "corroborated": 10
    },
    "keywords": [
@@ -1109,13 +1184,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.5,
+   "score": 70.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "undated": -6
    },
    "keywords": [],
@@ -1142,13 +1217,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.5,
+   "score": 70.8,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.1,
+    "freshness": 10.4,
     "undated": -6
    },
    "keywords": [],
@@ -1175,291 +1250,173 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 73.2,
+   "score": 66.3,
    "components": {
     "tier": 20,
-    "category": 5,
+    "category": 9,
     "lead": 3.6,
-    "relevance": 24,
-    "freshness": 10.6,
+    "relevance": 4,
+    "freshness": 19.7,
     "corroborated": 10
    },
    "keywords": [
-    "occupancy",
-    "adr",
-    "hotel",
-    "pipeline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "c9dd95217abd",
-   "title": "Santa Fe's Hotel Market Drives Higher Rates Amid New Developments",
-   "url": "https://www.hospitalitynet.org/report/4136250/santa-fes-hotel-market-drives-higher-rates-amid-new-developments",
-   "summary": "Santa Fe's hotel market sustains above-pre-pandemic ADR on leisure demand, but occupancy lags and several branded hotel projects in the pipeline will increase competitive pressure.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.2,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 10.6,
-    "stale_trap": -10,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "4f241516830b",
-   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
-   "summary": "{\"count\":138,\"results\":[{\"agencies\":[{\"raw_name\":\"Federal Aviation Administration\",\"name\":\"Federal Aviation Administration\",\"id\":159,\"url\":\"https://www.federalregister.gov/agencies/federal-aviation-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/159\",\"parent_id\":492,\"slug\":\"federal-aviation-administration\"}],\"agency_letters\":[],\"agency_names\":[\"Federal Aviation Administ",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
-   "source_id": "us-fedreg-pubinspect-hhs",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-28T14:41+03:00",
-   "published": "2026-12-22",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 72.0,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 10.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "occupancy",
-    "adr",
-    "hotel",
-    "pipeline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "ad27b94dc58e",
-   "title": "Santa Fe's Hotel Market Drives Higher Rates Amid New Developments",
-   "url": "https://www.hospitalitynet.org/report/4136250/santa-fes-hotel-market-drives-higher-rates-amid-new-developments",
-   "summary": "Santa Fe's hotel market sustains above-pre-pandemic ADR on leisure demand, but occupancy lags and several branded hotel projects in the pipeline will increase competitive pressure.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 71.0,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 8,
-    "freshness": 10.6,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route"
+    "airline"
    ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "e18c7cbcfed0",
-   "title": "Air China 1Q27 Shenzhen \u2013 Frankfurt Aircraft Changes",
-   "url": "https://www.aeroroutes.com/eng/261228-ca1q27fra",
-   "summary": "Published at 0300PCT / 1000GMT 28DEC26 Star Alliance member Air China in the first quarter of 2027 is adjusting operational aircraft on Shenzhen \u2013 Frankfurt route. The weekly service is scheduled to be operated by Airbus A350-900 aircraft, instead of 777-300ER from 02JAN27 to 27FEB27. CA771 SZX0030 \u2013 0620FRA 359 6 CA772 FRA1145 \u2013 0615+1SZX 359 6",
+   "id": "976c3c97b19e",
+   "title": "Easa gibt Warnung heraus: LH Group setzt \u00dcberfl\u00fcge im Luftraum von Havanna aus",
+   "url": "https://www.fvw.de/touristik/verkehr/easa-gibt-warnung-heraus-lh-group-setzt-ueberfluege-im-luftraum-von-havanna-aus-267113",
+   "summary": "Die Europ\u00e4ische Agentur f\u00fcr Flugsicherheit (Easa) r\u00e4t Airlines, den Luftraum \u00fcber Kuba bis zum 4. Januar 2027 zu meiden. Was das f\u00fcr Karibik-Fl\u00fcge bedeutet und wie die Lufthansa Group reagiert.",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
    "tier": 2,
    "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "category": "source-market",
    "segments": [
-    "city",
-    "bush",
-    "beach"
+    "beach",
+    "bush"
    ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.6,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 10.6,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "attack",
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "fe1d12436b09",
-   "title": "US strikes Cuban military base, destroying drone site in Havana, says Trump",
-   "url": "https://dailynews.co.tz/us-strikes-cuban-military-base-destroying-drone-site-in-havana-says-trump",
-   "summary": "USA: Donald Trump says the US has carried out a military strike on Cuba. He says the \u201cprecision strike\u201d has \u201cdestroyed the military facility and naval shipyard in the Port of Havana\u201d \u2013 read his statement in full. Trump accuses Cuba of \u201cbuilding, assembling, and testing various attack drones, both amphibious and aerial, that could \u2026 The post US strikes Cuban military base, destroying drone site in ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T14:42+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 70.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "lodge",
-    "resort",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "d3197acf80ce",
-   "title": "AI Brings Modern Guest Communication to a Historic Resort",
-   "url": "https://www.hospitalitynet.org/casestudy/4136003/ai-brings-modern-guest-communication-to-a-historic-resort",
-   "summary": "Vermont's Trapp Family Lodge cut call volume by 30% and reduced guest message response time from 9 minutes to under 30 seconds after deploying Canary's AI Webchat and AI Guest Messaging.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T23:03+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 69.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "lodge",
-    "resort",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "14ff60cf6949",
-   "title": "AI Brings Modern Guest Communication to a Historic Resort",
-   "url": "https://www.hospitalitynet.org/casestudy/4136003/ai-brings-modern-guest-communication-to-a-historic-resort",
-   "summary": "Vermont's Trapp Family Lodge cut call volume by 30% and reduced guest message response time from 9 minutes to under 30 seconds after deploying Canary's AI Webchat and AI Guest Messaging.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T23:03+03:00",
+   "first_seen": "2026-12-29T03:15+03:00",
    "published": "2026-12-28",
    "verdict": "weak"
   },
   {
-   "score": 69.0,
+   "score": 66.3,
    "components": {
-    "tier": 40,
-    "category": 13,
-    "lead": 6.0,
-    "relevance": 0,
-    "freshness": 0.0,
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.7,
     "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "tourist"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
    "dedupe_similarity": 0.0,
-   "id": "11802d0f738c",
-   "title": "ZAA YAFANYA ZOEZI LA MAANDALIZI YA KIUTENDAJI NA UHAMISHO WA SHUGHULI ZA UWANJA WA NDEGE (ORAT) KATIKA TERMINAL 2 AAKIA.",
-   "url": "https://zaa.go.tz/index.php/2026/12/27/zaa-yafanya-zoezi-la-maandalizi-ya-kiutendaji-na-uhamisho-wa-shughuli-za-uwanja-wa-ndege-orat-katika-terminal-2-aakia",
-   "summary": "Mamlaka ya Viwanja vya Ndege Zanzibar (ZAA) imefanya zoezi la maandalizi ya kiutendaji na uhamisho wa shughuli za uwanja wa ndege (ORAT) katika jengo jipya la Terminal 2 la Uwanja wa Ndege wa Kimataifa wa Abeid Amani Karume (AAKIA), tarehe 26 Desemba 2026, ikiwa ni sehemu ya maandalizi ya kuhakikisha miundombinu hiyo inaanza kutoa huduma",
+   "id": "c5c20d9f206b",
+   "title": "Endg\u00fcltiger Beschluss: Barcelona erh\u00f6ht Zuschlag f\u00fcr Kreuzfahrtsteuer",
+   "url": "https://www.fvw.de/touristik/kreuzfahrt/endgueltiger-beschluss-barcelona-erhoeht-kreuzfahrtsteuer-fuer-zwischenstopps-267111",
+   "summary": "Der Stadtrat von Barcelona hat die endg\u00fcltige Genehmigung erteilt, den Touristenzuschlag f\u00fcr Kreuzfahrtpassagiere mit Kurzaufenthalt bis 2030 schrittweise von f\u00fcnf Euro auf 24 Euro zu erh\u00f6hen.",
    "kind": "item",
-   "source": "Zanzibar Airports Authority",
-   "source_id": "zn-zaa",
-   "tier": 1,
-   "country": "ZNZ",
-   "category": "aviation",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
    "segments": [
-    "beach"
+    "beach",
+    "bush"
    ],
-   "first_seen": "2026-12-27T22:09+03:00",
-   "published": "2026-12-27",
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.3,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "4104d49dc054",
+   "title": "Ab M\u00e4rz 2027: Rio de Janeiro f\u00fchrt Touristensteuer ein",
+   "url": "https://www.fvw.de/touristik/destination/ab-maerz-2027-rio-de-janeiro-fuehrt-touristensteuer-ein-267110",
+   "summary": "Rio de Janeiro hat angek\u00fcndigt, zum 23. M\u00e4rz 2027 eine Touristensteuer zu erheben.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.3,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "f03a7ad45641",
+   "title": "Zehn Fragen an Island-Pro-Travel-Chefin: Janka Schelb, die es von Bremen nach Hamburg zieht",
+   "url": "https://www.fvw.de/counter/karriere/zehn-fragen-an-island-pro-travel-chefin-janka-schelb-267038",
+   "summary": "Was denken bekannte Touristikerinnen und Touristiker? Welche Vorlieben haben sie? Und wovon tr\u00e4umen sie? In der Rubrik \"Zehn Fragen an\" geht es um Job, Freizeit, Alltag und Reisen \u2013 und sehr pers\u00f6nliche Antworten. Hier sind die von Janka Schelb, Gesch\u00e4ftsf\u00fchrerin Island Pro Travel.",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-28",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.3,
+   "components": {
+    "tier": 20,
+    "category": 9,
+    "lead": 3.6,
+    "relevance": 4,
+    "freshness": 19.7,
+    "corroborated": 10
+   },
+   "keywords": [
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "3f26311da5d9",
+   "title": "Interview mit Simon Rimrod: Lufthansa-Manager zu hohen Kosten und Resilienz",
+   "url": "https://www.fvw.de/touristik/verkehr/interview-mit-simon-rimrod-lufthansa-manager-zu-hohen-kosten-und-resilienz-267027",
+   "summary": "Simon Rimrod, Vice President und Head of Network Management der Lufthansa Group, erkl\u00e4rt im Interview, was die Airline zur Kostensenkung unternimmt und was er \u00e4ndern w\u00fcrde, wenn er selbst Politiker w\u00e4re",
+   "kind": "item",
+   "source": "FVW / German travel trade",
+   "source_id": "sm-derreise",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "source-market",
+   "segments": [
+    "beach",
+    "bush"
+   ],
+   "first_seen": "2026-12-29T03:15+03:00",
+   "published": "2026-12-28",
    "verdict": "weak"
   }
  ]
