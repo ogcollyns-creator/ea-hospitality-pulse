@@ -1,98 +1,51 @@
 {
- "generated": "2026-12-29T20:46:18+03:00",
- "slot": "evening",
- "window_start": 1798459200,
- "observations_in_window": 631,
+ "generated": "2026-12-30T00:53:35+03:00",
+ "slot": "morning",
+ "window_start": 1798556400,
+ "observations_in_window": 300,
  "deduped_against": 25,
  "candidates": [
   {
-   "score": 119.6,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 1.2,
-    "relevance": 24,
-    "freshness": 10.4,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "level 3",
-    "permit",
-    "tourist"
-   ],
-   "shock_terms": [
-    "level 3",
-    "reconsider travel"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.1,
-   "id": "1a1bed3730e1",
-   "title": "Cuba - Level 3: Reconsider Travel",
-   "url": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.cub.html",
-   "summary": "Reconsider travel to Cuba due to unrest , crime , unreliable electric power , and the U.S. prohibition on U.S. citizen travel to, from, or within Cuba for tourist activities . U.S. government employee travel restrictions U.S. government employees working in Cuba are not allowed to travel outside of Havana without special permission from the Government of Cuba. This severely limits the U.S. embassy",
-   "kind": "item",
-   "source": "US State Dept travel advisories (EA feed)",
-   "source_id": "adv-us-ea",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 102.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "outbreak",
-    "ebola"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "f042060c1350",
-   "title": "Kenya Officially Declares End of Ebola Bundibugyo Outbreak",
-   "url": "https://www.health.go.ke/index.php/kenya-officially-declares-end-ebola-bundibugyo-outbreak",
-   "summary": "",
-   "kind": "item",
-   "source": "Kenya Ministry of Health",
-   "source_id": "ke-moh",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T18:47+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 100.9,
+   "score": 101.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.3,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "f7e5269bda3c",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":87,\"results\":[{\"agencies\":[{\"raw_name\":\"International Trade Administration\",\"name\":\"International Trade Administration\",\"id\":261,\"url\":\"https://www.federalregister.gov/agencies/international-trade-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/261\",\"parent_id\":54,\"slug\":\"international-trade-administration\"}],\"agency_letters\":[],\"agency_names\":[\"International T",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-29",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 96.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 14.7,
     "corroborated": 10,
     "page_change": -4
    },
@@ -119,51 +72,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 90.4,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 0.0,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [
-    "level 3"
-   ],
-   "shock_terms": [
-    "level 3"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "01d0d6a181c0",
-   "title": "Kenya Achieves Historic WHO Maturity Level 3 in Medicines and Vaccines Regulation",
-   "url": "https://www.health.go.ke/index.php/kenya-achieves-historic-who-maturity-level-3-medicines-and-vaccines-regulation",
-   "summary": "",
-   "kind": "item",
-   "source": "Kenya Ministry of Health",
-   "source_id": "ke-moh",
-   "tier": 1,
-   "country": "KE",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-28T18:47+03:00",
-   "published": null,
-   "verdict": "LEAD CANDIDATE \u2014 tier-1 shock language"
-  },
-  {
-   "score": 64.9,
+   "score": 60.3,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 19.3,
+    "freshness": 14.7,
     "undated": -6,
     "page_change": -4
    },
@@ -191,47 +106,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 46.1,
-   "components": {
-    "tier": 40,
-    "category": 12,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 0.5,
-    "undated": -6,
-    "page_change": -4
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "05dcb41679bb",
-   "title": "[page changed] Airlink news",
-   "url": "https://www.flyairlink.com/",
-   "summary": "Request unsuccessful. Incapsula incident ID: 1533000900038679078-116810491937756815",
-   "kind": "page-change",
-   "source": "Airlink news",
-   "source_id": "air-airlink",
-   "tier": 1,
-   "country": "REG",
-   "category": "airline",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T03:14+03:00",
-   "published": null,
-   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
-  },
-  {
-   "score": 95.7,
+   "score": 91.2,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 0,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [],
@@ -256,13 +137,86 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 91.7,
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "a782bb785c4e",
+   "title": "Norwegian Adds Oslo \u2013 Mo-I-Rana in 4Q27",
+   "url": "https://www.aeroroutes.com/eng/261229-dynw27mqn",
+   "summary": "Published at 1400PCT / 2100GMT 29DEC26 Norwegian during Northern winter 2027/28 season plans to add domestic service on Oslo \u2013 Mo-I-Rana route, on board Boeing 737-800/MAX 8 aircraft. The airline schedules 11 weekly flights from 29OCT27. DY394 OSL1345 \u2013 1505MQN 73H 7 DY394 OSL1415 \u2013 1535MQN 737 x567 DY394 OSL1700 \u2013 1820MQN 73H 5 DY396 OSL1755 \u2013 1915MQN 737 x567 DY396 OSL2035 \u2013 2155MQN 7M8 7 DY397 ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-30",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "48553c1df01b",
+   "title": "Air Montenegro Adds Skopje Service in NS27",
+   "url": "https://www.aeroroutes.com/eng/261229-4ons27skp",
+   "summary": "Published at 1300PCT / 2000GMT 29DEC26 Air Montenegro during Northern summer 2027 season plans to add Tivat \u2013 Skopje route, scheduled on seasonal basis from 03JUN27 to 23SEP27. Embraer E195-E2 aircraft to serve this route twice weekly. 4O190 TIV0830 \u2013 0920SKP 295 1 4O190 TIV1620 \u2013 1710SKP 295 4 4O191 SKP1000 \u2013 1050TIV 295 1 4O191 SKP1750 \u2013 1840TIV 295 4",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 87.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 20,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -293,91 +247,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 90.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 28,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "2bb2153f7b14",
-   "title": "Akasa Air Plans Navi Mumbai \u2013 Jeddah From Jan 2027",
-   "url": "https://www.aeroroutes.com/eng/261228-qpjan27jed",
-   "summary": "Published at 2100PCT 28DEC26 / 0400GMT 29DEC26 Indian carrier Akasa Air from January 2027 plans to add Navi Mumbai \u2013 Jeddah route, when it resumes overall service to Jeddah from 11JAN27 at the earliest. Service at Navi Mumbai (NMI) will replace service to/from Mumbai (BOM) with 2 daily flights. QP557 NMI0445 \u2013 0805JED 7M8 D QP559 NMI1735 \u2013 2055JED 7M8 D QP560 JED2155 \u2013 0535+1NMI 7M8 D QP558 JED235",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 88.8,
-   "components": {
-    "tier": 20,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 10.4,
-    "undated": -6,
-    "shock": 18,
-    "page_change": -4
-   },
-   "keywords": [
-    "outbreak",
-    "cholera"
-   ],
-   "shock_terms": [
-    "outbreak"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "bd037ee3e143",
-   "title": "[page changed] ProMED-mail",
-   "url": "https://promedmail.org/",
-   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Tue Dec 29 2026 AVIAN INFLUENZA - INDIA (33): (CHHATTISGARH) CHICKEN, GOVERNMENT POULTRY F",
-   "kind": "page-change",
-   "source": "ProMED-mail",
-   "source_id": "promed",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": null,
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 87.7,
+   "score": 83.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -408,13 +284,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.7,
+   "score": 83.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -445,13 +321,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.1,
+   "score": 82.5,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.3,
+    "freshness": 14.7,
     "undated": -6
    },
    "keywords": [],
@@ -478,13 +354,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.1,
+   "score": 82.5,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 19.3,
+    "freshness": 14.7,
     "undated": -6
    },
    "keywords": [],
@@ -511,259 +387,51 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.8,
+   "score": 82.2,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "frequency",
-    "airline",
-    "franc"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "6e00261a8311",
-   "title": "Polaris Airlines NW26 Network Changes",
-   "url": "https://www.aeroroutes.com/eng/261229-z9nw26",
-   "summary": "Published at 0000PCT / 0700GMT 29DEC26 Moldova\u2019s Polaris Airlines earlier month launched 4 additional new routes, focusing on service to Germany and France. Planned network additions include the following: Chisinau \u2013 Berlin 12DEC26 \u2013 09JAN27 2 weekly Chisinau \u2013 Dusseldorf eff 10DEC26 3 weekly (2 weekly 12JAN27 \u2013 27MAR27) Chisinau \u2013 Frankfurt eff 11DEC26 3 weekly Chisinau \u2013 Paris Charles de Gaulle ",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "route",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "6e16541e78f0",
-   "title": "UNI Air to Resume Taipei \u2013 Chongqing Flights in NS27",
-   "url": "https://www.aeroroutes.com/eng/261228-b7ns27ckg",
-   "summary": "Published at 2200PCT 28DEC26 / 0500GMT 29DEC26 UNI Air at the launch of Northern summer 2027 season plans to resume Taipei Taoyuan \u2013 Chongqing flight, last served until 2020. The airline currently lists 2 weekly flights from 29MAR27, operated by EVA Air Airbus A321 aircraft, subject to regulatory approval. Reservations for this route are available as of 0400GMT 29DEC26. B7193 TPE0815 \u2013 1135CKG 321",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
+    "category": 4,
     "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "d08fc2b50171",
-   "title": "Semaine \u00c9pid\u00e9miologique 50. R\u00e9union du 23 D\u00e9cembre 2026",
-   "url": "https://insp.cd/semaine-epidemiologique-50-reunion-du-23-decembre-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "ed7e805ad9ea",
-   "title": "Semaine \u00c9pid\u00e9miologique 49. R\u00e9union du 16 D\u00e9cembre 2026",
-   "url": "https://insp.cd/semaine-epidemiologique-49-reunion-du-16-decembre-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "83a5e0bfa652",
-   "title": "Semaine \u00c9pid\u00e9miologique 48. R\u00e9union du 09 D\u00e9cembre 2026",
-   "url": "https://insp.cd/semaine-epidemiologique-48-reunion-du-09-decembre-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.8,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
-    "relevance": 0,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "c6200e3a9579",
-   "title": "SitRep N\u00b0227/MVE-BDBV/27/12/2026",
-   "url": "https://insp.cd/sitrep-n227-mve-bdbv-27-12-2026",
-   "summary": "",
-   "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
-   "country": "GLOBAL",
-   "category": "health",
-   "segments": [
-    "City",
-    "Bush"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 86.2,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 1.2,
-    "relevance": 32,
-    "freshness": 0.0,
+    "relevance": 8,
+    "freshness": 19.8,
     "corroborated": 10,
     "shock": 18
    },
    "keywords": [
-    "collapse",
-    "strike",
-    "tourism",
-    "airline",
-    "flight"
+    "strike"
    ],
    "shock_terms": [
     "strike"
    ],
    "dedupe_match": null,
    "dedupe_similarity": 0.12,
-   "id": "fb8a21f59007",
-   "title": "U.S. Strikes on Cuba Disrupt Flights Across the Caribbean",
-   "url": "https://skift.com/2026/12/28/u-s-strikes-on-cuba-disrupt-flights-to-jamaica-mexico-and-venezuela",
-   "summary": "Tourism to Cuba has collapsed. Yet the island remains central to Caribbean aviation, even for airlines that don\u2019t fly to Havana.",
+   "id": "b7e8112a9ce2",
+   "title": "Solve standoffs to avert strikes by civil servants",
+   "url": "https://nation.africa/kenya/blogs-opinion/editorials/solve-standoffs-to-avert-strikes-by-civil-servants--11264372",
+   "summary": "When workers down tools, it is ordinary citizens who suffer a lack of service.",
    "kind": "item",
-   "source": "Skift",
-   "source_id": "tp-skift",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "trade",
+   "country": "KE",
+   "category": "press",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T18:48+03:00",
-   "published": "2026-12-28",
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-30",
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.7,
+   "score": 79.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -793,13 +461,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.7,
+   "score": 79.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -829,50 +497,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 20,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "083804ea1132",
-   "title": "China Airlines NS27 Taichung \u2013 Okinawa Service Changes",
-   "url": "https://www.aeroroutes.com/eng/261228-cins27rmqoka",
-   "summary": "Published at 2300PCT 28DEC26 / 0600GMT 29DEC26 China Airlines in the last few days adjusted operations on Taichung \u2013 Okinawa route for Northern summer 2027 season. As of 28DEC26, the airline is only accepting reservations at highest Economy Class fares: Y / B / M-class, for travel on/after 28MAR27. Further changes remain possible. CI310 RMQ0930 \u2013 1210OKA 738 D CI311 OKA1310 \u2013 1340RMQ 738 D",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 81.7,
+   "score": 77.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10,
     "shock": 18
    },
@@ -904,13 +535,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.7,
+   "score": 77.2,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "undated": -6,
     "shock": 18
    },
@@ -943,13 +574,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.7,
+   "score": 75.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -978,13 +609,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.7,
+   "score": 75.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1014,119 +645,79 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 78.8,
+   "score": 72.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
-    "relevance": 16,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "airline",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "d49ed42b07f4",
-   "title": "Nordwind Airlines 1H27 Moscow \u2013 Pyongyang Operations \u2013 29DEC26",
-   "url": "https://www.aeroroutes.com/eng/261229-n41h27fnj",
-   "summary": "Published at 0200PCT / 0900GMT 29DEC26 Russian carrier Nordwind Airlines in the last few days extended schedule filing for North Korea service in the first half of 2027. As of 29DEC26, available flights for reservations on the airline\u2019s website are showing until April-May 2027, with a mix of dual-class A330-200 and mono-class A330-300. N46107 SVO1845 \u2013 0900+1FNJ 333 29JAN27 N46107 SVO1945 \u2013 1000+1",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.9,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 24,
-    "freshness": 0.5,
-    "corroborated": 10
-   },
-   "keywords": [
-    "suspend",
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "787c72e18d91",
-   "title": "Etihad Replaces Air Seychelles on Abu Dhabi \u2013 Seychelles Service in Feb 2027",
-   "url": "https://www.aeroroutes.com/eng/261228-eyhmfeb27",
-   "summary": "Published at 1500PCT / 2200GMT 28DEC26 Etihad in recent schedule update revised planned service suspension on Abu Dhabi \u2013 Mahe Island (Seychelles) route. As of 27DEC26, the airline plans to suspend this route from 14JAN27 to 07FEB27, a well as 03MAR27 \u2013 07MAR27. The carrier previously planned to suspend this route from 11JAN27 for the majority of the first quarter of 2027. The airline will operate",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T03:15+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 76.9,
-   "components": {
-    "tier": 40,
-    "category": 24,
-    "lead": 2.4,
     "relevance": 0,
-    "freshness": 0.5,
+    "freshness": 19.8,
     "corroborated": 10
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "5fcc8a1c72f6",
-   "title": "SitRep N\u00b0226/MVE-BDBV/26/12/2026",
-   "url": "https://insp.cd/sitrep-n226-mve-bdbv-26-12-2026",
-   "summary": "",
+   "dedupe_similarity": 0.12,
+   "id": "bc99a0b4833c",
+   "title": "KLM Outlines HOP! E190 Network in NS27",
+   "url": "https://www.aeroroutes.com/eng/261229-klns27a5",
+   "summary": "Published at 1200PCT / 1900GMT 29DEC26 KLM in recent schedule update gradually filed Embraer E190 operations operated by HOP! Into Northern summer 2027 season. From 01APR27 to 30OCT27, planned HOP! E190 aircraft service for KLM as follows. Amsterdam \u2013 Budapest (except 03JUL27 \u2013 29AUG27) Amsterdam \u2013 Frankfurt (July/August) Amsterdam \u2013 Glasgow (July/August) Amsterdam \u2013 Lyon Amsterdam \u2013 Munich (excep",
    "kind": "item",
-   "source": "INSP RDC \u2014 Ebola daily situation reports (SitRep)",
-   "source_id": "cd-insp-sitrep",
-   "tier": 1,
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
    "country": "GLOBAL",
-   "category": "health",
+   "category": "aviation-tracker",
    "segments": [
-    "City",
-    "Bush"
+    "city",
+    "bush",
+    "beach"
    ],
-   "first_seen": "2026-12-29T03:15+03:00",
+   "first_seen": "2026-12-30T00:52+03:00",
    "published": "2026-12-29",
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.7,
+   "score": 72.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "30745b8e9414",
+   "title": "KLM NS27 Leased German Airways E190 Network",
+   "url": "https://www.aeroroutes.com/eng/261229-klns27gq",
+   "summary": "Published at 1100PCT / 1800GMT 29DEC26 KLM in recent schedule update gradually filed leased German Airways Embraer E190 schedule during Northern summer 2027 season. Planned German Airways E190 operational network for the period of 01APR27 \u2013 30OCT27 as follows. Amsterdam \u2013 Aalborg Amsterdam \u2013 Aberdeen (July/August) Amsterdam \u2013 Basel/Mulhouse Amsterdam \u2013 Brussels Amsterdam \u2013 Cardiff Amsterdam \u2013 Duss",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-29",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 71.2,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 4,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1155,121 +746,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "1f25ac71c725",
-   "title": "Polaris Airlines Adds London / Nice in NS27",
-   "url": "https://www.aeroroutes.com/eng/261229-z9ns27",
-   "summary": "Published at 0100PCT / 0800GMT 29DEC26 Polaris Airlines during Northern summer 2027 season plans to launch 2 new routes, including service to London and Nice. Chisinau \u2013 London Stansted eff 28MAR27 3 weekly A320 Z9783 RMO1240 \u2013 1410STN 320 6 Z9783 RMO1950 \u2013 2120STN 320 27 Z9784 STN1510 \u2013 2030RMO 320 6 Z9784 STN2220 \u2013 0340+1RMO 320 27 Chisinau \u2013 Nice eff 28MAR27 3 weekly A320 Z9747 RMO1220 \u2013 1410NC",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "flight"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "253dc1b58178",
-   "title": "Air India early-March 2027 Boeing 777 Delhi \u2013 Colombo Flight",
-   "url": "https://www.aeroroutes.com/eng/261228-aimar27cmb",
-   "summary": "Published at 2000PCT 28DEC26 / 0300GMT 29DEC26 Air India in March 2027 schedules one-time Boeing 777-300ER aircraft service to Sri Lanka, operating on Delhi \u2013 Colombo route. The 777-300ER to operate following schedules on 06MAR27. AI277 DEL0030 \u2013 0410CMB 77W AI286 CMB0540 \u2013 0910DEL 77W",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 74.8,
-   "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 12,
-    "freshness": 10.4,
-    "corroborated": 10
-   },
-   "keywords": [
-    "route",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "141e15497d44",
-   "title": "Qatar Airways Expands Philippine Airlines Codeshare From Dec 2026",
-   "url": "https://www.aeroroutes.com/eng/261228-qrprcodeshare",
-   "summary": "Published at 1800PCT 28DEC26 / 0100GMT 29DEC26 Qatar Airways earlier this month expanded codeshare partnership with Philippine Airlines, covering 3 international routes to/from Manila. Following codeshare routes went into effect since mid-December 2026. Qatar Airways operated by Philippine Airlines Manila \u2013 Bangkok Suvarnabhumi Manila \u2013 Ho Chi Minh City Manila \u2013 Kuala Lumpur",
-   "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 73.9,
+   "score": 69.4,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 16,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1297,89 +780,16 @@
    ],
    "first_seen": "2026-12-29T20:19+03:00",
    "published": "2026-12-29",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 73.4,
-   "components": {
-    "tier": 40,
-    "category": 32,
-    "lead": 12.0,
-    "relevance": 8,
-    "freshness": 10.4,
-    "stale_trap": -25,
-    "page_change": -4
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "921a6158cae5",
-   "title": "[page changed] Federal Register \u2014 CDC notices",
-   "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest",
-   "summary": "Federal Register Documents published on or after 11/29/2026 and from Centers for Disease Control and Prevention https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=centers-for-disease-control-and-prevention&order=newest Mon, 28 Dec 2026 05:00:00 GMT The documents in this feed originate from FederalRegister.gov which displays an unofficial web version of the daily Fe",
-   "kind": "page-change",
-   "source": "Federal Register \u2014 CDC notices",
-   "source_id": "us-fedreg-cdc",
-   "tier": 1,
-   "country": "REG",
-   "category": "advisory",
-   "segments": [
-    "city",
-    "bush"
-   ],
-   "first_seen": "2026-12-29T12:13+03:00",
-   "published": "2026-12-17",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 72.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 10.4,
-    "corroborated": 10,
-    "shock": 18
-   },
-   "keywords": [
-    "strike"
-   ],
-   "shock_terms": [
-    "strike"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "ffd5fdae14ae",
-   "title": "Kenya Breaks Silence on U.S. Strikes in Cuba",
-   "url": "https://www.kenyans.co.ke/news/130575-kenya-urges-us-halt-further-strikes-cuba-warns-humanitarian-crisis",
-   "summary": "On Monday, the U.S. launched predawn airstrikes on a naval shipyard in Havana, prompting Cuba to sever diplomatic ties and vow resistance as President Donald Trump warned of further action.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-29T12:14+03:00",
-   "published": "2026-12-29",
-   "verdict": "CONSIDER"
-  },
-  {
-   "score": 72.7,
+   "score": 68.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 19.3,
+    "freshness": 14.8,
     "corroborated": 10
    },
    "keywords": [
@@ -1407,44 +817,624 @@
    ],
    "first_seen": "2026-12-29T20:19+03:00",
    "published": "2026-12-29",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 72.4,
+   "score": 67.8,
    "components": {
-    "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 20,
-    "freshness": 0.0,
-    "corroborated": 10
+    "tier": 40,
+    "category": 13,
+    "lead": 6.0,
+    "relevance": 0,
+    "freshness": 14.8,
+    "undated": -6
    },
-   "keywords": [
-    "route",
-    "seat",
-    "franc"
-   ],
+   "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "2b2a281479e3",
-   "title": "Air France NS27 Beijing Aircraft Changes",
-   "url": "https://www.aeroroutes.com/eng/261228-afns27pek",
-   "summary": "Published at 1000PCT / 1700GMT 28DEC26 Air France during Northern summer 2027 season schedules aircraft changes on Paris Charles de Gaulle \u2013 Beijing Capital route, with the addition of 324-seater Airbus A350-900 aircraft from 24MAY27, replacing 787-9. The A350 operates this route on daily basis. AF202 CDG2250 \u2013 1555+1PEK 359 D AF201 PEK2305 \u2013 0600+1CDG 359 D",
+   "dedupe_similarity": 0.17,
+   "id": "c065150ad8d3",
+   "title": "Announcements ADDENDUM TO THE INVITATION TO A STAKEHOLDERS&#39; CONSULTATIVE MEETING ON DRAFT CIVIL AVIATION REGULATIONS - 29 December, 2026",
+   "url": "https://www.tcaa.go.tz/announcements/addendum-to-the-invitation-to-a-stakeholders-consultative-meeting-on-draft-civil-aviation-regulations",
+   "summary": "",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
-   "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "source": "Tanzania Civil Aviation Authority",
+   "source_id": "tz-tcaa",
+   "tier": 1,
+   "country": "TZ",
+   "category": "aviation",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-28T23:03+03:00",
-   "published": "2026-12-28",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-29T20:18+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 67.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 16,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "advisory",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "bb2b40dd431a",
+   "title": "AIDA launches Craft Africa to take African artisans from workshop to global markets",
+   "url": "https://voyagesafriq.com/2026/12/29/aida-launches-craft-africa-to-take-african-artisans-from-workshop-to-global-markets",
+   "summary": "African Investment Development Advisory (AIDA) Maroc has launched Craft Africa, the African Facility for Craft, Creative Industries and Heritage, an initiative designed to help African artisans and small creative businesses [\u2026] The post AIDA launches Craft Africa to take African artisans from workshop to global markets appeared first on Voyages Afriq .",
+   "kind": "item",
+   "source": "VoyagesAfriq",
+   "source_id": "tp-voyagesafriq",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "attack",
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "dea87f797bf3",
+   "title": "News By Muhamadi Matovu | Dec 28, 2026 8. Uganda-Led NAM Condemns US Strikes on Cuba, Calls for Halt to Attacks",
+   "url": "https://nilepost.co.ug/news/397181/uganda-led-nam-condemns-us-strikes-on-cuba-calls-for-halt-to-attacks",
+   "summary": "",
+   "kind": "item",
+   "source": "Nile Post (Uganda)",
+   "source_id": "ug-nilepost",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:53+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 65.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "4e0ca7d36784",
+   "title": "How to Choose the Best AI Guest Messaging Software for Hotels in 2027",
+   "url": "https://www.hospitalitynet.org/whitepaper/4136256/how-to-choose-the-best-ai-guest-messaging-software-for-hotels-in-2027",
+   "summary": "A buyer's guide to AI hotel guest messaging platforms covering channel coverage, PMS read/write depth, pricing models, setup timelines, and a seven-message vendor test framework.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-30",
+   "verdict": "weak"
+  },
+  {
+   "score": 65.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "aeef7ab12cef",
+   "title": "How Dream Inn Santa Cruz Drives Revenue and Keeps Guests Informed With Digital Compendium",
+   "url": "https://www.hospitalitynet.org/casestudy/4136004/how-dream-inn-santa-cruz-drives-revenue-and-keeps-guests-informed-with-digital-compendium",
+   "summary": "Dream Inn Santa Cruz saw a 48% increase in upsell requests in the first month after deploying Canary's Digital Compendium, which lets guests access hotel info and request add-ons via QR code.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 64.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "19076d84bbb9",
+   "title": "We must invest in biosafety for best results",
+   "url": "https://nation.africa/kenya/blogs-opinion/blogs/we-must-invest-in-biosafety-for-best-results--11264158",
+   "summary": "Are our regulatory systems prepared to ensure scientific innovation translates into meaningful...",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T00:52+03:00",
+   "published": "2026-12-30",
+   "verdict": "weak"
+  },
+  {
+   "score": 63.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.17,
+   "id": "795ca9462df7",
+   "title": "Francis Atwoli: Why Edwin Sifuna won't win 2027 election",
+   "url": "https://nation.africa/kenya/videos/francis-atwoli-why-edwin-sifuna-won-t-win-2027-election--11263406",
+   "summary": "",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 8,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "rooms",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "a8fc4a82606e",
+   "title": "How Gaiarooms went from one pilot to more than 80 properties on Pricepoint",
+   "url": "https://www.hospitalitynet.org/casestudy/4136255/how-gaiarooms-went-from-one-pilot-to-more-than-80-properties-on-pricepoint",
+   "summary": "Spanish operator Gaiarooms grew from one Pricepoint pilot in 2023 to 80+ properties, with nine early adopters earning 13.8% more revenue in their first year on the platform.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.4,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 3.6,
+    "relevance": 8,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "8957380cc559",
+   "title": "The Hotel Industry Does Not Need Another AI Revolution. It Needs a Revolution in Thinking.",
+   "url": "https://www.hospitalitynet.org/opinion/4136254/the-hotel-industry-does-not-need-another-ai-revolution-it-needs-a-revolution-in-thinking",
+   "summary": "The author argues hotels must shift from transaction-processing to understanding guest intent, using AI to surface hidden signals and empower employees rather than simply automate existing processes.",
+   "kind": "item",
+   "source": "Hospitality Net \u2014 Africa announcements",
+   "source_id": "dev-hospitalitynet-africa",
+   "tier": 2,
+   "country": "REG",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "airport",
+    "flight",
+    "passenger"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "96f67176033c",
+   "title": "Suresh Kumar Reveals How Aerotel is Transforming Airport Hospitality Across the World",
+   "url": "https://www.travelandtourworld.com/news/article/suresh-kumar-reveals-how-aerotel-is-transforming-airport-hospitality-across-the-world",
+   "summary": "Image Credit: Plaza Premium Group Suresh Kumar, Chief Operating Officer of Plaza Premium Group, highlights Aerotel\u2019s innovative airport hospitality model, combining flexible hourly and overnight stays, efficient housekeeping, compact room designs and integrated lounge services. With a presence across 10 international airports, Aerotel is pursuing expansion in Guangzhou, Muscat, Alicante and Amman,",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta",
+    "airport",
+    "flight",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "fa496bfa336b",
+   "title": "Air France Lists Three Weekly Qu\u00e9bec City to Paris Flights for Summer 2027",
+   "url": "https://www.travelandtourworld.com/news/article/air-france-lists-three-weekly-quebec-city-to-paris-flights-for-summer-2027",
+   "summary": "Image Source- Qu\u00e9bec City International Airport Air France plans to operate three weekly flights from Qu\u00e9bec City to Paris during summer 2027, according to Qu\u00e9bec City Jean Lesage International Airport. The airport lists departures on Mondays, Thursdays and Saturdays within its published schedule period of 14 June to 10 October. The seasonal service will give travellers from Canada direct access t",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 61.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 14.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "strike"
+   ],
+   "shock_terms": [
+    "strike"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "a1848bd8f7c2",
+   "title": "Trump says no immediate plan to strike Iran after talks with Eisenkot",
+   "url": "https://en.igihe.com/news-40/article/trump-says-no-immediate-plan-to-strike-iran-after-talks-with-eisenkot",
+   "summary": "",
+   "kind": "item",
+   "source": "IGIHE (English)",
+   "source_id": "rw-igihe-en",
+   "tier": 2,
+   "country": "RW",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 61.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 14.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "90b02de7d94d",
+   "title": "Iran launches retaliatory missile attack against U.S. military assets in Kuwait",
+   "url": "https://en.igihe.com/news-40/article/iran-launches-retaliatory-missile-attack-against-u-s-military-assets-in-kuwait",
+   "summary": "",
+   "kind": "item",
+   "source": "IGIHE (English)",
+   "source_id": "rw-igihe-en",
+   "tier": 2,
+   "country": "RW",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "rooms",
+    "operator"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "350a6444675a",
+   "title": "How Gaiarooms went from one pilot to more than 80 properties on Pricepoint",
+   "url": "https://www.hospitalitynet.org/casestudy/4136255/how-gaiarooms-went-from-one-pilot-to-more-than-80-properties-on-pricepoint",
+   "summary": "Spanish operator Gaiarooms grew from one Pricepoint pilot in 2023 to 80+ properties, with nine early adopters earning 13.8% more revenue in their first year on the platform.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "hotel",
+    "guest"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.14,
+   "id": "ed5ebe00014c",
+   "title": "The Hotel Industry Does Not Need Another AI Revolution. It Needs a Revolution in Thinking.",
+   "url": "https://www.hospitalitynet.org/opinion/4136254/the-hotel-industry-does-not-need-another-ai-revolution-it-needs-a-revolution-in-thinking",
+   "summary": "The author argues hotels must shift from transaction-processing to understanding guest intent, using AI to surface hidden signals and empower employees rather than simply automate existing processes.",
+   "kind": "item",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
+   "tier": 2,
+   "country": "AFRICA",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 59.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "eta"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "038917826ded",
+   "title": "Details of Billions Kenya is Set to Receive from FIFA",
+   "url": "https://www.kenyans.co.ke/news/130582-kenya-among-211-nations-eligible-ksh832-billion-fifa-football-funding",
+   "summary": "The development comes against the backdrop of financial challenges that have plagued Kenyan football, highlighted by underpaid professionals and underdeveloped facilities.",
+   "kind": "item",
+   "source": "Kenyans.co.ke news",
+   "source_id": "ke-kenyans",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
+  },
+  {
+   "score": 59.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 14.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "election"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.3,
+   "id": "be8044c631e9",
+   "title": "IEBC cleared to proceed with Sh14.3bn election tech tender to Miru",
+   "url": "https://nation.africa/kenya/news/iebc-cleared-to-proceed-with-sh14-3bn-election-tech-tender-to-miru--11263424",
+   "summary": "Review board dismisses separate challenges by Laxton and Smartmatic firms.",
+   "kind": "item",
+   "source": "Nation Africa: Kenya business",
+   "source_id": "ke-nation-business",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-29T20:19+03:00",
+   "published": "2026-12-29",
+   "verdict": "weak"
   }
  ]
 }
