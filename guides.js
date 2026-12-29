@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "zanzibar-arrivals-growth-chain-pipeline-2424-rooms",
+  "title": "Zanzibar's published monthly arrivals are up 9.7 per cent to November. Its chain pipeline for this year and next is listed at 2,424 rooms.",
+  "description": "Iberostar's 358 rooms on Muyuni Beach were reported open by mid-November, with no opening date given, in a market whose arrivals rose 24.5 per cent across 2025 and, on a total summed from the published monthly figures, 9.7 per cent across the first eleven months of 2026. Against that supply sits an argument that Africa's own travellers will absorb it. South Africa, which took 8.1 million arrivals from elsewhere in Africa last year, reports that hotels account for 8.5 per cent of its international bed nights and friends and relatives for 75.6 per cent, a split its statistics give for all international tourists without breaking it out by source region.",
+  "category": "Big Read",
+  "updated": "2026-12-29",
+  "readMins": 8,
+  "image": "img/editions/zanzibar-arrivals-growth-chain-pipeline-2424-rooms.jpg"
+ },
+ {
   "slug": "star-grade-rate-inversion-2027-east-africa",
   "title": "Across seven regions, three-star hotels are asking 5.4 per cent more for the first ten months of 2027 than they actualised in 2026. Five-star hotels are asking slightly less.",
   "description": "Lighthouse's 2027 forecast sets advertised rates for the first ten months of 2027 against what each grade actualised in 2026, and the asking power sits at the bottom of the three grades it reports. It carries no Africa breakdown by grade. In its separate Q4 outlook, Nairobi, the only Kenyan destination covered, went into the quarter with hotel search down a third and its lowest advertised rates nearly a fifth below the same quarter of 2024.",
