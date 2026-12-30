@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-30-evening",
+  "date": "2026-12-30",
+  "dateDisplay": "Wednesday, 30 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Kuwait has lifted its Ebola travel restrictions on Kenya, a week after Kenya declared its outbreak over",
+  "bodyHtml": "<p><strong>Kuwait has lifted its Ebola travel restrictions on Kenya, a week after Kenya declared its outbreak over</strong><br><em>🌆 Evening Wrap · Wed 30 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Kuwait has lifted its Ebola travel restrictions on Kenya, a week after Kenya declared its outbreak over</span></p>\n<p>Kenya&#x27;s Foreign Affairs PS, Korir Sing&#x27;Oei, said today that Kuwait had notified Nairobi formally <strong>(The Star, 30 Dec)</strong>. Anyone who had been in Kenya had to spend 21 days in an Ebola-free third country before entering Kuwait <strong>(Kenyans.co.ke, 30 Dec)</strong>. No effective date was given, and we have not seen Kuwait&#x27;s own notice.</p>\n<p><strong>Saudi Arabia has not moved.</strong> It still bars anyone who was in Kenya in the previous 21 days. Sing&#x27;Oei said today that talks have run for a month and may take longer <strong>(Mwakilishi, 30 Dec)</strong>.</p>\n<p>As we read it, a Kuwait resident can now holiday in Kenya and fly straight home. A guest going on to Jeddah cannot.</p>\n<p><span class=\"sowhat\">🎯 So what: send January rates to your Kuwait agents tomorrow, and ask each for the airline&#x27;s written confirmation before you take a deposit. Refuse any Kenya and Saudi itinerary.</span><br><span class=\"tagline\">🏷 Beach, Bush, City | Kenya | Reported | impact:demand</span></p>\n<p><span class=\"item-head\">2️⃣ Sentrim says its Kenyan camps were about 80% full over the holidays, mostly with residents booking late</span></p>\n<p>That covers the Mara, Amboseli, Tsavo and Elementaita <strong>(The Standard, 30 Dec)</strong>. It is one group&#x27;s figure, not the market&#x27;s. Managing director Paren Hirani says Kenya has become a &quot;one-off destination&quot; for foreign guests, and some price it, then book Tanzania.</p>\n<p>The Mara&#x27;s non-resident fee halves on Friday, from US$200 to US$100 a day, until 30 June <strong>(Narok County Finance Act 2023)</strong>. For two people over three days, that is US$600 off the bill.</p>\n<p><span class=\"sowhat\">🎯 So what: email your 2024 and 2025 foreign guests a January to March Mara price this week, with the US$100 fee on its own line.</span><br><span class=\"tagline\">🏷 Bush | Kenya, Tanzania | Reported | impact:watch</span></p>\n<p><span class=\"item-head\">3️⃣ Uganda&#x27;s police have 3,846 requests for New Year fireworks and will cap each display at five minutes</span></p>\n<p>Only a licensed blaster acting for an approved applicant may fire them. Displays must be announced first on local radio and in newspapers <strong>(New Vision and Nile Post, 30 Dec)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: before noon tomorrow, have the approval and the blaster&#x27;s licence printed at reception, and book the radio notice. No approval, no fireworks.</span><br><span class=\"tagline\">🏷 City, Beach | Uganda | Confirmed | impact:risk</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>🇷🇼 HeadFam Africa is building a 12-room lodge in Gakenke for Rwf2.96bn, due July 2027. Planned rates are Rwf1.48m to Rwf5.92m a night <strong>(IGIHE, 29 Dec)</strong>.<br>🇰🇪 Still due near Nairobi&#x27;s main airport in 2027: Courtyard by Marriott, 180 rooms, and Radisson, 200 <strong>(Business Daily, 29 Dec)</strong>.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 Every tourism licence expires tomorrow. We found no 2027 renewal notice today; last year&#x27;s came on 18 December <strong>(Tourism Regulatory Authority)</strong>.<br>🇰🇪 Hotel grading moves to Central and Mount Kenya on 11 January; 762 venues qualify nationally <strong>(The Standard, 30 Dec)</strong>.<br>🇰🇪 Staff must file 2026 tax returns by 30 April, not 30 June <strong>(KRA, via Tech-ish, 23 Dec)</strong>.<br>🇺🇬 Lake Bunyonyi had 11 drownings from July to November, an MP told Parliament <strong>(Nile Post, 30 Dec)</strong>. Lodges: no life jacket, no canoe.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇷🇼 Hotels and bars may trade 24 hours a day until 18 January <strong>(RDB notice, 16 Dec, via IGIHE)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> The four gazettes&#x27; late-December issues, hotelsafrica.org, and RDB&#x27;s gorilla permit notice.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-30-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-30-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-29-evening",
   "date": "2026-12-29",
   "dateDisplay": "Tuesday, 29 December 2026",
@@ -1666,6 +1675,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Kuwait has lifted its Ebola travel restrictions on Kenya, a week after Kenya declared its outbreak over",
+  "body": "Kenya's Foreign Affairs PS, Korir Sing'Oei, said today that Kuwait had notified Nairobi formally *(The Star, 30 Dec)*. Anyone who had been in Kenya had to spend 21 days in an Ebola-free third country before entering Kuwait *(Kenyans.co.ke, 30 Dec)*. No effective date was given, and we have not seen Kuwait's own notice. **Saudi Arabia has not moved.** It still bars anyone who was in Kenya in the previous 21 days. Sing'Oei said today that talks have run for a month and may take longer *(Mwakilishi, 30 Dec)*. As we read it, a Kuwait resident can now holiday in Kenya and fly straight home. A guest going on to Jeddah cannot.",
+  "sowhat": "🎯 So what: send January rates to your Kuwait agents tomorrow, and ask each for the airline's written confirmation before you take a deposit. Refuse any Kenya and Saudi itinerary.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Reported",
+  "impact": "+demand",
+  "impactClass": "demand",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-30-evening",
+  "date": "2026-12-30",
+  "dateDisplay": "Wednesday, 30 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Sentrim says its Kenyan camps were about 80% full over the holidays, mostly with residents booking late",
+  "body": "That covers the Mara, Amboseli, Tsavo and Elementaita *(The Standard, 30 Dec)*. It is one group's figure, not the market's. Managing director Paren Hirani says Kenya has become a \"one-off destination\" for foreign guests, and some price it, then book Tanzania. The Mara's non-resident fee halves on Friday, from US$200 to US$100 a day, until 30 June *(Narok County Finance Act 2023)*. For two people over three days, that is US$600 off the bill.",
+  "sowhat": "🎯 So what: email your 2024 and 2025 foreign guests a January to March Mara price this week, with the US$100 fee on its own line.",
+  "segments": [
+   "bush"
+  ],
+  "countries": "Kenya, Tanzania",
+  "confidence": "Reported",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2026-12-30-evening",
+  "date": "2026-12-30",
+  "dateDisplay": "Wednesday, 30 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Uganda's police have 3,846 requests for New Year fireworks and will cap each display at five minutes",
+  "body": "Only a licensed blaster acting for an approved applicant may fire them. Displays must be announced first on local radio and in newspapers *(New Vision and Nile Post, 30 Dec)*.",
+  "sowhat": "🎯 So what: before noon tomorrow, have the approval and the blaster's licence printed at reception, and book the radio notice. No approval, no fireworks.",
+  "segments": [
+   "city",
+   "beach"
+  ],
+  "countries": "Uganda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-30-evening",
+  "date": "2026-12-30",
+  "dateDisplay": "Wednesday, 30 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Rwanda cuts the gorilla permit for foreign visitors to US$1,050 from November to May, in 2027 and 2028",
   "body": "That is 30% off US$1,500. June to October stays at full price *(KT Press, 28 Dec, reporting the Rwanda Development Board)*. Rwandans pay RWF 250,000, other East Africans US$200 and other Africans US$500, so those rates do not lapse on Thursday as our rules page warned. **Check one thing before you quote it.** KT Press calls this the first discount for foreigners. RDB's booking site already took 30% off in those months for guests who spent two nights in Akagera or Nyungwe, and it still showed that condition this morning. KT Press lists only a passport. We could not find RDB's own notice. If the condition has gone, Akagera and Nyungwe lodges lose a selling point. Uganda's US$800 permit, US$700 cheaper than Rwanda's until now, is only US$250 cheaper in most of those months *(our arithmetic)*.",
@@ -10580,4 +10649,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-30 08:57";
+window.BUILT_AT = "2026-12-30 16:10";

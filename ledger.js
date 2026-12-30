@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-30 08:59",
+ "updated": "2026-12-30 16:11",
  "stats": {
-  "total": 318,
-  "open": 147,
+  "total": 320,
+  "open": 149,
   "resolved": 164,
   "correct": 119,
   "partial": 2,
@@ -1276,6 +1276,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P329",
+   "made_date": "2026-12-30",
+   "edition": "pulse-2026-12-30-evening",
+   "claim": "Kenya's Tourism Regulatory Authority will accept 2027 licence renewals without penalty after 31 January 2027, as it did for 2026 when it moved the deadline to 28 February",
+   "resolution_criteria": "A TRA notice or reputable Kenyan press report published by 28 Feb 2027 sets or extends the 2027 renewal deadline to a date after 31 Jan 2027 = correct. A stated deadline on or before 31 Jan 2027 with no extension, or no notice found by 28 Feb 2027 = incorrect",
+   "resolve_by": "2027-02-28",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://tra.go.ke/wp-content/uploads/2026/01/NOTICE-TO-TOURISM-STAKEHOLDERS-1.pdf",
+   "overdue": false
+  },
+  {
    "id": "P285",
    "made_date": "2026-12-08",
    "edition": "pulse-2026-12-08-evening",
@@ -2201,6 +2217,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://allafrica.com/stories/202611180186.html",
+   "overdue": false
+  },
+  {
+   "id": "P330",
+   "made_date": "2026-12-30",
+   "edition": "pulse-2026-12-30-evening",
+   "claim": "HeadFam Africa's 12-room lodge in Gakenke, Rwanda will not be open to paying guests by 31 July 2027, the month its construction is due to finish, because land purchase was still incomplete in December 2026",
+   "resolution_criteria": "IGIHE, The New Times, KT Press, RDB or the developer reports by 31 Jul 2027 that the lodge has opened to paying guests = incorrect; no such report by that date = correct",
+   "resolve_by": "2027-07-31",
+   "market": "RW",
+   "segment": "Bush",
+   "confidence": "Early signal",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://en.igihe.com/tourism/article/gakenke-to-get-rwf2-96-billion-five-star-eco-lodge-overlooking-volcanoes",
    "overdue": false
   },
   {
