@@ -4,6 +4,8 @@ slug: kenya-classification-counties-with-a-date
 description: The Tourism Regulatory Authority's October notice sets three phases running to 15 February. It names Nairobi, Kiambu, Nakuru and Baringo, and leaves the Central and Mount Kenya counties of the third phase unlisted. On an undated county bed table carried in the Tourism Research Institute's 2024 report and sourced to the Authority, the counties holding the coast, the southern safari circuit and Samburu account for a third of the beds on that table, and none is named anywhere in the schedule. Regulation 14(1) of the 2025 regulations, on the text read for this piece, added an offence of not submitting to the exercise that the 2014 regulations did not carry. The maximum fine is smaller than the fee for taking part.
 category: Big Read
 updated: 2026-12-30
+image: "img/editions/kenya-classification-counties-with-a-date.jpg"
+image_credit: "Photograph: Onyango George / EA Hospitality Pulse"
 ---
 "KAHC fully supports TRA's structured drive to classify and grade hospitality facilities," Maureen Awuor Obunga, who chairs the Kenya Association of Hotelkeepers and Caterers in Kilifi, told The Standard on Monday. Dr Sam Ikwaye, who chairs the Mombasa Tourism Council, put the case plainly in the same piece: "A rating is a promise to the guest, and it must reflect the facilities, safety, service and overall experience." Isaac Rodrot, a veteran investor in Malindi, and Janet Chamia, who runs holiday apartments in Nyali, also spoke to it. Malindi sits in Kilifi and Nyali in Mombasa, so between the four of them that is two counties, and neither is on the calendar.
 
