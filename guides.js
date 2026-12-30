@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "kenya-classification-counties-with-a-date",
+  "title": "Kenya's hotel classification notice names four counties. They hold 28.5 per cent of the beds on the regulator's own table.",
+  "description": "The Tourism Regulatory Authority's October notice sets three phases running to 15 February. It names Nairobi, Kiambu, Nakuru and Baringo, and leaves the Central and Mount Kenya counties of the third phase unlisted. On an undated county bed table carried in the Tourism Research Institute's 2024 report and sourced to the Authority, the counties holding the coast, the southern safari circuit and Samburu account for a third of the beds on that table, and none is named anywhere in the schedule. Regulation 14(1) of the 2025 regulations, on the text read for this piece, added an offence of not submitting to the exercise that the 2014 regulations did not carry. The maximum fine is smaller than the fee for taking part.",
+  "category": "Big Read",
+  "updated": "2026-12-30",
+  "readMins": 9,
+  "image": "img/editions/kenya-classification-counties-with-a-date.jpg"
+ },
+ {
   "slug": "zanzibar-arrivals-growth-chain-pipeline-2424-rooms",
   "title": "Zanzibar's published monthly arrivals are up 9.7 per cent to November. Its chain pipeline for this year and next is listed at 2,424 rooms.",
   "description": "Iberostar's 358 rooms on Muyuni Beach were reported open by mid-November, with no opening date given, in a market whose arrivals rose 24.5 per cent across 2025 and, on a total summed from the published monthly figures, 9.7 per cent across the first eleven months of 2026. Against that supply sits an argument that Africa's own travellers will absorb it. South Africa, which took 8.1 million arrivals from elsewhere in Africa last year, reports that hotels account for 8.5 per cent of its international bed nights and friends and relatives for 75.6 per cent, a split its statistics give for all international tourists without breaking it out by source region.",
