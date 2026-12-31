@@ -1,19 +1,50 @@
 {
- "generated": "2026-12-31T00:30:47+03:00",
+ "generated": "2026-12-31T05:17:21+03:00",
  "slot": "morning",
  "window_start": 1798642800,
- "observations_in_window": 182,
- "deduped_against": 25,
+ "observations_in_window": 246,
+ "deduped_against": 22,
  "candidates": [
   {
-   "score": 100.4,
+   "score": 91.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.8,
-    "corroborated": 10,
+    "freshness": 19.8,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "0295fc594f63",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":77,\"results\":[{\"agencies\":[{\"raw_name\":\"National Oceanic and Atmospheric Administration\",\"name\":\"National Oceanic and Atmospheric Administration\",\"id\":361,\"url\":\"https://www.federalregister.gov/agencies/national-oceanic-and-atmospheric-administration\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/361\",\"parent_id\":54,\"slug\":\"national-oceanic-and-atmospheric-administration\"}],",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2026-12-31T05:15+03:00",
+   "published": "2026-12-29",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 85.1,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 13.5,
     "page_change": -4
    },
    "keywords": [],
@@ -39,14 +70,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.5,
+   "score": 81.2,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 14.9,
-    "corroborated": 10,
+    "freshness": 9.6,
     "page_change": -4
    },
    "keywords": [],
@@ -72,20 +102,20 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 64.4,
+   "score": 59.1,
    "components": {
     "tier": 40,
     "category": 12,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 13.5,
     "undated": -6,
     "page_change": -4
    },
    "keywords": [],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.11,
+   "dedupe_similarity": 0.0,
    "id": "b2bc55ed3115",
    "title": "[page changed] Airlink news",
    "url": "https://www.flyairlink.com/",
@@ -106,13 +136,50 @@
    "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 93.3,
+   "score": 92.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "vat",
+    "route",
+    "flight"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "d895dae23a57",
+   "title": "Viva Aerobus Jan 2027 Mexico City Santa Lucia \u2013 US Flights",
+   "url": "https://www.aeroroutes.com/eng/261230-vbjan27us",
+   "summary": "Published at 1400PCT / 2100GMT 30DEC26 Viva Aerobus in recent schedule update filed 7 US routes from Mexico City Santa Lucia for the month of January 2027 on limited time basis, on board Airbus A320 aircraft. These services are not available for reservations. Specified dates below are for the month of January 2027, based on schedule filing as of 27DEC26, and based on Mexico departure. Mexico City ",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 88.0,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "undated": -6,
     "shock": 18,
     "page_change": -4
@@ -125,7 +192,7 @@
     "outbreak"
    ],
    "dedupe_match": null,
-   "dedupe_similarity": 0.11,
+   "dedupe_similarity": 0.0,
    "id": "522135a71976",
    "title": "[page changed] ProMED-mail",
    "url": "https://promedmail.org/",
@@ -146,13 +213,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 91.3,
+   "score": 86.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 24,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -184,13 +251,85 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.2,
+   "score": 84.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "b67db2387a34",
+   "title": "Austrian Removes 2 European Routes in NS27",
+   "url": "https://www.aeroroutes.com/eng/261230-osns27eu",
+   "summary": "Published at 1900PCT 30DEC26 / 0200GMT 31DEC26 Austrian Airlines in recent schedule update removed 2 European routes for Northern summer 2027 season. Following routes previously scheduled from 28MAR27 have been removed. Vienna \u2013 Alicante 2 weekly Vienna \u2013 Palermo 3 weekly",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 84.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route",
+    "airline"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "a204c1133ec6",
+   "title": "Air Tanzania 2Q27 Moscow Routing Changes",
+   "url": "https://www.aeroroutes.com/eng/261230-tc2q27vko",
+   "summary": "Published at 1500PCT / 2200GMT 30DEC26 Air Tanzania in the second quarter of 2027 schedules routing changes for Russia service, on board Boeing 787-8 aircraft. From 24MAY27 to 30JUN27, the airline operates Dar es Salaam \u2013 Moscow Vnukovo \u2013 Zanzibar \u2013 Dar es Salaam routing, instead of Dar es Salaam \u2013 Zanzibar \u2013 Moscow Vnukovo vv. This route is served 3 times weekly. TC422 DAR2125 \u2013 0840+1VKO 788 135",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 82.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 18.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -221,13 +360,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 87.2,
+   "score": 82.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 18.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -258,13 +397,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.6,
+   "score": 81.3,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 13.5,
     "undated": -6
    },
    "keywords": [],
@@ -291,13 +430,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 86.2,
+   "score": 80.9,
    "components": {
     "tier": 40,
     "category": 17,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 18.8,
+    "freshness": 13.5,
     "undated": -6
    },
    "keywords": [
@@ -326,13 +465,118 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.6,
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "1c2a99435e20",
+   "title": "SWISS Removes 7 Geneva Routes in NS27",
+   "url": "https://www.aeroroutes.com/eng/261230-lxns27gva",
+   "summary": "Published at 1800PCT 30DEC26 / 0100GMT 31DEC26 Swiss International Air Lines (SWISS) in recent schedule update filed changes to its European network for Northern summer 2027 season. Following routes have been removed, based on schedule filing comparison 04OCT26 vs 27DEC26. Geneva \u2013 Ibiza Geneva \u2013 Prishtina Geneva \u2013 Rhodes Geneva \u2013 Thessaloniki Geneva \u2013 Thira Geneva \u2013 Valencia Geneva \u2013 Zakynthos",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.11,
+   "id": "f563b1395d7a",
+   "title": "Vueling NS27 Ibiza Network Additions",
+   "url": "https://www.aeroroutes.com/eng/261230-vyns27ibz",
+   "summary": "Published at 1701PCT 30DEC26 / 0001GMT 31DEC26 Vueling during Northern summer 2027 season is adding a pair of routes at Ibiza , with service to Palermo and Zaragoza scheduled. Ibiza \u2013 Palermo 15JUN27 \u2013 12SEP27 2 weekly A320 VY3590 IBZ1050 \u2013 1245PMO 320 7 VY3590 IBZ1630 \u2013 1825PMO 320 2 VY3591 PMO1330 \u2013 1540IBZ 320 7 VY3591 PMO1910 \u2013 2120IBZ 320 2 Ibiza \u2013 Zaragoza 14JUN27 \u2013 09SEP27 2 weekly A320 VY3",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 80.2,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 8,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "route"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "5c8356e137e3",
+   "title": "Chalair Adds Seo De Urgel \u2013 Palma de Mallorca Service in 1Q27",
+   "url": "https://www.aeroroutes.com/eng/261230-ce1q27leupmi",
+   "summary": "Published at 1600PCT / 2300GMT 30DEC26 French carrier Chalair earlier this month filed schedule for additional route at Seo De Urgel , as the carrier schedules 2 weekly Seo De Urgel \u2013 Palma de Mallorca route from 01JAN27, on board ATR42 aircraft. CE2033 LEU1235 \u2013 1355PMI AT4 15 CE2034 PMI1435 \u2013 1555LEU AT4 15",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "CONSIDER"
+  },
+  {
+   "score": 79.4,
    "components": {
     "tier": 40,
     "category": 15,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 13.6,
     "undated": -6
    },
    "keywords": [],
@@ -359,13 +603,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 84.6,
+   "score": 79.3,
    "components": {
     "tier": 40,
     "category": 15,
     "lead": 16.8,
     "relevance": 0,
-    "freshness": 18.8,
+    "freshness": 13.5,
     "undated": -6
    },
    "keywords": [],
@@ -392,13 +636,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.3,
+   "score": 78.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -429,13 +673,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.3,
+   "score": 78.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -466,13 +710,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.3,
+   "score": 78.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 16,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -503,13 +747,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 79.3,
+   "score": 74.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 12,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -539,13 +783,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 76.3,
+   "score": 71.0,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -577,13 +821,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 75.3,
+   "score": 70.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -613,13 +857,156 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 71.3,
+   "score": 68.2,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "capacity",
+    "franc"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "977457abdf24",
+   "title": "\ud83d\udfe5 UGANDA\u2019S FIRST OIL FLOWS JANUARY 22",
+   "url": "https://www.independent.co.ug/%f0%9f%9f%a5-ugandas-first-oil-flows-january-22",
+   "summary": "The project, operated by China\u2019s CNOOC Uganda Ltd, is expected to begin with an initial production capacity of 40,000 barrels per day. Production at the larger Tilenga project, operated by France\u2019s TotalEnergies E&P Uganda, is expected to follow in April 2027, with a projected capacity of 190,000 barrels per day. Kampala, Uganda | \u2026 The post \ud83d\udfe5 UGANDA\u2019S FIRST OIL FLOWS JANUARY 22 appeared first on ",
+   "kind": "item",
+   "source": "The Independent (Uganda)",
+   "source_id": "ug-independent",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-30",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.0,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 1.2,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax",
+    "investment"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.18,
+   "id": "20a0f1881a51",
+   "title": "Tanzania Invites Tax Reform Proposals for 2027/28 Budget by 28 February 2027",
+   "url": "https://www.tanzaniainvest.com/economy/tax-reform-proposals-2027-2028-budget",
+   "summary": "Tanzania\u2019s Ministry of Finance has invited stakeholders to submit tax reform proposals for the 2027/28 national budget by 28 February 2027. The consultation aims to improve the business environment, attract investment, simplify taxation, and broaden the tax base.",
+   "kind": "item",
+   "source": "TanzaniaInvest \u2014 tourism",
+   "source_id": "tp-tanzaniainvest",
+   "tier": 2,
+   "country": "TZ",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 24,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "permit",
+    "visa",
+    "tourism",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "9ff9f648c1ba",
+   "title": "Decoding the Real Cost of Indonesia, From Bali Levies and QRIS Caps to Overstay Penalties",
+   "url": "https://www.travelandtourworld.com/news/article/decoding-the-real-cost-of-indonesia-from-bali-levies-and-qris-caps-to-overstay-penalties",
+   "summary": "Most eligible foreign nationals entering Indonesia for tourism pay IDR 500,000 for a standard Visa on Arrival or electronic Visa on Arrival (e-VOA). The permit allows an initial stay of up to 30 days and can be extended once for an additional 30 days. Travellers should apply directly through official immigration channels, as the UK Foreign, Commonwealth & Development Office warns that fraudulent v",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.0,
+   "components": {
+    "tier": 20,
+    "category": 14,
+    "lead": 8.4,
+    "relevance": 0,
+    "freshness": 13.6,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.25,
+   "id": "c1f6f8e30db0",
+   "title": "Air India Extends A350-1000 Schedule to early-Jan 2027",
+   "url": "https://www.aeroroutes.com/eng/261230-aijan27lhr",
+   "summary": "Published at 1300PCT / 2000GMT 30DEC26 Air India today (30DEC26) extended Airbus A350-1000 schedule filing to early-January 2027. Initially filed until 31DEC26, the A350-1000 will continue to serve Delhi \u2013 London Heathrow AI161/162 service at least until 08JAN27. AI161 DEL0055 \u2013 0635LHR 351 D AI162 LHR0845 \u2013 2355DEL 351 D",
+   "kind": "item",
+   "source": "AeroRoutes schedule filings",
+   "source_id": "aeroroutes",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "aviation-tracker",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-30T23:36+03:00",
+   "published": "2026-12-30",
+   "verdict": "weak"
+  },
+  {
+   "score": 66.0,
    "components": {
     "tier": 20,
     "category": 14,
     "lead": 8.4,
     "relevance": 4,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -645,49 +1032,88 @@
    ],
    "first_seen": "2026-12-30T20:02+03:00",
    "published": "2026-12-30",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 71.2,
+   "score": 65.2,
    "components": {
     "tier": 20,
-    "category": 14,
-    "lead": 8.4,
-    "relevance": 0,
-    "freshness": 18.8,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 8,
+    "freshness": 19.8,
     "corroborated": 10
    },
-   "keywords": [],
+   "keywords": [
+    "hotel",
+    "operator"
+   ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
-   "id": "c1f6f8e30db0",
-   "title": "Air India Extends A350-1000 Schedule to early-Jan 2027",
-   "url": "https://www.aeroroutes.com/eng/261230-aijan27lhr",
-   "summary": "Published at 1300PCT / 2000GMT 30DEC26 Air India today (30DEC26) extended Airbus A350-1000 schedule filing to early-January 2027. Initially filed until 31DEC26, the A350-1000 will continue to serve Delhi \u2013 London Heathrow AI161/162 service at least until 08JAN27. AI161 DEL0055 \u2013 0635LHR 351 D AI162 LHR0845 \u2013 2355DEL 351 D",
+   "dedupe_similarity": 0.0,
+   "id": "98bd85bc59d9",
+   "title": "HIA Announces Direct Integration with Avalara to Simplify 1099 Filing for Hotel Operators",
+   "url": "https://www.hospitalitynet.org/news/4136268/hia-announces-direct-integration-with-avalara-to-simplify-1099-filing-for-hotel-operators",
+   "summary": "HIA's new Avalara integration lets hotel operators send 1099 data directly to federal and state filing systems, addressing major IRS changes this season including the retirement of the FIRE system and new $2,000 reporting threshold.",
    "kind": "item",
-   "source": "AeroRoutes schedule filings",
-   "source_id": "aeroroutes",
+   "source": "Hospitality Net: Africa openings",
+   "source_id": "dev-hospitalitynet-openings",
    "tier": 2,
-   "country": "GLOBAL",
-   "category": "aviation-tracker",
+   "country": "AFRICA",
+   "category": "trade",
    "segments": [
     "city",
     "bush",
     "beach"
    ],
-   "first_seen": "2026-12-30T23:36+03:00",
-   "published": "2026-12-30",
-   "verdict": "CONSIDER"
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
   },
   {
-   "score": 68.3,
+   "score": 63.0,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 1.2,
+    "relevance": 8,
+    "freshness": 19.8,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [
+    "arrivals"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "edd18bbcfba2",
+   "title": "[page changed] ReliefWeb \u2014 East Africa updates",
+   "url": "https://reliefweb.int/updates/rss.xml?view=headlines",
+   "summary": "ReliefWeb - Updates (Headlines) ReliefWeb - Updates (Headlines) https://reliefweb.int https://reliefweb.int/themes/custom/common_design_subtheme/img/logos/ReliefWeb_RSS_logo.png ReliefWeb - Updates (Headlines) https://reliefweb.int 256 256 en You should respect the intellectual property rights of the original source. Please contact the source directly if you want to re-use their content. Wed, 30 D",
+   "kind": "page-change",
+   "source": "ReliefWeb \u2014 East Africa updates",
+   "source_id": "reliefweb-ea",
+   "tier": 2,
+   "country": "REG",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 63.0,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -719,13 +1145,50 @@
    "verdict": "weak"
   },
   {
-   "score": 65.4,
+   "score": 62.2,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 20,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "tax",
+    "eta",
+    "beach"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.12,
+   "id": "1c5f34408e6a",
+   "title": "Belize Offers Eight Daily Ferry Departures From Belize City to Caye Caulker and San Pedro",
+   "url": "https://www.travelandtourworld.com/news/article/belize-offers-eight-daily-ferry-departures-from-belize-city-to-caye-caulker-and-san-pedro",
+   "summary": "Belize provides eight scheduled daily ferry departures connecting Belize City with Caye Caulker and San Pedro, supporting travel between the mainland and two of the country's Caribbean island destinations. San Pedro Belize Express Water Taxi operates the services throughout the day, providing domestic and international travellers with multiple departure options for beach holidays, island excursion",
+   "kind": "item",
+   "source": "Travel And Tour World",
+   "source_id": "gl-travelandtourworld",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2026-12-31T05:16+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
+  },
+  {
+   "score": 60.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 18.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -755,13 +1218,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.4,
+   "score": 60.2,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 18.8,
+    "freshness": 13.6,
     "corroborated": 10
    },
    "keywords": [
@@ -791,13 +1254,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.2,
+   "score": 59.9,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.5,
     "corroborated": 10
    },
    "keywords": [
@@ -827,13 +1290,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.3,
+   "score": 59.0,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "corroborated": 10
    },
    "keywords": [
@@ -863,13 +1326,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.3,
+   "score": 59.0,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 14.9,
+    "freshness": 9.6,
     "stale_trap": -25
    },
    "keywords": [
@@ -896,13 +1359,13 @@
    "verdict": "CHECK \u2014 source date older than the window"
   },
   {
-   "score": 64.2,
+   "score": 58.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.5,
     "corroborated": 10
    },
    "keywords": [
@@ -910,7 +1373,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.22,
+   "dedupe_similarity": 0.2,
    "id": "333955ad1394",
    "title": "The severe human cost of covering Kenya\u2019s elections",
    "url": "https://nation.africa/kenya/blogs-opinion/blogs/the-severe-human-cost-of-covering-kenya-s-elections-11264864",
@@ -931,13 +1394,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 58.9,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 14.5,
     "corroborated": 10
    },
    "keywords": [
@@ -963,470 +1426,6 @@
    ],
    "first_seen": "2026-12-31T00:29+03:00",
    "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 64.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "tax"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "6dfbabe1873b",
-   "title": "Uganda Manufacturers Association demands tax reforms",
-   "url": "https://www.independent.co.ug/uganda-manufacturers-association-demands-tax-reforms",
-   "summary": "Manufacturers brace for a tight 2027; demand tax reforms, cheaper credit and energy relief Kampala, Uganda | THE INDEPENDENT & AGENCIES | The Uganda Manufacturers Association (UMA) has issued an urgent five-point policy demand to the Government of Uganda, calling for immediate structural reforms to rescue the country\u2019s industrial sector from crippling production \u2026 The post Uganda Manufacturers Ass",
-   "kind": "item",
-   "source": "The Independent (Uganda)",
-   "source_id": "ug-independent",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T00:29+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 63.3,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 12,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "cancel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "62c82dbad54e",
-   "title": "Court cancels bonds of three suspects in Sh50m plot to kill businessman",
-   "url": "https://nation.africa/kenya/news/politics/court-cancels-bonds-of-three-suspects-in-sh50m-plot-to-kill-businessman-11264624",
-   "summary": "The case took a new turn after Mr Gohil raised concerns over a petition filed at the Machakos...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 62.2,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta",
-    "hotel",
-    "tourism",
-    "airline"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "22de026671e8",
-   "title": "US Tourism Faces 2030 Visitor Target Challenges Across 12 Counties",
-   "url": "https://www.travelandtourworld.com/news/article/us-tourism-faces-2030-visitor-target-challenges-across-12-counties",
-   "summary": "Image Source: Visit California The United States could struggle to achieve the travel industry's proposed target of attracting 100 million international visitors annually by 2030 as rising travel costs, changing overseas demand and intensifying global competition create challenges for tourism recovery. Major tourism destinations across California, Florida and New York remain exposed to fluctuation",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T00:29+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 61.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 24,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat",
-    "route",
-    "wildlife"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "2ca68f988cbf",
-   "title": "Inside L\u012bgatne Nature Trails After-Dark Wildlife Walks in Latvia",
-   "url": "https://www.travelandtourworld.com/news/article/inside-ligatne-nature-trails-after-dark-wildlife-walks-in-latvia",
-   "summary": "Evening visitors to Latvia \u2019s Gauja National Park are being offered a quiet, conservation-led alternative to urban holiday events through the seasonal programme \"Meet the Animals in the Dark\" at L\u012bgatne Nature Trails. Following completed holiday sessions on 25\u201327 December 2026, upcoming public windows are scheduled for 1\u20133 January and 8\u201310 January 2027 , operating between 16:00 and 20:00 along an ",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "d2324e1ddbf5",
-   "title": "Trust is a Brand Promise",
-   "url": "https://www.hospitalitynet.org/opinion/4136193/trust-is-a-brand-promise",
-   "summary": "Hotels must treat security as a core brand promise, not a compliance checkbox, as cyber and physical threats directly erode guest trust, staff retention, and long-term reputation.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.3,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel",
-    "guest"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.18,
-   "id": "4a72531da852",
-   "title": "Don\u2019t Keep Your Best Experiences a Secret: Why Promoting On-Site Offers Is a Win-Win",
-   "url": "https://www.hospitalitynet.org/opinion/4136262/dont-keep-your-best-experiences-a-secret-why-promoting-on-site-offers-is-a-win-win",
-   "summary": "Hotels leave ancillary revenue on the table by failing to promote spas, restaurants and experiences; well-timed digital channels can automate offers and boost both guest satisfaction and yield.",
-   "kind": "item",
-   "source": "Hospitality Net: Africa openings",
-   "source_id": "dev-hospitalitynet-openings",
-   "tier": 2,
-   "country": "AFRICA",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.3,
-   "components": {
-    "tier": 40,
-    "category": 18,
-    "lead": 8.4,
-    "relevance": 4,
-    "freshness": 14.9,
-    "stale_trap": -25
-   },
-   "keywords": [
-    "rooms"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.18,
-   "id": "ecab2f38b6dd",
-   "title": "Benin Judiciary Visits the Nairobi Animal Orphanage",
-   "url": "https://kws.go.ke/benin-judiciary-visits-the-nairobi-animal-orphanage",
-   "summary": "Judges are accustomed to rooms where everyone stands when they enter. At the Nairobi Animal Orphanage (NAO), the welcome party was a little less formal. A delegation from the High Court of Justice of Benin, led by its President, Hon. Justice (Prof.) Dandi Gnamou, visited the NAO on 10th December, 2026, as part of their [...]",
-   "kind": "item",
-   "source": "Kenya Wildlife Service",
-   "source_id": "ke-kws",
-   "tier": 1,
-   "country": "KE",
-   "category": "parks",
-   "segments": [
-    "bush"
-   ],
-   "first_seen": "2026-12-30T20:01+03:00",
-   "published": "2026-12-10",
-   "verdict": "CHECK \u2014 source date older than the window"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "camp"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "673964f0926d",
-   "title": "From Uhuru to Ruto: How revival of Kenya Flourspar Company has become a campaign strategy",
-   "url": "https://nation.africa/kenya/counties/elgeyo-marakwet/revival-of-kenya-flourspar-company-has-become-campaign-strategy-11265182",
-   "summary": "Local leaders are now piling pressure on the government to translate its repeated political...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T00:29+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 60.2,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 19.8,
-    "corroborated": 10
-   },
-   "keywords": [
-    "hotel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.0,
-   "id": "1cf40b0cebba",
-   "title": "Who killed Madina Halake? Puzzle as CCTV footage, phone analysis yet to unlock Nakuru hotel murder mystery",
-   "url": "https://nation.africa/kenya/counties/nakuru/who-killed-madina-halake-nakuru-hotel-murder-mystery-11265152",
-   "summary": "Her family, which hails from Nanyuki in Laikipia County, says it has been consistently...",
-   "kind": "item",
-   "source": "Nation Africa: Kenya business",
-   "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T00:29+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 59.3,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 8,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fuel"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "9b7b4e22e388",
-   "title": "EPRA Closes Some Fuel Stations, Flags Others Selling Adulterated Products",
-   "url": "https://www.kenyans.co.ke/news/130600-epra-closes-fuel-stations-flags-others-selling-adulterated-and-export-bound-products",
-   "summary": "Kenya has been grappling with the issue of adulterated fuel, with EPRA now closing several stations and flagging others over illegal petroleum sales.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.4,
-   "components": {
-    "tier": 20,
-    "category": 5,
-    "lead": 3.6,
-    "relevance": 0,
-    "freshness": 18.8,
-    "corroborated": 10
-   },
-   "keywords": [],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "dfe83b50d6d0",
-   "title": "Waiting Three Hours for 30 Seconds of Amazing Customer Service",
-   "url": "https://www.hospitalitynet.org/opinion/4136267/waiting-three-hours-for-30-seconds-of-amazing-customer-service",
-   "summary": "Using a viral story about a Florida drive-thru worker who prompted 3-hour queues on her last day, Hyken illustrates how frontline staff shape brand loyalty through consistent, personal customer interactions.",
-   "kind": "item",
-   "source": "Hospitality Net \u2014 Africa announcements",
-   "source_id": "dev-hospitalitynet-africa",
-   "tier": 2,
-   "country": "REG",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T23:36+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "wildlife",
-    "lodge",
-    "safari",
-    "opening"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.33,
-   "id": "8ca040cd34ab",
-   "title": "Olorien Lodge opens in Tarangire in January 2027",
-   "url": "https://www.tanzaniatourism.uk/post/olorien-lodge-opens-in-tarangire-in-january-2027",
-   "summary": "Perched among the ancient granite kopjes of Amarula Hill in Tarangire National Park, Olorien Safari Lodge is an intimate 14-room boutique retreat overlooking the wildlife- rich Silale Swamp. Designed to disappear gracefully into its surroundings, the lodge celebrates the raw beauty of Tarangire through natural textures, colourful tones, and expansive glass openings that bring the ever-changing lan",
-   "kind": "item",
-   "source": "Tanzania Tourism UK (news)",
-   "source_id": "tz-tanzaniatourism-uk",
-   "tier": 3,
-   "country": "TZ",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.3,
-   "components": {
-    "tier": 5,
-    "category": 5,
-    "lead": 2.4,
-    "relevance": 20,
-    "freshness": 14.9,
-    "corroborated": 10
-   },
-   "keywords": [
-    "wildlife",
-    "camp",
-    "tourism",
-    "opening"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.12,
-   "id": "277b95ee7a76",
-   "title": "Canada 2027 Travel Calendar Highlights Confirmed Openings And Major Events",
-   "url": "https://www.travelandtourworld.com/news/article/canada-2027-travel-calendar-highlights-confirmed-openings-and-major-events",
-   "summary": "Photo Credit: Adam Borman Tourism authorities, cultural institutions and event organisers across Canada have confirmed new 2027 openings, national championship events, and classic seasonal wildlife experiences across seven Canadian provinces. Vernon, Calgary , Halifax, Regina, Campbell River, Montreal, St Mary\u2019s and Winnipeg offer a combination of scheduled events, planned developments and seasona",
-   "kind": "item",
-   "source": "Travel And Tour World",
-   "source_id": "gl-travelandtourworld",
-   "tier": 3,
-   "country": "GLOBAL",
-   "category": "trade",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-30T20:02+03:00",
-   "published": "2026-12-30",
    "verdict": "weak"
   }
  ]
