@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "east-africa-payroll-two-points-and-a-missing-notice",
+  "title": "The pension on a Rwandan hotel payroll rises to 14 per cent on 1 January. Kenya's year five floor is now whatever the Cabinet Secretary gazettes.",
+  "description": "Rwanda's compulsory pension steps from 12 per cent to 14 per cent on 1 January, split equally between employer and employee, and EY reads the base as taking in housing and transport allowances as well as basic salary. In Kenya, year five of the NSSF contribution timetable opens in February, and from year five the Third Schedule stops naming the floor in shillings and makes it the amount gazetted by the Cabinet Secretary for each financial year. No such notice had surfaced in anything available to us at the end of December. Hotels across the region spent the year arguing about wages. The part of the labour cost that nobody negotiates moves first.",
+  "category": "Big Read",
+  "updated": "2026-12-31",
+  "readMins": 10,
+  "image": "img/editions/east-africa-payroll-two-points-and-a-missing-notice.jpg"
+ },
+ {
   "slug": "kenya-classification-counties-with-a-date",
   "title": "Kenya's hotel classification notice names four counties. They hold 28.5 per cent of the beds on the regulator's own table.",
   "description": "The Tourism Regulatory Authority's October notice sets three phases running to 15 February. It names Nairobi, Kiambu, Nakuru and Baringo, and leaves the Central and Mount Kenya counties of the third phase unlisted. On an undated county bed table carried in the Tourism Research Institute's 2024 report and sourced to the Authority, the counties holding the coast, the southern safari circuit and Samburu account for a third of the beds on that table, and none is named anywhere in the schedule. Regulation 14(1) of the 2025 regulations, on the text read for this piece, added an offence of not submitting to the exercise that the 2014 regulations did not carry. The maximum fine is smaller than the fee for taking part.",
