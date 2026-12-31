@@ -1,8 +1,8 @@
 window.LEDGER = {
- "updated": "2026-12-31 07:03",
+ "updated": "2026-12-31 13:41",
  "stats": {
-  "total": 320,
-  "open": 149,
+  "total": 322,
+  "open": 151,
   "resolved": 164,
   "correct": 119,
   "partial": 2,
@@ -732,6 +732,22 @@ window.LEDGER = {
    "overdue": false
   },
   {
+   "id": "P332",
+   "made_date": "2026-12-31",
+   "edition": "pulse-2026-12-31-evening",
+   "claim": "Kenya's election commission will not sign the Sh14.3bn Miru Systems contract on or before 12 January 2027",
+   "resolution_criteria": "Correct if no IEBC statement or report in The Star, Nation, Business Daily or The Standard confirms a signed Miru contract dated on or before 12 Jan 2027. A confirmed signature by that date resolves incorrect",
+   "resolve_by": "2027-01-12",
+   "market": "KE",
+   "segment": "City",
+   "confidence": "Medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.the-star.co.ke/news/2026-12-31-high-court-freezes-iebc-tender-for-2027-general-election",
+   "overdue": false
+  },
+  {
    "id": "P270",
    "made_date": "2026-11-19",
    "edition": "Evening Wrap",
@@ -1033,6 +1049,22 @@ window.LEDGER = {
    "resolved_date": "",
    "evidence": "",
    "source_url": "https://allafrica.com/stories/202612240047.html",
+   "overdue": false
+  },
+  {
+   "id": "P331",
+   "made_date": "2026-12-31",
+   "edition": "pulse-2026-12-31-evening",
+   "claim": "Kenya's annual inflation will stay at or above 7.5% in January 2027",
+   "resolution_criteria": "KNBS January 2027 CPI report shows annual inflation at or above 7.5%. Any lower reading resolves incorrect",
+   "resolve_by": "2027-02-05",
+   "market": "KE",
+   "segment": "City|Bush|Beach",
+   "confidence": "Medium",
+   "status": "open",
+   "resolved_date": "",
+   "evidence": "",
+   "source_url": "https://www.knbs.or.ke/",
    "overdue": false
   },
   {

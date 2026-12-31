@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2026-12-31-evening",
+  "date": "2026-12-31",
+  "dateDisplay": "Thursday, 31 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Kenya and Uganda both ended 2026 with inflation at 7.7%, and diesel rose far faster than room rates",
+  "bodyHtml": "<p><strong>Kenya and Uganda both ended 2026 with inflation at 7.7%, and diesel rose far faster than room rates</strong><br><em>🌆 Evening Wrap · Thu 31 Dec 2026</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Kenya and Uganda both ended 2026 with inflation at 7.7%, and diesel rose far faster than room rates</span></p>\n<p>Kenya&#x27;s rate was 7.6% in November and Uganda&#x27;s 7.2% <strong>(KNBS and UBOS, 31 Dec)</strong>. Diesel costs 30.8% more than a year ago in Kenya, at Sh225.77 a litre, and 58.1% more in Uganda.</p>\n<p><strong>Hotels have not kept up in Kenya.</strong> Restaurant and accommodation prices there rose 3.5%, less than half the headline rate. In Uganda they rose 4.3%, but UBOS&#x27;s services chart puts hotel and lodging charges alone up 9.2%.</p>\n<p>Our reading: Ugandan hotels are passing the cost on, and Kenyan ones are absorbing it.</p>\n<p><span class=\"sowhat\">🎯 So what: reprice every 2027 transfer and game drive you costed on last December&#x27;s diesel before the next contract goes out. In Kenya that is Sh53 more a litre, or Sh5,313 on a 100-litre fill.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda | Confirmed | impact:margin</span></p>\n<p><span class=\"item-head\">2️⃣ Kenya&#x27;s energy regulator found bad or export-only fuel at 10 of 2,207 sites, two of them in Kilifi</span></p>\n<p>EPRA ran 4,853 tests from October to December <strong>(EPRA notice, 30 Dec, via Kenyans.co.ke and The Star)</strong>. One station each in Embu, Homa Bay and Siaya remains shut. In Kwale, inspectors found diesel in drums cut with kerosene, and a suspect was arrested.</p>\n<p>The failure rate is under 0.5%. Drum diesel is the risk for a camp or a beach generator.</p>\n<p><span class=\"sowhat\">🎯 So what: check your supplier against EPRA&#x27;s named list tomorrow, refuse drum diesel without a depot delivery note, and keep a sealed one-litre sample of each load.</span><br><span class=\"tagline\">🏷 Bush, Beach | Kenya | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ Kenya&#x27;s High Court has blocked the Sh14.3bn election technology contract until a rival bidder&#x27;s case is heard</span></p>\n<p>Justice Nabil Orina issued the order today. The case returns on 12 January <strong>(The Star, 31 Dec)</strong>. Rigathi Gachagua had threatened protests and a general strike if the award stood <strong>(Mwakilishi, 25 Dec)</strong>.</p>\n<p>The opposition still plans to meet on 5 January, the day Bayern play Ajax in Nairobi. We found no march announced.</p>\n<p><span class=\"sowhat\">🎯 So what: Nairobi hotels, bring airport pick-ups forward by an hour on 5 January, and tell those guests tonight.</span><br><span class=\"tagline\">🏷 City | Kenya | Confirmed | impact:watch</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified EA deal flow in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇹🇿 From 24 May to 30 June, Air Tanzania&#x27;s three weekly Moscow flights will stop at Zanzibar only on the return from Russia <strong>(AeroRoutes, 30 Dec)</strong>. As we read it, Zanzibar guests going home must first fly to Dar.<br>🇺🇬 Airtel has stopped registering and replacing SIM cards, with no end date <strong>(Nile Post, 30 Dec)</strong>. Send guests to another network.<br>🇺🇬 Entebbe expects over 500,000 passengers during AFCON. It now handles about 164,000 international passengers a month <strong>(Nile Post, 30 Dec)</strong>.<br>🇷🇼 Rwanda loses duty-free access to the US tomorrow <strong>(Nile Post, 31 Dec)</strong>. It covers goods, not visitors.<br>🇪🇹 Addis Ababa will regrade its star-rated hotels from January, ahead of COP32. It has 380 <strong>(Capital, 31 Dec)</strong>.</p>\n<p><strong>🔍 BLIND SPOTS</strong> Late-December gazettes for Kenya, Uganda and Rwanda, and part of Tanzania&#x27;s 25 December issue.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2026-12-31-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2026-12-31-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-30-evening",
   "date": "2026-12-30",
   "dateDisplay": "Wednesday, 30 December 2026",
@@ -1675,6 +1684,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Kenya and Uganda both ended 2026 with inflation at 7.7%, and diesel rose far faster than room rates",
+  "body": "Kenya's rate was 7.6% in November and Uganda's 7.2% *(KNBS and UBOS, 31 Dec)*. Diesel costs 30.8% more than a year ago in Kenya, at Sh225.77 a litre, and 58.1% more in Uganda. **Hotels have not kept up in Kenya.** Restaurant and accommodation prices there rose 3.5%, less than half the headline rate. In Uganda they rose 4.3%, but UBOS's services chart puts hotel and lodging charges alone up 9.2%. Our reading: Ugandan hotels are passing the cost on, and Kenyan ones are absorbing it.",
+  "sowhat": "🎯 So what: reprice every 2027 transfer and game drive you costed on last December's diesel before the next contract goes out. In Kenya that is Sh53 more a litre, or Sh5,313 on a 100-litre fill.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda",
+  "confidence": "Confirmed",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-31-evening",
+  "date": "2026-12-31",
+  "dateDisplay": "Thursday, 31 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya's energy regulator found bad or export-only fuel at 10 of 2,207 sites, two of them in Kilifi",
+  "body": "EPRA ran 4,853 tests from October to December *(EPRA notice, 30 Dec, via Kenyans.co.ke and The Star)*. One station each in Embu, Homa Bay and Siaya remains shut. In Kwale, inspectors found diesel in drums cut with kerosene, and a suspect was arrested. The failure rate is under 0.5%. Drum diesel is the risk for a camp or a beach generator.",
+  "sowhat": "🎯 So what: check your supplier against EPRA's named list tomorrow, refuse drum diesel without a depot delivery note, and keep a sealed one-litre sample of each load.",
+  "segments": [
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-31-evening",
+  "date": "2026-12-31",
+  "dateDisplay": "Thursday, 31 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Kenya's High Court has blocked the Sh14.3bn election technology contract until a rival bidder's case is heard",
+  "body": "Justice Nabil Orina issued the order today. The case returns on 12 January *(The Star, 31 Dec)*. Rigathi Gachagua had threatened protests and a general strike if the award stood *(Mwakilishi, 25 Dec)*. The opposition still plans to meet on 5 January, the day Bayern play Ajax in Nairobi. We found no march announced.",
+  "sowhat": "🎯 So what: Nairobi hotels, bring airport pick-ups forward by an hour on 5 January, and tell those guests tonight.",
+  "segments": [
+   "city"
+  ],
+  "countries": "Kenya",
+  "confidence": "Confirmed",
+  "impact": "watch",
+  "impactClass": "watch",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2026-12-31-evening",
+  "date": "2026-12-31",
+  "dateDisplay": "Thursday, 31 December 2026",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Kuwait has lifted its Ebola travel restrictions on Kenya, a week after Kenya declared its outbreak over",
   "body": "Kenya's Foreign Affairs PS, Korir Sing'Oei, said today that Kuwait had notified Nairobi formally *(The Star, 30 Dec)*. Anyone who had been in Kenya had to spend 21 days in an Ebola-free third country before entering Kuwait *(Kenyans.co.ke, 30 Dec)*. No effective date was given, and we have not seen Kuwait's own notice. **Saudi Arabia has not moved.** It still bars anyone who was in Kenya in the previous 21 days. Sing'Oei said today that talks have run for a month and may take longer *(Mwakilishi, 30 Dec)*. As we read it, a Kuwait resident can now holiday in Kenya and fly straight home. A guest going on to Jeddah cannot.",
@@ -10649,4 +10718,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-31 07:02";
+window.BUILT_AT = "2026-12-31 13:40";
