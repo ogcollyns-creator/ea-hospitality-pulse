@@ -1,18 +1,51 @@
 {
- "generated": "2027-01-01T00:29:09+03:00",
+ "generated": "2027-01-01T04:16:12+03:00",
  "slot": "morning",
  "window_start": 1798729200,
- "observations_in_window": 206,
- "deduped_against": 25,
+ "observations_in_window": 280,
+ "deduped_against": 22,
  "candidates": [
   {
-   "score": 99.5,
+   "score": 101.4,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 17.9,
+    "freshness": 19.8,
+    "corroborated": 10,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.1,
+   "id": "1e59c90748fa",
+   "title": "[page changed] Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "url": "https://www.federalregister.gov/api/v1/public-inspection-documents/current.json",
+   "summary": "{\"count\":47,\"results\":[{\"agencies\":[{\"raw_name\":\"SURFACE TRANSPORTATION BOARD\",\"name\":\"Surface Transportation Board\",\"id\":481,\"url\":\"https://www.federalregister.gov/agencies/surface-transportation-board\",\"json_url\":\"https://www.federalregister.gov/api/v1/agencies/481\",\"parent_id\":null,\"slug\":\"surface-transportation-board\"}],\"agency_letters\":[],\"agency_names\":[\"Surface Transportation Board\"],\"docke",
+   "kind": "page-change",
+   "source": "Federal Register \u2014 public inspection (HHS/CDC), pre-publication",
+   "source_id": "us-fedreg-pubinspect-hhs",
+   "tier": 1,
+   "country": "REG",
+   "category": "advisory",
+   "segments": [
+    "city",
+    "bush"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": "2026-12-31",
+   "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 95.3,
+   "components": {
+    "tier": 40,
+    "category": 32,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 13.7,
     "corroborated": 10,
     "page_change": -4
    },
@@ -39,13 +72,13 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 96.7,
+   "score": 92.6,
    "components": {
     "tier": 40,
     "category": 32,
     "lead": 3.6,
     "relevance": 0,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10,
     "page_change": -4
    },
@@ -72,13 +105,47 @@
    "verdict": "OPEN THIS \u2014 tier-1 advisory page moved; content not auto-parsed, read it manually"
   },
   {
-   "score": 99.5,
+   "score": 65.4,
+   "components": {
+    "tier": 40,
+    "category": 12,
+    "lead": 3.6,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "1e222a73c801",
+   "title": "[page changed] Airlink news",
+   "url": "https://www.flyairlink.com/",
+   "summary": "Request unsuccessful. Incapsula incident ID: 1021000191185948695-800149138841601263",
+   "kind": "page-change",
+   "source": "Airlink news",
+   "source_id": "air-airlink",
+   "tier": 1,
+   "country": "REG",
+   "category": "airline",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": null,
+   "verdict": "OPEN THIS \u2014 tier-1 airline page moved; content not auto-parsed, read it manually"
+  },
+  {
+   "score": 95.4,
    "components": {
     "tier": 40,
     "category": 18,
     "lead": 8.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -105,13 +172,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 94.3,
+   "score": 90.1,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.9,
+    "freshness": 13.7,
     "corroborated": 10
    },
    "keywords": [],
@@ -137,13 +204,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 94.3,
+   "score": 90.1,
    "components": {
     "tier": 40,
     "category": 24,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 17.9,
+    "freshness": 13.7,
     "corroborated": 10
    },
    "keywords": [],
@@ -169,13 +236,13 @@
    "verdict": "STRONG \u2014 tier-1, upstream"
   },
   {
-   "score": 87.5,
+   "score": 83.4,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 4,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -204,13 +271,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 83.5,
+   "score": 79.4,
    "components": {
     "tier": 40,
     "category": 16,
     "lead": 2.4,
     "relevance": 0,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [],
@@ -237,13 +304,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 82.2,
+   "score": 78.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 40,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -277,13 +344,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 81.5,
+   "score": 77.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10,
     "shock": 18
    },
@@ -315,13 +382,13 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 74.2,
+   "score": 70.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 32,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -354,13 +421,47 @@
    "verdict": "CONSIDER"
   },
   {
-   "score": 72.2,
+   "score": 69.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 12,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "occupancy",
+    "hotel"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.09,
+   "id": "070ebd904cc9",
+   "title": "U.S. Hotel Occupancy and Room Revenue Decline YOY During Christmas Week",
+   "url": "https://www.hotelnewsresource.com/article144286.html",
+   "summary": "U.S. hotel occupancy fell 1.6% year over year to 45.1%, while revenue per available room declined 1.5% to $71.02.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
+  },
+  {
+   "score": 68.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "corroborated": 10,
     "shock": 18
    },
@@ -389,16 +490,16 @@
    ],
    "first_seen": "2027-01-01T00:27+03:00",
    "published": "2026-12-31",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 71.5,
+   "score": 67.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10,
     "shock": 18
    },
@@ -429,16 +530,16 @@
    ],
    "first_seen": "2026-12-31T20:14+03:00",
    "published": "2026-12-31",
-   "verdict": "CONSIDER"
+   "verdict": "weak"
   },
   {
-   "score": 67.5,
+   "score": 63.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 16,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -468,13 +569,13 @@
    "verdict": "weak"
   },
   {
-   "score": 66.2,
+   "score": 62.0,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -506,13 +607,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.5,
+   "score": 61.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -545,13 +646,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.5,
+   "score": 61.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 28,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -584,13 +685,13 @@
    "verdict": "weak"
   },
   {
-   "score": 65.1,
+   "score": 61.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 16,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -619,13 +720,13 @@
    "verdict": "weak"
   },
   {
-   "score": 64.2,
+   "score": 60.0,
    "components": {
     "tier": 20,
     "category": 24,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "undated": -6,
     "page_change": -4
    },
@@ -655,13 +756,13 @@
    "verdict": "weak"
   },
   {
-   "score": 63.5,
+   "score": 59.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -691,13 +792,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.8,
+   "score": 57.6,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 8,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -727,13 +828,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.7,
+   "score": 57.6,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 3.6,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -763,13 +864,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.5,
+   "score": 57.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -780,7 +881,7 @@
    ],
    "shock_terms": [],
    "dedupe_match": null,
-   "dedupe_similarity": 0.25,
+   "dedupe_similarity": 0.18,
    "id": "70a2f2432981",
    "title": "Greece Airports Serve 83.3 Million Passengers in Jan\u2013Nov 2026, Up 4.1%",
    "url": "https://www.travelandtourworld.com/news/article/greece-airports-serve-83-3-million-passengers-in-jan-nov-2026-up-4-1",
@@ -801,13 +902,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.5,
+   "score": 57.4,
    "components": {
     "tier": 5,
     "category": 5,
     "lead": 2.4,
     "relevance": 24,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -840,13 +941,13 @@
    "verdict": "weak"
   },
   {
-   "score": 61.5,
+   "score": 57.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "undated": -6,
     "shock": 18
    },
@@ -878,13 +979,44 @@
    "verdict": "weak"
   },
   {
-   "score": 61.1,
+   "score": 57.2,
+   "components": {
+    "tier": 20,
+    "category": 5,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "577fdca87496",
+   "title": "Stephan Krause Appointed General Manager of La Festa Phu Quoc, Curio Collection by Hilton",
+   "url": "https://www.hotelnewsresource.com/article144284.html",
+   "summary": "Stephan Krause will lead operations and strategic direction at La Festa Phu Quoc, Curio Collection by Hilton, as general manager.",
+   "kind": "item",
+   "source": "HVS \u2014 market reports and event-impact studies (via Hotel News Resource)",
+   "source_id": "gl-hvs-market-reports",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
+  },
+  {
+   "score": 57.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 0.0,
     "relevance": 12,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -913,13 +1045,13 @@
    "verdict": "weak"
   },
   {
-   "score": 60.5,
+   "score": 56.4,
    "components": {
     "tier": 20,
     "category": 5,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -949,13 +1081,47 @@
    "verdict": "weak"
   },
   {
-   "score": 60.2,
+   "score": 56.2,
+   "components": {
+    "tier": 20,
+    "category": 24,
+    "lead": 2.4,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "page_change": -4
+   },
+   "keywords": [],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "9956cfd73da3",
+   "title": "[page changed] ProMED-mail",
+   "url": "https://promedmail.org/",
+   "summary": "Protecting Global Health, One Alert at a Time | ProMED Protecting Global Health, One Alert at a Time ProMED: Your 24/7 early warning system for emerging infectious diseases worldwide. Subscribe ProMED's Weekly Pulse A snapshot of global health events from the past 7 days Latest Posts on ProMED All Date Title Fri Jan 01 2027 COLERA - MO\u00c7AMBIQUE (06) (NAMPULA), SURTO, OBITOS Fri Jan 01 2027 NIPAH VI",
+   "kind": "page-change",
+   "source": "ProMED-mail",
+   "source_id": "promed",
+   "tier": 2,
+   "country": "GLOBAL",
+   "category": "health",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 56.0,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 4,
-    "freshness": 19.8,
+    "freshness": 15.6,
     "corroborated": 10
    },
    "keywords": [
@@ -984,13 +1150,122 @@
    "verdict": "weak"
   },
   {
-   "score": 59.5,
+   "score": 55.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.0,
+   "id": "31ae033060d1",
+   "title": "Tech Featured Story Anthropic CEO says hack prevented, days after Google code stolen \"We have avoided being compromised by this week's attacks,\" Amodei wrote on X, adding that the company intends to further improve its internal security because catching and blocking hacks can still \"involve a lot of luck.\" \u2022 1 min read",
+   "url": "https://www.newvision.co.ug/category/science/anthropic-ceo-says-hack-prevented-days-after-NV_246555_012027",
+   "summary": "",
+   "kind": "item",
+   "source": "New Vision (Uganda)",
+   "source_id": "np-newvision-ug",
+   "tier": 2,
+   "country": "UG",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 55.8,
+   "components": {
+    "tier": 5,
+    "category": 5,
+    "lead": 0.0,
+    "relevance": 16,
+    "freshness": 19.8,
+    "corroborated": 10
+   },
+   "keywords": [
+    "visa",
+    "tourism",
+    "tourist"
+   ],
+   "shock_terms": [],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "316c52a14cd8",
+   "title": "Saudi Arabia\u2019s 90-Day Tourist Visa: A Bigger Welcome, but Is It Really a Game Changer?",
+   "url": "https://eturbonews.com/saudi-arabia-90-day-tourist-visa-tourism-reality",
+   "summary": "Saudi Arabia\u2019s decision to extend single-entry tourist visa stays from 30 to 90 days is another welcome sign of the Kingdom\u2019s openness. However, three-month tourist stays are hardly revolutionary by international standards. The more significant questions concern affordability, regional security perceptions, and whether Saudi Arabia can recapture the extraordinary tourism momentum it generated foll",
+   "kind": "item",
+   "source": "eTurboNews Africa",
+   "source_id": "tp-eturbonews",
+   "tier": 3,
+   "country": "GLOBAL",
+   "category": "trade",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": "2026-12-31",
+   "verdict": "weak"
+  },
+  {
+   "score": 55.8,
+   "components": {
+    "tier": 20,
+    "category": 4,
+    "lead": 0.0,
+    "relevance": 0,
+    "freshness": 19.8,
+    "undated": -6,
+    "shock": 18
+   },
+   "keywords": [],
+   "shock_terms": [
+    "attack"
+   ],
+   "dedupe_match": null,
+   "dedupe_similarity": 0.2,
+   "id": "436d38abad05",
+   "title": "Technology Kenya braces for sophisticated cyberattacks as AI raises stakes 11 hours ago - 9 min read",
+   "url": "https://www.businessdailyafrica.com/bd/corporate/technology/kenya-braces-for-sophisticated-cyberattacks-as-ai-raises-stakes-11265794",
+   "summary": "",
+   "kind": "item",
+   "source": "Business Daily Africa",
+   "source_id": "np-businessdaily",
+   "tier": 2,
+   "country": "KE",
+   "category": "press",
+   "segments": [
+    "city",
+    "bush",
+    "beach"
+   ],
+   "first_seen": "2027-01-01T04:15+03:00",
+   "published": null,
+   "verdict": "weak"
+  },
+  {
+   "score": 55.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -1019,13 +1294,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.5,
+   "score": 55.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -1054,13 +1329,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.5,
+   "score": 55.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -1089,13 +1364,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.5,
+   "score": 55.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -1124,13 +1399,13 @@
    "verdict": "weak"
   },
   {
-   "score": 59.5,
+   "score": 55.4,
    "components": {
     "tier": 20,
     "category": 4,
     "lead": 2.4,
     "relevance": 8,
-    "freshness": 15.1,
+    "freshness": 11.0,
     "corroborated": 10
    },
    "keywords": [
@@ -1146,286 +1421,6 @@
    "kind": "item",
    "source": "Nation Africa: Kenya business",
    "source_id": "ke-nation-business",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "electricity"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.09,
-   "id": "edbda49f5c80",
-   "title": "REA orders CCC Nigeria to submit recovery plan for behind schedule power project in Kagera",
-   "url": "https://dailynews.co.tz/rea-orders-ccc-nigeria-to-submit-recovery-plan-for-behind-schedule-power-project-in-kagera",
-   "summary": "KAGERA: THE Rural Energy Agency (REA) has given CCC-GBCC (CCC Nigeria) contractor one week to submit a recovery plan for the implementation of an electricity distribution project covering 474 hamlets in Kagera Region after discovering that the contractor is behind schedule. The directive was issued on December 31, 2026, by REA Director General, Engineer Hassan \u2026 The post REA orders CCC Nigeria to ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "election"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "0b0051f2dabc",
-   "title": "Dr Samia gives Commission of Inquiry 90 days more to complete its investigations",
-   "url": "https://dailynews.co.tz/dr-samia-gives-commission-of-inquiry-90-days-more-to-complete-its-investigations",
-   "summary": "DAR ES SALAAM: PRESIDENT Samia Suluhu Hassan has extended by 90 days the mandate of the Commission of Inquiry into the Individuals Involved and Violations of the Law During and After the October 2025 General Election Violence to allow it to complete its investigations. Following the extension, the Commission is now expected to conclude its \u2026 The post Dr Samia gives Commission of Inquiry 90 days mo",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.14,
-   "id": "f99b26a6dc13",
-   "title": "EASTRIP exceeds enrolment target, expands technical skills training",
-   "url": "https://dailynews.co.tz/eastrip-exceeds-enrolment-target-expands-technical-skills-training",
-   "summary": "DAR ES SALAAM: The East Africa Skills for Transformation and Regional Integration Project (EASTRIP) has enrolled 23,260 students in technical and vocational education programmes in Tanzania, exceeding its target by 23 per cent. Permanent Secretary in the Ministry of Education, Science and Technology, Prof Carolyne Nombo, announced the figures during the project\u2019s Executive Committee meeting \u2026 The ",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "eta"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "4e1860455b55",
-   "title": "CCM names new secretaries for Zanzibar departments",
-   "url": "https://dailynews.co.tz/ccm-names-new-secretaries-for-zanzibar-departments",
-   "summary": "ZANZIBAR: The ruling Chama Cha Mapinduzi (CCM) has appointed new secretaries to head departments of its Zanzibar Special Committee, changing the party\u2019s leadership structure in the Isles. The officials were introduced during a meeting of the CCM National Executive Committee Secretariat, chaired by Secretary General Dr Asha-Rose Migiro at the party\u2019s headquarters in Kisiwandui, Zanzibar. \u2026 The post",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "vat"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "8451bf454a99",
-   "title": "Dorothy Gwajima leads beyond office walls",
-   "url": "https://dailynews.co.tz/dorothy-gwajima-leads-beyond-office-walls",
-   "summary": "DAR ES SALAAM: FOR Dorothy Gwajima, scrolling through social media is sometimes more than catching up with the day\u2019s events. Behind a post, comment or private message could be a woman experiencing violence, a child in need of protection or a family struggling to access essential services. When such stories come to her attention, she \u2026 The post Dorothy Gwajima leads beyond office walls appeared fir",
-   "kind": "item",
-   "source": "Daily News (Tanzania)",
-   "source_id": "np-dailynews-tz",
-   "tier": 2,
-   "country": "TZ",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 57.1,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 8,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "fee"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.11,
-   "id": "7d5608c2822f",
-   "title": "Museveni: Uganda\u2019s Economy Now Worth $79.8bn After 6.3% Growth",
-   "url": "https://softpower.ug/museveni-ugandas-economy-now-worth-79-8bn-after-6-3-growth",
-   "summary": "President Yoweri Kaguta Museveni has highlighted Uganda\u2019s economic growth, rising coffee export earnings and expansion of mineral processing as signs of progress, saying the country\u2019s economy is now worth $79.8 billion. In his end-of-year address marking the beginning of 2027, President Museveni said the economy grew by 6.3% in the last financial year, while growth [\u2026] The post Museveni: Uganda\u2019s ",
-   "kind": "item",
-   "source": "SoftPower News \u2014 Tourism & Travel (Uganda)",
-   "source_id": "ug-softpower-tourism",
-   "tier": 2,
-   "country": "UG",
-   "category": "press",
-   "segments": [
-    "bush",
-    "city"
-   ],
-   "first_seen": "2026-12-31T20:14+03:00",
-   "published": "2026-12-31",
-   "verdict": "weak"
-  },
-  {
-   "score": 55.8,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 0.0,
-    "relevance": 0,
-    "freshness": 19.8,
-    "undated": -6,
-    "shock": 18
-   },
-   "keywords": [],
-   "shock_terms": [
-    "attack"
-   ],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.22,
-   "id": "dda1a4ef381f",
-   "title": "Technology Kenya braces for sophisticated cyberattacks as AI raises stakes 7 hours ago - 9 min read",
-   "url": "https://www.businessdailyafrica.com/bd/corporate/technology/kenya-braces-for-sophisticated-cyberattacks-as-ai-raises-stakes-11265794",
-   "summary": "",
-   "kind": "item",
-   "source": "Business Daily Africa",
-   "source_id": "np-businessdaily",
-   "tier": 2,
-   "country": "KE",
-   "category": "press",
-   "segments": [
-    "city",
-    "bush",
-    "beach"
-   ],
-   "first_seen": "2027-01-01T00:27+03:00",
-   "published": null,
-   "verdict": "weak"
-  },
-  {
-   "score": 55.5,
-   "components": {
-    "tier": 20,
-    "category": 4,
-    "lead": 2.4,
-    "relevance": 4,
-    "freshness": 15.1,
-    "corroborated": 10
-   },
-   "keywords": [
-    "traffic"
-   ],
-   "shock_terms": [],
-   "dedupe_match": null,
-   "dedupe_similarity": 0.2,
-   "id": "9c7efff78967",
-   "title": "Manhunt Launched After Detectives Uncover Drugs Worth Ksh 11M at JKIA",
-   "url": "https://www.kenyans.co.ke/news/130616-detectives-uncover-ksh-112m-methamphetamine-concealed-jkia-cargo-bound-philippines",
-   "summary": "President William Ruto has urged Parliament to introduce tougher anti-narcotics laws, including asset seizures, as Kenya battles persistent drug trafficking.",
-   "kind": "item",
-   "source": "Kenyans.co.ke news",
-   "source_id": "ke-kenyans",
    "tier": 2,
    "country": "KE",
    "category": "press",
