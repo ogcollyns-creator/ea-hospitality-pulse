@@ -1,5 +1,14 @@
 window.EDITIONS = [
  {
+  "id": "pulse-2027-01-02-evening",
+  "date": "2027-01-02",
+  "dateDisplay": "Saturday, 2 January 2027",
+  "edition": "Evening Wrap",
+  "editionKey": "evening",
+  "summary": "Emirates cancelled today's Dubai flights to Nairobi and Entebbe after new strikes on Iran shut part of UAE airspace",
+  "bodyHtml": "<p><strong>Emirates cancelled today&#x27;s Dubai flights to Nairobi and Entebbe after new strikes on Iran shut part of UAE airspace</strong><br><em>🌆 Evening Wrap · Sat 2 Jan 2027</em></p>\n<p>━━━━━━━━━<br><span class=\"item-head\">1️⃣ Emirates cancelled today&#x27;s Dubai flights to Nairobi and Entebbe after new strikes on Iran shut part of UAE airspace</span></p>\n<p>EK719/720 and EK729/730 are off <strong>(Gulf News; Pulse Uganda, 2 Jan)</strong>. By midday it had dropped 88 flights for today and 10 for tomorrow <strong>(Euronews, 2 Jan)</strong>. We saw no African route on tomorrow&#x27;s list.</p>\n<p><strong>The first leg can fail even when yours runs.</strong> Qatar Airways has cut London, Manchester and Paris flights between 2 and 4 January. British Airways dropped today&#x27;s London flights to Dubai and Doha <strong>(Euronews)</strong>.</p>\n<p>The UK now advises against all but essential travel to the UAE <strong>(gov.uk, 2 Jan)</strong>. The page gives no exemption for airport transit. The US lists the UAE and Qatar at Level 4, its highest <strong>(State Department, 2 Jan)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: tonight, pull every arrival and departure to 5 January routed through Dubai, Doha or Abu Dhabi. Call those guests, offer a free date change before anyone asks for a refund, and set one stranded-guest rate. Tell British guests to get their insurer&#x27;s answer on transit in writing.</span><br><span class=\"tagline\">🏷 City, Bush, Beach | Kenya, Uganda, Tanzania, Zanzibar, Rwanda | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">2️⃣ A New Year fire destroyed three buildings at Neptune Village in Diani, and about 700 people got out unhurt</span></p>\n<p>The main restaurant, the à la carte restaurant and the bar are gone <strong>(People Daily, 2 Jan)</strong>. The hotel&#x27;s regional director suspects fireworks from a neighbouring property landed on a makuti roof. Police have not ruled out an electrical fault.</p>\n<p>Fire gutted three Neptune hotels here in June 2016 too <strong>(Nation)</strong>.</p>\n<p><span class=\"sowhat\">🎯 So what: if you have makuti, agree a written no-fireworks line with both beach neighbours this week, then ask your broker whether a fire started next door pays for lost trade.</span><br><span class=\"tagline\">🏷 Beach | Kenya, Zanzibar | Confirmed | impact:risk</span></p>\n<p><span class=\"item-head\">3️⃣ Uganda&#x27;s power tariff for hotels rose about 11% to Sh622.8 a unit on 1 January</span></p>\n<p>The regulator added Sh60.7 a unit for service businesses, hotels included, until March <strong>(New Vision, 2 Jan)</strong>. Medium-industrial service users now pay Sh473.4, up nearly Sh50.</p>\n<p><span class=\"sowhat\">🎯 So what: a hotel using 10,000 units a month pays Sh607,000 more. Put that in your January budget, and run the laundry off-peak if your meter bills by time of use.</span><br><span class=\"tagline\">🏷 City, Bush | Uganda | Reported | impact:margin</span></p>\n<p><strong>🏗 DEAL FLOW</strong><br>No verified EA deal flow in the window.</p>\n<p><strong>📻 ALSO TONIGHT</strong><br>🇰🇪 Kenya will host the Commonwealth summit for the first time in 2028 <strong>(The Star, 31 Dec)</strong>. Kigali&#x27;s, in 2022, drew over 5,000 delegates. No dates or city yet.<br>⛽ Brent closed at US$90.33 on Thursday, up 7%, before the strikes <strong>(CNBC, 2 Jan)</strong>. Kenya resets pump prices on 14 January.<br>🇰🇪 Fifa&#x27;s president will attend Bayern v Ajax in Nairobi on Tuesday <strong>(Nation, 1 Jan)</strong>.<br>🇷🇼 Rwanda&#x27;s central bank has revoked Mobicash&#x27;s licence <strong>(The New Times, 1 Jan)</strong>. Stop taking it.</p>\n<p><strong>⏳ CATCHING UP</strong><br>🇹🇿 Zanzibar&#x27;s health ministry reported more malaria in December <strong>(Interfax, 28 Dec)</strong>. Check nets and repellent.</p>\n<p><strong>🔍 BLIND SPOTS</strong> New gazettes for Kenya, Uganda, Tanzania and Rwanda. No Gulf-route notice found from Kenya Airways or RwandAir.</p>\n<p>🔗 This edition on the web: <a href=\"https://eahospitalitypulse.com/editions/pulse-2027-01-02-evening.html\" rel=\"noopener\">eahospitalitypulse.com/editions/pulse-2027-01-02-evenin…</a></p>"
+ },
+ {
   "id": "pulse-2026-12-31-evening",
   "date": "2026-12-31",
   "dateDisplay": "Thursday, 31 December 2026",
@@ -1684,6 +1693,66 @@ window.EDITIONS = [
  }
 ];
 window.INSIGHTS = [
+ {
+  "headline": "Emirates cancelled today's Dubai flights to Nairobi and Entebbe after new strikes on Iran shut part of UAE airspace",
+  "body": "EK719/720 and EK729/730 are off *(Gulf News; Pulse Uganda, 2 Jan)*. By midday it had dropped 88 flights for today and 10 for tomorrow *(Euronews, 2 Jan)*. We saw no African route on tomorrow's list. **The first leg can fail even when yours runs.** Qatar Airways has cut London, Manchester and Paris flights between 2 and 4 January. British Airways dropped today's London flights to Dubai and Doha *(Euronews)*. The UK now advises against all but essential travel to the UAE *(gov.uk, 2 Jan)*. The page gives no exemption for airport transit. The US lists the UAE and Qatar at Level 4, its highest *(State Department, 2 Jan)*.",
+  "sowhat": "🎯 So what: tonight, pull every arrival and departure to 5 January routed through Dubai, Doha or Abu Dhabi. Call those guests, offer a free date change before anyone asks for a refund, and set one stranded-guest rate. Tell British guests to get their insurer's answer on transit in writing.",
+  "segments": [
+   "city",
+   "bush",
+   "beach"
+  ],
+  "countries": "Kenya, Uganda, Tanzania, Zanzibar, Rwanda",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2027-01-02-evening",
+  "date": "2027-01-02",
+  "dateDisplay": "Saturday, 2 January 2027",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "A New Year fire destroyed three buildings at Neptune Village in Diani, and about 700 people got out unhurt",
+  "body": "The main restaurant, the à la carte restaurant and the bar are gone *(People Daily, 2 Jan)*. The hotel's regional director suspects fireworks from a neighbouring property landed on a makuti roof. Police have not ruled out an electrical fault. Fire gutted three Neptune hotels here in June 2016 too *(Nation)*.",
+  "sowhat": "🎯 So what: if you have makuti, agree a written no-fireworks line with both beach neighbours this week, then ask your broker whether a fire started next door pays for lost trade.",
+  "segments": [
+   "beach"
+  ],
+  "countries": "Kenya, Zanzibar",
+  "confidence": "Confirmed",
+  "impact": "risk",
+  "impactClass": "risk",
+  "intensity": 3,
+  "impactSet": "author",
+  "source": "pulse-2027-01-02-evening",
+  "date": "2027-01-02",
+  "dateDisplay": "Saturday, 2 January 2027",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
+ {
+  "headline": "Uganda's power tariff for hotels rose about 11% to Sh622.8 a unit on 1 January",
+  "body": "The regulator added Sh60.7 a unit for service businesses, hotels included, until March *(New Vision, 2 Jan)*. Medium-industrial service users now pay Sh473.4, up nearly Sh50.",
+  "sowhat": "🎯 So what: a hotel using 10,000 units a month pays Sh607,000 more. Put that in your January budget, and run the laundry off-peak if your meter bills by time of use.",
+  "segments": [
+   "city",
+   "bush"
+  ],
+  "countries": "Uganda",
+  "confidence": "Reported",
+  "impact": "-margin",
+  "impactClass": "margin",
+  "intensity": 2,
+  "impactSet": "author",
+  "source": "pulse-2027-01-02-evening",
+  "date": "2027-01-02",
+  "dateDisplay": "Saturday, 2 January 2027",
+  "edition": "Evening Wrap",
+  "editionKey": "evening"
+ },
  {
   "headline": "Kenya and Uganda both ended 2026 with inflation at 7.7%, and diesel rose far faster than room rates",
   "body": "Kenya's rate was 7.6% in November and Uganda's 7.2% *(KNBS and UBOS, 31 Dec)*. Diesel costs 30.8% more than a year ago in Kenya, at Sh225.77 a litre, and 58.1% more in Uganda. **Hotels have not kept up in Kenya.** Restaurant and accommodation prices there rose 3.5%, less than half the headline rate. In Uganda they rose 4.3%, but UBOS's services chart puts hotel and lodging charges alone up 9.2%. Our reading: Ugandan hotels are passing the cost on, and Kenyan ones are absorbing it.",
@@ -10718,4 +10787,4 @@ window.INSIGHTS = [
   "editionKey": "evening"
  }
 ];
-window.BUILT_AT = "2026-12-31 13:40";
+window.BUILT_AT = "2027-01-02 16:41";

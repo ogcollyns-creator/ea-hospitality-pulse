@@ -1,5 +1,14 @@
 window.GUIDES = [
  {
+  "slug": "mara-serengeti-all-air-four-passengers-a-sector",
+  "title": "The 2027 timetables carry an all-air Mara to Serengeti routing. It needs four passengers a sector.",
+  "description": "On the trade reporting of AirKenya's 2027 timetable, the Nairobi Wilson departure for Arusha moves to 10:30, about three hours earlier than in 2026, and the trade outlets carrying the schedule describe the same-day all-air Maasai Mara to Serengeti move it allows as new for 2027. It lands later than the existing routing through the Sirare border post, costs at least a hundred dollars more, and carries a four-passenger minimum per sector against two per airstrip on the road option, itself reported to rise to four in some periods. The East Africa Tourist Visa, launched without Tanzania in February 2014, was still not reaching Tanzania in a guide compiled from the Kenyan, Ugandan and Rwandan immigration portals and checked in October 2026.",
+  "category": "Big Read",
+  "updated": "2027-01-02",
+  "readMins": 7,
+  "image": "img/editions/mara-serengeti-all-air-four-passengers-a-sector.jpg"
+ },
+ {
   "slug": "east-africa-payroll-two-points-and-a-missing-notice",
   "title": "The pension on a Rwandan hotel payroll rises to 14 per cent on 1 January. Kenya's year five floor is now whatever the Cabinet Secretary gazettes.",
   "description": "Rwanda's compulsory pension steps from 12 per cent to 14 per cent on 1 January, split equally between employer and employee, and EY reads the base as taking in housing and transport allowances as well as basic salary. In Kenya, year five of the NSSF contribution timetable opens in February, and from year five the Third Schedule stops naming the floor in shillings and makes it the amount gazetted by the Cabinet Secretary for each financial year. No such notice had surfaced in anything available to us at the end of December. Hotels across the region spent the year arguing about wages. The part of the labour cost that nobody negotiates moves first.",
